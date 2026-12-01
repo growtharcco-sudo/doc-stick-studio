@@ -1,0 +1,206 @@
+{
+ "id": "040_banjo_string",
+ "beats": [
+  {
+   "say": "Guys have a banjo string.",
+   "cap": "GUYS HAVE A | *BANJO STRING.*",
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "banjo",
+     "size": 1.6,
+     "states": {
+      "1+0.4": "snap"
+     }
+    },
+    "poses": {
+     "1": "shocked"
+    },
+    "stamps": [
+     {
+      "text": "SNAP!",
+      "slot": "high_left",
+      "at": "1+0.45",
+      "size": 64
+     }
+    ]
+   }
+  },
+  {
+   "say": "And it can snap.",
+   "cap": "AND IT CAN | *SNAP.*"
+  },
+  {
+   "say": "Doctors call it the frenulum.",
+   "cap": "DOCTORS CALL IT | THE *FRENULUM.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "args": {
+      "title": "FRENULUM"
+     }
+    },
+    "stamp": {
+     "text": "THE BANJO STRING",
+     "at": "1+0.3",
+     "size": 50
+    }
+   }
+  },
+  {
+   "say": "A small band of skin under the head of the penis, linked to the foreskin.",
+   "cap": "A SMALL *BAND OF SKIN* | UNDER THE HEAD | OF THE PENIS, | LINKED TO THE *FORESKIN.*"
+  },
+  {
+   "say": "Tears are pretty common. Most guys just never talk about it.",
+   "cap": "TEARS ARE | *PRETTY COMMON.* | MOST GUYS JUST | *NEVER TALK* ABOUT IT."
+  },
+  {
+   "say": "It has a tiny blood vessel, so a tear can bleed a lot.",
+   "cap": "IT HAS A TINY | *BLOOD VESSEL,* | SO A TEAR CAN | *BLEED A LOT.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "drop",
+     "size": 1.5,
+     "args": {
+      "color": "red"
+     },
+     "label": "LOOKS SCARY"
+    },
+    "right": {
+     "name": "check",
+     "size": 1.1,
+     "label": "PRESSURE HELPS"
+    },
+    "right_at": "1"
+   }
+  },
+  {
+   "say": "Looks scary. But usually, firm pressure stops it.",
+   "cap": "LOOKS *SCARY.* | BUT USUALLY, | *FIRM PRESSURE* STOPS IT."
+  },
+  {
+   "say": "So why does it snap?",
+   "cap": "SO WHY | DOES IT *SNAP?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "question": [
+     "WHY DID",
+     "IT SNAP?"
+    ]
+   }
+  },
+  {
+   "say": "Too much friction, not enough lube, or rough, fast movement.",
+   "cap": "TOO MUCH *FRICTION,* | NOT ENOUGH *LUBE,* | OR ROUGH, | FAST MOVEMENT."
+  },
+  {
+   "say": "And some guys are just born with a tighter one.",
+   "cap": "AND SOME GUYS | ARE JUST BORN | WITH A *TIGHTER ONE.*"
+  },
+  {
+   "say": "So, go gentle, and use lube.",
+   "cap": "SO, *GO GENTLE,* | AND *USE LUBE.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "drop",
+     "size": 1.5,
+     "label": "LUBE"
+    },
+    "right": {
+     "name": "heart",
+     "size": 1.1,
+     "label": "GO GENTLE"
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "If it keeps tearing, or the bleeding won't stop, see a doctor.",
+   "cap": "IF IT *KEEPS TEARING,* | OR THE BLEEDING | WON'T STOP, | *SEE A DOCTOR.*",
+   "show": {
+    "kind": "explain",
+    "prop": "warning",
+    "stamp": {
+     "text": "SEE A DOCTOR",
+     "at": "0+2.0",
+     "size": 56
+    }
+   }
+  },
+  {
+   "say": "A tight one is very treatable.",
+   "cap": "A TIGHT ONE IS | *VERY TREATABLE.*"
+  },
+  {
+   "say": "Keep your banjo in tune.",
+   "cap": "KEEP YOUR BANJO | *IN TUNE.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "banjo",
+     "size": 1.6
+    },
+    "stamp": {
+     "text": "IN TUNE",
+     "at": "0+0.6",
+     "color": "ink",
+     "slot": "high_left"
+    },
+    "poses": {
+     "0+0.3": "point"
+    }
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "BANJO STRING?",
+   "*IT CAN SNAP.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Traumatic frenulum tears are relatively common but underreported, particularly in young males during first sexual experiences or vigorous intercourse; men with a short frenulum are predisposed",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180879",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "The frenulum is the skin fold that connects the head of the penis to the underside of the foreskin; frenulum breve is treatable; talk to a provider about symptoms",
+   "url": "https://my.clevelandclinic.org/health/diseases/23361-frenulum-breve-short-frenulum",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Nicknamed the banjo string; more than half of tears arise during intercourse; rough sex is the most common reason",
+   "url": "https://www.news-medical.net/health/Torn-frenulum-(banjo-string).aspx",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Causes: friction, lack of lubrication, forceful or prolonged activity, a tight frenulum; bleeding can look dramatic but in most cases stops with direct pressure",
+   "url": "https://ubiehealth.com/doctors-note/frenulum-pain-tear-cause-relief-medic-care-aids-5823e4",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "There is a small artery in the frenulum that can cause bleeding; see a doctor if bleeding continues or recurs",
+   "url": "https://www.icliniq.com/qa/frenulum-breve/is-it-normal-to-have-frenulum-bleeding-during-intercourse",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Urologist: frenulum breve causes occasional problems in some men and is a treatable condition many don't seek treatment for",
+   "url": "https://melmagazine.com/?p=88323",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-05T18:30:00+05:30",
+  "instagram_caption": "Guys have a banjo string. And it can snap 🪕\n\nThe frenulum is a small band of skin under the head of the penis, linked to the foreskin. Tears are pretty common but rarely talked about. It has a tiny blood vessel, so a tear can bleed a lot, but firm pressure usually stops it.\n\nCauses: friction, not enough lube, rough or fast movement, or a naturally tight frenulum. Go gentle and use lube. If it keeps tearing or won't stop bleeding, see a doctor: a tight one is very treatable.\n\nSources: Cleveland Clinic, Indian Journal case report (2025), News Medical.\n\nHad you ever heard of the banjo string?\n\n#docstick #menshealth #sexeducation #bodyfacts #safersex",
+  "youtube_title": "Guys Have a Banjo String (And It Can Snap)",
+  "youtube_description": "The frenulum, nicknamed the banjo string, is a small band of skin under the head of the penis. Tears during sex are common but rarely talked about. It can bleed a lot because of a tiny blood vessel, but firm pressure usually stops it. Prevention: go gentle and use lube. See a doctor if it keeps tearing or the bleeding won't stop; a tight frenulum is very treatable.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Frenulum breve (short frenulum)\" (fetched Dec 1, 2026)\n• \"Postcoital penile injury: Torn frenulum in an 18-year-old male\", PMC12180879 (fetched Dec 1, 2026)\n• News Medical, \"Torn frenulum (banjo string)\" (fetched Dec 1, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #SexEducation #Shorts"
+ }
+}

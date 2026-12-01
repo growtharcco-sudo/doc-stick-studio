@@ -935,3 +935,29 @@ def cotton_swab(c, st):
     for sx in (-1, 1):
         ellipse(c, sx * 135, 0, 30, 22); fillstroke(c, WHITE, INK, 5)
     c.restore()
+
+
+@prop("banjo", (-95, -425, 95, 0), "ground",
+      "cartoon banjo standing on the floor ('banjo string' = the frenulum nickname). state 'snap' = middle string snaps and curls")
+def banjo(c, st):
+    c.rectangle(-16, -400, 32, 250); fillstroke(c, BROWN, DBROWN, 5)                       # neck
+    rrect(c, -26, -425, 52, 40, 8); fillstroke(c, DBROWN, INK, 4)                          # head
+    for y in (-418, -400):
+        for x in (-34, 34): c.arc(x, y + 8, 7, 0, 2 * math.pi); fillstroke(c, WHITE, INK, 3)
+    c.arc(0, -85, 82, 0, 2 * math.pi); fillstroke(c, (0.85, 0.60, 0.30), DBROWN, 6)        # rim
+    c.arc(0, -85, 66, 0, 2 * math.pi); fillstroke(c, (0.97, 0.94, 0.85), (0.70, 0.55, 0.35), 3)
+    c.rectangle(-22, -70, 44, 8); fillstroke(c, DBROWN, INK, 2)                            # bridge
+    snapped = st.state == "snap"
+    for i, x in enumerate((-9, 0, 9)):
+        if snapped and i == 1:
+            k = ease_out(st.since / 0.3)
+            c.move_to(x, -62); c.curve_to(x + 10, -90, x + 22 * k, -110, x + 30 * k, -95 - 25 * k); stroke(c, RED, 6)
+            c.move_to(x, -390); c.curve_to(x - 10, -360, x - 22 * k, -340, x - 30 * k, -355 + 25 * k); stroke(c, RED, 6)
+            if st.since < 0.5:
+                a = 1 - st.since / 0.5
+                for ang in range(0, 360, 45):
+                    r = math.radians(ang); c.move_to(x + 20 * math.cos(r), -230 + 20 * math.sin(r))
+                    c.line_to(x + (20 + 40 * k) * math.cos(r), -230 + (20 + 40 * k) * math.sin(r))
+                    c.set_source_rgba(*RED, a); c.set_line_width(6); c.stroke()
+        else:
+            c.move_to(x, -62); c.line_to(x, -390); stroke(c, (0.45, 0.45, 0.50), 4)

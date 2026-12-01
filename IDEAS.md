@@ -38,3 +38,4 @@ Everything else about the body
 - [x] Masturbation myths: blindness, hairy palms, Kellogg's corn flakes (025)
 - [x] Internal (female) condom: put in 8 hours before, don't double up (026)
 - [x] Condoms come pre-lubed; baby oil wrecks latex in 60 seconds (027)
+- [x] Banjo string (frenulum tear): common, bleeds, go gentle, see a doctor if it repeats (040)

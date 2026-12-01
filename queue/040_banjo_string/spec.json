@@ -1,0 +1,568 @@
+{
+ "id": "040_banjo_string",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Guys have a banjo string.",
+   "cap": "GUYS HAVE A | *BANJO STRING.*",
+   "pause": 0.2
+  },
+  {
+   "say": "And it can snap.",
+   "cap": "AND IT CAN | *SNAP.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Doctors call it the frenulum.",
+   "cap": "DOCTORS CALL IT | THE *FRENULUM.*",
+   "pause": 0.2
+  },
+  {
+   "say": "A small band of skin under the head of the penis, linked to the foreskin.",
+   "cap": "A SMALL *BAND OF SKIN* | UNDER THE HEAD | OF THE PENIS, | LINKED TO THE *FORESKIN.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Tears are pretty common. Most guys just never talk about it.",
+   "cap": "TEARS ARE | *PRETTY COMMON.* | MOST GUYS JUST | *NEVER TALK* ABOUT IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "It has a tiny blood vessel, so a tear can bleed a lot.",
+   "cap": "IT HAS A TINY | *BLOOD VESSEL,* | SO A TEAR CAN | *BLEED A LOT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Looks scary. But usually, firm pressure stops it.",
+   "cap": "LOOKS *SCARY.* | BUT USUALLY, | *FIRM PRESSURE* STOPS IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "So why does it snap?",
+   "cap": "SO WHY | DOES IT *SNAP?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Too much friction, not enough lube, or rough, fast movement.",
+   "cap": "TOO MUCH *FRICTION,* | NOT ENOUGH *LUBE,* | OR ROUGH, | FAST MOVEMENT.",
+   "pause": 0.2
+  },
+  {
+   "say": "And some guys are just born with a tighter one.",
+   "cap": "AND SOME GUYS | ARE JUST BORN | WITH A *TIGHTER ONE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, go gentle, and use lube.",
+   "cap": "SO, *GO GENTLE,* | AND *USE LUBE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "If it keeps tearing, or the bleeding won't stop, see a doctor.",
+   "cap": "IF IT *KEEPS TEARING,* | OR THE BLEEDING | WON'T STOP, | *SEE A DOCTOR.*",
+   "pause": 0.2
+  },
+  {
+   "say": "A tight one is very treatable.",
+   "cap": "A TIGHT ONE IS | *VERY TREATABLE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Keep your banjo in tune.",
+   "cap": "KEEP YOUR BANJO | *IN TUNE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "banjo",
+     "x": 820,
+     "y": 1560,
+     "s": 1.6,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       1,
+       0.4,
+       "snap"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SNAP!",
+     "sub": null,
+     "x": 500,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      1,
+      0.45
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "FRENULUM"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "THE BANJO STRING",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 50,
+     "at": [
+      3,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "drop",
+     "x": 520,
+     "y": 1300,
+     "s": 1.5,
+     "slot": "low_left",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "color": "red"
+     },
+     "label": "LOOKS SCARY",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 860,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "PRESSURE HELPS",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WHY DID",
+       "IT SNAP?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "drop",
+     "x": 520,
+     "y": 1300,
+     "s": 1.5,
+     "slot": "low_left",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "LUBE",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 860,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_right",
+     "at": [
+      10,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "GO GENTLE",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SEE A DOCTOR",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 56,
+     "at": [
+      11,
+      2.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 14,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "deadpan"
+     ],
+     [
+      13,
+      0.3,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "banjo",
+     "x": 820,
+     "y": 1560,
+     "s": 1.6,
+     "slot": "floor_right",
+     "at": [
+      13,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "IN TUNE",
+     "sub": null,
+     "x": 500,
+     "y": 830,
+     "color": "ink",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      13,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 14,
+   "end": 16,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      14,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "BANJO STRING?",
+   "*IT CAN SNAP.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Traumatic frenulum tears are relatively common but underreported, particularly in young males during first sexual experiences or vigorous intercourse; men with a short frenulum are predisposed",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180879",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "The frenulum is the skin fold that connects the head of the penis to the underside of the foreskin; frenulum breve is treatable; talk to a provider about symptoms",
+   "url": "https://my.clevelandclinic.org/health/diseases/23361-frenulum-breve-short-frenulum",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Nicknamed the banjo string; more than half of tears arise during intercourse; rough sex is the most common reason",
+   "url": "https://www.news-medical.net/health/Torn-frenulum-(banjo-string).aspx",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Causes: friction, lack of lubrication, forceful or prolonged activity, a tight frenulum; bleeding can look dramatic but in most cases stops with direct pressure",
+   "url": "https://ubiehealth.com/doctors-note/frenulum-pain-tear-cause-relief-medic-care-aids-5823e4",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "There is a small artery in the frenulum that can cause bleeding; see a doctor if bleeding continues or recurs",
+   "url": "https://www.icliniq.com/qa/frenulum-breve/is-it-normal-to-have-frenulum-bleeding-during-intercourse",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Urologist: frenulum breve causes occasional problems in some men and is a treatable condition many don't seek treatment for",
+   "url": "https://melmagazine.com/?p=88323",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-05T18:30:00+05:30",
+  "instagram_caption": "Guys have a banjo string. And it can snap 🪕\n\nThe frenulum is a small band of skin under the head of the penis, linked to the foreskin. Tears are pretty common but rarely talked about. It has a tiny blood vessel, so a tear can bleed a lot, but firm pressure usually stops it.\n\nCauses: friction, not enough lube, rough or fast movement, or a naturally tight frenulum. Go gentle and use lube. If it keeps tearing or won't stop bleeding, see a doctor: a tight one is very treatable.\n\nSources: Cleveland Clinic, Indian Journal case report (2025), News Medical.\n\nHad you ever heard of the banjo string?\n\n#docstick #menshealth #sexeducation #bodyfacts #safersex",
+  "youtube_title": "Guys Have a Banjo String (And It Can Snap)",
+  "youtube_description": "The frenulum, nicknamed the banjo string, is a small band of skin under the head of the penis. Tears during sex are common but rarely talked about. It can bleed a lot because of a tiny blood vessel, but firm pressure usually stops it. Prevention: go gentle and use lube. See a doctor if it keeps tearing or the bleeding won't stop; a tight frenulum is very treatable.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Frenulum breve (short frenulum)\" (fetched Dec 1, 2026)\n• \"Postcoital penile injury: Torn frenulum in an 18-year-old male\", PMC12180879 (fetched Dec 1, 2026)\n• News Medical, \"Torn frenulum (banjo string)\" (fetched Dec 1, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #SexEducation #Shorts"
+ }
+}
