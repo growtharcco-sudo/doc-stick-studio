@@ -14,6 +14,7 @@ Sex ed / relationships (about 1 in 3)
 - [x] Periods: a whole period is about 6 to 8 teaspoons of blood, plus lining and mucus (028)
 - [x] Puberty: why voices crack (larynx growth) (004)
 - [x] Eggs: about 7 million before birth, about 400 ever released (042)
+- [x] Puberty: hands and feet grow first, then limbs, then the trunk (clumsy phase) (044)
 
 Everything else about the body
 - [x] Fever is your body turning up the heat on purpose (see a doctor if...) (008)

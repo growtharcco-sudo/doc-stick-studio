@@ -1,0 +1,215 @@
+{
+ "id": "044_puberty_feet_first",
+ "beats": [
+  {
+   "say": "In puberty, your feet grow first.",
+   "cap": "IN PUBERTY, | YOUR *FEET* | GROW *FIRST.*",
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "shoe",
+     "size": 1.15,
+     "states": {
+      "1": "grow"
+     },
+     "slot": "floor_center"
+    },
+    "poses": {
+     "1+0.3": "shocked"
+    },
+    "stamps": [
+     {
+      "text": "UPGRADE!",
+      "slot": "high_right",
+      "at": "1+0.4",
+      "size": 60
+     }
+    ]
+   }
+  },
+  {
+   "say": "Before the rest of you.",
+   "cap": "BEFORE THE | *REST OF YOU.*"
+  },
+  {
+   "say": "It's one reason teens seem to trip over their own feet.",
+   "cap": "IT'S ONE REASON | TEENS SEEM TO | *TRIP OVER* | THEIR OWN FEET."
+  },
+  {
+   "say": "The order goes like this.",
+   "cap": "THE *ORDER* | GOES LIKE THIS.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "hand",
+     "size": 1.0
+    },
+    "stamp": {
+     "text": "1. HANDS + FEET",
+     "at": "1+0.2",
+     "size": 54
+    }
+   }
+  },
+  {
+   "say": "Hands and feet first.",
+   "cap": "*HANDS AND FEET* | FIRST."
+  },
+  {
+   "say": "Then the arms and legs.",
+   "cap": "THEN THE | *ARMS AND LEGS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bone",
+     "size": 1.4
+    },
+    "stamp": {
+     "text": "2. ARMS + LEGS",
+     "at": "0+0.6",
+     "size": 54
+    }
+   }
+  },
+  {
+   "say": "Then your middle catches up last.",
+   "cap": "THEN YOUR *MIDDLE* | CATCHES UP *LAST.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "spine",
+     "size": 0.8,
+     "slot": "center"
+    },
+    "stamp": {
+     "text": "3. THE TRUNK",
+     "at": "0+0.6",
+     "size": 54,
+     "slot": "low"
+    }
+   }
+  },
+  {
+   "say": "So for a while, you're a little out of proportion.",
+   "cap": "SO FOR A WHILE, | YOU'RE A LITTLE | *OUT OF PROPORTION.*",
+   "show": {
+    "kind": "solo",
+    "person": "boy",
+    "person_pose": "shrug",
+    "prop": {
+     "name": "shoe",
+     "size": 1.15,
+     "slot": "floor_center"
+    },
+    "prop_at": "0+0.6"
+   }
+  },
+  {
+   "say": "Like a puppy with giant paws.",
+   "cap": "LIKE A PUPPY | WITH *GIANT PAWS.*"
+  },
+  {
+   "say": "The clumsy phase stops as you get control of your new size.",
+   "cap": "THE *CLUMSY PHASE* STOPS | AS YOU GET CONTROL | OF YOUR *NEW SIZE.*"
+  },
+  {
+   "say": "And the growth is fast.",
+   "cap": "AND THE GROWTH | IS *FAST.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 4,
+     "suffix": " INCHES",
+     "color": "red"
+    },
+    "left": "arrow_up",
+    "right": {
+     "name": "calendar",
+     "args": {
+      "top": "YEAR",
+      "big": "1"
+     }
+    },
+    "right_at": "1+0.2"
+   }
+  },
+  {
+   "say": "A boy may grow about four inches, ten centimeters, in one year.",
+   "cap": "A BOY MAY GROW | ABOUT *4 INCHES* (10 CM) | IN *ONE YEAR.*"
+  },
+  {
+   "say": "Girls usually start about two years earlier.",
+   "cap": "GIRLS USUALLY START | ABOUT *2 YEARS* EARLIER."
+  },
+  {
+   "say": "So no, your shoes aren't shrinking.",
+   "cap": "SO NO, YOUR SHOES | *AREN'T SHRINKING.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "shoe",
+     "size": 1.15,
+     "slot": "floor_center"
+    },
+    "pose": "deadpan",
+    "leave_at": "1+1.0"
+   }
+  },
+  {
+   "say": "The rest of you is just loading.",
+   "cap": "THE REST OF YOU | IS JUST *LOADING.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "FEET GROW",
+   "*FIRST*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "During puberty the hands and feet grow first, frequently causing an awkward body appearance; until the arms and legs catch up, teenagers may seem to trip over their own feet; then the trunk lengthens; boys may grow four inches in twelve months; boys usually trail girls by about two years",
+   "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/puberty/Pages/Physical-Development-Whats-Normal-Whats-Not.aspx",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "In the growth spurt the hands and feet grow first, followed by lengthening of the limbs and then elongation of the body; this can look like clumsiness, which stops as the young person becomes more able to control their movements",
+   "url": "https://nottingham.ac.uk/helm/dev-test/ncc_work_in_progress/5_18_physical/page_three.html",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "Growth goes from the extremities toward the torso, so adolescents can appear awkward and out of proportion; girls start puberty around 10 and boys about two years later",
+   "url": "https://courses.lumenlearning.com/suny-lifespandevelopment/chapter/growth-in-adolescence/",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "AAP HealthyChildren: boys may grow four inches in twelve months"
+  },
+  {
+   "expr": "round(4 * 2.54)",
+   "expect": 10,
+   "note": "4 inches = 10.16 cm, about 10 cm"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one year (twelve months)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "AAP: boys usually trail girls by about two years"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-04T23:30:00+05:30",
+  "instagram_caption": "In puberty, your feet grow first 👟\n\nDuring the growth spurt, hands and feet grow first, then the arms and legs, and the trunk catches up last. That's one reason teens can look out of proportion and seem to trip over their own feet. A boy may grow about 4 inches (10 cm) in a single year, and girls usually start about two years earlier.\n\nThe clumsy phase passes as you get control of your new size. Your shoes aren't shrinking, the rest of you is just loading.\n\nSources: American Academy of Pediatrics (HealthyChildren.org), University of Nottingham, SUNY Lifespan Development.\n\nWhat did your growth spurt break: shoes, trousers or furniture?\n\n#docstick #puberty #growthspurt #bodyfacts #sexeducation",
+  "youtube_title": "In Puberty, Your Feet Grow First",
+  "youtube_description": "During the puberty growth spurt, hands and feet grow first, then arms and legs, then the trunk. That's why teens can look out of proportion and seem to trip over their own feet. A boy may grow about 4 inches (10 cm) in a year, and girls usually start about two years earlier.\n\nEducational only, not medical advice.\n\nSources:\n• HealthyChildren.org (American Academy of Pediatrics), \"Physical Development: What's Normal? What's Not?\" (fetched Dec 3, 2026)\n• University of Nottingham HELM, \"Physical development: from 5 years to adult\" (fetched Dec 3, 2026)\n• SUNY Lifespan Development (Lumen Learning), \"Growth in Adolescence\" (fetched Dec 3, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Puberty #BodyFacts #Shorts"
+ }
+}
