@@ -1,0 +1,608 @@
+{
+ "id": "043_blind_spot_moons",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "There's a hole in your vision. Right now.",
+   "cap": "THERE'S A *HOLE* | IN YOUR VISION. | *RIGHT NOW.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Yes, really. Each eye has one.",
+   "cap": "YES, REALLY. | *EACH EYE* HAS ONE.",
+   "pause": 0.45
+  },
+  {
+   "say": "It's the spot where the optic nerve leaves the eye.",
+   "cap": "IT'S THE SPOT WHERE | THE *OPTIC NERVE* | LEAVES THE EYE.",
+   "pause": 0.2
+  },
+  {
+   "say": "There are no rods or cones there,",
+   "cap": "THERE ARE *NO RODS* | OR *CONES* THERE,",
+   "pause": 0.2
+  },
+  {
+   "say": "so it can't detect light at all.",
+   "cap": "SO IT CAN'T | *DETECT LIGHT* AT ALL.",
+   "pause": 0.45
+  },
+  {
+   "say": "And it's surprisingly big.",
+   "cap": "AND IT'S | *SURPRISINGLY BIG.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Almost the size of nine full moons in the sky.",
+   "cap": "ALMOST THE SIZE OF | *9 FULL MOONS* | IN THE SKY.",
+   "pause": 0.45
+  },
+  {
+   "say": "So why don't you see a hole?",
+   "cap": "SO WHY DON'T | YOU *SEE A HOLE?*",
+   "pause": 0.45
+  },
+  {
+   "say": "First, your two eyes overlap, and cover for each other.",
+   "cap": "FIRST, YOUR TWO EYES | *OVERLAP,* AND | *COVER* FOR EACH OTHER.",
+   "pause": 0.45
+  },
+  {
+   "say": "Second, your brain fills the gap with the colors around it.",
+   "cap": "SECOND, YOUR *BRAIN* | *FILLS THE GAP* | WITH THE COLORS | AROUND IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "So a little bit of what you're seeing right now,",
+   "cap": "SO A LITTLE BIT | OF WHAT YOU'RE | *SEEING RIGHT NOW,*",
+   "pause": 0.2
+  },
+  {
+   "say": "is your brain making it up.",
+   "cap": "IS YOUR BRAIN | *MAKING IT UP.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Trust your eyes. Mostly.",
+   "cap": "TRUST YOUR EYES. | *MOSTLY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "eye",
+     "x": 680,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "spot": true
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "moon",
+     "x": 660,
+     "y": 830,
+     "s": 0.8,
+     "slot": "high",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "eye",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "spot": true
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO RODS. NO CONES.",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 52,
+     "at": [
+      3,
+      0.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 9,
+      "suffix": " MOONS",
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "moon",
+     "x": 520,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_left",
+     "at": [
+      5,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "eye",
+     "x": 860,
+     "y": 1300,
+     "s": 0.6,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.3
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "spot": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WHY DON'T",
+       "I SEE IT?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "eye",
+     "x": 520,
+     "y": 1300,
+     "s": 0.75,
+     "slot": "low_left",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "LEFT EYE",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "eye",
+     "x": 860,
+     "y": 1300,
+     "s": 0.75,
+     "slot": "low_right",
+     "at": [
+      8,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "RIGHT EYE",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "FILLED IN",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 60,
+     "at": [
+      10,
+      0.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 840,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "MADE UP",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      11,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "eye",
+     "x": 680,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": [
+      12,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "A HOLE IN",
+   "*YOUR VISION*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "The blind spot is the part of each eye's visual field matching the optic disk; there are no photoreceptors (rods or cones) in the optic disk, so no image detection there; it is not noticed because the visual fields of the two eyes overlap, and the brain can fill in the missing portion",
+   "url": "https://www.britannica.com/science/blind-spot",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "The blind spot is the optic disk, where the optic nerve pierces the retina as it exits the eyeball, and it is devoid of receptors; it is surprisingly big, almost the size of nine full moons in the sky; the other eye usually compensates; the region is filled in by the background color",
+   "url": "https://www.scientificamerican.com/article/mind-the-gap-2008-05/",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "V.S. Ramachandran, Scientific American: almost the size of nine full moons"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-04T07:30:00+05:30",
+  "instagram_caption": "There's a hole in your vision right now 👁️\n\nEach eye has a blind spot where the optic nerve leaves the eye. There are no rods or cones there, so it can't detect light, and it's almost the size of nine full moons in the sky.\n\nYou never notice because your two eyes cover for each other, and your brain fills the gap with the colors around it. So a little bit of what you see is your brain making it up.\n\nSources: Britannica, Scientific American.\n\nDid you know your brain was editing your view?\n\n#docstick #blindspot #brainfacts #bodyfacts #weirdfacts",
+  "youtube_title": "There's a Hole in Your Vision Right Now",
+  "youtube_description": "Each eye has a blind spot where the optic nerve leaves, with no rods or cones to detect light. It's almost the size of nine full moons in the sky. You don't notice because your eyes overlap and your brain fills in the gap.\n\nEducational only, not medical advice.\n\nSources:\n• Britannica, \"Blind spot\" (fetched Dec 3, 2026)\n• Scientific American, \"Mind the Gap\" by V.S. Ramachandran (fetched Dec 3, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BrainFacts #BodyFacts #Shorts"
+ }
+}

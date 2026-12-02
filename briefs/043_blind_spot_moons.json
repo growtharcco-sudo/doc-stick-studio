@@ -1,0 +1,195 @@
+{
+ "id": "043_blind_spot_moons",
+ "beats": [
+  {
+   "say": "There's a hole in your vision. Right now.",
+   "cap": "THERE'S A *HOLE* | IN YOUR VISION. | *RIGHT NOW.*",
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "eye",
+     "size": 1.2,
+     "slot": "low",
+     "args": {
+      "spot": true
+     }
+    },
+    "prop2": {
+     "name": "moon",
+     "size": 0.8,
+     "slot": "high",
+     "at": "1"
+    }
+   }
+  },
+  {
+   "say": "Yes, really. Each eye has one.",
+   "cap": "YES, REALLY. | *EACH EYE* HAS ONE."
+  },
+  {
+   "say": "It's the spot where the optic nerve leaves the eye.",
+   "cap": "IT'S THE SPOT WHERE | THE *OPTIC NERVE* | LEAVES THE EYE.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "eye",
+     "size": 1.4,
+     "args": {
+      "spot": true
+     }
+    },
+    "stamp": {
+     "text": "NO RODS. NO CONES.",
+     "at": "1+0.4",
+     "size": 52
+    }
+   }
+  },
+  {
+   "say": "There are no rods or cones there,",
+   "cap": "THERE ARE *NO RODS* | OR *CONES* THERE,"
+  },
+  {
+   "say": "so it can't detect light at all.",
+   "cap": "SO IT CAN'T | *DETECT LIGHT* AT ALL."
+  },
+  {
+   "say": "And it's surprisingly big.",
+   "cap": "AND IT'S | *SURPRISINGLY BIG.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 9,
+     "suffix": " MOONS",
+     "color": "red"
+    },
+    "left": "moon",
+    "right": {
+     "name": "eye",
+     "size": 0.6,
+     "args": {
+      "spot": true
+     }
+    },
+    "right_at": "1+0.3"
+   }
+  },
+  {
+   "say": "Almost the size of nine full moons in the sky.",
+   "cap": "ALMOST THE SIZE OF | *9 FULL MOONS* | IN THE SKY."
+  },
+  {
+   "say": "So why don't you see a hole?",
+   "cap": "SO WHY DON'T | YOU *SEE A HOLE?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "question": [
+     "WHY DON'T",
+     "I SEE IT?"
+    ]
+   }
+  },
+  {
+   "say": "First, your two eyes overlap, and cover for each other.",
+   "cap": "FIRST, YOUR TWO EYES | *OVERLAP,* AND | *COVER* FOR EACH OTHER.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "eye",
+     "size": 0.75,
+     "label": "LEFT EYE"
+    },
+    "right": {
+     "name": "eye",
+     "size": 0.75,
+     "label": "RIGHT EYE"
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "Second, your brain fills the gap with the colors around it.",
+   "cap": "SECOND, YOUR *BRAIN* | *FILLS THE GAP* | WITH THE COLORS | AROUND IT.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "brain",
+     "size": 1.4
+    },
+    "stamp": {
+     "text": "FILLED IN",
+     "at": "1+0.2",
+     "size": 60
+    }
+   }
+  },
+  {
+   "say": "So a little bit of what you're seeing right now,",
+   "cap": "SO A LITTLE BIT | OF WHAT YOU'RE | *SEEING RIGHT NOW,*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "brain",
+     "size": 1.2,
+     "slot": "right"
+    },
+    "stamp": {
+     "text": "MADE UP",
+     "at": "1+0.3",
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "is your brain making it up.",
+   "cap": "IS YOUR BRAIN | *MAKING IT UP.*"
+  },
+  {
+   "say": "Trust your eyes. Mostly.",
+   "cap": "TRUST YOUR EYES. | *MOSTLY.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "eye",
+     "size": 1.2,
+     "slot": "low"
+    },
+    "pose": "deadpan",
+    "leave_at": "0+1.6"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "A HOLE IN",
+   "*YOUR VISION*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "The blind spot is the part of each eye's visual field matching the optic disk; there are no photoreceptors (rods or cones) in the optic disk, so no image detection there; it is not noticed because the visual fields of the two eyes overlap, and the brain can fill in the missing portion",
+   "url": "https://www.britannica.com/science/blind-spot",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "The blind spot is the optic disk, where the optic nerve pierces the retina as it exits the eyeball, and it is devoid of receptors; it is surprisingly big, almost the size of nine full moons in the sky; the other eye usually compensates; the region is filled in by the background color",
+   "url": "https://www.scientificamerican.com/article/mind-the-gap-2008-05/",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "V.S. Ramachandran, Scientific American: almost the size of nine full moons"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-04T07:30:00+05:30",
+  "instagram_caption": "There's a hole in your vision right now 👁️\n\nEach eye has a blind spot where the optic nerve leaves the eye. There are no rods or cones there, so it can't detect light, and it's almost the size of nine full moons in the sky.\n\nYou never notice because your two eyes cover for each other, and your brain fills the gap with the colors around it. So a little bit of what you see is your brain making it up.\n\nSources: Britannica, Scientific American.\n\nDid you know your brain was editing your view?\n\n#docstick #blindspot #brainfacts #bodyfacts #weirdfacts",
+  "youtube_title": "There's a Hole in Your Vision Right Now",
+  "youtube_description": "Each eye has a blind spot where the optic nerve leaves, with no rods or cones to detect light. It's almost the size of nine full moons in the sky. You don't notice because your eyes overlap and your brain fills in the gap.\n\nEducational only, not medical advice.\n\nSources:\n• Britannica, \"Blind spot\" (fetched Dec 3, 2026)\n• Scientific American, \"Mind the Gap\" by V.S. Ramachandran (fetched Dec 3, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BrainFacts #BodyFacts #Shorts"
+ }
+}
