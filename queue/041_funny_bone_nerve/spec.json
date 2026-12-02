@@ -1,0 +1,635 @@
+{
+ "id": "041_funny_bone_nerve",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Your funny bone isn't a bone.",
+   "cap": "YOUR *FUNNY BONE* | ISN'T A *BONE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It's a nerve. And you keep hitting it.",
+   "cap": "IT'S A *NERVE.* | AND YOU KEEP | *HITTING IT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's called the ulnar nerve.",
+   "cap": "IT'S CALLED THE | *ULNAR NERVE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It runs from your neck, all the way down to your fingers.",
+   "cap": "IT RUNS FROM | YOUR *NECK,* | ALL THE WAY DOWN | TO YOUR *FINGERS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "At the elbow, it squeezes past a bump of bone,",
+   "cap": "AT THE *ELBOW,* | IT SQUEEZES PAST | A *BUMP OF BONE,*",
+   "pause": 0.2
+  },
+  {
+   "say": "with little to no cushion on top.",
+   "cap": "WITH LITTLE TO | *NO CUSHION* ON TOP.",
+   "pause": 0.45
+  },
+  {
+   "say": "Hit it at the right angle,",
+   "cap": "HIT IT AT THE | *RIGHT ANGLE,*",
+   "pause": 0.2
+  },
+  {
+   "say": "and you squash the nerve against the bone.",
+   "cap": "AND YOU *SQUASH* | THE NERVE AGAINST | THE BONE.",
+   "pause": 0.45
+  },
+  {
+   "say": "That's why the zing shoots into your ring finger and pinky.",
+   "cap": "THAT'S WHY THE *ZING* | SHOOTS INTO YOUR | *RING FINGER* | AND *PINKY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So why call it a bone?",
+   "cap": "SO WHY CALL IT | A *BONE?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Nobody knows for sure.",
+   "cap": "NOBODY KNOWS | *FOR SURE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "One theory: it's a pun.",
+   "cap": "ONE THEORY: | IT'S A *PUN.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Your upper arm bone is called the humerus.",
+   "cap": "YOUR UPPER ARM BONE | IS CALLED THE | *HUMERUS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Humerus. Humorous.",
+   "cap": "HUMERUS. | *HUMOROUS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Doctors have a very specific sense of humor.",
+   "cap": "DOCTORS HAVE A | VERY *SPECIFIC* | SENSE OF HUMOR.",
+   "pause": 0.45
+  },
+  {
+   "say": "If the tingling or numbness keeps coming back, see a doctor.",
+   "cap": "IF THE *TINGLING* | OR *NUMBNESS* | KEEPS COMING BACK, | *SEE A DOCTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Otherwise, mind your elbows.",
+   "cap": "OTHERWISE, | MIND YOUR *ELBOWS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It's not funny.",
+   "cap": "IT'S *NOT FUNNY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ],
+     [
+      1,
+      0.3,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "arm",
+     "x": 820,
+     "y": 1560,
+     "s": 1.25,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       1,
+       0.3,
+       "zap"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ZING!",
+     "sub": null,
+     "x": 500,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      1,
+      0.35
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "arm",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ULNAR NERVE",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 56,
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "arm",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       7,
+       0.0,
+       "zap"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SQUASHED",
+     "sub": null,
+     "x": 500,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 60,
+     "at": [
+      7,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "hand",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "RING + PINKY",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 56,
+     "at": [
+      8,
+      1.6
+     ],
+     "until": null
+    },
+    {
+     "type": "particles",
+     "kind": "sparkle",
+     "area": "right",
+     "at": [
+      8,
+      1.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ],
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       9,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      9,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      9,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "THEN WHY",
+       "\"BONE\"?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 15,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "HUMERUS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "HUMERUS / HUMOROUS",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 46,
+     "at": [
+      12,
+      0.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 15,
+   "end": 16,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      15,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      15,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SEE A DOCTOR",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 56,
+     "at": [
+      15,
+      2.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 16,
+   "end": 18,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      16,
+      0.0,
+      "deadpan"
+     ],
+     [
+      17,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "arm",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      16,
+      0.0
+     ],
+     "until": [
+      16,
+      1.4
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 18,
+   "end": 20,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      18,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "FUNNY BONE?",
+   "*IT'S A NERVE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "The ulnar nerve is commonly known as the funny bone; it runs through the cubital tunnel under a bony bump in the elbow (medial epicondyle); bumping the elbow can briefly pinch it, causing shock-like tingling; it supplies the pinky and ring finger; call a provider for pain, numbness or tingling in the elbow, ring or pinky finger",
+   "url": "https://my.clevelandclinic.org/health/body/21664-ulnar-nerve",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "Your funny bone isn't a bone, it's a nerve; it runs from your neck, through your elbow to your fingers; hitting it at the right angle squashes it into the medial epicondyle; the pain runs into the pinky and ring fingers",
+   "url": "https://www.houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much/",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "The ulnar nerve is wedged between bone and skin near the elbow with little to no cushion or protection; one theory is that the name is a play on the humerus, the upper arm bone; it is unclear how it was dubbed the funny bone",
+   "url": "https://vitalrecord.tamu.edu/hit-your-funny-bone",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "The main bone of the upper arm is the humerus; the medial epicondyle is part of the humerus; an 1842 usage points to the name being a pun",
+   "url": "https://theconversation.com/explainer-what-is-the-funny-bone-12149",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "The funny bone is not a bone: the pain comes from hitting the ulnar nerve in the cubital tunnel; the name may come from the humerus/humorous homophones",
+   "url": "https://www.mcgill.ca/oss/article/did-you-know/funny-bone-not-bone",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-03T07:30:00+05:30",
+  "instagram_caption": "Your funny bone isn't a bone 💥\n\nIt's the ulnar nerve. It runs from your neck down to your fingers, and at the elbow it slips past a bump of bone with little to no cushion. Hit it at the right angle and you squash the nerve against the bone, which is why the zing shoots into your ring finger and pinky.\n\nWhy \"bone\"? Nobody knows for sure, but one theory is a pun on the humerus, your upper arm bone. If tingling or numbness keeps coming back, see a doctor.\n\nSources: Cleveland Clinic, Houston Methodist, Texas A&M, The Conversation, McGill OSS.\n\nWhat's the worst thing you've ever hit your funny bone on?\n\n#docstick #funnybone #bodyfacts #anatomy #weirdfacts",
+  "youtube_title": "Your Funny Bone Isn't a Bone",
+  "youtube_description": "The funny bone is the ulnar nerve. At the elbow it passes a bump of bone with little to no cushion, so a knock squashes the nerve and sends a zing into your ring finger and pinky. The name may be a pun on the humerus, your upper arm bone.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Ulnar Nerve (Funny Bone)\" (fetched Dec 3, 2026)\n• Houston Methodist, \"Why Does Hitting Your Funny Bone Hurt So Much?\" (fetched Dec 3, 2026)\n• Texas A&M Vital Record, \"Why does it hurt when you hit your funny bone?\" (fetched Dec 3, 2026)\n• The Conversation, \"Explainer: what is the funny bone?\" (fetched Dec 3, 2026)\n• McGill Office for Science and Society, \"The Funny Bone Is Not a Bone\" (fetched Dec 3, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Anatomy #BodyFacts #Shorts"
+ }
+}

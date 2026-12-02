@@ -961,3 +961,73 @@ def banjo(c, st):
                     c.set_source_rgba(*RED, a); c.set_line_width(6); c.stroke()
         else:
             c.move_to(x, -62); c.line_to(x, -390); stroke(c, (0.45, 0.45, 0.50), 4)
+
+
+@prop("arm", (-180, -345, 120, 0), "ground",
+      "bent cartoon arm lying on the floor: blue t-shirt sleeve on the left, elbow bottom right, open hand waving up top, with the yellow ulnar nerve running past the elbow. state 'zap' = the nerve flashes and sparks fly off the elbow (funny bone)")
+def arm(c, st):
+    zap = st.state == "zap"
+    c.save(); c.translate(0, -120)
+    rrect(c, -175, 20, 230, 80, 40); fillstroke(c, PEACH, DPEACH, 6)                  # upper arm
+    rrect(c, 0, -110, 80, 210, 40); fillstroke(c, PEACH, DPEACH, 6)                   # forearm
+    c.arc(40, 60, 42, 0, 2 * math.pi); c.set_source_rgb(*PEACH); c.fill()             # elbow joint
+    c.save(); c.translate(40, -120); c.rotate(math.sin(st.t * 3) * 0.08)              # open hand, waving
+    for fx, top, a in ((-33, -95, 0.25), (-11, -115, 0.07), (11, -118, -0.03), (33, -100, -0.18)):
+        c.save(); c.translate(fx, -10); c.rotate(-a); rrect(c, -10, top + 10, 20, -top, 10); fillstroke(c, PEACH, DPEACH, 5); c.restore()
+    c.save(); c.translate(-48, 10); c.rotate(-0.9); rrect(c, -10, -60, 20, 62, 10); fillstroke(c, PEACH, DPEACH, 5); c.restore()
+    rrect(c, -45, -30, 90, 75, 28); fillstroke(c, PEACH, DPEACH, 5)                     # palm
+    c.restore()
+    rrect(c, -180, 12, 70, 96, 14); fillstroke(c, BLUE, NAVY, 6)                       # t-shirt sleeve
+    glow = 0.5 + 0.5 * math.sin(st.since * 25) if zap else 0
+    ncol = (1.0, 0.85 + 0.15 * glow, 0.20 + 0.6 * glow) if zap else (0.95, 0.75, 0.15)
+    c.move_to(-105, 75); c.line_to(20, 75); c.curve_to(55, 75, 62, 55, 58, 20); c.line_to(55, -95)
+    stroke(c, ncol, 11 if zap else 8)
+    if zap:
+        k = ease_out(clamp(st.since / 0.25))
+        for ang in (-20, 20, 60, 100):
+            r = math.radians(ang); x0, y0 = 80 + 30 * math.cos(r), 70 + 30 * math.sin(r)
+            x1, y1 = 80 + (30 + 35 * k) * math.cos(r), 70 + (30 + 35 * k) * math.sin(r)
+            mx, my = (x0 + x1) / 2 + 8 * math.sin(r), (y0 + y1) / 2 - 8 * math.cos(r)
+            c.move_to(x0, y0); c.line_to(mx, my); c.line_to(x1, y1); stroke(c, YELLOW, 7)
+    c.restore()
+
+
+@prop("eye", (-115, -110, 205, 110), "center",
+      "cartoon eyeball, side view, looking left, with the optic nerve cable leaving the back. args.spot true = a red ring pulses where the nerve leaves (the blind spot)")
+def eye(c, st):
+    c.move_to(80, -18); c.curve_to(130, -25, 160, 10, 200, 5); c.line_to(200, 35); c.curve_to(160, 40, 130, 25, 80, 22); c.close_path()
+    fillstroke(c, (0.98, 0.84, 0.55), (0.70, 0.50, 0.20), 5)                          # optic nerve
+    c.arc(0, 0, 100, 0, 2 * math.pi); fillstroke(c, WHITE, INK, 6)
+    look = math.sin(st.t * 1.2) * 6
+    ellipse(c, -72, look, 22, 46); fillstroke(c, BLUE, NAVY, 5)                         # iris (side view)
+    ellipse(c, -84, look, 9, 22); c.set_source_rgb(*INK); c.fill()
+    c.move_to(40, -60); c.curve_to(55, -40, 60, -20, 58, 0); stroke(c, (0.90, 0.55, 0.55), 3)
+    c.move_to(30, 70); c.curve_to(48, 55, 55, 40, 58, 22); stroke(c, (0.90, 0.55, 0.55), 3)
+    if st.args.get("spot"):
+        ph = (st.t * 1.2) % 1
+        c.arc(88, 2, 18 + 10 * ph, 0, 2 * math.pi); c.set_source_rgba(*RED, 1 - ph); c.set_line_width(6); c.stroke()
+        c.arc(88, 2, 16, 0, 2 * math.pi); c.set_source_rgb(*RED); c.set_line_width(6); c.stroke()
+
+
+@prop("moon", (-95, -95, 95, 95), "center", "full moon with craters and a soft glow (night, size comparisons)")
+def moon(c, st):
+    g = 0.5 + 0.5 * math.sin(st.t * 2)
+    c.arc(0, 0, 90, 0, 2 * math.pi); c.set_source_rgba(1.0, 0.95, 0.70, 0.25 + 0.15 * g); c.fill()
+    c.arc(0, 0, 76, 0, 2 * math.pi); fillstroke(c, (0.98, 0.94, 0.78), (0.55, 0.50, 0.35), 6)
+    for x, y, r in ((-25, -20, 16), (22, 18, 12), (28, -30, 9), (-20, 32, 8)):
+        c.arc(x, y, r, 0, 2 * math.pi); fillstroke(c, (0.90, 0.85, 0.66), (0.70, 0.65, 0.48), 3)
+
+
+@prop("shoe", (-215, -170, 215, 0), "ground",
+      "big sneaker, side view, toe pointing right. state 'grow' = it swells up to about 1.25x (growth spurt, feet growing first)")
+def shoe(c, st):
+    k = 1 + 0.25 * ease_out(clamp(st.since / 0.6)) if st.state == "grow" else 1.0
+    c.save(); c.scale(k, k)
+    c.move_to(-165, -25); c.line_to(-165, -110); c.curve_to(-160, -128, -130, -132, -110, -120)
+    c.curve_to(-80, -100, -40, -95, 0, -85); c.curve_to(60, -75, 150, -70, 165, -40)
+    c.curve_to(172, -30, 170, -25, 165, -25); c.close_path(); fillstroke(c, RED, (0.45, 0.08, 0.08), 6)   # upper
+    rrect(c, -170, -28, 342, 28, 12); fillstroke(c, WHITE, INK, 6)                      # sole
+    for i in range(4):                                                                  # laces
+        x = -70 + i * 24; c.move_to(x - 10, -100 + i * 3); c.line_to(x + 12, -86 + i * 3); stroke(c, WHITE, 6)
+    for y in (-62, -46): c.move_to(-150, y); c.line_to(-10, y + 6); stroke(c, WHITE, 6)   # two plain stripes
+    c.restore()
