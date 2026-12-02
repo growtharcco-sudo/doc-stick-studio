@@ -1,0 +1,692 @@
+{
+ "id": "042_born_with_eggs",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Before she's even born,",
+   "cap": "BEFORE SHE'S | *EVEN BORN,*",
+   "pause": 0.2
+  },
+  {
+   "say": "a baby girl has about seven million eggs.",
+   "cap": "A BABY GIRL HAS | ABOUT *7 MILLION* | EGGS.",
+   "pause": 0.45
+  },
+  {
+   "say": "That's the peak, around the fifth month of pregnancy.",
+   "cap": "THAT'S THE *PEAK,* | AROUND THE *5TH MONTH* | OF PREGNANCY.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then they start disappearing.",
+   "cap": "THEN THEY START | *DISAPPEARING.*",
+   "pause": 0.2
+  },
+  {
+   "say": "By birth, she has about one to two million.",
+   "cap": "BY BIRTH, | ABOUT *1 TO 2 MILLION.*",
+   "pause": 0.2
+  },
+  {
+   "say": "By puberty, about three hundred thousand.",
+   "cap": "BY PUBERTY, | ABOUT *300,000.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And no new ones are ever made.",
+   "cap": "AND *NO NEW ONES* | ARE EVER MADE.",
+   "pause": 0.45
+  },
+  {
+   "say": "So how many does she actually use?",
+   "cap": "SO HOW MANY | DOES SHE *ACTUALLY USE?*",
+   "pause": 0.45
+  },
+  {
+   "say": "About four hundred.",
+   "cap": "ABOUT *400.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Usually one per menstrual cycle.",
+   "cap": "USUALLY *ONE* | PER MENSTRUAL CYCLE.",
+   "pause": 0.2
+  },
+  {
+   "say": "The rest are gone by menopause.",
+   "cap": "THE REST ARE GONE | BY *MENOPAUSE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Four hundred out of seven million.",
+   "cap": "*400* OUT OF | *7 MILLION.*",
+   "pause": 0.2
+  },
+  {
+   "say": "That's fewer than one in ten thousand.",
+   "cap": "THAT'S FEWER THAN | *1 IN 10,000.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The most exclusive club in the human body.",
+   "cap": "THE MOST *EXCLUSIVE CLUB* | IN THE HUMAN BODY.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 840,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 500,
+     "y": 830,
+     "s": 0.9,
+     "slot": "high_left",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MONTH",
+      "big": "5"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 7,
+      "suffix": " MILLION",
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 520,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_left",
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      2,
+      1.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MONTH",
+      "big": "5"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "arrow_down",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "1 TO 2 MILLION AT BIRTH",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 46,
+     "at": [
+      4,
+      0.3
+     ],
+     "until": null
+    },
+    {
+     "type": "stamp",
+     "text": "300,000 AT PUBERTY",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 46,
+     "at": [
+      5,
+      0.5
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 680,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO REFILLS",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      6,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "HOW MANY",
+       "DO I USE?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 400,
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 520,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_left",
+     "at": [
+      8,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      9,
+      0.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "CYCLE",
+      "big": "1"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 520,
+     "y": 1300,
+     "s": 0.9,
+     "slot": "low_left",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "USED: 400",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 860,
+     "y": 1300,
+     "s": 1.3,
+     "slot": "low_right",
+     "at": [
+      11,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "START: 7,000,000",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 14,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 840,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "right",
+     "at": [
+      13,
+      0.0
+     ],
+     "until": [
+      13,
+      1.8
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 14,
+   "end": 16,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      14,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "7 MILLION EGGS.",
+   "*SHE USES 400.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "By the fifth month of pregnancy, the ovaries of a female fetus contain about 7 million oocytes; about 1 to 2 million are present at birth; at puberty only about 300,000 remain; only about 400 eggs are released during a woman's reproductive life, usually one per menstrual cycle; no oocytes develop after birth; all are gone by menopause",
+   "url": "https://www.msdmanuals.com/home/multimedia/table/how-many-eggs",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "Same figures in the French edition: about 7 million at the 5th month, about 1 to 2 million at birth, about 300,000 at puberty, only about 400 released, no new oocytes after birth",
+   "url": "https://www.msdmanuals.com/fr/accueil/multimedia/table/combien-dovules",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "7000000",
+   "expect": 7000000,
+   "note": "MSD Manual: about 7 million oocytes by the fifth month of pregnancy"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "MSD Manual: fifth month of pregnancy"
+  },
+  {
+   "expr": "1000000",
+   "expect": 1000000,
+   "note": "MSD Manual: about 1 to 2 million at birth (low end)"
+  },
+  {
+   "expr": "2000000",
+   "expect": 2000000,
+   "note": "MSD Manual: about 1 to 2 million at birth (high end)"
+  },
+  {
+   "expr": "300000",
+   "expect": 300000,
+   "note": "MSD Manual: about 300,000 at puberty"
+  },
+  {
+   "expr": "400",
+   "expect": 400,
+   "note": "MSD Manual: only about 400 eggs released in a lifetime"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "MSD Manual: usually one per menstrual cycle"
+  },
+  {
+   "expr": "7000000 / 400",
+   "expect": 17500,
+   "note": "400 of 7 million = 1 in 17,500, which is fewer than 1 in 10,000"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-03T23:30:00+05:30",
+  "instagram_caption": "Before she's even born, a baby girl has about 7 million eggs 🥚\n\nThat's the peak, around the fifth month of pregnancy. By birth it's about 1 to 2 million, by puberty about 300,000, and no new eggs are ever made. Only about 400 are released in a lifetime, usually one per menstrual cycle.\n\n400 out of 7 million is fewer than 1 in 10,000. The most exclusive club in the human body.\n\nSources: MSD Manual.\n\nDid anyone ever teach you this in school?\n\n#docstick #sexeducation #periods #womenshealth #bodyfacts",
+  "youtube_title": "She Starts With 7 Million Eggs and Uses About 400",
+  "youtube_description": "By the fifth month of pregnancy, a baby girl's ovaries hold about 7 million eggs. About 1 to 2 million are left at birth, about 300,000 at puberty, and no new ones are made. Only about 400 are released in a lifetime, usually one per menstrual cycle.\n\nEducational only, not medical advice.\n\nSources:\n• MSD Manual Consumer Version, \"How Many Eggs?\" (fetched Dec 3, 2026)\n• MSD Manual (French edition), \"Combien d'ovules ?\" (fetched Dec 3, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ }
+}

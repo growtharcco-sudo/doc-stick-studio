@@ -1,0 +1,244 @@
+{
+ "id": "042_born_with_eggs",
+ "beats": [
+  {
+   "say": "Before she's even born,",
+   "cap": "BEFORE SHE'S | *EVEN BORN,*",
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "egg_cell",
+     "size": 1.3,
+     "slot": "right"
+    },
+    "prop2": {
+     "name": "calendar",
+     "size": 0.9,
+     "at": "1",
+     "args": {
+      "top": "MONTH",
+      "big": "5"
+     },
+     "slot": "high_left"
+    }
+   }
+  },
+  {
+   "say": "a baby girl has about seven million eggs.",
+   "cap": "A BABY GIRL HAS | ABOUT *7 MILLION* | EGGS."
+  },
+  {
+   "say": "That's the peak, around the fifth month of pregnancy.",
+   "cap": "THAT'S THE *PEAK,* | AROUND THE *5TH MONTH* | OF PREGNANCY.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 7,
+     "suffix": " MILLION",
+     "color": "red"
+    },
+    "left": "egg_cell",
+    "right": {
+     "name": "calendar",
+     "args": {
+      "top": "MONTH",
+      "big": "5"
+     }
+    },
+    "right_at": "0+1.2"
+   }
+  },
+  {
+   "say": "Then they start disappearing.",
+   "cap": "THEN THEY START | *DISAPPEARING.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "arrow_down",
+     "size": 1.3
+    },
+    "stamp": {
+     "text": "1 TO 2 MILLION AT BIRTH",
+     "at": "1+0.3",
+     "size": 46,
+     "slot": "high"
+    },
+    "stamps": [
+     {
+      "text": "300,000 AT PUBERTY",
+      "slot": "low",
+      "at": "2+0.5",
+      "size": 46
+     }
+    ]
+   }
+  },
+  {
+   "say": "By birth, she has about one to two million.",
+   "cap": "BY BIRTH, | ABOUT *1 TO 2 MILLION.*"
+  },
+  {
+   "say": "By puberty, about three hundred thousand.",
+   "cap": "BY PUBERTY, | ABOUT *300,000.*"
+  },
+  {
+   "say": "And no new ones are ever made.",
+   "cap": "AND *NO NEW ONES* | ARE EVER MADE.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "egg_cell",
+     "size": 1.2,
+     "slot": "low"
+    },
+    "stamp": {
+     "text": "NO REFILLS",
+     "at": "0+0.6"
+    }
+   }
+  },
+  {
+   "say": "So how many does she actually use?",
+   "cap": "SO HOW MANY | DOES SHE *ACTUALLY USE?*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "HOW MANY",
+     "DO I USE?"
+    ]
+   }
+  },
+  {
+   "say": "About four hundred.",
+   "cap": "ABOUT *400.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 400,
+     "color": "red"
+    },
+    "left": "egg_cell",
+    "right": {
+     "name": "calendar",
+     "args": {
+      "top": "CYCLE",
+      "big": "1"
+     }
+    },
+    "right_at": "1+0.2"
+   }
+  },
+  {
+   "say": "Usually one per menstrual cycle.",
+   "cap": "USUALLY *ONE* | PER MENSTRUAL CYCLE."
+  },
+  {
+   "say": "The rest are gone by menopause.",
+   "cap": "THE REST ARE GONE | BY *MENOPAUSE.*"
+  },
+  {
+   "say": "Four hundred out of seven million.",
+   "cap": "*400* OUT OF | *7 MILLION.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "egg_cell",
+     "size": 0.9,
+     "label": "USED: 400"
+    },
+    "right": {
+     "name": "egg_cell",
+     "size": 1.3,
+     "label": "START: 7,000,000"
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "That's fewer than one in ten thousand.",
+   "cap": "THAT'S FEWER THAN | *1 IN 10,000.*"
+  },
+  {
+   "say": "The most exclusive club in the human body.",
+   "cap": "THE MOST *EXCLUSIVE CLUB* | IN THE HUMAN BODY.",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "egg_cell",
+     "size": 1.3,
+     "slot": "right"
+    },
+    "pose": "deadpan",
+    "leave_at": "0+1.8"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "7 MILLION EGGS.",
+   "*SHE USES 400.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "By the fifth month of pregnancy, the ovaries of a female fetus contain about 7 million oocytes; about 1 to 2 million are present at birth; at puberty only about 300,000 remain; only about 400 eggs are released during a woman's reproductive life, usually one per menstrual cycle; no oocytes develop after birth; all are gone by menopause",
+   "url": "https://www.msdmanuals.com/home/multimedia/table/how-many-eggs",
+   "fetched": "2026-12-03"
+  },
+  {
+   "fact": "Same figures in the French edition: about 7 million at the 5th month, about 1 to 2 million at birth, about 300,000 at puberty, only about 400 released, no new oocytes after birth",
+   "url": "https://www.msdmanuals.com/fr/accueil/multimedia/table/combien-dovules",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "7000000",
+   "expect": 7000000,
+   "note": "MSD Manual: about 7 million oocytes by the fifth month of pregnancy"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "MSD Manual: fifth month of pregnancy"
+  },
+  {
+   "expr": "1000000",
+   "expect": 1000000,
+   "note": "MSD Manual: about 1 to 2 million at birth (low end)"
+  },
+  {
+   "expr": "2000000",
+   "expect": 2000000,
+   "note": "MSD Manual: about 1 to 2 million at birth (high end)"
+  },
+  {
+   "expr": "300000",
+   "expect": 300000,
+   "note": "MSD Manual: about 300,000 at puberty"
+  },
+  {
+   "expr": "400",
+   "expect": 400,
+   "note": "MSD Manual: only about 400 eggs released in a lifetime"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "MSD Manual: usually one per menstrual cycle"
+  },
+  {
+   "expr": "7000000 / 400",
+   "expect": 17500,
+   "note": "400 of 7 million = 1 in 17,500, which is fewer than 1 in 10,000"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-03T23:30:00+05:30",
+  "instagram_caption": "Before she's even born, a baby girl has about 7 million eggs 🥚\n\nThat's the peak, around the fifth month of pregnancy. By birth it's about 1 to 2 million, by puberty about 300,000, and no new eggs are ever made. Only about 400 are released in a lifetime, usually one per menstrual cycle.\n\n400 out of 7 million is fewer than 1 in 10,000. The most exclusive club in the human body.\n\nSources: MSD Manual.\n\nDid anyone ever teach you this in school?\n\n#docstick #sexeducation #periods #womenshealth #bodyfacts",
+  "youtube_title": "She Starts With 7 Million Eggs and Uses About 400",
+  "youtube_description": "By the fifth month of pregnancy, a baby girl's ovaries hold about 7 million eggs. About 1 to 2 million are left at birth, about 300,000 at puberty, and no new ones are made. Only about 400 are released in a lifetime, usually one per menstrual cycle.\n\nEducational only, not medical advice.\n\nSources:\n• MSD Manual Consumer Version, \"How Many Eggs?\" (fetched Dec 3, 2026)\n• MSD Manual (French edition), \"Combien d'ovules ?\" (fetched Dec 3, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ }
+}
