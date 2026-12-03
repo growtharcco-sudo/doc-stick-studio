@@ -1,0 +1,666 @@
+{
+ "id": "050_g_spot",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "G spot.",
+   "cap": "*G SPOT.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Everyone's heard of it.",
+   "cap": "EVERYONE'S | *HEARD OF IT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "But scientists still can't agree it exists.",
+   "cap": "BUT SCIENTISTS | STILL *CAN'T AGREE* | IT EXISTS.",
+   "pause": 0.45
+  },
+  {
+   "say": "It's named after a German doctor, Ernst Grafenberg.",
+   "cap": "NAMED AFTER A | GERMAN DOCTOR, | *ERNST GRÄFENBERG.*",
+   "pause": 0.2
+  },
+  {
+   "say": "He described a sensitive area, in nineteen fifty.",
+   "cap": "HE DESCRIBED A | *SENSITIVE AREA,* | IN *1950.*",
+   "pause": 0.45
+  },
+  {
+   "say": "In twenty twelve, researchers reviewed ninety six studies.",
+   "cap": "IN 2012, RESEARCHERS | REVIEWED *96 STUDIES.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Scans, nerve tests, dissections.",
+   "cap": "SCANS, | NERVE TESTS, | DISSECTIONS.",
+   "pause": 0.45
+  },
+  {
+   "say": "No clear, separate structure.",
+   "cap": "NO CLEAR, | *SEPARATE STRUCTURE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So it's fake?",
+   "cap": "SO IT'S *FAKE?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Not so fast.",
+   "cap": "*NOT SO FAST.*",
+   "pause": 0.45
+  },
+  {
+   "say": "In a study of over eighteen hundred women, fifty six percent said they have one.",
+   "cap": "IN A STUDY OF | OVER *1,800 WOMEN,* | *56%* SAID | THEY HAVE ONE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Many experts now think it's not one spot, but a whole zone.",
+   "cap": "MANY EXPERTS NOW THINK | IT'S NOT *ONE SPOT,* | BUT A *WHOLE ZONE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Where the clitoris, the urethra and the front vaginal wall work together.",
+   "cap": "WHERE THE *CLITORIS,* | THE *URETHRA* | AND THE FRONT | *VAGINAL WALL* | WORK TOGETHER.",
+   "pause": 0.45
+  },
+  {
+   "say": "And every body is different. Some love it. Some feel nothing.",
+   "cap": "EVERY BODY | IS *DIFFERENT.* | SOME *LOVE IT.* | SOME FEEL *NOTHING.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, it's not a spot.",
+   "cap": "SO, IT'S | *NOT A SPOT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It's a whole neighbourhood.",
+   "cap": "IT'S A WHOLE | *NEIGHBOURHOOD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "treasure_map",
+     "x": 680,
+     "y": 1300,
+     "s": 1.25,
+     "slot": "low",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "G SPOT"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "WHERE?",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 100,
+     "at": [
+      0,
+      0.35
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "1950"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 96,
+      "suffix": " STUDIES"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "treasure_map",
+     "x": 680,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOT FOUND",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 80,
+     "at": [
+      7,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ],
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       8,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      8,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      8,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "SO IT'S",
+       "FAKE?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 56,
+      "line1": "SAY THEY",
+      "line2": "HAVE ONE"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "treasure_map",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       11,
+       1.2,
+       "zone"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 14,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 520,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_left",
+     "at": [
+      13,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "LOVE IT",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 860,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_right",
+     "at": [
+      13,
+      2.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "color": "grey"
+     },
+     "label": "MEH",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 14,
+   "end": 16,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      14,
+      0.0,
+      "deadpan"
+     ],
+     [
+      15,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "treasure_map",
+     "x": 680,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low",
+     "at": [
+      14,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       14,
+       0.0,
+       "zone"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOT A SPOT",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 76,
+     "at": [
+      14,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 16,
+   "end": 18,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      16,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "G SPOT?",
+   "*REAL OR NOT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "In 1950 Grafenberg described an erotogenic zone on the anterior vaginal wall; named G-spot by Addiego, Whipple et al. in 1981",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22669428/",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Kilchevsky et al. 2012 (J Sex Med): objective measures (surveys, pathology, imaging, biochemical markers) failed to provide strong and consistent evidence for a distinct anatomical G-spot",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22240236/",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "The Kilchevsky review was based on 96 published studies",
+   "url": "https://www.livescience.com/17977-spot-science-find-60-years-study.html",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Burri et al. 2010 twin study (King's College London), 1804 women: 56% reported having a G-spot",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20059650/",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "2021 systematic review: no agreement on location, size or nature; existence remains unproved; innervation studies found no area with richer innervation",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8498956",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "No single distinct G-spot structure; the clitoris, urethra and anterior vaginal wall interact as the clitourethrovaginal (CUV) complex, a variable area",
+   "url": "https://www.nature.com/articles/nrurol.2014.193",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Responses vary: some report great pleasure, some can't find it, some find stimulation unpleasant",
+   "url": "https://www.medicalnewstoday.com/articles/326081.php",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1950",
+   "expect": 1950,
+   "note": "Grafenberg's paper (Int Urogynecol J 2012 review)"
+  },
+  {
+   "expr": "2012",
+   "expect": 2012,
+   "note": "Kilchevsky review published (J Sex Med 2012)"
+  },
+  {
+   "expr": "96",
+   "expect": 96,
+   "note": "studies reviewed (Live Science)"
+  },
+  {
+   "expr": "1804 > 1800",
+   "expect": true,
+   "note": "Burri 2010: 1804 women, so 'over 1,800'"
+  },
+  {
+   "expr": "56",
+   "expect": 56,
+   "note": "56% reported having a G-spot (Burri 2010)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-06T18:30:00+05:30",
+  "instagram_caption": "G spot. Everyone's heard of it, but science still can't agree it exists 🗺️\n\nIt's named after German doctor Ernst Gräfenberg, who described a sensitive area in 1950. A 2012 review of 96 studies found no clear, separate structure, yet in a study of over 1,800 women, 56% said they have one.\n\nMany experts now think it's not one spot but a zone where the clitoris, urethra and front vaginal wall work together, and every body is different.\n\nSources: Journal of Sexual Medicine (2010, 2012), Sexual Medicine review (2021), Nature Reviews Urology (2014).\n\nDid you think the G spot was a real, single spot?\n\n#docstick #sexeducation #womenshealth #bodyfacts #mythbusting",
+  "youtube_title": "Does the G Spot Exist? Science Still Can't Agree",
+  "youtube_description": "The G spot is named after Ernst Gräfenberg, who described a sensitive area in 1950. A 2012 review of 96 studies found no clear, separate structure, but in a study of over 1,800 women, 56% said they have one. Many experts now see it as a zone where the clitoris, urethra and front vaginal wall work together, and every body is different.\n\nEducational only, not medical advice.\n\nSources:\n• Kilchevsky et al., \"Is the female G-spot truly a distinct anatomic entity?\", J Sex Med 2012 (fetched Dec 4, 2026)\n• Burri et al., \"Genetic and environmental influences on self-reported G-spots in women: a twin study\", J Sex Med 2010 (fetched Dec 4, 2026)\n• Vieira-Baptista et al., \"G-spot: Fact or Fiction?: A Systematic Review\", Sex Med 2021 (fetched Dec 4, 2026)\n• Jannini et al., \"Beyond the G-spot: clitourethrovaginal complex anatomy in female orgasm\", Nat Rev Urol 2014 (fetched Dec 4, 2026)\n• Live Science, \"G-Spot: Science Can't Find It After 60 Years\" (fetched Dec 4, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ }
+}

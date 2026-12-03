@@ -1031,3 +1031,41 @@ def shoe(c, st):
         x = -70 + i * 24; c.move_to(x - 10, -100 + i * 3); c.line_to(x + 12, -86 + i * 3); stroke(c, WHITE, 6)
     for y in (-62, -46): c.move_to(-150, y); c.line_to(-10, y + 6); stroke(c, WHITE, 6)   # two plain stripes
     c.restore()
+
+
+@prop("treasure_map", (-230, -250, 230, 165), "center",
+      "old parchment treasure map: dotted trail to a big red X marked G (the G spot as a 'spot' people hunt for). args.title = big red banner text above the map (visible from frame 0). "
+      "state 'zone' = the X fades and a big pulsing dashed circle (a whole zone, not one spot) grows in its place")
+def treasure_map(c, st):
+    paper, edge = (0.96, 0.89, 0.70), (0.62, 0.46, 0.24)
+    c.move_to(-225, -150); c.line_to(-120, -160); c.line_to(0, -148); c.line_to(120, -162); c.line_to(225, -150)
+    c.line_to(218, 0); c.line_to(226, 155); c.line_to(100, 162); c.line_to(-20, 150); c.line_to(-140, 162)
+    c.line_to(-226, 152); c.line_to(-218, 0); c.close_path(); fillstroke(c, paper, DBROWN, 6)
+    for x in (-75, 75):                                                                   # fold lines
+        c.move_to(x, -155); c.line_to(x, 158); c.set_source_rgba(*edge, 0.35); c.set_line_width(3); c.stroke()
+    c.move_to(-170, -105); c.curve_to(-130, -135, -95, -95, -120, -60); c.curve_to(-145, -25, -110, 10, -150, 30)
+    stroke(c, (0.40, 0.65, 0.85), 8)                                                      # river
+    for tx, ty in ((-150, 95), (-110, 115), (-170, 125)):                                 # little trees
+        c.move_to(tx, ty - 34); c.line_to(tx + 18, ty); c.line_to(tx - 18, ty); c.close_path(); fillstroke(c, GREEN, DGREEN, 4)
+    c.set_dash([4, 16]); c.set_line_cap(1)                                                # dotted trail
+    c.move_to(-90, 125); c.curve_to(-20, 120, -60, 20, 10, 10); c.curve_to(60, 2, 40, -60, 85, -55)
+    c.set_source_rgb(*DBROWN); c.set_line_width(9); c.stroke(); c.set_dash([]); c.set_line_cap(0)
+    cx, cy = 120, -50
+    zone = st.state == "zone"
+    k = ease_out(clamp(st.since / 0.6)) if zone else 0.0
+    if zone:
+        r = 40 + 55 * k + 4 * math.sin(st.t * 4)
+        c.arc(cx - 20, cy + 30, r, 0, 2 * math.pi); c.set_source_rgba(*RED, 0.18 * k); c.fill()
+        c.set_dash([18, 12]); c.arc(cx - 20, cy + 30, r, 0, 2 * math.pi); c.set_source_rgba(*RED, k); c.set_line_width(7); c.stroke(); c.set_dash([])
+    a = 1 - k
+    if a > 0.01:
+        c.move_to(cx - 32, cy - 32); c.line_to(cx + 32, cy + 32); c.move_to(cx + 32, cy - 32); c.line_to(cx - 32, cy + 32)
+        c.set_source_rgba(*RED, a); c.set_line_width(14); c.set_line_cap(1); c.stroke(); c.set_line_cap(0)
+        text(c, "G", cx + 62, cy - 30, 60, RED)
+    if st.args.get("title"):                                                              # banner above the map
+        t = st.args["title"]; size = 84
+        while size > 40 and text_w(c, t, size) > 400: size -= 2
+        rrect(c, -215, -248, 430, size + 34, 18); fillstroke(c, WHITE, RED, 8)
+        text(c, t, 0, -248 + size / 2 + 17 + size * 0.36, size, RED)
+    c.arc(175, 110, 34, 0, 2 * math.pi); fillstroke(c, paper, DBROWN, 4)                  # compass
+    c.move_to(175, 82); c.line_to(185, 110); c.line_to(175, 138); c.line_to(165, 110); c.close_path(); c.set_source_rgb(*RED); c.fill()
