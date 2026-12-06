@@ -1090,3 +1090,22 @@ def dumbbell(c, st):
             c.save(); c.translate(sx, sy); c.scale(0.7, 0.7)
             c.move_to(0, -26); c.curve_to(18, -2, 16, 18, 0, 18); c.curve_to(-16, 18, -18, -2, 0, -26)
             c.set_source_rgba(0.40, 0.70, 0.95, 1 - ph); c.fill(); c.restore()
+
+
+@prop("plunger", (-80, -330, 80, 0), "ground",
+      "red rubber sink plunger standing on the floor (suction). state 'suck' = it squashes down and pops back up, with a little POP line")
+def plunger(c, st):
+    sq = 0.0
+    if st.state == "suck":
+        ph = (st.since * 1.6) % 1
+        sq = math.sin(ph * math.pi) ** 2
+    cup_h = 95 * (1 - 0.35 * sq); cup_w = 70 * (1 + 0.25 * sq)
+    c.rectangle(-11, -330 + 60 * sq, 22, 330 - cup_h - 60 * sq); fillstroke(c, (0.85, 0.65, 0.40), DBROWN, 5)   # handle
+    c.move_to(-cup_w, 0); c.curve_to(-cup_w, -cup_h * 1.1, cup_w, -cup_h * 1.1, cup_w, 0); c.close_path()
+    fillstroke(c, RED, (0.45, 0.08, 0.08), 6)                                                          # rubber cup
+    c.move_to(-cup_w * 0.55, -cup_h * 0.55); c.curve_to(-cup_w * 0.3, -cup_h * 0.8, 0, -cup_h * 0.85, cup_w * 0.2, -cup_h * 0.8)
+    c.set_source_rgba(1, 1, 1, 0.5); c.set_line_width(6); c.stroke()                                    # shine
+    if st.state == "suck" and sq < 0.25 and ((st.since * 1.6) % 1) < 0.15:
+        for ang in (-150, -110, -70, -30):
+            r = math.radians(ang); c.move_to(110 * math.cos(r), -60 + 110 * math.sin(r))
+            c.line_to(140 * math.cos(r), -60 + 140 * math.sin(r)); stroke(c, INK, 5)

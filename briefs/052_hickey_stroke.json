@@ -1,0 +1,248 @@
+{
+ "id": "052_hickey_stroke",
+ "beats": [
+  {
+   "say": "Can a hickey kill you?",
+   "cap": "CAN A *HICKEY* | *KILL YOU?*",
+   "pause": 0.4,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "plunger",
+     "size": 1.2,
+     "states": {
+      "0+0.3": "suck"
+     }
+    },
+    "stamps": [
+     {
+      "text": "HICKEY?",
+      "slot": "high",
+      "at": "0+0.9",
+      "size": 96,
+      "rot": -0.1
+     }
+    ]
+   }
+  },
+  {
+   "say": "In New Zealand, a woman suddenly couldn't move her arm.",
+   "cap": "IN *NEW ZEALAND,* | A WOMAN SUDDENLY | *COULDN'T MOVE* HER ARM.",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "person_pose": "shocked",
+    "question": [
+     "MY ARM",
+     "WON'T MOVE!"
+    ]
+   }
+  },
+  {
+   "say": "Doctors found a small stroke. And a hickey on her neck.",
+   "cap": "DOCTORS FOUND | A *SMALL STROKE.* | AND A *HICKEY* | ON HER NECK."
+  },
+  {
+   "say": "A hickey is a bruise. Suction pops tiny blood vessels.",
+   "cap": "A HICKEY IS A *BRUISE.* | SUCTION POPS | *TINY BLOOD VESSELS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "plunger",
+     "slot": "floor_center",
+     "size": 1.1,
+     "states": {
+      "0+0.5": "suck"
+     }
+    }
+   }
+  },
+  {
+   "say": "But hers sat right over a big artery in her neck.",
+   "cap": "BUT HERS SAT | RIGHT OVER A | *BIG ARTERY* | IN HER NECK."
+  },
+  {
+   "say": "The suction bruised the inside of the artery, and a blood clot formed.",
+   "cap": "THE SUCTION BRUISED | THE INSIDE OF THE ARTERY, | AND A *BLOOD CLOT* FORMED.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "drop",
+     "size": 1.6,
+     "args": {
+      "color": "red"
+     }
+    },
+    "stamp": {
+     "text": "CLOT",
+     "at": "0+2.4",
+     "size": 70
+    }
+   }
+  },
+  {
+   "say": "It broke loose, and caused the stroke.",
+   "cap": "IT *BROKE LOOSE,* | AND CAUSED | *THE STROKE.*"
+  },
+  {
+   "say": "Her doctors said it was the first case they could find.",
+   "cap": "HER DOCTORS SAID | IT WAS THE *FIRST CASE* | THEY COULD FIND.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.4,
+     "args": {
+      "title": "CASE #1"
+     }
+    }
+   }
+  },
+  {
+   "say": "In twenty sixteen, a teen in Mexico reportedly died from one.",
+   "cap": "IN 2016, A TEEN | IN *MEXICO* REPORTEDLY | *DIED* FROM ONE.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "phone",
+     "size": 1.4,
+     "args": {
+      "text": "NEWS"
+     }
+    }
+   }
+  },
+  {
+   "say": "Never medically confirmed.",
+   "cap": "NEVER MEDICALLY | *CONFIRMED.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "args": {
+      "lines": [
+       "TEEN DIED",
+       "FROM HICKEY"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "UNCONFIRMED",
+     "at": "0+0.5",
+     "size": 64
+    }
+   }
+  },
+  {
+   "say": "So, extremely rare. Most hickeys fade in about two weeks.",
+   "cap": "SO, *EXTREMELY RARE.* | MOST HICKEYS FADE | IN ABOUT *2 WEEKS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "WEEKS",
+      "big": "2"
+     }
+    },
+    "stamp": {
+     "text": "EXTREMELY RARE",
+     "at": "0+0.6",
+     "size": 54
+    }
+   }
+  },
+  {
+   "say": "But sudden weakness on one side? That's a stroke sign. Call emergency.",
+   "cap": "SUDDEN *WEAKNESS* | ON ONE SIDE? | THAT'S A *STROKE SIGN.* | *CALL EMERGENCY.*",
+   "show": {
+    "kind": "explain",
+    "prop": "warning",
+    "stamp": {
+     "text": "CALL EMERGENCY",
+     "at": "0+2.4",
+     "size": 52
+    }
+   }
+  },
+  {
+   "say": "Love bites. Not artery bites.",
+   "cap": "*LOVE* BITES. | NOT *ARTERY* BITES.",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "plunger",
+     "size": 1.2,
+     "states": {
+      "0": "suck"
+     }
+    },
+    "leave_at": "0+1.6",
+    "pose": "wave"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "HICKEY TO",
+   "*STROKE?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "A 44-year-old New Zealand woman lost movement in her left arm; doctors found a mild stroke and a hickey near a major neck artery, with a clot in the artery beneath it; reported in the New Zealand Medical Journal; 'that example of having a love bite causing something like that hasn't been described before' (Dr Wu)",
+   "url": "https://www.foxnews.com/world/woman-partially-paralyzed-by-hickey",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Dr Teddy Wu: suction caused bruising inside the vessel and a clot; believed first such case; the clot disappeared within a week of treatment",
+   "url": "https://nzherald.co.nz/nz/woman-partially-paralysed-by-hickey/7256IKZNNZRPHDYZDKOZ23G53Q",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "2016: Mexican media reported a 17-year-old in Mexico City died after a hickey; paramedics attributed the death to it",
+   "url": "https://nzherald.co.nz/lifestyle/mexican-teen-dies-of-stroke-after-hickey/IHXJ2K72HGJH6MAG2CKJYNA6KE",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Fact-check site Maldita lists the Mexico claim as not verified; no medical confirmation cited",
+   "url": "https://maldita.es/buloteca/claim/un-joven-mexicano-de-17-anos-muere-tras-sufrir-un-coagulo-provocado-por-un-chupeton-en-el-cuello",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "A hickey is essentially a bruise: suction damages capillaries under the skin; healing usually takes about 2 weeks",
+   "url": "https://www.healthline.com/health/how-long-do-hickeys-last",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Stroke signs include sudden numbness or weakness in the face, arm or leg, especially on one side; call emergency services right away",
+   "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+   "fetched": "2026-12-07"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2016",
+   "expect": 2016,
+   "note": "year of the Mexico City reports (NZ Herald, Aug 2016)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "hickeys usually heal in about 2 weeks (Healthline)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "'CASE #1': first case doctors could find (Dr Teddy Wu)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-08T18:30:00+05:30",
+  "instagram_caption": "Can a hickey kill you? 🧛\n\nA hickey is just a bruise: suction pops tiny blood vessels under the skin. But in New Zealand, a woman's hickey sat right over a big neck artery. The suction bruised the inside of the artery, a clot formed and broke loose, and she had a small stroke. Her doctors said it was the first case they could find, and the clot cleared within a week of treatment.\n\nA 2016 news report of a teen in Mexico dying after a hickey was never confirmed in a medical journal. So: extremely rare. But sudden weakness on one side of the body is a stroke sign. Call emergency services.\n\nSources: New Zealand Medical Journal case (via NZ Herald), CDC, Healthline.\n\nDid you know a hickey is literally a bruise?\n\n#docstick #hickey #bodyfacts #stroke #healthfacts",
+  "youtube_title": "Can a Hickey Kill You? The Real Case",
+  "youtube_description": "A hickey is just a bruise from suction popping tiny blood vessels. But in New Zealand, a hickey over a big neck artery bruised the artery wall, a clot formed and caused a small stroke, reported in the New Zealand Medical Journal. A 2016 report of a teen in Mexico dying after a hickey was never medically confirmed. Extremely rare, but sudden weakness on one side of the body is a stroke sign: call emergency services.\n\nEducational only, not medical advice.\n\nSources:\n• NZ Herald, \"Woman partially paralysed by 'hickey'\" (fetched Dec 7, 2026)\n• Fox News / AFP, \"Woman Partially Paralyzed by Hickey\" (fetched Dec 7, 2026)\n• NZ Herald, \"Mexican teen dies of stroke after hickey\" (fetched Dec 7, 2026)\n• Maldita, claim review on the Mexico case (fetched Dec 7, 2026)\n• CDC, \"Signs and Symptoms of Stroke\" (fetched Dec 7, 2026)\n• Healthline, \"How Long Do Hickeys Last?\" (fetched Dec 7, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Health #BodyFacts #Shorts"
+ }
+}
