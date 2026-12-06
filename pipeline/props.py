@@ -1069,3 +1069,24 @@ def treasure_map(c, st):
         text(c, t, 0, -248 + size / 2 + 17 + size * 0.36, size, RED)
     c.arc(175, 110, 34, 0, 2 * math.pi); fillstroke(c, paper, DBROWN, 4)                  # compass
     c.move_to(175, 82); c.line_to(185, 110); c.line_to(175, 138); c.line_to(165, 110); c.close_path(); c.set_source_rgb(*RED); c.fill()
+
+
+@prop("dumbbell", (-175, -125, 175, 0), "ground",
+      "heavy cartoon dumbbell lying on the floor (workout, effort, muscles). state 'lift' = it heaves up and down with sweat drops flying")
+def dumbbell(c, st):
+    lift = st.state == "lift"
+    y = -abs(math.sin(st.since * 3.2)) * 55 if lift else 0
+    c.save(); c.translate(0, y)
+    if lift and y < -5: c.rotate(math.sin(st.since * 6.4) * 0.05)
+    rrect(c, -110, -72, 220, 24, 10); fillstroke(c, GREY, INK, 5)                      # bar
+    for sx in (-1, 1):
+        rrect(c, sx * 150 - 25, -122, 50, 124, 14); fillstroke(c, (0.25, 0.25, 0.28), INK, 6)   # outer plate
+        rrect(c, sx * 108 - 18, -108, 36, 96, 12); fillstroke(c, (0.38, 0.38, 0.42), INK, 5)    # inner plate
+    c.restore()
+    if lift:
+        for i in range(3):
+            ph = (st.since * 1.4 + i / 3) % 1
+            sx = (-1 if i % 2 else 1) * (120 + ph * 90); sy = -150 - ph * 70 + y
+            c.save(); c.translate(sx, sy); c.scale(0.7, 0.7)
+            c.move_to(0, -26); c.curve_to(18, -2, 16, 18, 0, 18); c.curve_to(-16, 18, -18, -2, 0, -26)
+            c.set_source_rgba(0.40, 0.70, 0.95, 1 - ph); c.fill(); c.restore()

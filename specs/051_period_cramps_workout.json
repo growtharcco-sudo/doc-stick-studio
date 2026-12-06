@@ -1,0 +1,607 @@
+{
+ "id": "051_period_cramps_workout",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Period cramps? That's your uterus working out.",
+   "cap": "PERIOD CRAMPS? | THAT'S YOUR UTERUS | *WORKING OUT.*",
+   "pause": 0.3
+  },
+  {
+   "say": "It's a muscle, and it squeezes all the time, too gently to feel.",
+   "cap": "IT'S A *MUSCLE,* | AND IT SQUEEZES | *ALL THE TIME,* | TOO GENTLY TO FEEL.",
+   "pause": 0.2
+  },
+  {
+   "say": "During a period, it squeezes much harder, to push the lining out.",
+   "cap": "DURING A PERIOD, | IT SQUEEZES | *MUCH HARDER,* | TO PUSH THE LINING OUT.",
+   "pause": 0.45
+  },
+  {
+   "say": "The coach? Chemicals called prostaglandins.",
+   "cap": "THE COACH? | CHEMICALS CALLED | *PROSTAGLANDINS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "More of them, more pain.",
+   "cap": "MORE OF THEM, | *MORE PAIN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Each squeeze pinches its blood vessels, cutting off oxygen for a moment.",
+   "cap": "EACH SQUEEZE | *PINCHES* ITS BLOOD VESSELS, | CUTTING OFF *OXYGEN* | FOR A MOMENT.",
+   "pause": 0.2
+  },
+  {
+   "say": "And that hurts.",
+   "cap": "AND THAT *HURTS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "About sixty percent of people with periods get mild cramps.",
+   "cap": "ABOUT *60%* OF PEOPLE | WITH PERIODS | GET *MILD CRAMPS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "But if the pain stops school or work, or lasts more than three days, see a doctor.",
+   "cap": "BUT IF THE PAIN | STOPS *SCHOOL OR WORK,* | OR LASTS MORE THAN | *3 DAYS,* SEE A DOCTOR.",
+   "pause": 0.45
+  },
+  {
+   "say": "It could be endometriosis. It affects about one in ten women.",
+   "cap": "IT COULD BE | *ENDOMETRIOSIS.* | IT AFFECTS ABOUT | *1 IN 10* WOMEN.",
+   "pause": 0.2
+  },
+  {
+   "say": "And on average, diagnosis takes four to twelve years.",
+   "cap": "AND ON AVERAGE, | DIAGNOSIS TAKES | *4 TO 12 YEARS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So no, she's not being dramatic.",
+   "cap": "SO NO, | SHE'S *NOT* BEING | *DRAMATIC.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Her uterus is lifting heavy.",
+   "cap": "HER UTERUS IS | *LIFTING HEAVY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "dumbbell",
+     "x": 640,
+     "y": 1560,
+     "s": 1.15,
+     "slot": "floor_center",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       0.4,
+       "lift"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "WORKOUT",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 90,
+     "at": [
+      0,
+      1.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "SQUEEZE",
+       "HARDER!"
+      ],
+      "color": "red",
+      "tail": "left"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "drop",
+     "x": 660,
+     "y": 1010,
+     "s": 1.6,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "LOW OXYGEN",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 60,
+     "at": [
+      5,
+      2.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 60,
+      "line1": "MILD",
+      "line2": "CRAMPS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SEE A DOCTOR",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 56,
+     "at": [
+      8,
+      2.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 10,
+      "prefix": "1 IN "
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ],
+     [
+      12,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       11,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      11,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      11,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "NOT",
+       "DRAMATIC."
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ],
+     [
+      12,
+      0.3,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "dumbbell",
+     "x": 640,
+     "y": 1560,
+     "s": 1.15,
+     "slot": "floor_center",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       12,
+       0.0,
+       "lift"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "RESPECT",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 80,
+     "at": [
+      12,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PERIOD CRAMPS?",
+   "*IT'S A WORKOUT.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Period pain occurs when the muscular wall of the womb contracts; mild contractions pass through the womb all the time, usually too mild to feel",
+   "url": "https://www.nidirect.gov.uk/conditions/period-pain",
+   "fetched": "2026-12-06"
+  },
+  {
+   "fact": "When the womb wall contracts it compresses the blood vessels lining the womb, temporarily cutting off blood and oxygen supply; the tissues then release chemicals that trigger pain",
+   "url": "https://nidirect.gov.uk/node/12606",
+   "fetched": "2026-12-06"
+  },
+  {
+   "fact": "Prostaglandins make the uterus contract; higher levels mean stronger contractions; people with more painful periods may have higher levels; about 60% have mild cramps; see a doctor for severe cramps, cramps lasting more than 3 days, or pain that interferes with school or work",
+   "url": "https://my.clevelandclinic.org/health/diseases/4148-dysmenorrhea",
+   "fetched": "2026-12-06"
+  },
+  {
+   "fact": "Endometriosis affects about 10% of reproductive-age women (about 190 million); severe period pain is a symptom; average time to diagnosis is 4 to 12 years",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis",
+   "fetched": "2026-12-06"
+  },
+  {
+   "fact": "Contractions push out the lining; prostaglandins cause contractions of the uterus",
+   "url": "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/menstruation-pain-dysmenorrhoea",
+   "fetched": "2026-12-06"
+  }
+ ],
+ "math": [
+  {
+   "expr": "60",
+   "expect": 60,
+   "note": "about 60% have mild cramps (Cleveland Clinic)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "see a doctor if cramps last more than 3 days (Cleveland Clinic)"
+  },
+  {
+   "expr": "1/10",
+   "expect": 0.1,
+   "note": "endometriosis about 10% of reproductive-age women (WHO)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "diagnosis takes at least 4 years on average (WHO 4 to 12)"
+  },
+  {
+   "expr": "12",
+   "expect": 12,
+   "note": "up to 12 years on average (WHO 4 to 12)"
+  },
+  {
+   "expr": "12 - 4",
+   "expect": 8,
+   "note": "average time to diagnosis 4 to 12 years (WHO); range check"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-07T18:30:00+05:30",
+  "instagram_caption": "Period cramps? That's your uterus working out 🏋️\n\nYour uterus is a muscle that squeezes all the time, too gently to feel. During a period, chemicals called prostaglandins make it squeeze much harder, which pinches its blood vessels and briefly cuts off oxygen, so the tissue releases pain-triggering chemicals.\n\nAbout 60% of people with periods get mild cramps, but pain that stops school or work, or lasts more than 3 days, is worth seeing a doctor about: endometriosis affects about 1 in 10 women.\n\nSources: Cleveland Clinic, WHO, NHS (nidirect).\n\nWho needs to see this so they stop saying \"you're being dramatic\"?\n\n#docstick #periodpain #periods #womenshealth #endometriosis",
+  "youtube_title": "Period Cramps Are Your Uterus Working Out",
+  "youtube_description": "Your uterus is a muscle that squeezes all the time, too gently to feel. During a period, prostaglandins make it squeeze much harder, pinching its blood vessels and briefly cutting off oxygen, which triggers pain. About 60% of people with periods get mild cramps, but pain that stops school or work, or lasts more than 3 days, is worth seeing a doctor about: endometriosis affects about 1 in 10 women and takes 4 to 12 years to diagnose on average.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Dysmenorrhea (Painful Periods)\" (fetched Dec 6, 2026)\n• WHO, \"Endometriosis\" fact sheet (fetched Dec 6, 2026)\n• nidirect (NHS content), \"Period pain\" (fetched Dec 6, 2026)\n• Better Health Channel, \"Menstruation pain (dysmenorrhoea)\" (fetched Dec 6, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#PeriodPain #WomensHealth #Shorts"
+ }
+}
