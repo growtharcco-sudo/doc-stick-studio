@@ -1,0 +1,519 @@
+{
+ "id": "056_sperm_wait_five_days",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Sperm can wait up to five days.",
+   "cap": "SPERM CAN WAIT | UP TO *5 DAYS.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Inside the body. Like a houseguest.",
+   "cap": "INSIDE THE BODY. | LIKE A *HOUSEGUEST.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Mayo Clinic says sperm typically survive about three to five days",
+   "cap": "MAYO CLINIC SAYS | SPERM TYPICALLY SURVIVE | ABOUT *3 TO 5 DAYS*",
+   "pause": 0.2
+  },
+  {
+   "say": "in the cervix, uterus and fallopian tubes.",
+   "cap": "IN THE CERVIX, UTERUS | AND *FALLOPIAN TUBES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The egg? Much less patient.",
+   "cap": "THE EGG? | MUCH LESS *PATIENT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It lasts about twelve to twenty four hours after it's released.",
+   "cap": "IT LASTS ABOUT | *12 TO 24 HOURS* | AFTER IT'S RELEASED.",
+   "pause": 0.45
+  },
+  {
+   "say": "So sperm can show up early, and just wait.",
+   "cap": "SO SPERM CAN | SHOW UP *EARLY,* | AND JUST *WAIT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "That's why sex one to three days before ovulation",
+   "cap": "THAT'S WHY SEX | *1 TO 3 DAYS* | BEFORE OVULATION",
+   "pause": 0.2
+  },
+  {
+   "say": "is the most likely timing for a pregnancy.",
+   "cap": "IS THE *MOST LIKELY* TIMING | FOR A PREGNANCY.",
+   "pause": 0.45
+  },
+  {
+   "say": "Up to five days.",
+   "cap": "UP TO | *5 DAYS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "That's not a visit. That's a lease.",
+   "cap": "THAT'S NOT A VISIT. | THAT'S A *LEASE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 830,
+     "s": 1.5,
+     "slot": "high_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "DAYS",
+      "big": "5"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "sperm",
+     "x": 680,
+     "y": 1300,
+     "s": 1.6,
+     "slot": "low",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "count": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 5,
+      "prefix": "3 TO ",
+      "suffix": " DAYS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "sperm",
+     "x": 520,
+     "y": 1300,
+     "s": 1.3,
+     "slot": "low_left",
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "count": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 520,
+     "y": 1300,
+     "s": 1.25,
+     "slot": "low_left",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "EGG",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 860,
+     "y": 1300,
+     "s": 1.15,
+     "slot": "low_right",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": "12 TO 24 HRS",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sperm",
+     "x": 660,
+     "y": 1010,
+     "s": 1.8,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "count": 3
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "WAITING...",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      6,
+      1.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bed",
+     "x": 820,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_right",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "CENSORED",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "ink",
+     "rot": -0.12,
+     "size": 70,
+     "at": [
+      7,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "UP TO",
+       "5 DAYS"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      9,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SPERM CAN WAIT",
+   "*5 DAYS?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Mayo Clinic: 'Sperm typically can stay alive for about 3 to 5 days within the cervix, uterus and fallopian tubes'; pregnancy is most likely when live sperm are in the fallopian tubes when an egg is released",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/expert-answers/pregnancy/faq-20058504",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "University of Minnesota, Evolution and Biology of Sex: sperm can stay alive in the female reproductive tract for 3 to 5 days; an egg needs to be fertilized within about 12 hours of ovulation; the most likely timing of vaginal sex to achieve fertilization is 1 to 3 days before ovulation",
+   "url": "https://open.lib.umn.edu/evolutionbiology/chapter/14-8-human-fertilization-from-gametes-to-a-zygote/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "Sydney Local Health District, RPA Fertility Unit: the egg takes between 12 and 24 hours to make its way through the fallopian tube after ovulation; best chance of conception from intercourse one to two days before ovulation",
+   "url": "https://www.slhd.nsw.gov.au/rpa/fertility/fertility-timing.html",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "sperm survive up to about 5 days (Mayo Clinic, UMN: 3 to 5)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "lower end, 3 days (Mayo Clinic)"
+  },
+  {
+   "expr": "12",
+   "expect": 12,
+   "note": "egg about 12 hours (UMN), 12 to 24 (SLHD)"
+  },
+  {
+   "expr": "24",
+   "expect": 24,
+   "note": "egg up to 24 hours (SLHD)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "1 to 3 days before ovulation, lower end (UMN)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "1 to 3 days before ovulation, upper end (UMN)"
+  },
+  {
+   "expr": "24 / 12",
+   "expect": 2.0,
+   "note": "egg window 12 to 24 hours: about half a day to a day"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-09T23:30:00+05:30",
+  "instagram_caption": "Sperm can wait up to 5 days. Inside the body. 🗓️\n\nMayo Clinic says sperm typically survive about 3 to 5 days in the cervix, uterus and fallopian tubes. The egg is much less patient: it lasts about 12 to 24 hours after it's released. So sperm can arrive early and simply wait.\n\nThat's why sex 1 to 3 days before ovulation is the most likely timing for a pregnancy, not just sex on the day itself.\n\nSources: Mayo Clinic; University of Minnesota, Evolution and Biology of Sex; RPA Fertility Unit, Sydney Local Health District.\n\nDid anyone ever teach you this in school?\n\n#docstick #sexeducation #fertility #reproductivehealth #bodyfacts",
+  "youtube_title": "Sperm Can Wait Up to 5 Days Inside the Body",
+  "youtube_description": "Sperm typically survive about 3 to 5 days in the cervix, uterus and fallopian tubes, while an egg lasts only about 12 to 24 hours after it's released. That's why sex 1 to 3 days before ovulation is the most likely timing for a pregnancy.\n\nEducational only, not medical advice.\n\nSources:\n• Mayo Clinic, \"Sperm: How long do they live after ejaculation?\" (fetched Dec 9, 2026)\n• University of Minnesota, \"14.7 Human fertilization: from gametes to a zygote\" (fetched Dec 9, 2026)\n• Sydney Local Health District, RPA Fertility Unit, \"Intercourse Timing\" (fetched Dec 9, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Fertility #Shorts"
+ }
+}

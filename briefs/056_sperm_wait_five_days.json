@@ -1,0 +1,202 @@
+{
+ "id": "056_sperm_wait_five_days",
+ "beats": [
+  {
+   "say": "Sperm can wait up to five days.",
+   "cap": "SPERM CAN WAIT | UP TO *5 DAYS.*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "calendar",
+     "size": 1.5,
+     "args": {
+      "top": "DAYS",
+      "big": "5"
+     },
+     "slot": "high_right"
+    },
+    "prop2": {
+     "name": "sperm",
+     "size": 1.6,
+     "slot": "low",
+     "in": "none",
+     "args": {
+      "count": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Inside the body. Like a houseguest.",
+   "cap": "INSIDE THE BODY. | LIKE A *HOUSEGUEST.*"
+  },
+  {
+   "say": "Mayo Clinic says sperm typically survive about three to five days",
+   "cap": "MAYO CLINIC SAYS | SPERM TYPICALLY SURVIVE | ABOUT *3 TO 5 DAYS*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 5,
+     "prefix": "3 TO ",
+     "suffix": " DAYS"
+    },
+    "left": {
+     "name": "sperm",
+     "size": 1.3,
+     "args": {
+      "count": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "in the cervix, uterus and fallopian tubes.",
+   "cap": "IN THE CERVIX, UTERUS | AND *FALLOPIAN TUBES.*"
+  },
+  {
+   "say": "The egg? Much less patient.",
+   "cap": "THE EGG? | MUCH LESS *PATIENT.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "egg_cell",
+     "size": 1.25,
+     "label": "EGG"
+    },
+    "right": {
+     "name": "clock",
+     "size": 1.15,
+     "args": {
+      "fast": true
+     },
+     "label": "12 TO 24 HRS"
+    }
+   }
+  },
+  {
+   "say": "It lasts about twelve to twenty four hours after it's released.",
+   "cap": "IT LASTS ABOUT | *12 TO 24 HOURS* | AFTER IT'S RELEASED."
+  },
+  {
+   "say": "So sperm can show up early, and just wait.",
+   "cap": "SO SPERM CAN | SHOW UP *EARLY,* | AND JUST *WAIT.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sperm",
+     "size": 1.8,
+     "args": {
+      "count": 3
+     }
+    },
+    "stamp": {
+     "text": "WAITING...",
+     "at": "0+1.4"
+    }
+   }
+  },
+  {
+   "say": "That's why sex one to three days before ovulation",
+   "cap": "THAT'S WHY SEX | *1 TO 3 DAYS* | BEFORE OVULATION",
+   "show": {
+    "kind": "censored"
+   }
+  },
+  {
+   "say": "is the most likely timing for a pregnancy.",
+   "cap": "IS THE *MOST LIKELY* TIMING | FOR A PREGNANCY."
+  },
+  {
+   "say": "Up to five days.",
+   "cap": "UP TO | *5 DAYS.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.2,
+      "args": {
+       "lines": [
+        "UP TO",
+        "5 DAYS"
+       ]
+      }
+     }
+    ],
+    "verdict": "true"
+   }
+  },
+  {
+   "say": "That's not a visit. That's a lease.",
+   "cap": "THAT'S NOT A VISIT. | THAT'S A *LEASE.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SPERM CAN WAIT",
+   "*5 DAYS?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Mayo Clinic: 'Sperm typically can stay alive for about 3 to 5 days within the cervix, uterus and fallopian tubes'; pregnancy is most likely when live sperm are in the fallopian tubes when an egg is released",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/expert-answers/pregnancy/faq-20058504",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "University of Minnesota, Evolution and Biology of Sex: sperm can stay alive in the female reproductive tract for 3 to 5 days; an egg needs to be fertilized within about 12 hours of ovulation; the most likely timing of vaginal sex to achieve fertilization is 1 to 3 days before ovulation",
+   "url": "https://open.lib.umn.edu/evolutionbiology/chapter/14-8-human-fertilization-from-gametes-to-a-zygote/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "Sydney Local Health District, RPA Fertility Unit: the egg takes between 12 and 24 hours to make its way through the fallopian tube after ovulation; best chance of conception from intercourse one to two days before ovulation",
+   "url": "https://www.slhd.nsw.gov.au/rpa/fertility/fertility-timing.html",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "sperm survive up to about 5 days (Mayo Clinic, UMN: 3 to 5)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "lower end, 3 days (Mayo Clinic)"
+  },
+  {
+   "expr": "12",
+   "expect": 12,
+   "note": "egg about 12 hours (UMN), 12 to 24 (SLHD)"
+  },
+  {
+   "expr": "24",
+   "expect": 24,
+   "note": "egg up to 24 hours (SLHD)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "1 to 3 days before ovulation, lower end (UMN)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "1 to 3 days before ovulation, upper end (UMN)"
+  },
+  {
+   "expr": "24 / 12",
+   "expect": 2.0,
+   "note": "egg window 12 to 24 hours: about half a day to a day"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-09T23:30:00+05:30",
+  "instagram_caption": "Sperm can wait up to 5 days. Inside the body. 🗓️\n\nMayo Clinic says sperm typically survive about 3 to 5 days in the cervix, uterus and fallopian tubes. The egg is much less patient: it lasts about 12 to 24 hours after it's released. So sperm can arrive early and simply wait.\n\nThat's why sex 1 to 3 days before ovulation is the most likely timing for a pregnancy, not just sex on the day itself.\n\nSources: Mayo Clinic; University of Minnesota, Evolution and Biology of Sex; RPA Fertility Unit, Sydney Local Health District.\n\nDid anyone ever teach you this in school?\n\n#docstick #sexeducation #fertility #reproductivehealth #bodyfacts",
+  "youtube_title": "Sperm Can Wait Up to 5 Days Inside the Body",
+  "youtube_description": "Sperm typically survive about 3 to 5 days in the cervix, uterus and fallopian tubes, while an egg lasts only about 12 to 24 hours after it's released. That's why sex 1 to 3 days before ovulation is the most likely timing for a pregnancy.\n\nEducational only, not medical advice.\n\nSources:\n• Mayo Clinic, \"Sperm: How long do they live after ejaculation?\" (fetched Dec 9, 2026)\n• University of Minnesota, \"14.7 Human fertilization: from gametes to a zygote\" (fetched Dec 9, 2026)\n• Sydney Local Health District, RPA Fertility Unit, \"Intercourse Timing\" (fetched Dec 9, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Fertility #Shorts"
+ }
+}
