@@ -1,0 +1,170 @@
+{
+ "id": "058_new_skeleton_ten_years",
+ "beats": [
+  {
+   "say": "You get a new skeleton about every ten years.",
+   "cap": "YOU GET A *NEW SKELETON* | ABOUT EVERY *10 YEARS.*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "bone",
+     "size": 1.9,
+     "slot": "right"
+    }
+   }
+  },
+  {
+   "say": "Not all at once. Bit by bit.",
+   "cap": "NOT ALL AT ONCE. | *BIT BY BIT.*"
+  },
+  {
+   "say": "Bone isn't rock. It's living tissue, and it's always changing.",
+   "cap": "BONE ISN'T ROCK. | IT'S *LIVING TISSUE,* | AND IT'S ALWAYS CHANGING.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bone",
+     "size": 1.6
+    },
+    "stamp": {
+     "text": "ALIVE",
+     "at": "0+1.6"
+    }
+   }
+  },
+  {
+   "say": "Inside, there's a demolition crew and a building crew.",
+   "cap": "INSIDE, THERE'S A | *DEMOLITION* CREW | AND A *BUILDING* CREW.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "bone_cell",
+     "size": 1.3,
+     "args": {
+      "role": "eat"
+     },
+     "label": "OSTEOCLAST"
+    },
+    "right": {
+     "name": "bone_cell",
+     "size": 1.3,
+     "args": {
+      "role": "build"
+     },
+     "label": "OSTEOBLAST"
+    },
+    "right_at": "0+1.6"
+   }
+  },
+  {
+   "say": "Osteo clasts chew up old bone.",
+   "cap": "OSTEOCLASTS | *CHEW UP* OLD BONE."
+  },
+  {
+   "say": "Osteo blasts build new bone.",
+   "cap": "OSTEOBLASTS | *BUILD* NEW BONE."
+  },
+  {
+   "say": "This clears out tiny cracks,",
+   "cap": "THIS CLEARS OUT | *TINY CRACKS,*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bone",
+     "size": 1.6
+    },
+    "stamp": {
+     "text": "CALCIUM",
+     "at": "1+0.4"
+    }
+   }
+  },
+  {
+   "say": "and lets your bones release calcium into your blood.",
+   "cap": "AND LETS YOUR BONES | RELEASE *CALCIUM* | INTO YOUR BLOOD."
+  },
+  {
+   "say": "The result? The whole skeleton remodels itself about every ten years.",
+   "cap": "THE RESULT? | THE WHOLE SKELETON | *REMODELS ITSELF* | ABOUT EVERY *10 YEARS.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 10,
+     "prefix": "~",
+     "suffix": " YEARS"
+    },
+    "left": {
+     "name": "bone",
+     "size": 1.1
+    }
+   }
+  },
+  {
+   "say": "So your skeleton is never actually finished.",
+   "cap": "SO YOUR SKELETON | IS NEVER ACTUALLY *FINISHED.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.2,
+      "args": {
+       "lines": [
+        "UNDER",
+        "CONSTRUCTION"
+       ]
+      }
+     }
+    ],
+    "verdict": "true"
+   }
+  },
+  {
+   "say": "It's been under construction your whole life.",
+   "cap": "IT'S BEEN *UNDER CONSTRUCTION* | YOUR WHOLE LIFE."
+  }
+ ],
+ "cover": {
+  "big": [
+   "NEW SKELETON",
+   "*EVERY 10 YRS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "AAOS OrthoInfo, Bone Health Basics: the skeleton completely regenerates, or remodels, itself about every 10 years; remodeling removes old pieces of bone and replaces them with new, fresh bone tissue and allows the bones to supply calcium to the body; unlike rock, bone is living tissue that is constantly changing",
+   "url": "https://www.orthoinfo.org/staying-healthy/bone-health/bone-health-basics/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "Stanford Medicine Magazine, The hidden life of bones: 'osteoblasts build bone, and osteoclasts chew up bone'; remodeling eliminates micro-fractures and keeps bone healthy; acid from osteoclasts dissolves bone mineral, releasing calcium and phosphorus into the blood",
+   "url": "https://stanmed.stanford.edu/osteoclasts-osteoblasts-bone-health/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "UAMS News: every bone in the body is completely reformed about every 10 years; bones undergo continuous remodeling in which old bone tissue is gradually replaced by new tissue",
+   "url": "https://news.uams.edu/2023/03/16/bones/",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "skeleton remodels about every 10 years (AAOS OrthoInfo, UAMS)"
+  },
+  {
+   "expr": "100 / 10",
+   "expect": 10.0,
+   "note": "about 10 years for a full turnover is roughly 10 percent a year on average (caption only, not on screen)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-10T23:30:00+05:30",
+  "instagram_caption": "You get a new skeleton about every 10 years. 🦴\n\nBone isn't rock: it's living tissue that's always changing. Cells called osteoclasts chew up old bone and osteoblasts build new bone. This clears out tiny cracks and lets your bones release calcium into your blood.\n\nThe result: your whole skeleton remodels itself about every 10 years, bit by bit. It's been under construction your whole life.\n\nSources: AAOS OrthoInfo; Stanford Medicine Magazine; UAMS.\n\nDid anyone ever tell you your bones were alive?\n\n#docstick #bones #humanbody #biology #bodyfacts",
+  "youtube_title": "You Get a New Skeleton About Every 10 Years",
+  "youtube_description": "Bone is living tissue. Osteoclasts chew up old bone and osteoblasts build new bone, which clears out tiny cracks and lets bones release calcium into the blood. Bit by bit, the whole skeleton remodels itself about every 10 years.\n\nEducational only, not medical advice.\n\nSources:\n• AAOS OrthoInfo, \"Bone Health Basics\" (fetched Dec 9, 2026)\n• Stanford Medicine Magazine, \"The hidden life of bones\" (fetched Dec 9, 2026)\n• UAMS News, \"Bones\" (fetched Dec 9, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#HumanBody #Biology #Shorts"
+ }
+}

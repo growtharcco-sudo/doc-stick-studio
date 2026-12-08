@@ -45,4 +45,5 @@ Everything else about the body
 - [x] Banjo string (frenulum tear): common, bleeds, go gentle, see a doctor if it repeats (040)
 - [x] The funny bone isn't a bone: it's the ulnar nerve, maybe a humerus pun (041)
 - [x] Blind spot: a hole in your vision almost the size of nine full moons, the brain fills it in (043)
+- [x] New skeleton about every 10 years: osteoclasts chew, osteoblasts build (058)
 - [x] Gut 'tennis court' myth: really 30 to 40 m2, half a badminton court (055)
