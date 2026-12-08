@@ -125,19 +125,23 @@ def caption(c, chunks, t):
     for s, a, b in chunks:
         if not (a <= t < b): continue
         k = ease_back((t - a) / 0.22)
-        c.save(); c.translate(W / 2, CAP_Y); sc = 0.82 + 0.18 * k; c.scale(sc, sc); font(c, 96)
+        c.save(); c.translate(W / 2, CAP_Y); font(c, 96)
+        # measure and wrap at full size BEFORE scaling: hinted widths change with scale,
+        # which made a near-900px line flip its line break while it popped in
         words = hl_words(s.upper().split()); lines, cur = [], []
         for w in words:
             if cur and c.text_extents(" ".join(x[0] for x in cur + [w])).x_advance > 900: lines.append(cur); cur = []
             cur.append(w)
         lines.append(cur); sp = c.text_extents(" ").x_advance
+        adv = {w: c.text_extents(w).x_advance for ln in lines for w, _ in ln}
+        sc = 0.82 + 0.18 * k; c.scale(sc, sc)
         for li, ln in enumerate(lines):
             y = (li - (len(lines) - 1) / 2) * 112 + 34
-            tw = sum(c.text_extents(w).x_advance for w, _ in ln) + sp * (len(ln) - 1); x = -tw / 2
+            tw = sum(adv[w] for w, _ in ln) + sp * (len(ln) - 1); x = -tw / 2
             for w2, hl in ln:
                 c.move_to(x, y); c.text_path(w2)
                 c.set_source_rgb(1, 1, 1); c.set_line_width(18); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke_preserve()
-                c.set_source_rgb(*(RED if hl else INK)); c.fill(); x += c.text_extents(w2).x_advance + sp
+                c.set_source_rgb(*(RED if hl else INK)); c.fill(); x += adv[w2] + sp
         c.restore(); return
 
 
