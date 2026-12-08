@@ -1,0 +1,210 @@
+{
+ "id": "055_gut_tennis_court",
+ "beats": [
+  {
+   "say": "Your gut is the size of a tennis court?",
+   "cap": "YOUR GUT IS THE SIZE | OF A *TENNIS COURT?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "TENNIS",
+       "COURT?"
+      ]
+     }
+    },
+    "prop2": {
+     "name": "racket",
+     "size": 0.85,
+     "slot": "left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "That's what the textbooks said.",
+   "cap": "THAT'S WHAT THE | *TEXTBOOKS* SAID."
+  },
+  {
+   "say": "Up to three hundred square meters of inner lining.",
+   "cap": "UP TO *300 SQUARE METERS* | OF INNER LINING.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 300,
+     "suffix": " M²"
+    },
+    "left": {
+     "name": "book",
+     "args": {
+      "title": "TEXTBOOK"
+     },
+     "size": 1.1
+    }
+   }
+  },
+  {
+   "say": "Then in twenty fourteen, scientists in Sweden measured it again.",
+   "cap": "THEN IN *2014*, | SCIENTISTS IN SWEDEN | MEASURED IT AGAIN.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "microscope",
+     "size": 1.1,
+     "slot": "floor_right",
+     "states": {
+      "1": "look"
+     }
+    }
+   }
+  },
+  {
+   "say": "Under the microscope.",
+   "cap": "UNDER THE *MICROSCOPE.*"
+  },
+  {
+   "say": "The old numbers came from guts measured after death or in surgery, when the tissue is relaxed.",
+   "cap": "THE OLD NUMBERS CAME | FROM GUTS MEASURED | AFTER DEATH OR IN SURGERY, | WHEN THE TISSUE | IS *RELAXED.*"
+  },
+  {
+   "say": "The real answer? Thirty to forty square meters.",
+   "cap": "THE REAL ANSWER? | *30 TO 40* SQUARE METERS.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 40,
+     "prefix": "30 TO ",
+     "suffix": " M²",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Mostly the small intestine. The large intestine is only about two.",
+   "cap": "MOSTLY THE *SMALL INTESTINE.* | THE LARGE INTESTINE | IS ONLY ABOUT *2.*"
+  },
+  {
+   "say": "So not a tennis court.",
+   "cap": "SO NOT A | *TENNIS COURT.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "racket",
+     "size": 0.75,
+     "label": "TENNIS"
+    },
+    "right": {
+     "name": "racket",
+     "size": 0.75,
+     "args": {
+      "kind": "badminton"
+     },
+     "label": "BADMINTON"
+    },
+    "right_at": "1",
+    "add_props": [
+     {
+      "name": "bigx",
+      "slot": "low_left",
+      "at": "0+0.6",
+      "size": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "In the scientist's words, about half a badminton court.",
+   "cap": "IN THE SCIENTIST'S WORDS, | ABOUT *HALF* | A *BADMINTON COURT.*"
+  },
+  {
+   "say": "Or a normal studio apartment.",
+   "cap": "OR A NORMAL | *STUDIO APARTMENT.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.2,
+      "args": {
+       "lines": [
+        "STUDIO",
+        "APARTMENT"
+       ]
+      }
+     }
+    ],
+    "verdict": "true"
+   }
+  },
+  {
+   "say": "Small. But the deliveries never stop.",
+   "cap": "SMALL. BUT THE | *DELIVERIES* NEVER STOP."
+  }
+ ],
+ "cover": {
+  "big": [
+   "GUT SIZE OF A",
+   "*TENNIS COURT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Helander and Fandriks, Scandinavian Journal of Gastroenterology 2014: inner surface area of the digestive tract in healthy adults is 'only' between 30 and 40 square meters; previous calculations in reference works and textbooks said 180 to 300 square meters, 'as large as, or even larger than, a tennis court'; large intestine approximately 2 square meters; by far the greatest part is the small intestine",
+   "url": "https://www.sciencedaily.com/releases/2014/04/140423111505.htm",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "Fandriks: the area 'is not that of a tennis court, rather half of a badminton court'; 'only as large as a normal studio apartment'; old measurements were made during post mortems or abdominal surgery when the tissue is relaxed; new figures from quantitative microscopic techniques",
+   "url": "https://www.sciencedaily.com/releases/2014/04/140423111505.htm",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "University of Gothenburg (Sahlgrenska Academy): inner surface of the gastro-intestinal tract is only as large as a normal studio apartment; article published April 2014",
+   "url": "https://akademiliv.se/en/2014/04/18427/index.html",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "300",
+   "expect": 300,
+   "note": "old textbook upper figure, 180 to 300 m2 (Helander and Fandriks via ScienceDaily)"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "new figure lower bound (ScienceDaily)"
+  },
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "new figure upper bound (ScienceDaily)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "large intestine about 2 m2 (ScienceDaily)"
+  },
+  {
+   "expr": "2014",
+   "expect": 2014,
+   "note": "year of the study (Scand J Gastroenterol 2014)"
+  },
+  {
+   "expr": "300 / 40",
+   "expect": 7.5,
+   "note": "old upper figure is about 7.5x the new upper figure (caption only)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-09T07:30:00+05:30",
+  "instagram_caption": "Your gut is the size of a tennis court? 🎾\n\nTextbooks used to say the inner lining of your digestive tract covers 180 to 300 square meters. Then in 2014, scientists at the University of Gothenburg measured it under the microscope and got 30 to 40 square meters, mostly small intestine. The old numbers came from relaxed tissue measured after death or during surgery.\n\nSo it's not a tennis court. In the researcher's words, it's about half a badminton court, or a normal studio apartment.\n\nSources: Helander and Fandriks, Scandinavian Journal of Gastroenterology (2014), via ScienceDaily and the University of Gothenburg.\n\nWhat \"fact\" from school turned out to be wrong for you?\n\n#docstick #gutfacts #humanbody #mythbusting #science",
+  "youtube_title": "Is Your Gut Really the Size of a Tennis Court?",
+  "youtube_description": "Textbooks said the inner surface of the digestive tract is 180 to 300 square meters, about a tennis court. A 2014 study from the University of Gothenburg measured it under the microscope and found 30 to 40 square meters, mostly the small intestine, with the large intestine only about 2. The researcher's comparison: half a badminton court, or a normal studio apartment.\n\nEducational only, not medical advice.\n\nSources:\n• ScienceDaily, \"Surface area of the digestive tract much smaller than previously thought\" (fetched Dec 9, 2026)\n• University of Gothenburg, Akademiliv, \"The Surface Area of the Digestive Tract is only as Large as a Studio Apartment\" (fetched Dec 9, 2026)\n• Helander HF, Fandriks L, \"Surface area of the digestive tract, revisited\", Scandinavian Journal of Gastroenterology, 2014\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#HumanBody #Science #Shorts"
+ }
+}

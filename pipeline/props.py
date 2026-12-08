@@ -1126,3 +1126,95 @@ def clicker(c, st):
     else: n = int(a.get("count", 0))
     text(c, f"{n:04d}", 0, 26, 50, INK)
     c.arc(70, 85, 14, 0, 2 * math.pi); fillstroke(c, (0.75, 0.75, 0.78), INK, 4)               # reset knob
+
+
+@prop("racket", (-110, -230, 110, 230), "center",
+      "sports racket standing up, head on top. args.kind 'tennis' (round head, strings, yellow ball) or 'badminton' "
+      "(small oval head, thin shaft, white shuttlecock). Gently bobs")
+def racket(c, st):
+    bad = st.args.get("kind", "tennis") == "badminton"
+    bob = math.sin(st.t * 2.2) * 4
+    c.save(); c.translate(0, bob)
+    hw, hh, hy = (62, 82, -120) if bad else (92, 110, -105)
+    c.rectangle(-8 if bad else -12, hy + hh - 6, 16 if bad else 24, 156 - (hy + hh))
+    fillstroke(c, GREY if bad else (0.30, 0.30, 0.34), INK, 5)                                     # shaft
+    rrect(c, -22, 150, 44, 75, 10); fillstroke(c, RED if bad else BLUE, INK, 5)                   # grip
+    ellipse(c, 0, hy, hw, hh); fillstroke(c, (1, 1, 1) if bad else (0.95, 0.95, 0.90), INK, 8)    # head
+    c.save(); ellipse(c, 0, hy, hw - 6, hh - 6); c.clip()
+    step = 16 if bad else 22
+    for k in range(-6, 7):
+        c.move_to(k * step, hy - hh); c.line_to(k * step, hy + hh)
+        c.move_to(-hw, hy + k * step); c.line_to(hw, hy + k * step)
+    c.set_source_rgba(*INK, 0.35); c.set_line_width(2.5); c.stroke(); c.restore()
+    ellipse(c, 0, hy, hw, hh); stroke(c, INK if bad else (0.85, 0.20, 0.20), 9)                   # frame
+    if bad:                                                                                        # shuttlecock
+        c.move_to(70, -205); c.line_to(110, -230); c.line_to(110, -170); c.close_path(); fillstroke(c, WHITE, INK, 4)
+        c.arc(70, -200, 12, 0, 2 * math.pi); fillstroke(c, RED, INK, 4)
+    else:                                                                                          # tennis ball
+        c.arc(75, 60, 28, 0, 2 * math.pi); fillstroke(c, (0.85, 0.92, 0.20), INK, 5)
+        c.move_to(51, 45); c.curve_to(70, 60, 70, 65, 53, 80); stroke(c, WHITE, 4)
+    c.restore()
+
+
+@prop("microscope", (-120, -300, 120, 0), "ground",
+      "lab microscope standing on the floor, eyepiece on top, a slide on the stage (science, measuring, research). "
+      "state 'look' = a little light flashes on the stage")
+def microscope(c, st):
+    rrect(c, -115, -40, 230, 40, 10); fillstroke(c, (0.30, 0.30, 0.34), INK, 6)                  # base
+    c.move_to(30, -40); c.curve_to(110, -120, 110, -200, 40, -240); c.set_line_width(34)
+    c.set_source_rgb(*INK); c.stroke_preserve(); c.set_line_width(24); c.set_source_rgb(0.45, 0.45, 0.50); c.stroke()  # arm
+    c.save(); c.translate(-10, -170); c.rotate(-0.45)
+    rrect(c, -24, -120, 48, 150, 10); fillstroke(c, WHITE, INK, 6)                                # tube
+    rrect(c, -30, -145, 60, 30, 8); fillstroke(c, (0.30, 0.30, 0.34), INK, 5)                     # eyepiece
+    rrect(c, -14, 30, 28, 30, 6); fillstroke(c, (0.30, 0.30, 0.34), INK, 5)                       # lens
+    c.restore()
+    rrect(c, -95, -110, 160, 18, 6); fillstroke(c, (0.30, 0.30, 0.34), INK, 5)                    # stage
+    rrect(c, -70, -122, 90, 12, 3); fillstroke(c, (0.75, 0.90, 0.95), INK, 3)                     # slide
+    c.arc(-25, -116, 7, 0, 2 * math.pi); c.set_source_rgb(*PINK); c.fill()
+    if st.state == "look" and (st.since * 2) % 1 < 0.5:
+        c.arc(-25, -116, 26, 0, 2 * math.pi); c.set_source_rgba(1, 0.95, 0.5, 0.6); c.fill()
+
+
+@prop("seesaw", (-260, -190, 260, 0), "ground",
+      "playground seesaw with a labelled weight on each end (balance of two things, hormones). args.left / args.right = "
+      "short labels (default 'T' and 'E'), args.lcolor / args.rcolor. args.tilt -1..1 (+ = right end down); "
+      "state 'wobble' = it rocks back and forth")
+def seesaw(c, st):
+    a = st.args
+    tilt = float(a.get("tilt", 0))
+    if st.state == "wobble": tilt = math.sin(st.since * 3.2) * 0.9
+    ang = tilt * 0.22
+    c.move_to(-50, 0); c.line_to(0, -80); c.line_to(50, 0); c.close_path(); fillstroke(c, YELLOW, INK, 6)  # pivot
+    c.save(); c.translate(0, -88); c.rotate(ang)
+    rrect(c, -250, -12, 500, 24, 10); fillstroke(c, BROWN, DBROWN, 6)                              # plank
+    for sx, lab, cl in ((-1, a.get("left", "T"), col(a.get("lcolor", "blue"))), (1, a.get("right", "E"), col(a.get("rcolor", "pink")))):
+        rrect(c, sx * 190 - 55, -100, 110, 88, 14); fillstroke(c, cl, INK, 6)
+        size = 52
+        while size > 22 and text_w(c, lab, size) > 96: size -= 2
+        text(c, lab, sx * 190, -56 + size * 0.36, size, WHITE)
+    c.restore()
+
+
+@prop("bone_cell", (-110, -125, 110, 100), "center",
+      "round cartoon bone cell with a face. args.role 'eat' (purple osteoclast with a chomping mouth) or 'build' "
+      "(orange osteoblast in a yellow hard hat holding a little white brick). Bounces gently")
+def bone_cell(c, st):
+    eat = st.args.get("role", "eat") == "eat"
+    by = math.sin(st.t * 3 + (0 if eat else 1.5)) * 6
+    c.save(); c.translate(0, by)
+    body = PURPLE if eat else (0.98, 0.60, 0.25)
+    c.arc(0, 10, 90, 0, 2 * math.pi); fillstroke(c, body, INK, 7)
+    for ex in (-32, 32):
+        c.arc(ex, -15, 14, 0, 2 * math.pi); fillstroke(c, WHITE, INK, 4)
+        c.arc(ex + 3, -13, 6, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    if eat:
+        op = abs(math.sin(st.t * 7)) * 30 + 6
+        c.move_to(-40, 35); c.curve_to(-20, 35 + op, 20, 35 + op, 40, 35); c.close_path(); fillstroke(c, (0.35, 0.05, 0.12), INK, 5)
+        for tx in (-24, 0, 24):
+            c.move_to(tx - 8, 36); c.line_to(tx, 36 + min(op, 14)); c.line_to(tx + 8, 36); c.close_path(); fillstroke(c, WHITE, INK, 2)
+    else:
+        c.move_to(-28, 38); c.curve_to(-12, 55, 12, 55, 28, 38); stroke(c, INK, 6)
+        c.move_to(-80, -50); c.curve_to(-75, -125, 75, -125, 80, -50); c.close_path(); fillstroke(c, YELLOW, INK, 6)   # hard hat
+        rrect(c, -95, -58, 190, 18, 8); fillstroke(c, YELLOW, INK, 5)
+        rrect(c, 55, 40, 50, 32, 4); fillstroke(c, WHITE, INK, 5)                                    # brick
+    c.restore()

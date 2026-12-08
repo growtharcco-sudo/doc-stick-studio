@@ -1,0 +1,516 @@
+{
+ "id": "055_gut_tennis_court",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Your gut is the size of a tennis court?",
+   "cap": "YOUR GUT IS THE SIZE | OF A *TENNIS COURT?*",
+   "pause": 0.3
+  },
+  {
+   "say": "That's what the textbooks said.",
+   "cap": "THAT'S WHAT THE | *TEXTBOOKS* SAID.",
+   "pause": 0.45
+  },
+  {
+   "say": "Up to three hundred square meters of inner lining.",
+   "cap": "UP TO *300 SQUARE METERS* | OF INNER LINING.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then in twenty fourteen, scientists in Sweden measured it again.",
+   "cap": "THEN IN *2014*, | SCIENTISTS IN SWEDEN | MEASURED IT AGAIN.",
+   "pause": 0.2
+  },
+  {
+   "say": "Under the microscope.",
+   "cap": "UNDER THE *MICROSCOPE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The old numbers came from guts measured after death or in surgery, when the tissue is relaxed.",
+   "cap": "THE OLD NUMBERS CAME | FROM GUTS MEASURED | AFTER DEATH OR IN SURGERY, | WHEN THE TISSUE | IS *RELAXED.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The real answer? Thirty to forty square meters.",
+   "cap": "THE REAL ANSWER? | *30 TO 40* SQUARE METERS.",
+   "pause": 0.2
+  },
+  {
+   "say": "Mostly the small intestine. The large intestine is only about two.",
+   "cap": "MOSTLY THE *SMALL INTESTINE.* | THE LARGE INTESTINE | IS ONLY ABOUT *2.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So not a tennis court.",
+   "cap": "SO NOT A | *TENNIS COURT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "In the scientist's words, about half a badminton court.",
+   "cap": "IN THE SCIENTIST'S WORDS, | ABOUT *HALF* | A *BADMINTON COURT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Or a normal studio apartment.",
+   "cap": "OR A NORMAL | *STUDIO APARTMENT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Small. But the deliveries never stop.",
+   "cap": "SMALL. BUT THE | *DELIVERIES* NEVER STOP.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "TENNIS",
+       "COURT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "racket",
+     "x": 520,
+     "y": 1010,
+     "s": 0.85,
+     "slot": "left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 300,
+      "suffix": " M²"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 520,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_left",
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "TEXTBOOK"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 820,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_right",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       4,
+       0.0,
+       "look"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 40,
+      "prefix": "30 TO ",
+      "suffix": " M²",
+      "color": "green"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "racket",
+     "x": 520,
+     "y": 1300,
+     "s": 0.75,
+     "slot": "low_left",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "TENNIS",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "racket",
+     "x": 860,
+     "y": 1300,
+     "s": 0.75,
+     "slot": "low_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "kind": "badminton"
+     },
+     "label": "BADMINTON",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "bigx",
+     "x": 520,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_left",
+     "at": [
+      8,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "STUDIO",
+       "APARTMENT"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      10,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "GUT SIZE OF A",
+   "*TENNIS COURT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Helander and Fandriks, Scandinavian Journal of Gastroenterology 2014: inner surface area of the digestive tract in healthy adults is 'only' between 30 and 40 square meters; previous calculations in reference works and textbooks said 180 to 300 square meters, 'as large as, or even larger than, a tennis court'; large intestine approximately 2 square meters; by far the greatest part is the small intestine",
+   "url": "https://www.sciencedaily.com/releases/2014/04/140423111505.htm",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "Fandriks: the area 'is not that of a tennis court, rather half of a badminton court'; 'only as large as a normal studio apartment'; old measurements were made during post mortems or abdominal surgery when the tissue is relaxed; new figures from quantitative microscopic techniques",
+   "url": "https://www.sciencedaily.com/releases/2014/04/140423111505.htm",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "University of Gothenburg (Sahlgrenska Academy): inner surface of the gastro-intestinal tract is only as large as a normal studio apartment; article published April 2014",
+   "url": "https://akademiliv.se/en/2014/04/18427/index.html",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "300",
+   "expect": 300,
+   "note": "old textbook upper figure, 180 to 300 m2 (Helander and Fandriks via ScienceDaily)"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "new figure lower bound (ScienceDaily)"
+  },
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "new figure upper bound (ScienceDaily)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "large intestine about 2 m2 (ScienceDaily)"
+  },
+  {
+   "expr": "2014",
+   "expect": 2014,
+   "note": "year of the study (Scand J Gastroenterol 2014)"
+  },
+  {
+   "expr": "300 / 40",
+   "expect": 7.5,
+   "note": "old upper figure is about 7.5x the new upper figure (caption only)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-09T07:30:00+05:30",
+  "instagram_caption": "Your gut is the size of a tennis court? 🎾\n\nTextbooks used to say the inner lining of your digestive tract covers 180 to 300 square meters. Then in 2014, scientists at the University of Gothenburg measured it under the microscope and got 30 to 40 square meters, mostly small intestine. The old numbers came from relaxed tissue measured after death or during surgery.\n\nSo it's not a tennis court. In the researcher's words, it's about half a badminton court, or a normal studio apartment.\n\nSources: Helander and Fandriks, Scandinavian Journal of Gastroenterology (2014), via ScienceDaily and the University of Gothenburg.\n\nWhat \"fact\" from school turned out to be wrong for you?\n\n#docstick #gutfacts #humanbody #mythbusting #science",
+  "youtube_title": "Is Your Gut Really the Size of a Tennis Court?",
+  "youtube_description": "Textbooks said the inner surface of the digestive tract is 180 to 300 square meters, about a tennis court. A 2014 study from the University of Gothenburg measured it under the microscope and found 30 to 40 square meters, mostly the small intestine, with the large intestine only about 2. The researcher's comparison: half a badminton court, or a normal studio apartment.\n\nEducational only, not medical advice.\n\nSources:\n• ScienceDaily, \"Surface area of the digestive tract much smaller than previously thought\" (fetched Dec 9, 2026)\n• University of Gothenburg, Akademiliv, \"The Surface Area of the Digestive Tract is only as Large as a Studio Apartment\" (fetched Dec 9, 2026)\n• Helander HF, Fandriks L, \"Surface area of the digestive tract, revisited\", Scandinavian Journal of Gastroenterology, 2014\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#HumanBody #Science #Shorts"
+ }
+}
