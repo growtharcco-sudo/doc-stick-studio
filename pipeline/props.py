@@ -1109,3 +1109,20 @@ def plunger(c, st):
         for ang in (-150, -110, -70, -30):
             r = math.radians(ang); c.move_to(110 * math.cos(r), -60 + 110 * math.sin(r))
             c.line_to(140 * math.cos(r), -60 + 140 * math.sin(r)); stroke(c, INK, 5)
+
+
+@prop("clicker", (-110, -150, 110, 110), "center",
+      "silver golf tally counter (a hand clicker for counting). args.count = number in the window; args.count_to = counts up to it. "
+      "state 'click' = the top button keeps pressing")
+def clicker(c, st):
+    a = st.args
+    press = 0.0
+    if st.state == "click": press = max(0.0, math.sin(st.since * 9)) * 14
+    rrect(c, -26, -150 + press, 52, 60, 12); fillstroke(c, (0.75, 0.75, 0.78), INK, 6)          # button
+    c.arc(0, 10, 105, 0, 2 * math.pi); fillstroke(c, (0.82, 0.83, 0.86), INK, 8)               # body
+    c.arc(0, 10, 82, 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, 0.35); c.set_line_width(8); c.stroke()
+    rrect(c, -72, -22, 144, 64, 10); fillstroke(c, WHITE, INK, 6)                              # window
+    if "count_to" in a: n = int(round(a["count_to"] * ease_out(clamp(st.age / 1.4))))
+    else: n = int(a.get("count", 0))
+    text(c, f"{n:04d}", 0, 26, 50, INK)
+    c.arc(70, 85, 14, 0, 2 * math.pi); fillstroke(c, (0.75, 0.75, 0.78), INK, 4)               # reset knob

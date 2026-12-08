@@ -1,0 +1,533 @@
+{
+ "id": "054_seven_second_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Men think about sex every seven seconds?",
+   "cap": "MEN THINK ABOUT SEX | *EVERY 7 SECONDS?*",
+   "pause": 0.3
+  },
+  {
+   "say": "That's over eight thousand times a day.",
+   "cap": "THAT'S OVER | *8,000 TIMES* A DAY.",
+   "pause": 0.45
+  },
+  {
+   "say": "Scientists tested it. With golf clickers.",
+   "cap": "SCIENTISTS TESTED IT. | WITH *GOLF CLICKERS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "College students clicked every time sex crossed their mind, for a week.",
+   "cap": "COLLEGE STUDENTS CLICKED | EVERY TIME SEX | CROSSED THEIR MIND, | FOR *A WEEK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The result for men? About nineteen a day.",
+   "cap": "THE RESULT FOR MEN? | ABOUT *19 A DAY.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Not eight thousand. Nineteen.",
+   "cap": "NOT 8,000. | *NINETEEN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And they thought about food eighteen times, and sleep eleven.",
+   "cap": "AND THEY THOUGHT ABOUT | *FOOD 18 TIMES,* | AND *SLEEP 11.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Basically the same as food.",
+   "cap": "BASICALLY THE SAME | AS *FOOD.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Women in the study? About ten.",
+   "cap": "WOMEN IN THE STUDY? | ABOUT *10.*",
+   "pause": 0.45
+  },
+  {
+   "say": "But one guy clicked three hundred and eighty eight times a day.",
+   "cap": "BUT ONE GUY CLICKED | *388 TIMES* A DAY.",
+   "pause": 0.2
+  },
+  {
+   "say": "And one guy, just once.",
+   "cap": "AND ONE GUY, | JUST *ONCE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So every seven seconds?",
+   "cap": "SO EVERY | *7 SECONDS?*",
+   "pause": 0.2
+  },
+  {
+   "say": "That's not a man. That's a smoke alarm.",
+   "cap": "THAT'S NOT A MAN. | THAT'S A *SMOKE ALARM.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "EVERY 7",
+       "SECONDS?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 8000,
+      "suffix": "+"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clicker",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       2,
+       0.4,
+       "click"
+      ]
+     ],
+     "args": {
+      "count": 0
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 19,
+      "suffix": " A DAY"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 520,
+     "y": 1300,
+     "s": 0.66,
+     "slot": "low_left",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 18
+     },
+     "label": "FOOD",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 860,
+     "y": 1300,
+     "s": 0.66,
+     "slot": "low_right",
+     "at": [
+      6,
+      2.4
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 11
+     },
+     "label": "SLEEP",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clicker",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.0,
+       "click"
+      ]
+     ],
+     "args": {
+      "count_to": 388
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ONE GUY",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 76,
+     "at": [
+      9,
+      1.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "EVERY 7",
+       "SECONDS"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "EVERY 7 SEC?",
+   "*IT'S A MYTH.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Ohio State (Fisher, Moore, Pittenger, Journal of Sex Research): 'every seven seconds' would be more than 8,000 thoughts in 16 waking hours; median for young men almost 19 a day, young women nearly 10; men thought about food almost 18 times and sleep almost 11",
+   "url": "https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Students carried a golf tally counter for one week; men's daily sex thoughts ranged from 1 to 388",
+   "url": "https://news.osu.edu/study-debunks-stereotype-that-men-think-about-sex-all-day-long/",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "No research backs the every-seven-seconds claim; college men think about sex about as often as eating or sleeping",
+   "url": "https://www.psychologytoday.com/us/blog/the-sexual-continuum/201112/how-often-do-men-and-women-think-about-sex",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "283 college students tracked thoughts about sex, food or sleep for a week; most men reported 19 per day",
+   "url": "https://abcnews.go.com/blogs/health/2011/11/29/men-think-about-sex-just-not-non-stop",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "math": [
+  {
+   "expr": "16 * 60 * 60 / 7",
+   "expect": 8228.571428571428,
+   "note": "every 7 s across 16 waking hours = over 8,000"
+  },
+  {
+   "expr": "16 * 3600 / 7 > 8000",
+   "expect": true,
+   "note": "'over 8,000'"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "the 7-second myth"
+  },
+  {
+   "expr": "19",
+   "expect": 19,
+   "note": "men's median, almost 19 (OSU)"
+  },
+  {
+   "expr": "18",
+   "expect": 18,
+   "note": "food, almost 18 (OSU)"
+  },
+  {
+   "expr": "11",
+   "expect": 11,
+   "note": "sleep, almost 11 (OSU)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "women, nearly 10 (OSU)"
+  },
+  {
+   "expr": "388",
+   "expect": 388,
+   "note": "highest man (OSU range 1 to 388)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-09T18:30:00+05:30",
+  "instagram_caption": "Men think about sex every 7 seconds? 🤔\n\nThat would be over 8,000 times a day. Scientists tested it: college students carried golf clickers for a week and clicked every time sex crossed their mind. The result for men? About 19 a day. They also thought about food 18 times and sleep 11, basically the same as food. Women: about 10.\n\nAnd the range was wild: one guy clicked 388 times a day, another just once.\n\nSource: Fisher, Moore and Pittenger, Journal of Sex Research, via Ohio State University.\n\nWhat number did you guess before watching?\n\n#docstick #sexeducation #mythbusting #psychology #bodyfacts",
+  "youtube_title": "Do Men Think About Sex Every 7 Seconds? Scientists Counted",
+  "youtube_description": "Every 7 seconds would be over 8,000 times a day. In an Ohio State study, college students carried golf clickers for a week. Men's median was about 19 sex thoughts a day, close to their thoughts about food (18) and sleep (11). Women's median was about 10. The range for men was 1 to 388 a day.\n\nEducational only, not medical advice.\n\nSources:\n• Ohio State University News, \"Study Debunks Stereotype That Men Think About Sex All Day Long\" (fetched Dec 8, 2026)\n• Psychology Today, Terri Fisher, \"How Often Do Men and Women Think About Sex?\" (fetched Dec 8, 2026)\n• ABC News, \"Men Think About Sex, Just Not Non-Stop\" (fetched Dec 8, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}
