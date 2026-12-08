@@ -34,7 +34,7 @@
      "value": 15521
     },
     "left": {
-     "name": "ruler",
+     "name": "ruler_stick",
      "size": 0.6
     },
     "right": {
@@ -56,7 +56,7 @@
      "color": "red"
     },
     "right": {
-     "name": "ruler",
+     "name": "ruler_stick",
      "size": 0.8,
      "label": "ABOUT 5.2 INCHES"
     },

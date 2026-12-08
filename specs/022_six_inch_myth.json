@@ -174,7 +174,7 @@
     },
     {
      "type": "prop",
-     "name": "ruler",
+     "name": "ruler_stick",
      "x": 520,
      "y": 1300,
      "s": 0.6,
@@ -255,7 +255,7 @@
     },
     {
      "type": "prop",
-     "name": "ruler",
+     "name": "ruler_stick",
      "x": 860,
      "y": 1300,
      "s": 0.8,

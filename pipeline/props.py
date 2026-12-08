@@ -28,6 +28,7 @@ def col(name, default=RED): return COLORS.get(name, default) if isinstance(name,
 
 def prop(name, bbox, anchor="center", doc=""):
     def reg(fn):
+        if name in PROPS: raise ValueError(f"prop name '{name}' is already used: pick a new name")
         PROPS[name] = SimpleNamespace(draw=fn, bbox=bbox, anchor=anchor, doc=doc); return fn
     return reg
 
@@ -721,8 +722,8 @@ def sleeper(c, st):
         text(c, "Z", -80 + ph * 60 + i * 8, -150 - ph * 90, 34 + i * 6, (0.4, 0.4, 0.5))
 
 
-@prop("ruler", (-200, -40, 200, 40), "center", "yellow wooden ruler with tick marks (length, size, measuring)")
-def ruler(c, st):
+@prop("ruler_stick", (-200, -40, 200, 40), "center", "yellow wooden ruler with tick marks (length, size, measuring)")
+def ruler_stick(c, st):
     c.save(); c.rotate(-0.08)
     rrect(c, -195, -35, 390, 70, 8); fillstroke(c, (0.98, 0.82, 0.30), (0.55, 0.40, 0.10), 6)
     for i in range(31):
