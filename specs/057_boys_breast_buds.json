@@ -1,0 +1,477 @@
+{
+ "id": "057_boys_breast_buds",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Doc, am I growing breasts?",
+   "cap": "DOC, AM I | GROWING *BREASTS?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Maybe a little. And it's normal.",
+   "cap": "MAYBE A LITTLE. | AND IT'S *NORMAL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "About half of boys get some breast growth during puberty.",
+   "cap": "ABOUT *HALF* OF BOYS | GET SOME BREAST GROWTH | DURING *PUBERTY.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Usually a small, firm bump right under the nipple.",
+   "cap": "USUALLY A *SMALL, FIRM BUMP* | RIGHT UNDER THE NIPPLE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Why? Boys make estrogen too.",
+   "cap": "WHY? BOYS MAKE | *ESTROGEN* TOO.",
+   "pause": 0.2
+  },
+  {
+   "say": "In puberty, it can rise faster than testosterone for a while.",
+   "cap": "IN PUBERTY, IT CAN RISE | *FASTER* THAN TESTOSTERONE | FOR A WHILE.",
+   "pause": 0.2
+  },
+  {
+   "say": "And estrogen is what grows breast tissue.",
+   "cap": "AND ESTROGEN IS WHAT | GROWS *BREAST TISSUE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The good news? It almost always goes away as puberty goes on.",
+   "cap": "THE GOOD NEWS? | IT ALMOST ALWAYS | *GOES AWAY* AS PUBERTY GOES ON.",
+   "pause": 0.2
+  },
+  {
+   "say": "Usually within about two years.",
+   "cap": "USUALLY WITHIN | ABOUT *2 YEARS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "See a doctor if it worries you, or it's still there after a year.",
+   "cap": "SEE A DOCTOR | IF IT *WORRIES YOU,* | OR IT'S STILL THERE | AFTER *A YEAR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So no, it's not a new feature.",
+   "cap": "SO NO, IT'S NOT | A *NEW FEATURE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It's a temporary puberty patch.",
+   "cap": "IT'S A *TEMPORARY* | PUBERTY *PATCH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       0,
+       0.0,
+       "deadpan"
+      ],
+      [
+       0,
+       0.0,
+       "shocked"
+      ],
+      [
+       1,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      0,
+      0.0
+     ],
+     "in": "none"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 660,
+     "y": 830,
+     "s": 1.1,
+     "slot": "high",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "AM I GROWING",
+       "BREASTS?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 50,
+      "suffix": "%",
+      "line1": "ABOUT HALF",
+      "line2": "OF BOYS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "seesaw",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       5,
+       0.0,
+       "wobble"
+      ]
+     ],
+     "args": {
+      "left": "TESTO",
+      "right": "ESTRO",
+      "tilt": 0
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 2,
+      "prefix": "~",
+      "suffix": " YEARS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 1.3,
+     "slot": "low_right",
+     "at": [
+      8,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "YEARS",
+      "big": "2"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "TEMPORARY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      10,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "BOYS GROWING",
+   "*BREASTS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: more than half of male adolescents have some degree of breast enlargement during puberty; estrogen is responsible for the growth of glandular breast tissue; in puberty, a faster rise in estrogen than testosterone; usually regulates in about six months to two years; these causes are natural and to be expected; talk to your provider if it causes distress or you have other new symptoms",
+   "url": "https://my.clevelandclinic.org/health/diseases/16227-enlarged-male-breast-tissue-gynecomastia",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "British Society for Paediatric Endocrinology and Diabetes: pubertal gynaecomastia occurs in nearly half of all adolescent boys; small, firm breast buds can develop right under the nipples; even small amounts of oestrogen can cause breast development; almost always goes away as puberty progresses, usually within two years; a normal part of growing up",
+   "url": "https://www.bsped.org.uk/media/bs3nmqjj/pubertal-gynaecomastia-leaflet-2022.pdf",
+   "fetched": "2026-12-09"
+  },
+  {
+   "fact": "Nationwide Children's Hospital: over half of boys 12 to 16 going through puberty have some gynecomastia; usually caused by an imbalance of estrogen and testosterone; breast tenderness is a symptom; if it persists longer than 12 months it may benefit from treatment",
+   "url": "https://www.nationwidechildrens.org/conditions/gynecomastia",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "math": [
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "about half: 'nearly half' (BSPED), 'more than half' (Cleveland Clinic, Nationwide Children's)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "usually goes away within two years (BSPED; Cleveland Clinic: six months to two years)"
+  },
+  {
+   "expr": "12 / 12",
+   "expect": 1.0,
+   "note": "still there after 12 months = a year (Nationwide Children's)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-10T07:30:00+05:30",
+  "instagram_caption": "Doc, am I growing breasts? 😳\n\nIf you're a boy going through puberty: maybe a little, and it's normal. About half of boys get some breast growth, usually a small, firm bump under the nipple. Boys make estrogen too, and in puberty it can rise faster than testosterone for a while. Estrogen is what grows breast tissue.\n\nIt almost always goes away as puberty goes on, usually within about two years. See a doctor if it worries you or it's still there after a year.\n\nSources: Cleveland Clinic; British Society for Paediatric Endocrinology and Diabetes; Nationwide Children's Hospital.\n\nWhich puberty surprise did nobody warn you about?\n\n#docstick #puberty #sexeducation #boyshealth #bodyfacts",
+  "youtube_title": "Why Some Boys Grow Breast Tissue in Puberty (It's Normal)",
+  "youtube_description": "About half of boys get some breast growth during puberty, usually a small, firm bump under the nipple. Boys make estrogen too, and during puberty it can rise faster than testosterone for a while. It almost always goes away as puberty goes on, usually within about two years. See a doctor if it worries you or it's still there after a year.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Gynecomastia\" (fetched Dec 9, 2026)\n• British Society for Paediatric Endocrinology and Diabetes, \"Pubertal Gynaecomastia\" (fetched Dec 9, 2026)\n• Nationwide Children's Hospital, \"Gynecomastia\" (fetched Dec 9, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Puberty #SexEducation #Shorts"
+ }
+}

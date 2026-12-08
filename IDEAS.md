@@ -16,6 +16,7 @@ Sex ed / relationships (about 1 in 3)
 - [x] Eggs: about 7 million before birth, about 400 ever released (042)
 - [x] Sperm can wait 3 to 5 days, the egg only 12 to 24 hours (056)
 - [x] Puberty: hands and feet grow first, then limbs, then the trunk (clumsy phase) (044)
+- [x] Puberty: about half of boys get temporary breast buds (estrogen), usually gone within 2 years (057)
 
 Everything else about the body
 - [x] Fever is your body turning up the heat on purpose (see a doctor if...) (008)
