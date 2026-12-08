@@ -1,0 +1,256 @@
+{
+ "id": "053_how_long_sex_lasts",
+ "beats": [
+  {
+   "say": "How long does sex actually last?",
+   "cap": "HOW LONG DOES SEX | *ACTUALLY LAST?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "args": {
+      "lines": [
+       "ALL NIGHT",
+       "LONG?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     },
+     "size": 1.35
+    }
+   }
+  },
+  {
+   "say": "Scientists checked. With stopwatches.",
+   "cap": "SCIENTISTS CHECKED. | WITH *STOPWATCHES.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "clock",
+     "size": 1.6,
+     "args": {
+      "fast": true
+     }
+    }
+   }
+  },
+  {
+   "say": "Five hundred couples, in five countries, timed it for four weeks.",
+   "cap": "*500 COUPLES,* | IN *5 COUNTRIES,* | TIMED IT FOR *4 WEEKS.*"
+  },
+  {
+   "say": "The middle result? Five point four minutes.",
+   "cap": "THE MIDDLE RESULT? | *5.4 MINUTES.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 5.4,
+     "decimals": 1,
+     "suffix": " MIN"
+    }
+   }
+  },
+  {
+   "say": "Not hours. Minutes.",
+   "cap": "NOT *HOURS.* | *MINUTES.*"
+  },
+  {
+   "say": "And it got shorter with age.",
+   "cap": "AND IT GOT | *SHORTER* WITH AGE.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "big_number",
+     "size": 0.66,
+     "args": {
+      "value": 6.5,
+      "decimals": 1,
+      "suffix": " MIN"
+     },
+     "label": "UNDER 30"
+    },
+    "right": {
+     "name": "big_number",
+     "size": 0.66,
+     "args": {
+      "value": 4.3,
+      "decimals": 1,
+      "suffix": " MIN"
+     },
+     "label": "OVER 50"
+    },
+    "right_at": "1+0.2"
+   }
+  },
+  {
+   "say": "Six and a half minutes under thirty. About four over fifty.",
+   "cap": "*6.5 MINUTES* UNDER 30. | ABOUT *4* OVER 50."
+  },
+  {
+   "say": "So is five minutes bad?",
+   "cap": "SO IS 5 MINUTES | *BAD?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "question": [
+     "IS 5 MIN",
+     "BAD?"
+    ]
+   }
+  },
+  {
+   "say": "Sex therapists were asked. Three to seven minutes? Adequate.",
+   "cap": "SEX THERAPISTS WERE ASKED. | *3 TO 7 MINUTES?* | ADEQUATE.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "check",
+     "slot": "center",
+     "size": 1.3
+    },
+    "stamp": {
+     "text": "NORMAL",
+     "at": "1+0.4",
+     "size": 80,
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "Seven to thirteen? Desirable.",
+   "cap": "*7 TO 13?* | DESIRABLE."
+  },
+  {
+   "say": "Ten to thirty? They rated that too long.",
+   "cap": "10 TO 30? | THEY RATED THAT | *TOO LONG.*"
+  },
+  {
+   "say": "The movies lied.",
+   "cap": "THE MOVIES *LIED.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "args": {
+       "lines": [
+        "ALL NIGHT",
+        "LONG"
+       ]
+      },
+      "size": 1.35
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "All night long is a song. Not a statistic.",
+   "cap": "ALL NIGHT LONG IS A *SONG.* | NOT A *STATISTIC.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "HOW LONG",
+   "*DOES SEX LAST?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Waldinger et al. 2005, J Sex Med: 500 couples in five countries (Netherlands, UK, Spain, Turkey, US) timed intercourse with a stopwatch over 4 weeks; median 5.4 minutes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16422843",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Median decreased with age: 6.5 minutes (18 to 30) to 4.3 minutes (over 51)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16422843",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Median 5.4 minutes across 500 couples, explained as the middle couple",
+   "url": "https://theconversation.com/how-long-does-sex-normally-last-56432",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Corty and Guardiani 2008, J Sex Med: sex therapists rated 3 to 7 minutes adequate, 7 to 13 desirable, 1 to 2 too short, 10 to 30 too long",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18331255/",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Penn State: good intercourse lasts minutes, not hours",
+   "url": "https://www.psu.edu/news/research/story/good-sexual-intercourse-lasts-minutes-not-hours-therapists-say",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "math": [
+  {
+   "expr": "500",
+   "expect": 500,
+   "note": "couples (Waldinger 2005)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "countries"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "4-week recording period"
+  },
+  {
+   "expr": "5.4",
+   "expect": 5.4,
+   "note": "median minutes"
+  },
+  {
+   "expr": "6.5",
+   "expect": 6.5,
+   "note": "median minutes, age 18 to 30 (said 'under thirty')"
+  },
+  {
+   "expr": "round(4.3)",
+   "expect": 4,
+   "note": "4.3 min over 51, said 'about four over fifty'"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "age cut-off and 'too long' upper bound"
+  },
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "age group is over 51; 'over fifty' is true for it"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "adequate from 3 min"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "adequate to 7, desirable from 7"
+  },
+  {
+   "expr": "13",
+   "expect": 13,
+   "note": "desirable to 13"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "too long from 10"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-08T23:30:00+05:30",
+  "instagram_caption": "How long does sex actually last? ⏱️\n\nScientists checked, with stopwatches. 500 couples in 5 countries timed it for 4 weeks, and the middle result was 5.4 minutes. It got shorter with age: 6.5 minutes under 30, about 4 over 50.\n\nSex therapists rated 3 to 7 minutes adequate, 7 to 13 desirable, and 10 to 30 too long. The movies lied.\n\nSources: Waldinger et al., Journal of Sexual Medicine (2005); Corty and Guardiani, Journal of Sexual Medicine (2008).\n\nWhat did you think the average was before watching this?\n\n#docstick #sexeducation #mythbusting #relationships #bodyfacts",
+  "youtube_title": "How Long Does Sex Actually Last? Scientists Used Stopwatches",
+  "youtube_description": "500 couples in 5 countries timed sex with a stopwatch for 4 weeks. The middle result was 5.4 minutes, and it got shorter with age (6.5 minutes under 30, about 4 over 50). Sex therapists rated 3 to 7 minutes adequate, 7 to 13 desirable and 10 to 30 too long.\n\nEducational only, not medical advice.\n\nSources:\n• Waldinger et al., \"A Multinational Population Survey of Intravaginal Ejaculation Latency Time\", J Sex Med 2005 (fetched Dec 8, 2026)\n• Corty and Guardiani, \"Canadian and American Sex Therapists' Perceptions of Normal and Abnormal Ejaculatory Latencies\", J Sex Med 2008 (fetched Dec 8, 2026)\n• The Conversation, \"How long does sex normally last?\" (fetched Dec 8, 2026)\n• Penn State News, \"Good sexual intercourse lasts minutes, not hours\" (fetched Dec 8, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}

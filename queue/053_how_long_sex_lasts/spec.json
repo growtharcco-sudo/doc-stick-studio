@@ -1,0 +1,576 @@
+{
+ "id": "053_how_long_sex_lasts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "How long does sex actually last?",
+   "cap": "HOW LONG DOES SEX | *ACTUALLY LAST?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Scientists checked. With stopwatches.",
+   "cap": "SCIENTISTS CHECKED. | WITH *STOPWATCHES.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Five hundred couples, in five countries, timed it for four weeks.",
+   "cap": "*500 COUPLES,* | IN *5 COUNTRIES,* | TIMED IT FOR *4 WEEKS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The middle result? Five point four minutes.",
+   "cap": "THE MIDDLE RESULT? | *5.4 MINUTES.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Not hours. Minutes.",
+   "cap": "NOT *HOURS.* | *MINUTES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And it got shorter with age.",
+   "cap": "AND IT GOT | *SHORTER* WITH AGE.",
+   "pause": 0.2
+  },
+  {
+   "say": "Six and a half minutes under thirty. About four over fifty.",
+   "cap": "*6.5 MINUTES* UNDER 30. | ABOUT *4* OVER 50.",
+   "pause": 0.45
+  },
+  {
+   "say": "So is five minutes bad?",
+   "cap": "SO IS 5 MINUTES | *BAD?*",
+   "pause": 0.45
+  },
+  {
+   "say": "Sex therapists were asked. Three to seven minutes? Adequate.",
+   "cap": "SEX THERAPISTS WERE ASKED. | *3 TO 7 MINUTES?* | ADEQUATE.",
+   "pause": 0.2
+  },
+  {
+   "say": "Seven to thirteen? Desirable.",
+   "cap": "*7 TO 13?* | DESIRABLE.",
+   "pause": 0.2
+  },
+  {
+   "say": "Ten to thirty? They rated that too long.",
+   "cap": "10 TO 30? | THEY RATED THAT | *TOO LONG.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The movies lied.",
+   "cap": "THE MOVIES *LIED.*",
+   "pause": 0.2
+  },
+  {
+   "say": "All night long is a song. Not a statistic.",
+   "cap": "ALL NIGHT LONG IS A *SONG.* | NOT A *STATISTIC.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "ALL NIGHT",
+       "LONG?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 660,
+     "y": 1010,
+     "s": 1.6,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 5.4,
+      "decimals": 1,
+      "suffix": " MIN"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 520,
+     "y": 1300,
+     "s": 0.66,
+     "slot": "low_left",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 6.5,
+      "decimals": 1,
+      "suffix": " MIN"
+     },
+     "label": "UNDER 30",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 860,
+     "y": 1300,
+     "s": 0.66,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 4.3,
+      "decimals": 1,
+      "suffix": " MIN"
+     },
+     "label": "OVER 50",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "IS 5 MIN",
+       "BAD?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NORMAL",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 80,
+     "at": [
+      9,
+      0.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "ALL NIGHT",
+       "LONG"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HOW LONG",
+   "*DOES SEX LAST?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Waldinger et al. 2005, J Sex Med: 500 couples in five countries (Netherlands, UK, Spain, Turkey, US) timed intercourse with a stopwatch over 4 weeks; median 5.4 minutes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16422843",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Median decreased with age: 6.5 minutes (18 to 30) to 4.3 minutes (over 51)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16422843",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Median 5.4 minutes across 500 couples, explained as the middle couple",
+   "url": "https://theconversation.com/how-long-does-sex-normally-last-56432",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Corty and Guardiani 2008, J Sex Med: sex therapists rated 3 to 7 minutes adequate, 7 to 13 desirable, 1 to 2 too short, 10 to 30 too long",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18331255/",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Penn State: good intercourse lasts minutes, not hours",
+   "url": "https://www.psu.edu/news/research/story/good-sexual-intercourse-lasts-minutes-not-hours-therapists-say",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "math": [
+  {
+   "expr": "500",
+   "expect": 500,
+   "note": "couples (Waldinger 2005)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "countries"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "4-week recording period"
+  },
+  {
+   "expr": "5.4",
+   "expect": 5.4,
+   "note": "median minutes"
+  },
+  {
+   "expr": "6.5",
+   "expect": 6.5,
+   "note": "median minutes, age 18 to 30 (said 'under thirty')"
+  },
+  {
+   "expr": "round(4.3)",
+   "expect": 4,
+   "note": "4.3 min over 51, said 'about four over fifty'"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "age cut-off and 'too long' upper bound"
+  },
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "age group is over 51; 'over fifty' is true for it"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "adequate from 3 min"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "adequate to 7, desirable from 7"
+  },
+  {
+   "expr": "13",
+   "expect": 13,
+   "note": "desirable to 13"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "too long from 10"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-08T23:30:00+05:30",
+  "instagram_caption": "How long does sex actually last? ⏱️\n\nScientists checked, with stopwatches. 500 couples in 5 countries timed it for 4 weeks, and the middle result was 5.4 minutes. It got shorter with age: 6.5 minutes under 30, about 4 over 50.\n\nSex therapists rated 3 to 7 minutes adequate, 7 to 13 desirable, and 10 to 30 too long. The movies lied.\n\nSources: Waldinger et al., Journal of Sexual Medicine (2005); Corty and Guardiani, Journal of Sexual Medicine (2008).\n\nWhat did you think the average was before watching this?\n\n#docstick #sexeducation #mythbusting #relationships #bodyfacts",
+  "youtube_title": "How Long Does Sex Actually Last? Scientists Used Stopwatches",
+  "youtube_description": "500 couples in 5 countries timed sex with a stopwatch for 4 weeks. The middle result was 5.4 minutes, and it got shorter with age (6.5 minutes under 30, about 4 over 50). Sex therapists rated 3 to 7 minutes adequate, 7 to 13 desirable and 10 to 30 too long.\n\nEducational only, not medical advice.\n\nSources:\n• Waldinger et al., \"A Multinational Population Survey of Intravaginal Ejaculation Latency Time\", J Sex Med 2005 (fetched Dec 8, 2026)\n• Corty and Guardiani, \"Canadian and American Sex Therapists' Perceptions of Normal and Abnormal Ejaculatory Latencies\", J Sex Med 2008 (fetched Dec 8, 2026)\n• The Conversation, \"How long does sex normally last?\" (fetched Dec 8, 2026)\n• Penn State News, \"Good sexual intercourse lasts minutes, not hours\" (fetched Dec 8, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}
