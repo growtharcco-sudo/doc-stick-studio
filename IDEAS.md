@@ -47,3 +47,6 @@ Everything else about the body
 - [x] Blind spot: a hole in your vision almost the size of nine full moons, the brain fills it in (043)
 - [x] New skeleton about every 10 years: osteoclasts chew, osteoblasts build (058)
 - [x] Gut 'tennis court' myth: really 30 to 40 m2, half a badminton court (055)
+- [x] Can you get pregnant on your period? Yes, less likely; sperm wait up to 5 days (070, idea slot)
+- [ ] RESERVED for Samrit's idea slot (daily run: do not use): Blue balls real? Epididymal hypertension, harmless, never a reason to pressure
+- [ ] RESERVED for Samrit's idea slot (daily run: do not use): Hymen 'breaks'? Not a seal; WHO: virginity tests have no scientific merit

@@ -1,0 +1,156 @@
+{
+ "id": "070_period_pregnancy_myth",
+ "beats": [
+  {
+   "say": "Can you get pregnant on your period?",
+   "cap": "CAN YOU GET PREGNANT | *ON YOUR PERIOD?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "PERIOD",
+       "= SAFE?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "Short answer? Yes.",
+   "cap": "SHORT ANSWER? | *YES.*"
+  },
+  {
+   "say": "It's less likely. But it's not impossible.",
+   "cap": "IT'S *LESS LIKELY.* | BUT IT'S | *NOT IMPOSSIBLE.*"
+  },
+  {
+   "say": "Here's the trick. Sperm don't leave after sex. They wait.",
+   "cap": "HERE'S THE TRICK. | SPERM DON'T LEAVE. | *THEY WAIT.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sperm",
+     "size": 3.2
+    },
+    "stamp": {
+     "text": "UP TO 5 DAYS",
+     "at": "1+0.2",
+     "size": 64
+    }
+   }
+  },
+  {
+   "say": "Up to five days.",
+   "cap": "UP TO *5 DAYS.*"
+  },
+  {
+   "say": "So if your cycle is short, or you ovulate early,",
+   "cap": "SO IF YOUR CYCLE IS *SHORT,* | OR YOU *OVULATE EARLY,*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "sperm",
+     "size": 2.2
+    },
+    "right": {
+     "name": "egg_cell",
+     "size": 1.5
+    },
+    "right_at": "1+0.2"
+   }
+  },
+  {
+   "say": "the egg can show up while they're still waiting.",
+   "cap": "THE EGG CAN SHOW UP | WHILE THEY'RE | *STILL WAITING.*"
+  },
+  {
+   "say": "So no day is a hundred percent safe?",
+   "cap": "SO NO DAY IS | *100% SAFE?*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "NO SAFE",
+     "DAY?"
+    ]
+   }
+  },
+  {
+   "say": "Correct. Unprotected sex at any point in your cycle can lead to pregnancy.",
+   "cap": "CORRECT. *UNPROTECTED SEX* | AT ANY POINT IN YOUR CYCLE | CAN LEAD TO *PREGNANCY.*"
+  },
+  {
+   "say": "Your period is not birth control.",
+   "cap": "YOUR PERIOD IS | *NOT BIRTH CONTROL.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "PERIOD",
+        "= SAFE"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Sperm are patient. Very patient.",
+   "cap": "SPERM ARE PATIENT. | *VERY PATIENT.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "PERIOD SEX?",
+   "*NOT SAFE.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic (Ob/Gyn Christine Oak, MD): you can get pregnant on your period; less likely but not impossible; unprotected sex at any point in your cycle can lead to pregnancy; sperm can live in the reproductive tract for up to five days, so they may still be present at ovulation, especially if you ovulate earlier than usual; short cycles raise the odds",
+   "url": "https://health.clevelandclinic.org/can-you-get-pregnant-on-your-period/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Mayo Clinic: sperm typically can stay alive for about 3 to 5 days within the cervix, uterus and fallopian tubes; pregnancy is most likely when live sperm are in the fallopian tubes at ovulation",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/expert-answers/pregnancy/faq-20058504",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "NHS: possible (although not very likely) to get pregnant soon after your period if you ovulate early or have a short cycle",
+   "url": "https://www.nhs.uk/common-health-questions/pregnancy/can-i-get-pregnant-just-after-my-period-has-finished/",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "sperm up to five days (Cleveland Clinic, Mayo Clinic 3 to 5)"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "'100% safe': no day is risk-free (Cleveland Clinic: any point in the cycle)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-10T18:30:00+05:30",
+  "instagram_caption": "Can you get pregnant on your period? Short answer: yes 🩸\n\nIt's less likely, but not impossible. Sperm don't leave after sex: they can wait up to 5 days. So with a short cycle or early ovulation, the egg can show up while they're still waiting. Unprotected sex at any point in your cycle can lead to pregnancy.\n\nYour period is not birth control.\n\nSources: Cleveland Clinic, Mayo Clinic, NHS.\n\nWho did you believe this myth from: school, friends or the internet?\n\n#docstick #sexeducation #periods #mythbusting #womenshealth",
+  "youtube_title": "Can You Get Pregnant on Your Period? Yes, Here's How",
+  "youtube_description": "It's less likely, but you can get pregnant on your period. Sperm can survive up to 5 days, so with a short cycle or early ovulation, they can still be waiting when an egg is released. Unprotected sex at any point in your cycle can lead to pregnancy. Your period is not birth control.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Can You Get Pregnant if You Have Sex During Your Period?\" (fetched Dec 10, 2026)\n• Mayo Clinic, \"How long do sperm live after ejaculation?\" (fetched Dec 10, 2026)\n• NHS, \"Can I get pregnant just after my period has finished?\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Periods #Shorts"
+ }
+}

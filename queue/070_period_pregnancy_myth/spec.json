@@ -1,0 +1,416 @@
+{
+ "id": "070_period_pregnancy_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can you get pregnant on your period?",
+   "cap": "CAN YOU GET PREGNANT | *ON YOUR PERIOD?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Short answer? Yes.",
+   "cap": "SHORT ANSWER? | *YES.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It's less likely. But it's not impossible.",
+   "cap": "IT'S *LESS LIKELY.* | BUT IT'S | *NOT IMPOSSIBLE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Here's the trick. Sperm don't leave after sex. They wait.",
+   "cap": "HERE'S THE TRICK. | SPERM DON'T LEAVE. | *THEY WAIT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Up to five days.",
+   "cap": "UP TO *5 DAYS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So if your cycle is short, or you ovulate early,",
+   "cap": "SO IF YOUR CYCLE IS *SHORT,* | OR YOU *OVULATE EARLY,*",
+   "pause": 0.2
+  },
+  {
+   "say": "the egg can show up while they're still waiting.",
+   "cap": "THE EGG CAN SHOW UP | WHILE THEY'RE | *STILL WAITING.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So no day is a hundred percent safe?",
+   "cap": "SO NO DAY IS | *100% SAFE?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Correct. Unprotected sex at any point in your cycle can lead to pregnancy.",
+   "cap": "CORRECT. *UNPROTECTED SEX* | AT ANY POINT IN YOUR CYCLE | CAN LEAD TO *PREGNANCY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Your period is not birth control.",
+   "cap": "YOUR PERIOD IS | *NOT BIRTH CONTROL.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Sperm are patient. Very patient.",
+   "cap": "SPERM ARE PATIENT. | *VERY PATIENT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "PERIOD",
+       "= SAFE?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sperm",
+     "x": 660,
+     "y": 1010,
+     "s": 3.2,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "UP TO 5 DAYS",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      4,
+      0.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sperm",
+     "x": 520,
+     "y": 1300,
+     "s": 2.2,
+     "slot": "low_left",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 860,
+     "y": 1300,
+     "s": 1.5,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "NO SAFE",
+       "DAY?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "PERIOD",
+       "= SAFE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PERIOD SEX?",
+   "*NOT SAFE.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic (Ob/Gyn Christine Oak, MD): you can get pregnant on your period; less likely but not impossible; unprotected sex at any point in your cycle can lead to pregnancy; sperm can live in the reproductive tract for up to five days, so they may still be present at ovulation, especially if you ovulate earlier than usual; short cycles raise the odds",
+   "url": "https://health.clevelandclinic.org/can-you-get-pregnant-on-your-period/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Mayo Clinic: sperm typically can stay alive for about 3 to 5 days within the cervix, uterus and fallopian tubes; pregnancy is most likely when live sperm are in the fallopian tubes at ovulation",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/expert-answers/pregnancy/faq-20058504",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "NHS: possible (although not very likely) to get pregnant soon after your period if you ovulate early or have a short cycle",
+   "url": "https://www.nhs.uk/common-health-questions/pregnancy/can-i-get-pregnant-just-after-my-period-has-finished/",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "sperm up to five days (Cleveland Clinic, Mayo Clinic 3 to 5)"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "'100% safe': no day is risk-free (Cleveland Clinic: any point in the cycle)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-10T18:30:00+05:30",
+  "instagram_caption": "Can you get pregnant on your period? Short answer: yes 🩸\n\nIt's less likely, but not impossible. Sperm don't leave after sex: they can wait up to 5 days. So with a short cycle or early ovulation, the egg can show up while they're still waiting. Unprotected sex at any point in your cycle can lead to pregnancy.\n\nYour period is not birth control.\n\nSources: Cleveland Clinic, Mayo Clinic, NHS.\n\nWho did you believe this myth from: school, friends or the internet?\n\n#docstick #sexeducation #periods #mythbusting #womenshealth",
+  "youtube_title": "Can You Get Pregnant on Your Period? Yes, Here's How",
+  "youtube_description": "It's less likely, but you can get pregnant on your period. Sperm can survive up to 5 days, so with a short cycle or early ovulation, they can still be waiting when an egg is released. Unprotected sex at any point in your cycle can lead to pregnancy. Your period is not birth control.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Can You Get Pregnant if You Have Sex During Your Period?\" (fetched Dec 10, 2026)\n• Mayo Clinic, \"How long do sperm live after ejaculation?\" (fetched Dec 10, 2026)\n• NHS, \"Can I get pregnant just after my period has finished?\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Periods #Shorts"
+ }
+}
