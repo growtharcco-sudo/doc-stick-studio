@@ -54,3 +54,4 @@ Everything else about the body
 - [x] (074) No penis bone, but it can break (penile fracture; walrus baculum) (idea slot)
 - [x] (075) Knuckle cracking and arthritis: Unger cracked one hand for 50 years, no arthritis
 - [x] (076) Sex burns 300 calories? NEJM 2013: about 21, real extra about 14
+- [x] (077) Only 10% of your brain? 2% of body weight, 20% of calories, all of it used

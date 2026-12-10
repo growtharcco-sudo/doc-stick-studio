@@ -1,0 +1,523 @@
+{
+ "id": "077_ten_percent_brain",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You only use ten percent of your brain?",
+   "cap": "YOU ONLY USE | *10%* OF YOUR BRAIN?",
+   "pause": 0.3
+  },
+  {
+   "say": "Movies love this one.",
+   "cap": "MOVIES *LOVE* THIS ONE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Neuroscientists at MIT call it one hundred percent a myth.",
+   "cap": "NEUROSCIENTISTS AT *MIT* | CALL IT | *100%* A MYTH.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your brain is only about two percent of your body weight.",
+   "cap": "YOUR BRAIN IS ONLY ABOUT | *2%* OF YOUR BODY WEIGHT.",
+   "pause": 0.45
+  },
+  {
+   "say": "But it eats about twenty percent of your calories.",
+   "cap": "BUT IT EATS ABOUT | *20%* OF YOUR CALORIES.",
+   "pause": 0.2
+  },
+  {
+   "say": "Ten times its share. Expensive for something ninety percent idle.",
+   "cap": "*10 TIMES* ITS SHARE. | EXPENSIVE FOR SOMETHING | *90% IDLE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Brain scans show that over a day, you use virtually all of it.",
+   "cap": "BRAIN SCANS SHOW | THAT OVER A DAY, | YOU USE *VIRTUALLY ALL* OF IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Even while you sleep, it stays busy.",
+   "cap": "EVEN WHILE YOU *SLEEP,* | IT STAYS *BUSY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So you use all of it.",
+   "cap": "SO YOU USE | *ALL* OF IT.",
+   "pause": 0.2
+  },
+  {
+   "say": "Just not all at the same time. Like a group project.",
+   "cap": "JUST NOT ALL AT | THE *SAME TIME.* | LIKE A *GROUP PROJECT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "10% OF",
+       "YOUR BRAIN?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 520,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "MYTH",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      2,
+      1.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 2,
+      "suffix": "%",
+      "line1": "BODY",
+      "line2": "WEIGHT",
+      "color": "ink"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 20,
+      "suffix": "%",
+      "line1": "YOUR",
+      "line2": "CALORIES"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "flame",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      5,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "particles",
+     "kind": "sparkle",
+     "area": "right",
+     "at": [
+      6,
+      0.5
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bed",
+     "x": 640,
+     "y": 1560,
+     "s": 1.6,
+     "slot": "floor_center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       7,
+       0.0,
+       "zzz"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "10% OF",
+       "YOUR BRAIN"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "ONLY 10% OF",
+   "*YOUR BRAIN?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "MIT McGovern Institute: 'the idea that we use 10 percent of our brain is 100 percent a myth'; 'Despite making up only two percent of our body weight, it devours 20 percent of our calories'; 'Even while we sleep, our entire brain remains intensely active'; movies like Limitless and Lucy play on the notion",
+   "url": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "Scientific American: 'we use virtually every part of the brain'; imaging technology shows most regions are continually active over a 24-hour period; 'over a day you use 100 percent of the brain'; at any given moment not all regions are firing; the brain uses 20 percent of the body's energy",
+   "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "The Conversation: despite only accounting for 2% of our body weight, the brain gobbles up 20% of our daily energy intake; fMRI and PET show we use more than 10% at any one time",
+   "url": "https://theconversation.com/its-a-myth-that-we-only-use-10-of-our-brains-heres-why-29256",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "the myth's 10%"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "MIT: '100 percent a myth'"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "brain share of body weight (MIT, The Conversation)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "brain share of calories (MIT, The Conversation, Scientific American)"
+  },
+  {
+   "expr": "20 / 2",
+   "expect": 10,
+   "note": "ten times its weight share"
+  },
+  {
+   "expr": "100 - 10",
+   "expect": 90,
+   "note": "the myth implies 90% idle"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-12T07:30:00+05:30",
+  "instagram_caption": "You only use 10% of your brain? 🧠\n\nNeuroscientists at MIT call it 100 percent a myth. Your brain is about 2% of your body weight but uses about 20% of your calories, and brain scans show that over a day you use virtually all of it, even while you sleep.\n\nYou use all of it, just not all at the same time.\n\nSources: MIT McGovern Institute; Scientific American; The Conversation.\n\nWhich movie did you first hear the 10% myth from?\n\n#docstick #brain #mythbusting #neuroscience #bodyfacts",
+  "youtube_title": "Do You Really Only Use 10% of Your Brain?",
+  "youtube_description": "The 10% brain idea is a myth. Your brain is about 2% of your body weight but uses about 20% of your calories, and brain imaging shows that over a day you use virtually all of it, even while you sleep. Different regions just take turns.\n\nEducational only, not medical advice.\n\nSources:\n• MIT McGovern Institute, \"Do we use only 10 percent of our brain?\" (fetched Dec 11, 2026)\n• Scientific American, \"Do People Only Use 10 Percent of Their Brains?\" (fetched Dec 11, 2026)\n• The Conversation, \"It's a myth that we only use 10% of our brains: here's why\" (fetched Dec 11, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Brain #Neuroscience #Shorts"
+ }
+}

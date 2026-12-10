@@ -1,0 +1,208 @@
+{
+ "id": "077_ten_percent_brain",
+ "beats": [
+  {
+   "say": "You only use ten percent of your brain?",
+   "cap": "YOU ONLY USE | *10%* OF YOUR BRAIN?",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.3,
+     "args": {
+      "lines": [
+       "10% OF",
+       "YOUR BRAIN?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "brain",
+     "size": 1.4,
+     "slot": "left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "Movies love this one.",
+   "cap": "MOVIES *LOVE* THIS ONE."
+  },
+  {
+   "say": "Neuroscientists at MIT call it one hundred percent a myth.",
+   "cap": "NEUROSCIENTISTS AT *MIT* | CALL IT | *100%* A MYTH.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "brain",
+     "size": 1.3,
+     "slot": "center"
+    },
+    "stamp": {
+     "text": "MYTH",
+     "at": "0+1.4",
+     "slot": "low"
+    }
+   }
+  },
+  {
+   "say": "Your brain is only about two percent of your body weight.",
+   "cap": "YOUR BRAIN IS ONLY ABOUT | *2%* OF YOUR BODY WEIGHT.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 2,
+     "suffix": "%",
+     "line1": "BODY",
+     "line2": "WEIGHT",
+     "color": "ink"
+    }
+   }
+  },
+  {
+   "say": "But it eats about twenty percent of your calories.",
+   "cap": "BUT IT EATS ABOUT | *20%* OF YOUR CALORIES.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 20,
+     "suffix": "%",
+     "line1": "YOUR",
+     "line2": "CALORIES"
+    },
+    "right": {
+     "name": "flame",
+     "size": 1.2,
+     "slot": "floor_right"
+    }
+   }
+  },
+  {
+   "say": "Ten times its share. Expensive for something ninety percent idle.",
+   "cap": "*10 TIMES* ITS SHARE. | EXPENSIVE FOR SOMETHING | *90% IDLE.*"
+  },
+  {
+   "say": "Brain scans show that over a day, you use virtually all of it.",
+   "cap": "BRAIN SCANS SHOW | THAT OVER A DAY, | YOU USE *VIRTUALLY ALL* OF IT.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "brain",
+     "size": 1.4
+    },
+    "particles": [
+     {
+      "kind": "sparkle",
+      "area": "right",
+      "at": "0+0.5"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Even while you sleep, it stays busy.",
+   "cap": "EVEN WHILE YOU *SLEEP,* | IT STAYS *BUSY.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bed",
+     "size": 1.6,
+     "slot": "floor_center",
+     "states": {
+      "0": "zzz"
+     }
+    }
+   }
+  },
+  {
+   "say": "So you use all of it.",
+   "cap": "SO YOU USE | *ALL* OF IT.",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.3,
+      "args": {
+       "lines": [
+        "10% OF",
+        "YOUR BRAIN"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Just not all at the same time. Like a group project.",
+   "cap": "JUST NOT ALL AT | THE *SAME TIME.* | LIKE A *GROUP PROJECT.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "ONLY 10% OF",
+   "*YOUR BRAIN?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "MIT McGovern Institute: 'the idea that we use 10 percent of our brain is 100 percent a myth'; 'Despite making up only two percent of our body weight, it devours 20 percent of our calories'; 'Even while we sleep, our entire brain remains intensely active'; movies like Limitless and Lucy play on the notion",
+   "url": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "Scientific American: 'we use virtually every part of the brain'; imaging technology shows most regions are continually active over a 24-hour period; 'over a day you use 100 percent of the brain'; at any given moment not all regions are firing; the brain uses 20 percent of the body's energy",
+   "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "The Conversation: despite only accounting for 2% of our body weight, the brain gobbles up 20% of our daily energy intake; fMRI and PET show we use more than 10% at any one time",
+   "url": "https://theconversation.com/its-a-myth-that-we-only-use-10-of-our-brains-heres-why-29256",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "the myth's 10%"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "MIT: '100 percent a myth'"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "brain share of body weight (MIT, The Conversation)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "brain share of calories (MIT, The Conversation, Scientific American)"
+  },
+  {
+   "expr": "20 / 2",
+   "expect": 10,
+   "note": "ten times its weight share"
+  },
+  {
+   "expr": "100 - 10",
+   "expect": 90,
+   "note": "the myth implies 90% idle"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-12T07:30:00+05:30",
+  "instagram_caption": "You only use 10% of your brain? 🧠\n\nNeuroscientists at MIT call it 100 percent a myth. Your brain is about 2% of your body weight but uses about 20% of your calories, and brain scans show that over a day you use virtually all of it, even while you sleep.\n\nYou use all of it, just not all at the same time.\n\nSources: MIT McGovern Institute; Scientific American; The Conversation.\n\nWhich movie did you first hear the 10% myth from?\n\n#docstick #brain #mythbusting #neuroscience #bodyfacts",
+  "youtube_title": "Do You Really Only Use 10% of Your Brain?",
+  "youtube_description": "The 10% brain idea is a myth. Your brain is about 2% of your body weight but uses about 20% of your calories, and brain imaging shows that over a day you use virtually all of it, even while you sleep. Different regions just take turns.\n\nEducational only, not medical advice.\n\nSources:\n• MIT McGovern Institute, \"Do we use only 10 percent of our brain?\" (fetched Dec 11, 2026)\n• Scientific American, \"Do People Only Use 10 Percent of Their Brains?\" (fetched Dec 11, 2026)\n• The Conversation, \"It's a myth that we only use 10% of our brains: here's why\" (fetched Dec 11, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Brain #Neuroscience #Shorts"
+ }
+}
