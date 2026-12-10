@@ -1,0 +1,212 @@
+{
+ "id": "074_no_bone_still_breaks",
+ "beats": [
+  {
+   "say": "There's no bone in a penis.",
+   "cap": "THERE'S *NO BONE* | IN A PENIS.",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "NO BONE =",
+       "CAN'T BREAK?"
+      ]
+     },
+     "states": {
+      "1+0.3": "crossed"
+     }
+    },
+    "stamps": [
+     {
+      "text": "CRACK",
+      "slot": "high",
+      "at": "1+0.4",
+      "size": 96,
+      "rot": -0.1
+     }
+    ]
+   }
+  },
+  {
+   "say": "But it can still break.",
+   "cap": "BUT IT CAN | *STILL BREAK.*"
+  },
+  {
+   "say": "Wait. Why is there no bone?",
+   "cap": "WAIT. WHY IS | THERE *NO BONE?*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "cartoon_bone",
+     "size": 1.3
+    },
+    "pose": "think"
+   }
+  },
+  {
+   "say": "Most primates have one. Chimps. Bonobos. Even your cat and dog.",
+   "cap": "*MOST PRIMATES* HAVE ONE. | CHIMPS. BONOBOS. | EVEN YOUR *CAT AND DOG.*"
+  },
+  {
+   "say": "A walrus? About two feet long.",
+   "cap": "A WALRUS? | ABOUT *2 FEET* LONG.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "walrus",
+     "slot": "floor_center",
+     "size": 1.4
+    },
+    "stamp": {
+     "text": "2 FT",
+     "slot": "high",
+     "at": "0+1.0",
+     "size": 100
+    }
+   }
+  },
+  {
+   "say": "Humans lost theirs. Scientists think monogamy may be why.",
+   "cap": "HUMANS *LOST THEIRS.* | SCIENTISTS THINK | *MONOGAMY* MAY BE WHY.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "cartoon_bone",
+     "size": 1.3,
+     "states": {
+      "0+0.8": "fade"
+     }
+    }
+   }
+  },
+  {
+   "say": "It's not bone. It's a tough lining around blood-filled tubes.",
+   "cap": "IT'S NOT BONE. | IT'S A *TOUGH LINING* | AROUND *BLOOD-FILLED TUBES.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "elastic_band",
+     "size": 1.2,
+     "states": {
+      "0+0.5": "stretch",
+      "1+1.2": "snap"
+     }
+    }
+   }
+  },
+  {
+   "say": "Bend it suddenly when it's erect, and that lining can tear.",
+   "cap": "BEND IT SUDDENLY | WHEN IT'S ERECT, | AND THAT LINING | *CAN TEAR.*"
+  },
+  {
+   "say": "How would you even know?",
+   "cap": "HOW WOULD YOU | *EVEN KNOW?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "person_pose": "shocked",
+    "question": [
+     "HOW WOULD",
+     "I KNOW?!"
+    ]
+   }
+  },
+  {
+   "say": "A pop or a crack. Instant pain. It goes down fast. Then swelling and bruising.",
+   "cap": "A *POP OR A CRACK.* | *INSTANT PAIN.* | IT GOES DOWN FAST. | THEN SWELLING AND BRUISING.",
+   "show": {
+    "kind": "explain",
+    "prop": "warning",
+    "stamp": {
+     "text": "EMERGENCY",
+     "at": "1+0.4",
+     "size": 80
+    }
+   }
+  },
+  {
+   "say": "That's an emergency. Get help right away. Most need surgery.",
+   "cap": "THAT'S AN *EMERGENCY.* | GET HELP *RIGHT AWAY.* | MOST NEED SURGERY."
+  },
+  {
+   "say": "So no. It's not a bone.",
+   "cap": "SO NO. | IT'S *NOT A BONE.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "NO BONE =",
+        "CAN'T BREAK"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "But treat it like one.",
+   "cap": "BUT *TREAT IT* | *LIKE ONE.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "NO BONE.",
+   "*STILL BREAKS.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: a penile fracture is when the tunica albuginea (fibrous lining) tears; popping or cracking sound, immediate loss of erection, a lot of pain, bruising and swelling; it is an emergency, get medical help immediately; most cases require surgery; many don't recognise it as an emergency",
+   "url": "https://my.clevelandclinic.org/health/diseases/21707-penile-fracture",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Mayo Clinic: when the tubes fill with blood their tough outer lining (tunica albuginea) stretches; if an erect penis is bent suddenly or with force the lining can tear; symptoms include instant pain and a popping or cracking sound; needs medical care right away",
+   "url": "https://www.mayoclinic.org/diseases-conditions/gerd/expert-answers/ppi-side-effects/faq-20058154",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Scientific American / The Conversation (Matilda Brindle, UCL): most primate males have a baculum; humans are an oddity in not having one",
+   "url": "https://www.scientificamerican.com/article/why-humans-have-no-penis-bone/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "NBC News: chimpanzees and bonobos both have bacula, humans do not; Brindle: 'Monogamy may have done away with the penis bone'",
+   "url": "https://www.nbcnews.com/health/mens-health/new-study-explains-why-men-don-t-have-penis-bones-n696616",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "HowStuffWorks: most male mammals have a baculum, including dogs and cats; the walrus baculum is the largest at about 2 feet (0.6 m)",
+   "url": "https://science.howstuffworks.com/environmental/earth/geology/human-penis-bone-baculum-monogamy.htm",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "UCL: the ancestral primates and carnivores had a baculum, so humans lost it over evolution",
+   "url": "https://www.ucl.ac.uk/news/2016/dec/study-sheds-light-function-penis-bone-male-competition",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(0.6 / 0.3048, 1)",
+   "expect": 2.0,
+   "note": "0.6 m walrus baculum is about 2 feet (HowStuffWorks)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-14T18:30:00+05:30",
+  "instagram_caption": "There's no bone in a penis. But it can still break 🦴\n\nMost primates have a penis bone (chimps, bonobos, even your cat and dog), and a walrus's is about 2 feet long. Humans lost theirs, and scientists think monogamy may be why.\n\nSo how does it break? It's a tough lining around blood-filled tubes. Bend it suddenly when it's erect and that lining can tear: a popping or cracking sound, instant pain, it goes down immediately, then swelling and bruising. That's an emergency: get medical help right away. Most cases need surgery.\n\nSources: Cleveland Clinic, Mayo Clinic, UCL research via Scientific American.\n\nDid you know humans are one of the few primates without one?\n\n#docstick #sexeducation #menshealth #bodyfacts #weirdscience",
+  "youtube_title": "No Bone, Still Breaks: The Penis Fracture Explained",
+  "youtube_description": "Humans are one of the few primates without a penis bone (baculum); chimps, bonobos, cats and dogs have one, and a walrus's is about 2 feet long. Scientists think monogamy may explain why we lost it. A penile fracture is a tear in the tough lining around the blood-filled tubes, usually when an erect penis is bent suddenly. Signs: a popping or cracking sound, instant pain, sudden loss of erection, swelling and bruising. It's an emergency: get medical help right away.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Penile Fracture\" (fetched Dec 10, 2026)\n• Mayo Clinic, \"Penis fracture: Is it possible?\" (fetched Dec 10, 2026)\n• Scientific American / The Conversation, \"Why Humans Have No Penis Bone\" (fetched Dec 10, 2026)\n• NBC News, \"New Study Explains Why Men Don't Have Penis Bones\" (fetched Dec 10, 2026)\n• UCL News, \"Study sheds light on the function of the penis bone\" (fetched Dec 10, 2026)\n• HowStuffWorks, \"Why Don't Humans Have a Penis Bone?\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #BodyFacts #Shorts"
+ }
+}

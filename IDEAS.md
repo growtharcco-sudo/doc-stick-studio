@@ -51,3 +51,4 @@ Everything else about the body
 - [x] (072) Blue balls real? Epididymal hypertension, harmless, never a reason to pressure
 - [x] (071) Hymen 'breaks'? Not a seal; WHO: virginity tests have no scientific merit
 - [x] (073) Shoe size myth: 104 men, no link (idea slot)
+- [x] (074) No penis bone, but it can break (penile fracture; walrus baculum) (idea slot)

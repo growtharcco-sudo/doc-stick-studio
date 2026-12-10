@@ -1,0 +1,578 @@
+{
+ "id": "074_no_bone_still_breaks",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "There's no bone in a penis.",
+   "cap": "THERE'S *NO BONE* | IN A PENIS.",
+   "pause": 0.2
+  },
+  {
+   "say": "But it can still break.",
+   "cap": "BUT IT CAN | *STILL BREAK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Wait. Why is there no bone?",
+   "cap": "WAIT. WHY IS | THERE *NO BONE?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Most primates have one. Chimps. Bonobos. Even your cat and dog.",
+   "cap": "*MOST PRIMATES* HAVE ONE. | CHIMPS. BONOBOS. | EVEN YOUR *CAT AND DOG.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A walrus? About two feet long.",
+   "cap": "A WALRUS? | ABOUT *2 FEET* LONG.",
+   "pause": 0.45
+  },
+  {
+   "say": "Humans lost theirs. Scientists think monogamy may be why.",
+   "cap": "HUMANS *LOST THEIRS.* | SCIENTISTS THINK | *MONOGAMY* MAY BE WHY.",
+   "pause": 0.45
+  },
+  {
+   "say": "It's not bone. It's a tough lining around blood-filled tubes.",
+   "cap": "IT'S NOT BONE. | IT'S A *TOUGH LINING* | AROUND *BLOOD-FILLED TUBES.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Bend it suddenly when it's erect, and that lining can tear.",
+   "cap": "BEND IT SUDDENLY | WHEN IT'S ERECT, | AND THAT LINING | *CAN TEAR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "How would you even know?",
+   "cap": "HOW WOULD YOU | *EVEN KNOW?*",
+   "pause": 0.45
+  },
+  {
+   "say": "A pop or a crack. Instant pain. It goes down fast. Then swelling and bruising.",
+   "cap": "A *POP OR A CRACK.* | *INSTANT PAIN.* | IT GOES DOWN FAST. | THEN SWELLING AND BRUISING.",
+   "pause": 0.2
+  },
+  {
+   "say": "That's an emergency. Get help right away. Most need surgery.",
+   "cap": "THAT'S AN *EMERGENCY.* | GET HELP *RIGHT AWAY.* | MOST NEED SURGERY.",
+   "pause": 0.45
+  },
+  {
+   "say": "So no. It's not a bone.",
+   "cap": "SO NO. | IT'S *NOT A BONE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "But treat it like one.",
+   "cap": "BUT *TREAT IT* | *LIKE ONE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       1,
+       0.3,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO BONE =",
+       "CAN'T BREAK?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "CRACK",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 96,
+     "at": [
+      1,
+      0.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "think"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "cartoon_bone",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "walrus",
+     "x": 640,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "2 FT",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 100,
+     "at": [
+      4,
+      1.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "cartoon_bone",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       5,
+       0.8,
+       "fade"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "elastic_band",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       6,
+       0.5,
+       "stretch"
+      ],
+      [
+       7,
+       1.2,
+       "snap"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ],
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       8,
+       0.0,
+       "shocked"
+      ]
+     ],
+     "at": [
+      8,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      8,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "HOW WOULD",
+       "I KNOW?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "EMERGENCY",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 80,
+     "at": [
+      10,
+      0.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO BONE =",
+       "CAN'T BREAK"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "NO BONE.",
+   "*STILL BREAKS.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: a penile fracture is when the tunica albuginea (fibrous lining) tears; popping or cracking sound, immediate loss of erection, a lot of pain, bruising and swelling; it is an emergency, get medical help immediately; most cases require surgery; many don't recognise it as an emergency",
+   "url": "https://my.clevelandclinic.org/health/diseases/21707-penile-fracture",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Mayo Clinic: when the tubes fill with blood their tough outer lining (tunica albuginea) stretches; if an erect penis is bent suddenly or with force the lining can tear; symptoms include instant pain and a popping or cracking sound; needs medical care right away",
+   "url": "https://www.mayoclinic.org/diseases-conditions/gerd/expert-answers/ppi-side-effects/faq-20058154",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Scientific American / The Conversation (Matilda Brindle, UCL): most primate males have a baculum; humans are an oddity in not having one",
+   "url": "https://www.scientificamerican.com/article/why-humans-have-no-penis-bone/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "NBC News: chimpanzees and bonobos both have bacula, humans do not; Brindle: 'Monogamy may have done away with the penis bone'",
+   "url": "https://www.nbcnews.com/health/mens-health/new-study-explains-why-men-don-t-have-penis-bones-n696616",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "HowStuffWorks: most male mammals have a baculum, including dogs and cats; the walrus baculum is the largest at about 2 feet (0.6 m)",
+   "url": "https://science.howstuffworks.com/environmental/earth/geology/human-penis-bone-baculum-monogamy.htm",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "UCL: the ancestral primates and carnivores had a baculum, so humans lost it over evolution",
+   "url": "https://www.ucl.ac.uk/news/2016/dec/study-sheds-light-function-penis-bone-male-competition",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(0.6 / 0.3048, 1)",
+   "expect": 2.0,
+   "note": "0.6 m walrus baculum is about 2 feet (HowStuffWorks)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-14T18:30:00+05:30",
+  "instagram_caption": "There's no bone in a penis. But it can still break 🦴\n\nMost primates have a penis bone (chimps, bonobos, even your cat and dog), and a walrus's is about 2 feet long. Humans lost theirs, and scientists think monogamy may be why.\n\nSo how does it break? It's a tough lining around blood-filled tubes. Bend it suddenly when it's erect and that lining can tear: a popping or cracking sound, instant pain, it goes down immediately, then swelling and bruising. That's an emergency: get medical help right away. Most cases need surgery.\n\nSources: Cleveland Clinic, Mayo Clinic, UCL research via Scientific American.\n\nDid you know humans are one of the few primates without one?\n\n#docstick #sexeducation #menshealth #bodyfacts #weirdscience",
+  "youtube_title": "No Bone, Still Breaks: The Penis Fracture Explained",
+  "youtube_description": "Humans are one of the few primates without a penis bone (baculum); chimps, bonobos, cats and dogs have one, and a walrus's is about 2 feet long. Scientists think monogamy may explain why we lost it. A penile fracture is a tear in the tough lining around the blood-filled tubes, usually when an erect penis is bent suddenly. Signs: a popping or cracking sound, instant pain, sudden loss of erection, swelling and bruising. It's an emergency: get medical help right away.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Penile Fracture\" (fetched Dec 10, 2026)\n• Mayo Clinic, \"Penis fracture: Is it possible?\" (fetched Dec 10, 2026)\n• Scientific American / The Conversation, \"Why Humans Have No Penis Bone\" (fetched Dec 10, 2026)\n• NBC News, \"New Study Explains Why Men Don't Have Penis Bones\" (fetched Dec 10, 2026)\n• UCL News, \"Study sheds light on the function of the penis bone\" (fetched Dec 10, 2026)\n• HowStuffWorks, \"Why Don't Humans Have a Penis Bone?\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #BodyFacts #Shorts"
+ }
+}

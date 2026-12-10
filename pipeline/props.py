@@ -1241,9 +1241,22 @@ def seal_animal(c, st):
 
 
 @prop("elastic_band", (-190, -110, 190, 110), "center",
-      "orange rubber band loop (stretchy, flexible). state 'stretch' = it stretches wide and springs back, over and over")
+      "orange rubber band loop (stretchy, flexible). state 'stretch' = it stretches wide and springs back, over and over; state 'snap' = it tears into two curled ends with a red pop")
 def elastic_band(c, st):
     k = 0.0
+    if st.state == "snap":                                                                 # torn: two curled ends + pop lines
+        a = clamp(st.since / 0.25)
+        for sgn in (-1, 1):
+            c.save(); c.translate(sgn * (60 + 40 * a), 0)
+            c.arc(0, 0, 70, math.radians(100 if sgn < 0 else -80), math.radians(260 if sgn < 0 else 80))
+            c.set_source_rgb(*INK); c.set_line_width(30); c.stroke()
+            c.arc(0, 0, 70, math.radians(100 if sgn < 0 else -80), math.radians(260 if sgn < 0 else 80))
+            c.set_source_rgb(0.95, 0.55, 0.20); c.set_line_width(20); c.stroke(); c.restore()
+        if st.since < 0.6:
+            for ang in range(0, 360, 45):
+                r = math.radians(ang); c.move_to(40 * math.cos(r), 40 * math.sin(r))
+                c.line_to(75 * math.cos(r), 75 * math.sin(r)); stroke(c, RED, 7)
+        return
     if st.state == "stretch": k = (math.sin(st.since * 3.5 - math.pi / 2) + 1) / 2
     rx = 110 + 70 * k; ry = 80 - 30 * k
     c.save(); c.scale(rx / 100, ry / 100); c.arc(0, 0, 100, 0, 2 * math.pi); c.restore()
@@ -1286,3 +1299,35 @@ def clown_shoe(c, st):
         c.move_to(x + 30, -110 - i * 4); c.line_to(x, -88 - i * 4); stroke(c, YELLOW, 8)       # laces
     c.move_to(110, -112); c.curve_to(150, -112, 175, -90, 170, -60); c.set_source_rgba(1, 1, 1, 0.55); c.set_line_width(10); c.stroke()
     c.rectangle(-190, -14, 375, 14); c.set_source_rgb(*dark); c.fill()                        # sole
+
+
+@prop("cartoon_bone", (-170, -60, 170, 60), "center",
+      "classic white cartoon bone (dog-bone shape). state 'fade' = it fades away (something lost)")
+def cartoon_bone(c, st):
+    a = 1.0 - (clamp(st.since / 1.0) if st.state == "fade" else 0.0)
+    if a <= 0.01: return
+    c.push_group()
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            c.arc(sx * 135, sy * 28, 38, 0, 2 * math.pi); fillstroke(c, (0.98, 0.96, 0.90), INK, 7)
+    c.rectangle(-140, -30, 280, 60); c.set_source_rgb(0.98, 0.96, 0.90); c.fill()
+    c.move_to(-120, -30); c.line_to(120, -30); c.move_to(-120, 30); c.line_to(120, 30); stroke(c, INK, 7)
+    c.pop_group_to_source(); c.paint_with_alpha(a)
+
+
+@prop("walrus", (-210, -260, 210, 0), "ground",
+      "big brown cartoon walrus sitting on the floor with white tusks and whiskers, looking smug")
+def walrus(c, st):
+    body, dark = (0.62, 0.44, 0.32), (0.45, 0.30, 0.20)
+    c.move_to(-200, 0); c.curve_to(-210, -90, -150, -170, -60, -190); c.curve_to(20, -205, 90, -170, 110, -120)
+    c.curve_to(150, -100, 200, -60, 200, 0); c.close_path(); fillstroke(c, body, INK, 8)
+    c.arc(40, -195, 68, 0, 2 * math.pi); fillstroke(c, body, INK, 8)                           # head
+    for sx in (-1, 1):
+        c.arc(40 + sx * 26, -165, 30, 0, 2 * math.pi); fillstroke(c, (0.75, 0.58, 0.45), INK, 5)  # muzzle
+        c.move_to(40 + sx * 18, -150); c.curve_to(40 + sx * 22, -100, 40 + sx * 16, -80, 40 + sx * 10, -70)
+        c.line_to(40 + sx * 2, -85); c.curve_to(40 + sx * 6, -110, 40 + sx * 6, -135, 40 + sx * 6, -150)
+        fillstroke(c, (0.99, 0.98, 0.94), INK, 5)                                               # tusks
+    for sx in (-1, 1):
+        c.arc(40 + sx * 26, -222, 8, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()         # eyes
+        c.move_to(40 + sx * 18, -232); c.line_to(40 + sx * 36, -236); stroke(c, INK, 5)        # smug brows
+    c.move_to(-120, -10); c.curve_to(-140, 20, -60, 20, -70, -10); fillstroke(c, dark, INK, 5)  # flipper
