@@ -1,0 +1,201 @@
+{
+ "id": "076_sex_calories_myth",
+ "beats": [
+  {
+   "say": "Sex burns up to three hundred calories?",
+   "cap": "SEX BURNS UP TO | *300 CALORIES?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "300",
+       "CALORIES?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "flame",
+     "size": 1.6,
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "Scientists did the maths.",
+   "cap": "SCIENTISTS DID | THE *MATHS.*"
+  },
+  {
+   "say": "In twenty thirteen, in the New England Journal of Medicine.",
+   "cap": "IN *2013,* IN THE | NEW ENGLAND JOURNAL | OF *MEDICINE.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.3,
+     "args": {
+      "title": "NEJM 2013"
+     }
+    }
+   }
+  },
+  {
+   "say": "An average bout lasts about six minutes.",
+   "cap": "AN AVERAGE BOUT LASTS | ABOUT *6 MINUTES.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "clock",
+     "size": 1.5,
+     "args": {
+      "fast": true
+     }
+    }
+   }
+  },
+  {
+   "say": "For a seventy kilo man in his thirties, that burns about twenty one calories.",
+   "cap": "FOR A *70 KG* MAN | IN HIS THIRTIES, | THAT BURNS ABOUT | *21 CALORIES.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 21,
+     "suffix": " KCAL"
+    },
+    "left": {
+     "name": "flame",
+     "size": 1.5,
+     "slot": "floor_right"
+    }
+   }
+  },
+  {
+   "say": "Twenty one.",
+   "cap": "*TWENTY ONE.*"
+  },
+  {
+   "say": "Sitting there watching TV would have burned about a third of that anyway.",
+   "cap": "SITTING THERE | WATCHING *TV* | WOULD HAVE BURNED | ABOUT *A THIRD* OF THAT | ANYWAY.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "tv",
+     "size": 0.95,
+     "label": "TV: ABOUT 7",
+     "slot": "floor_mid"
+    },
+    "right": {
+     "name": "flame",
+     "size": 1.6,
+     "label": "BOUT: 21",
+     "slot": "floor_right"
+    },
+    "right_at": "0+1.0"
+   }
+  },
+  {
+   "say": "So the real extra? About fourteen calories.",
+   "cap": "SO THE REAL *EXTRA?* | ABOUT *14 CALORIES.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 14,
+     "suffix": " KCAL",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "The researchers filed it under myths.",
+   "cap": "THE RESEARCHERS | FILED IT UNDER *MYTHS.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "300",
+        "CALORIES"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Good for a relationship. Terrible as a gym membership.",
+   "cap": "GOOD FOR A *RELATIONSHIP.* | TERRIBLE AS A | *GYM MEMBERSHIP.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX BURNS",
+   "*300 CALORIES?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Casazza et al., 'Myths, Presumptions, and Facts about Obesity', N Engl J Med 2013;368:446-454. Myth number 7: a bout of sexual activity burns 100 to 300 kcal for each participant. A 70 kg (154 lb) man at about 3 METs expends about 3.5 kcal per minute; the average bout lasts about 6 minutes; a man in his early-to-mid 30s might expend about 21 kcal; he would have spent roughly one third of that just watching television; incremental benefit plausibly on the order of 14 kcal",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3606061/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "CBS News on the NEJM paper: a 154-pound man in his early-to-mid 30s who has sex for six minutes will expend about 21 calories",
+   "url": "https://www.cbsnews.com/news/obesity-prevented-by-breast-feeding-sex-burns-calories-are-myths-say-researchers/",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "300",
+   "expect": 300,
+   "note": "upper end of the myth, 100 to 300 kcal (NEJM 2013)"
+  },
+  {
+   "expr": "2013",
+   "expect": 2013,
+   "note": "NEJM publication year"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "average bout about 6 minutes (NEJM)"
+  },
+  {
+   "expr": "70",
+   "expect": 70,
+   "note": "70 kg (154 lb) man (NEJM)"
+  },
+  {
+   "expr": "round(3.5 * 6)",
+   "expect": 21,
+   "note": "3.5 kcal/min x 6 min = 21 kcal (NEJM)"
+  },
+  {
+   "expr": "21 / 3",
+   "expect": 7,
+   "note": "TV: roughly one third of 21 kcal"
+  },
+  {
+   "expr": "21 - 21 / 3",
+   "expect": 14,
+   "note": "incremental about 14 kcal (NEJM)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-11T23:30:00+05:30",
+  "instagram_caption": "Sex burns up to 300 calories? 🔥\n\nA 2013 paper in the New England Journal of Medicine listed this as myth number 7. An average bout lasts about 6 minutes, and for a 70 kg man in his thirties that burns about 21 calories. Watching TV would have burned about a third of that anyway, so the real extra is about 14 calories.\n\nGood for a relationship. Terrible as a gym membership.\n\nSources: Casazza et al., \"Myths, Presumptions, and Facts about Obesity\", New England Journal of Medicine (2013); CBS News.\n\nWhat number did you think it was before this?\n\n#docstick #sexeducation #mythbusting #calories #relationships",
+  "youtube_title": "Does Sex Really Burn 300 Calories? Scientists Did the Maths",
+  "youtube_description": "A 2013 New England Journal of Medicine paper on obesity myths checked the claim that sex burns 100 to 300 calories. An average bout lasts about 6 minutes, and a 70 kg man in his thirties burns about 21 calories, about a third of which he would have burned watching TV anyway. The real extra: about 14 calories.\n\nEducational only, not medical advice.\n\nSources:\n• Casazza et al., \"Myths, Presumptions, and Facts about Obesity\", N Engl J Med 2013, via PubMed Central (fetched Dec 11, 2026)\n• CBS News, \"Obesity prevented by breast-feeding, sex burns calories are myths, say researchers\" (fetched Dec 11, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}

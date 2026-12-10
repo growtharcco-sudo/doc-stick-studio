@@ -53,3 +53,4 @@ Everything else about the body
 - [x] (073) Shoe size myth: 104 men, no link (idea slot)
 - [x] (074) No penis bone, but it can break (penile fracture; walrus baculum) (idea slot)
 - [x] (075) Knuckle cracking and arthritis: Unger cracked one hand for 50 years, no arthritis
+- [x] (076) Sex burns 300 calories? NEJM 2013: about 21, real extra about 14
