@@ -1331,3 +1331,39 @@ def walrus(c, st):
         c.arc(40 + sx * 26, -222, 8, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()         # eyes
         c.move_to(40 + sx * 18, -232); c.line_to(40 + sx * 36, -236); stroke(c, INK, 5)        # smug brows
     c.move_to(-120, -10); c.curve_to(-140, 20, -60, 20, -70, -10); fillstroke(c, dark, INK, 5)  # flipper
+
+
+# ------------------------------------------------------------------ Dec 11 2026 run: awards, screens
+@prop("trophy", (-120, -300, 120, 0), "ground",
+      "gold trophy cup on a dark base, with a little sparkle (prize, award). args.label = short text on the base")
+def trophy(c, st):
+    gold, dgold = (0.98, 0.76, 0.20), (0.62, 0.42, 0.06)
+    rrect(c, -100, -70, 200, 70, 10); fillstroke(c, (0.30, 0.22, 0.16), INK, 7)                  # base
+    lab = st.args.get("label")
+    if lab: text(c, lab, 0, -24, 30, WHITE)
+    c.rectangle(-26, -130, 52, 60); fillstroke(c, gold, INK, 7)                                   # stem
+    for sx in (-1, 1):                                                                            # handles
+        c.move_to(sx * 70, -250); c.curve_to(sx * 125, -250, sx * 125, -170, sx * 55, -160); stroke(c, INK, 18)
+        c.move_to(sx * 70, -250); c.curve_to(sx * 125, -250, sx * 125, -170, sx * 55, -160); stroke(c, gold, 8)
+    c.move_to(-90, -290); c.line_to(90, -290); c.curve_to(90, -180, 40, -130, 0, -130)
+    c.curve_to(-40, -130, -90, -180, -90, -290); c.close_path(); fillstroke(c, gold, INK, 7)      # cup
+    c.move_to(-55, -270); c.curve_to(-55, -220, -40, -185, -20, -165); stroke(c, (1, 0.93, 0.6), 8)  # shine
+    tw = 0.5 + 0.5 * math.sin(st.t * 5)
+    c.save(); c.translate(70, -280); c.scale(0.6 + 0.4 * tw, 0.6 + 0.4 * tw)
+    for a in range(4):
+        c.save(); c.rotate(a * math.pi / 2); c.move_to(0, 0); c.line_to(0, -26); c.restore()
+    stroke(c, (1, 0.95, 0.7), 6); c.restore()
+
+
+@prop("tv", (-170, -290, 170, 0), "ground",
+      "old cartoon TV on little legs, with rabbit-ear antenna and a flickering blue screen (watching TV, the couch)")
+def tv(c, st):
+    for sx in (-1, 1):
+        c.move_to(sx * 100, -40); c.line_to(sx * 120, 0); stroke(c, INK, 10)                      # legs
+        c.move_to(0, -235); c.line_to(sx * 70, -290); stroke(c, INK, 6)                           # antenna
+    rrect(c, -165, -240, 330, 205, 26); fillstroke(c, (0.55, 0.36, 0.20), INK, 8)                 # cabinet
+    fl = 0.85 + 0.15 * math.sin(st.t * 9) * math.sin(st.t * 3.1)
+    rrect(c, -140, -215, 220, 155, 20); fillstroke(c, (0.35 * fl, 0.62 * fl, 0.92 * fl), INK, 6)  # screen
+    c.move_to(-110, -190); c.line_to(-70, -190); stroke(c, (0.85, 0.93, 1), 6)                     # glare
+    for y in (-180, -130):
+        c.arc(122, y, 14, 0, 2 * math.pi); fillstroke(c, (0.9, 0.85, 0.7), INK, 5)               # knobs

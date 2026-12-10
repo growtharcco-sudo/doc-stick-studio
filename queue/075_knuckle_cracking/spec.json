@@ -1,0 +1,730 @@
+{
+ "id": "075_knuckle_cracking",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Cracking your knuckles gives you arthritis?",
+   "cap": "CRACKING YOUR KNUCKLES | GIVES YOU *ARTHRITIS?*",
+   "pause": 0.3
+  },
+  {
+   "say": "One doctor tested it. On himself.",
+   "cap": "ONE DOCTOR TESTED IT. | ON *HIMSELF.*",
+   "pause": 0.45
+  },
+  {
+   "say": "For fifty years, he cracked the knuckles on his left hand.",
+   "cap": "FOR *50 YEARS,* | HE CRACKED THE KNUCKLES | ON HIS *LEFT* HAND.",
+   "pause": 0.2
+  },
+  {
+   "say": "At least twice a day.",
+   "cap": "AT LEAST | *TWICE A DAY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "That's at least thirty six thousand five hundred cracks.",
+   "cap": "THAT'S AT LEAST | *36,500 CRACKS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "His right hand? Never. That was the control.",
+   "cap": "HIS RIGHT HAND? *NEVER.* | THAT WAS THE *CONTROL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The result? No arthritis in either hand.",
+   "cap": "THE RESULT? | NO ARTHRITIS | IN *EITHER* HAND.",
+   "pause": 0.45
+  },
+  {
+   "say": "A bigger study in twenty eleven found no link either.",
+   "cap": "A BIGGER STUDY IN *2011* | FOUND *NO LINK* EITHER.",
+   "pause": 0.45
+  },
+  {
+   "say": "The pop? Probably a gas bubble in the joint fluid.",
+   "cap": "THE *POP?* | PROBABLY A *GAS BUBBLE* | IN THE JOINT FLUID.",
+   "pause": 0.45
+  },
+  {
+   "say": "And the doctor? He won an Ig Nobel prize for it.",
+   "cap": "AND THE DOCTOR? | HE WON AN | *IG NOBEL PRIZE* FOR IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Annoying? Maybe. Arthritis? No.",
+   "cap": "ANNOYING? *MAYBE.* | ARTHRITIS? *NO.*",
+   "pause": 0.2
+  },
+  {
+   "say": "See a doctor if a joint gets painful, swollen or stiff and stays that way.",
+   "cap": "*SEE A DOCTOR* IF A JOINT | GETS PAINFUL, SWOLLEN OR STIFF | AND *STAYS THAT WAY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "CRACK =",
+       "ARTHRITIS?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "hand",
+     "x": 520,
+     "y": 1010,
+     "s": 0.8,
+     "slot": "left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "hand",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "CRACK!",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 70,
+     "at": [
+      1,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 50,
+      "suffix": " YEARS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 520,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_left",
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "YEARS",
+      "big": "50"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 36500,
+      "suffix": "+"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clicker",
+     "x": 520,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_left",
+     "at": [
+      4,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       4,
+       0.0,
+       "click"
+      ]
+     ],
+     "args": {
+      "count_to": 9999
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "hand",
+     "x": 520,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_left",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "CRACKED",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "hand",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      5,
+      1.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "NEVER",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO ARTHRITIS",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      7,
+      0.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "2011 STUDY"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO LINK",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      8,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 820,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_right",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.0,
+       "look"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "particles",
+     "kind": "sparkle",
+     "area": "right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "trophy",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "label": "IG NOBEL"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "CRACK =",
+       "ARTHRITIS"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "KNUCKLES",
+   "*= ARTHRITIS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Donald Unger cracked the knuckles of his left hand at least twice a day and used his right hand as a control; no arthritis in either hand",
+   "url": "https://www.mcgill.ca/oss/node/9278",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "For 50 years he cracked the knuckles on his left hand while leaving his right as a comparison; a minimum of 36,500 cracks; 'There was no arthritis in either hand'; reported in 1998 in Arthritis & Rheumatism",
+   "url": "https://scienceblog.com/a-doctor-cracked-one-hands-knuckles-for-50-years-neither-hand-got-arthritis/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "Arthritis UK: Unger cracked his left hand at least twice a day for over 60 years, at least 36,500 times, no difference between his hands; won an IgNobel award in 2009; sound may be gas bubbles forming and popping in the synovial fluid; around half an hour for bubbles to re-form, so you can't crack again straight away; talk to your GP if swelling or stiffness doesn't go away in a few days or joints are painful to touch",
+   "url": "https://www.arthritis-uk.org/news/does-cracking-your-knuckles-cause-arthritis/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "deWeber et al., J Am Board Fam Med 2011: 215 respondents aged 50 to 89; habitual knuckle cracking does not seem to be a risk factor for hand osteoarthritis; at least 15 minutes before a joint can be cracked again",
+   "url": "https://www.jabfm.org/content/24/2/169",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "years cracking one hand (McGill, ScienceBlog; Arthritis UK says over 60, so 50 is true for both)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "at least twice a day"
+  },
+  {
+   "expr": "2 * 365 * 50",
+   "expect": 36500,
+   "note": "minimum cracks: twice a day for 50 years (ScienceBlog, Arthritis UK give 36,500)"
+  },
+  {
+   "expr": "2011",
+   "expect": 2011,
+   "note": "JABFM study year (deWeber et al.)"
+  },
+  {
+   "expr": "215",
+   "expect": 215,
+   "note": "respondents in the 2011 study (caption only)"
+  },
+  {
+   "expr": "2009",
+   "expect": 2009,
+   "note": "Ig Nobel year (Arthritis UK, caption only)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-11T07:30:00+05:30",
+  "instagram_caption": "Does cracking your knuckles give you arthritis? 🤞\n\nDr Donald Unger tested it on himself: for 50 years he cracked the knuckles on his left hand at least twice a day, at least 36,500 cracks, and never cracked his right. Result: no arthritis in either hand. A 2011 study of 215 people aged 50 to 89 found no link either. The pop is most likely a gas bubble in the fluid inside the joint.\n\nAnnoying? Maybe. Arthritis? No evidence. But see a doctor if your joints get painful, swollen or stiff and it doesn't go away.\n\nSources: Arthritis UK; McGill Office for Science and Society; deWeber et al., Journal of the American Board of Family Medicine (2011).\n\nAre you a knuckle cracker, or does the sound make you cringe?\n\n#docstick #knucklecracking #arthritis #mythbusting #bodyfacts",
+  "youtube_title": "Does Cracking Your Knuckles Cause Arthritis? One Doctor Checked",
+  "youtube_description": "Dr Donald Unger cracked the knuckles on his left hand at least twice a day for 50 years and left his right hand alone as a control. Neither hand got arthritis, and he won an Ig Nobel prize in 2009. A 2011 study of 215 people also found no link between knuckle cracking and hand osteoarthritis. The pop is most likely a gas bubble in the joint fluid. See a doctor if your joints get painful, swollen or stiff and it doesn't go away.\n\nEducational only, not medical advice.\n\nSources:\n• Arthritis UK, \"Does cracking your knuckles cause arthritis?\" (fetched Dec 11, 2026)\n• McGill Office for Science and Society, knuckle cracking (fetched Dec 11, 2026)\n• ScienceBlog, \"A doctor cracked one hand's knuckles for 50 years. Neither hand got arthritis\" (fetched Dec 11, 2026)\n• deWeber, Olszewski and Ortolano, \"Knuckle Cracking and Hand Osteoarthritis\", J Am Board Fam Med 2011 (fetched Dec 11, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Arthritis #BodyFacts #Shorts"
+ }
+}

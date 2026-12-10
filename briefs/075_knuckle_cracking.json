@@ -1,0 +1,271 @@
+{
+ "id": "075_knuckle_cracking",
+ "beats": [
+  {
+   "say": "Cracking your knuckles gives you arthritis?",
+   "cap": "CRACKING YOUR KNUCKLES | GIVES YOU *ARTHRITIS?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "CRACK =",
+       "ARTHRITIS?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "hand",
+     "size": 0.8,
+     "slot": "left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "One doctor tested it. On himself.",
+   "cap": "ONE DOCTOR TESTED IT. | ON *HIMSELF.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "hand",
+     "size": 1.3
+    },
+    "stamps": [
+     {
+      "text": "CRACK!",
+      "slot": "high",
+      "at": "0+0.8",
+      "size": 70,
+      "color": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "For fifty years, he cracked the knuckles on his left hand.",
+   "cap": "FOR *50 YEARS,* | HE CRACKED THE KNUCKLES | ON HIS *LEFT* HAND.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 50,
+     "suffix": " YEARS"
+    },
+    "left": {
+     "name": "calendar",
+     "args": {
+      "top": "YEARS",
+      "big": "50"
+     }
+    }
+   }
+  },
+  {
+   "say": "At least twice a day.",
+   "cap": "AT LEAST | *TWICE A DAY.*"
+  },
+  {
+   "say": "That's at least thirty six thousand five hundred cracks.",
+   "cap": "THAT'S AT LEAST | *36,500 CRACKS.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 36500,
+     "suffix": "+"
+    },
+    "left": {
+     "name": "clicker",
+     "args": {
+      "count_to": 9999
+     },
+     "states": {
+      "0": "click"
+     }
+    }
+   }
+  },
+  {
+   "say": "His right hand? Never. That was the control.",
+   "cap": "HIS RIGHT HAND? *NEVER.* | THAT WAS THE *CONTROL.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "hand",
+     "size": 0.8,
+     "label": "CRACKED"
+    },
+    "right": {
+     "name": "hand",
+     "size": 0.8,
+     "label": "NEVER"
+    },
+    "right_at": "0+1.2"
+   }
+  },
+  {
+   "say": "The result? No arthritis in either hand.",
+   "cap": "THE RESULT? | NO ARTHRITIS | IN *EITHER* HAND.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "check",
+     "size": 1.2,
+     "slot": "center"
+    },
+    "stamp": {
+     "text": "NO ARTHRITIS",
+     "at": "1+0.2"
+    }
+   }
+  },
+  {
+   "say": "A bigger study in twenty eleven found no link either.",
+   "cap": "A BIGGER STUDY IN *2011* | FOUND *NO LINK* EITHER.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.2,
+     "args": {
+      "title": "2011 STUDY"
+     }
+    },
+    "stamp": "NO LINK"
+   }
+  },
+  {
+   "say": "The pop? Probably a gas bubble in the joint fluid.",
+   "cap": "THE *POP?* | PROBABLY A *GAS BUBBLE* | IN THE JOINT FLUID.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "microscope",
+     "size": 1.1,
+     "slot": "floor_right",
+     "states": {
+      "1": "look"
+     }
+    },
+    "particles": [
+     {
+      "kind": "sparkle",
+      "area": "right",
+      "at": "1"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the doctor? He won an Ig Nobel prize for it.",
+   "cap": "AND THE DOCTOR? | HE WON AN | *IG NOBEL PRIZE* FOR IT.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "trophy",
+     "size": 1.2,
+     "slot": "floor_right",
+     "args": {
+      "label": "IG NOBEL"
+     }
+    }
+   }
+  },
+  {
+   "say": "Annoying? Maybe. Arthritis? No.",
+   "cap": "ANNOYING? *MAYBE.* | ARTHRITIS? *NO.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.2,
+      "args": {
+       "lines": [
+        "CRACK =",
+        "ARTHRITIS"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "See a doctor if a joint gets painful, swollen or stiff and stays that way.",
+   "cap": "*SEE A DOCTOR* IF A JOINT | GETS PAINFUL, SWOLLEN OR STIFF | AND *STAYS THAT WAY.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "KNUCKLES",
+   "*= ARTHRITIS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Donald Unger cracked the knuckles of his left hand at least twice a day and used his right hand as a control; no arthritis in either hand",
+   "url": "https://www.mcgill.ca/oss/node/9278",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "For 50 years he cracked the knuckles on his left hand while leaving his right as a comparison; a minimum of 36,500 cracks; 'There was no arthritis in either hand'; reported in 1998 in Arthritis & Rheumatism",
+   "url": "https://scienceblog.com/a-doctor-cracked-one-hands-knuckles-for-50-years-neither-hand-got-arthritis/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "Arthritis UK: Unger cracked his left hand at least twice a day for over 60 years, at least 36,500 times, no difference between his hands; won an IgNobel award in 2009; sound may be gas bubbles forming and popping in the synovial fluid; around half an hour for bubbles to re-form, so you can't crack again straight away; talk to your GP if swelling or stiffness doesn't go away in a few days or joints are painful to touch",
+   "url": "https://www.arthritis-uk.org/news/does-cracking-your-knuckles-cause-arthritis/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "deWeber et al., J Am Board Fam Med 2011: 215 respondents aged 50 to 89; habitual knuckle cracking does not seem to be a risk factor for hand osteoarthritis; at least 15 minutes before a joint can be cracked again",
+   "url": "https://www.jabfm.org/content/24/2/169",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "years cracking one hand (McGill, ScienceBlog; Arthritis UK says over 60, so 50 is true for both)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "at least twice a day"
+  },
+  {
+   "expr": "2 * 365 * 50",
+   "expect": 36500,
+   "note": "minimum cracks: twice a day for 50 years (ScienceBlog, Arthritis UK give 36,500)"
+  },
+  {
+   "expr": "2011",
+   "expect": 2011,
+   "note": "JABFM study year (deWeber et al.)"
+  },
+  {
+   "expr": "215",
+   "expect": 215,
+   "note": "respondents in the 2011 study (caption only)"
+  },
+  {
+   "expr": "2009",
+   "expect": 2009,
+   "note": "Ig Nobel year (Arthritis UK, caption only)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-11T07:30:00+05:30",
+  "instagram_caption": "Does cracking your knuckles give you arthritis? 🤞\n\nDr Donald Unger tested it on himself: for 50 years he cracked the knuckles on his left hand at least twice a day, at least 36,500 cracks, and never cracked his right. Result: no arthritis in either hand. A 2011 study of 215 people aged 50 to 89 found no link either. The pop is most likely a gas bubble in the fluid inside the joint.\n\nAnnoying? Maybe. Arthritis? No evidence. But see a doctor if your joints get painful, swollen or stiff and it doesn't go away.\n\nSources: Arthritis UK; McGill Office for Science and Society; deWeber et al., Journal of the American Board of Family Medicine (2011).\n\nAre you a knuckle cracker, or does the sound make you cringe?\n\n#docstick #knucklecracking #arthritis #mythbusting #bodyfacts",
+  "youtube_title": "Does Cracking Your Knuckles Cause Arthritis? One Doctor Checked",
+  "youtube_description": "Dr Donald Unger cracked the knuckles on his left hand at least twice a day for 50 years and left his right hand alone as a control. Neither hand got arthritis, and he won an Ig Nobel prize in 2009. A 2011 study of 215 people also found no link between knuckle cracking and hand osteoarthritis. The pop is most likely a gas bubble in the joint fluid. See a doctor if your joints get painful, swollen or stiff and it doesn't go away.\n\nEducational only, not medical advice.\n\nSources:\n• Arthritis UK, \"Does cracking your knuckles cause arthritis?\" (fetched Dec 11, 2026)\n• McGill Office for Science and Society, knuckle cracking (fetched Dec 11, 2026)\n• ScienceBlog, \"A doctor cracked one hand's knuckles for 50 years. Neither hand got arthritis\" (fetched Dec 11, 2026)\n• deWeber, Olszewski and Ortolano, \"Knuckle Cracking and Hand Osteoarthritis\", J Am Board Fam Med 2011 (fetched Dec 11, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Arthritis #BodyFacts #Shorts"
+ }
+}
