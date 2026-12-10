@@ -1,0 +1,546 @@
+{
+ "id": "072_blue_balls_real",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Blue balls. Real, or made up?",
+   "cap": "BLUE BALLS. | *REAL, OR MADE UP?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Real. Doctors even have a fancy name for it.",
+   "cap": "*REAL.* DOCTORS EVEN | HAVE A FANCY NAME FOR IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Epididymal hypertension.",
+   "cap": "*EPIDIDYMAL* | *HYPERTENSION.*",
+   "pause": 0.45
+  },
+  {
+   "say": "When you're aroused, extra blood flows down there.",
+   "cap": "WHEN YOU'RE AROUSED, | *EXTRA BLOOD* | FLOWS DOWN THERE.",
+   "pause": 0.2
+  },
+  {
+   "say": "No orgasm? The pressure hangs around for a while, and it aches.",
+   "cap": "NO ORGASM? THE *PRESSURE* | HANGS AROUND FOR A WHILE, | AND IT *ACHES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Usually for minutes. Rarely, a few hours.",
+   "cap": "USUALLY FOR *MINUTES.* | RARELY, A FEW HOURS.",
+   "pause": 0.45
+  },
+  {
+   "say": "And no, they don't actually turn blue.",
+   "cap": "AND NO, THEY DON'T | *ACTUALLY TURN BLUE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Girls can feel a version of it too. It's called blue bean.",
+   "cap": "GIRLS CAN FEEL | A VERSION OF IT TOO. | IT'S CALLED *BLUE BEAN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, is it dangerous?",
+   "cap": "SO, IS IT | *DANGEROUS?*",
+   "pause": 0.2
+  },
+  {
+   "say": "No. No lasting effects.",
+   "cap": "NO. *NO LASTING EFFECTS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "But if the ache won't go away, or happens without arousal, see a doctor.",
+   "cap": "BUT IF THE ACHE | *WON'T GO AWAY,* OR HAPPENS | WITHOUT AROUSAL, | *SEE A DOCTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And it is never, ever a reason to pressure someone.",
+   "cap": "AND IT IS *NEVER, EVER* | A REASON TO | *PRESSURE SOMEONE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Your balls will survive. Your manners might not.",
+   "cap": "YOUR BALLS WILL SURVIVE. | YOUR *MANNERS* MIGHT NOT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.8,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "BLUE BALLS",
+       "= FAKE?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bouncy_balls",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "FANCY",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 90,
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "arrow_down",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 660,
+     "y": 1010,
+     "s": 1.5,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bouncy_balls",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "color": "grey"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOT BLUE",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 84,
+     "at": [
+      6,
+      1.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ],
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       8,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      8,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      8,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "IS IT",
+       "DANGEROUS?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SEE A DOCTOR",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 56,
+     "at": [
+      10,
+      3.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "AN",
+       "EXCUSE?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "BLUE BALLS?",
+   "*IT'S REAL.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic (urologist Petar Bajic, MD): blue balls (epididymal hypertension) is pressure or discomfort after arousal without orgasm; extra blood flows to the genitals; not medically concerning, no lasting effects; testicles don't turn blue; usually lasts minutes, rarely a few hours; people with vulvas can feel 'blue vulva' or 'blue bean'; see a provider if it doesn't go away or pain happens outside arousal; never a reason to pressure someone",
+   "url": "https://health.clevelandclinic.org/blue-balls",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "WebMD: blue balls is an achy feeling when aroused without orgasm, not considered a medical problem, doesn't last long, isn't harmful; people with female anatomy can have a similar experience",
+   "url": "https://www.webmd.com/sex/blue-balls",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Healthline: despite the name, the testicles typically won't turn blue; a bluish or purplish hue may be a sign of a more serious condition",
+   "url": "https://www.healthline.com/health/mens-health/blue-balls",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-12T18:30:00+05:30",
+  "instagram_caption": "Blue balls: real or made up? Real 🔵\n\nDoctors call it epididymal hypertension. When you're aroused, extra blood flows down there, and with no orgasm the pressure hangs around and aches, usually for minutes, rarely a few hours. They don't actually turn blue, girls can feel a version of it too (blue bean), and it has no lasting effects. If the ache won't go away or happens without arousal, see a doctor.\n\nAnd it is never, ever a reason to pressure someone.\n\nSources: Cleveland Clinic, WebMD, Healthline.\n\nDid you know it had a real medical name?\n\n#docstick #sexeducation #mythbusting #consent #menshealth",
+  "youtube_title": "Are Blue Balls Real? Yes, and Here's the Fancy Name",
+  "youtube_description": "Blue balls is real: doctors call it epididymal hypertension. Arousal sends extra blood to the genitals, and without orgasm the pressure lingers and aches, usually for minutes. It has no lasting effects, the testicles don't actually turn blue, and people with vulvas can feel a version called blue bean. See a doctor if the ache won't go away or happens without arousal. It is never a reason to pressure someone.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Are 'Blue Balls' Real?\" (fetched Dec 10, 2026)\n• WebMD, \"What Is Blue Balls?\" (fetched Dec 10, 2026)\n• Healthline, \"Blue Balls: What It Is and How to Get Rid of It\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Consent #Shorts"
+ }
+}

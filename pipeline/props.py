@@ -1250,3 +1250,22 @@ def elastic_band(c, st):
     c.set_source_rgb(*INK); c.set_line_width(30); c.stroke()
     c.save(); c.scale(rx / 100, ry / 100); c.arc(0, 0, 100, 0, 2 * math.pi); c.restore()
     c.set_source_rgb(0.95, 0.55, 0.20); c.set_line_width(20); c.stroke()
+
+
+@prop("bouncy_balls", (-150, -230, 150, 0), "ground",
+      "two shiny blue rubber bouncy balls (toy balls) bouncing on the floor, taking turns. args.color = 'blue' (default) or 'grey'")
+def bouncy_balls(c, st):
+    col = (0.30, 0.55, 0.95) if st.args.get("color", "blue") == "blue" else (0.70, 0.70, 0.72)
+    dark = tuple(x * 0.6 for x in col)
+    for i, x in enumerate((-70, 70)):
+        ph = (st.t * 1.6 + i * 0.5) % 1
+        h = 120 * (1 - (2 * ph - 1) ** 2)
+        squash = max(0.0, 1 - h / 12) * 0.18
+        r = 62
+        c.save(); c.translate(x, -r * (1 - squash) - h); c.scale(1 + squash, 1 - squash)
+        c.arc(0, 0, r, 0, 2 * math.pi); fillstroke(c, col, INK, 7)
+        c.arc(0, 0, r - 4, math.radians(200), math.radians(250)); c.set_source_rgba(1, 1, 1, 0.7); c.set_line_width(9); c.stroke()
+        c.move_to(-r + 8, 6); c.curve_to(-20, 30, 20, 30, r - 8, 6); c.set_source_rgb(*dark); c.set_line_width(5); c.stroke()
+        c.restore()
+        c.save(); c.translate(x, 2); c.scale(1, 0.2); c.arc(0, 0, 50 - h * 0.2, 0, 2 * math.pi); c.restore()
+        c.set_source_rgba(0, 0, 0, 0.12); c.fill()
