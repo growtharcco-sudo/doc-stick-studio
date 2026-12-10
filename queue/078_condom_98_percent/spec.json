@@ -1,0 +1,525 @@
+{
+ "id": "078_condom_98_percent",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Condoms are one hundred percent safe?",
+   "cap": "CONDOMS ARE | *100% SAFE?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Close. But no.",
+   "cap": "CLOSE. | BUT *NO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Used correctly, every single time, they're up to ninety eight percent effective.",
+   "cap": "USED *CORRECTLY,* | EVERY SINGLE TIME, | THEY'RE UP TO | *98% EFFECTIVE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "That's the NHS number.",
+   "cap": "THAT'S THE | *NHS* NUMBER.",
+   "pause": 0.45
+  },
+  {
+   "say": "But real life isn't perfect.",
+   "cap": "BUT REAL LIFE | ISN'T *PERFECT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "When they're not used correctly, it drops to about eighty two percent.",
+   "cap": "WHEN THEY'RE NOT | USED CORRECTLY, | IT DROPS TO ABOUT | *82%.*",
+   "pause": 0.45
+  },
+  {
+   "say": "That's around one in five women getting pregnant over a year.",
+   "cap": "THAT'S AROUND | *1 IN 5* WOMEN | GETTING PREGNANT | OVER A YEAR.",
+   "pause": 0.45
+  },
+  {
+   "say": "The usual mistakes? Putting it on too late. Or it splits, or comes off.",
+   "cap": "THE USUAL MISTAKES? | PUTTING IT ON | *TOO LATE.* | OR IT *SPLITS,* | OR *COMES OFF.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The good news? Used every time, they're also the best protection against HIV and other STIs.",
+   "cap": "THE GOOD NEWS? | USED EVERY TIME, | THEY'RE ALSO THE | *BEST PROTECTION* AGAINST | HIV AND OTHER *STIS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So the condom isn't the weak link.",
+   "cap": "SO THE CONDOM | ISN'T THE *WEAK LINK.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The humans are.",
+   "cap": "THE *HUMANS* ARE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "CONDOMS",
+       "100%?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "condom",
+     "x": 500,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 98,
+      "suffix": "%",
+      "line1": "USED",
+      "line2": "CORRECTLY",
+      "color": "green"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 82,
+      "suffix": "%",
+      "line1": "REAL",
+      "line2": "LIFE",
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 5,
+      "prefix": "1 IN ",
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 520,
+     "y": 1300,
+     "s": 1.3,
+     "slot": "low_left",
+     "at": [
+      6,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "1 YEAR",
+      "big": "365"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "shield",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "EVERY TIME",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "ink",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      8,
+      2.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "CONDOMS",
+       "100%"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "CONDOMS",
+   "*100% SAFE?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NHS: 'Condoms are up to 98% effective at preventing pregnancy if you use them correctly every time you have sex.' 'If not used correctly they're 82% effective, which means around 1 in 5 women who use condoms for a year will get pregnant.' Incorrect use includes putting a condom on after the penis has touched the vagina, and a condom splitting or coming off during sex. 'Using a condom every time you have sex is the best way to protect you and your partner from HIV and other STIs.'",
+   "url": "https://www.nhs.uk/contraception/methods-of-contraception/condoms/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "Guttmacher Institute: the male condom has a typical-use failure rate of 13% and a perfect-use failure rate of 2% (Contraceptive Technology, 21st ed.)",
+   "url": "https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states",
+   "fetched": "2026-12-11"
+  },
+  {
+   "fact": "HHS Office of Population Affairs: 18% of women whose partners used a male condom had an unintended pregnancy within the first year of typical use",
+   "url": "https://opa.hhs.gov/contraceptive-options-and-effectiveness-highlight1-text-only",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "the myth"
+  },
+  {
+   "expr": "98",
+   "expect": 98,
+   "note": "NHS: up to 98% effective used correctly every time (Guttmacher: 2% perfect-use failure)"
+  },
+  {
+   "expr": "100 - 2",
+   "expect": 98,
+   "note": "Guttmacher perfect-use failure 2% agrees"
+  },
+  {
+   "expr": "82",
+   "expect": 82,
+   "note": "NHS: 82% effective if not used correctly (HHS OPA: 18% typical-use failure agrees)"
+  },
+  {
+   "expr": "100 - 82",
+   "expect": 18,
+   "note": "18 in 100 a year, NHS words it 'around 1 in 5'"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "NHS: around 1 in 5 women in a year"
+  },
+  {
+   "expr": "365",
+   "expect": 365,
+   "note": "days in a year (calendar prop)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-12T23:30:00+05:30",
+  "instagram_caption": "Condoms are 100% safe? 🛡️\n\nClose, but no. The NHS says condoms are up to 98% effective at preventing pregnancy when used correctly every single time. When they're not used correctly, that drops to about 82%, which means around 1 in 5 women who rely on them get pregnant over a year. The usual mistakes: putting it on too late, or it splitting or coming off.\n\nUsed every time, condoms are also the best protection against HIV and other STIs. The condom isn't the weak link. The humans are.\n\nSources: NHS; Guttmacher Institute; US Office of Population Affairs.\n\nWhat did school actually teach you about condoms?\n\n#docstick #sexeducation #contraception #safesex #mythbusting",
+  "youtube_title": "Are Condoms Really 98% Effective? The Real Number",
+  "youtube_description": "Condoms are up to 98% effective at preventing pregnancy when used correctly every time, according to the NHS. When they're not used correctly, that drops to about 82%: around 1 in 5 women who rely on them get pregnant over a year (US figures put typical use at 82 to 87%). Used every time, condoms are also the best protection against HIV and other STIs.\n\nEducational only, not medical advice.\n\nSources:\n• NHS, \"Condoms\" (fetched Dec 11, 2026)\n• Guttmacher Institute, \"Contraceptive Effectiveness in the United States\" (fetched Dec 11, 2026)\n• US Office of Population Affairs, \"Contraceptive Options and Effectiveness\" (fetched Dec 11, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Contraception #Shorts"
+ }
+}
