@@ -1,0 +1,457 @@
+{
+ "id": "071_hymen_not_a_seal",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "The hymen breaks the first time. Like a seal.",
+   "cap": "THE HYMEN BREAKS | THE FIRST TIME. | *LIKE A SEAL.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Wrong.",
+   "cap": "*WRONG.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's not a seal.",
+   "cap": "IT'S *NOT A SEAL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's a thin, stretchy piece of tissue at the vaginal opening.",
+   "cap": "IT'S A THIN, *STRETCHY* | PIECE OF TISSUE | AT THE VAGINAL OPENING.",
+   "pause": 0.2
+  },
+  {
+   "say": "And it already has an opening. Otherwise, period blood couldn't get out.",
+   "cap": "AND IT *ALREADY HAS* | *AN OPENING.* | OTHERWISE, PERIOD BLOOD | COULDN'T GET OUT.",
+   "pause": 0.2
+  },
+  {
+   "say": "It stretches and thins over time, from everyday activities, sports, or tampons.",
+   "cap": "IT STRETCHES AND THINS | OVER TIME, FROM | *EVERYDAY ACTIVITIES,* | SPORTS, OR TAMPONS.",
+   "pause": 0.2
+  },
+  {
+   "say": "And some people have practically none at all.",
+   "cap": "AND SOME PEOPLE HAVE | *PRACTICALLY NONE* | AT ALL.",
+   "pause": 0.45
+  },
+  {
+   "say": "So can a doctor tell if someone's a virgin?",
+   "cap": "SO CAN A DOCTOR TELL | IF SOMEONE'S | *A VIRGIN?*",
+   "pause": 0.45
+  },
+  {
+   "say": "No. The World Health Organization says virginity testing has no scientific merit.",
+   "cap": "NO. THE *WHO* SAYS | VIRGINITY TESTING HAS | *NO SCIENTIFIC MERIT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It can't show whether someone has had sex.",
+   "cap": "IT *CAN'T SHOW* WHETHER | SOMEONE HAS HAD SEX.",
+   "pause": 0.45
+  },
+  {
+   "say": "So no. It's not a seal.",
+   "cap": "SO NO. | IT'S *NOT A SEAL.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Your body doesn't come with a receipt.",
+   "cap": "YOUR BODY DOESN'T | COME WITH A *RECEIPT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       2.2,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "HYMEN",
+       "= SEAL?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "seal_animal",
+     "x": 640,
+     "y": 1560,
+     "s": 1.6,
+     "slot": "floor_center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ALSO NOT THIS",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 62,
+     "at": [
+      2,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "elastic_band",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       3,
+       0.6,
+       "stretch"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "DOCTOR",
+       "CAN TELL?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "WHO"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO SCIENCE",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 70,
+     "at": [
+      8,
+      3.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "HYMEN",
+       "= SEAL"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "THE HYMEN",
+   "*ISN'T A SEAL.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: the hymen is a small, thin, elastic piece of tissue at the opening of the vagina; it doesn't usually cover the opening entirely because that would prevent menstrual blood from leaving; it stretches and thins over time from day-to-day activities or tampons",
+   "url": "https://my.clevelandclinic.org/health/articles/22718-hymen",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Ohio State Wexner Medical Center: for some women there's practically no tissue at all; the tissue is stretchy and flexible and does not necessarily tear with penetration; the 'intact until broken' virginity marker is the most common myth",
+   "url": "https://health.osu.edu/health/ob-gyn/myths-and-facts-about-hymen",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "WHO: virginity testing has no scientific merit and cannot determine past vaginal penetration; no evidence that hymen inspection can prove whether a woman or girl has had vaginal intercourse",
+   "url": "https://www.who.int/news/item/17-10-2018-united-nations-agencies-call-for-ban-on-virginity-testing",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Healthline: the hymen doesn't 'pop' or 'break' on first penetration; sports and physical activities can stretch it",
+   "url": "https://www.healthline.com/health/healthy-sex/does-it-hurt-when-your-hymen-breaks",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-11T18:30:00+05:30",
+  "instagram_caption": "The hymen breaks the first time, like a seal? Wrong 🦭\n\nIt's a thin, stretchy piece of tissue at the vaginal opening, and it already has an opening (otherwise period blood couldn't get out). It stretches and thins over time from everyday activities, sports or tampons, and some people have practically none at all.\n\nThe World Health Organization says virginity testing has no scientific merit: it can't show whether someone has had sex.\n\nSources: Cleveland Clinic, Ohio State Wexner Medical Center, WHO.\n\nWhere did you first hear the hymen myth?\n\n#docstick #sexeducation #mythbusting #womenshealth #bodyfacts",
+  "youtube_title": "The Hymen Is Not a Seal: The Biggest Virginity Myth",
+  "youtube_description": "The hymen isn't a seal that breaks the first time. It's a thin, stretchy piece of tissue at the vaginal opening that already has an opening, stretches and thins over time from everyday activities, sports or tampons, and some people have practically none. The WHO says virginity testing has no scientific merit and can't show whether someone has had sex.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Hymen\" (fetched Dec 10, 2026)\n• Ohio State Wexner Medical Center, \"The Hymen's Tale: Myths and facts about the hymen\" (fetched Dec 10, 2026)\n• WHO, \"United Nations agencies call for ban on virginity testing\" (fetched Dec 10, 2026)\n• Healthline, \"Does It Hurt When Your Hymen Breaks?\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}

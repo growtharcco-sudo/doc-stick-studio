@@ -1219,3 +1219,34 @@ def bone_cell(c, st):
         rrect(c, -95, -58, 190, 18, 8); fillstroke(c, YELLOW, INK, 5)
         rrect(c, 55, 40, 50, 32, 4); fillstroke(c, WHITE, INK, 5)                                    # brick
     c.restore()
+
+
+@prop("seal_animal", (-170, -190, 170, 0), "ground",
+      "cute grey cartoon seal (the animal) sitting on the floor, flippers out, ball balanced on its nose. Pun prop: 'it is not a seal'")
+def seal_animal(c, st):
+    bob = math.sin(st.t * 3) * 4
+    c.save(); c.translate(0, bob * 0.3)
+    c.move_to(-160, 0); c.curve_to(-170, -40, -120, -70, -60, -70); c.curve_to(-10, -70, 10, -120, 40, -140)
+    c.curve_to(80, -165, 130, -140, 125, -105); c.curve_to(120, -70, 90, -50, 80, -20); c.curve_to(70, 0, 20, 0, -160, 0)
+    c.close_path(); fillstroke(c, (0.62, 0.66, 0.72), INK, 7)                                  # body
+    c.move_to(-40, -10); c.curve_to(-60, 20, -10, 25, 0, -5); fillstroke(c, (0.52, 0.56, 0.62), INK, 5)  # flipper
+    c.move_to(-150, -10); c.curve_to(-185, -30, -185, 10, -160, 0); fillstroke(c, (0.52, 0.56, 0.62), INK, 5)  # tail
+    c.arc(95, -125, 7, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()                       # eye
+    c.arc(124, -110, 9, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()                      # nose
+    for sgn in (-1, 1):
+        c.move_to(118, -104 + sgn * 4); c.line_to(150, -100 + sgn * 14); stroke(c, INK, 3)     # whiskers
+    c.restore()
+    c.arc(132, -150 + bob, 26, 0, 2 * math.pi); fillstroke(c, RED, INK, 5)                     # ball
+    c.move_to(112, -158 + bob); c.curve_to(125, -172 + bob, 145, -170 + bob, 155, -160 + bob); c.set_source_rgba(1, 1, 1, 0.8); c.set_line_width(6); c.stroke()
+
+
+@prop("elastic_band", (-190, -110, 190, 110), "center",
+      "orange rubber band loop (stretchy, flexible). state 'stretch' = it stretches wide and springs back, over and over")
+def elastic_band(c, st):
+    k = 0.0
+    if st.state == "stretch": k = (math.sin(st.since * 3.5 - math.pi / 2) + 1) / 2
+    rx = 110 + 70 * k; ry = 80 - 30 * k
+    c.save(); c.scale(rx / 100, ry / 100); c.arc(0, 0, 100, 0, 2 * math.pi); c.restore()
+    c.set_source_rgb(*INK); c.set_line_width(30); c.stroke()
+    c.save(); c.scale(rx / 100, ry / 100); c.arc(0, 0, 100, 0, 2 * math.pi); c.restore()
+    c.set_source_rgb(0.95, 0.55, 0.20); c.set_line_width(20); c.stroke()

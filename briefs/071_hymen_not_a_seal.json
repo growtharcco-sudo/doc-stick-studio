@@ -1,0 +1,171 @@
+{
+ "id": "071_hymen_not_a_seal",
+ "beats": [
+  {
+   "say": "The hymen breaks the first time. Like a seal.",
+   "cap": "THE HYMEN BREAKS | THE FIRST TIME. | *LIKE A SEAL.*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "HYMEN",
+       "= SEAL?"
+      ]
+     },
+     "states": {
+      "0+2.2": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "Wrong.",
+   "cap": "*WRONG.*"
+  },
+  {
+   "say": "It's not a seal.",
+   "cap": "IT'S *NOT A SEAL.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "seal_animal",
+     "size": 1.6,
+     "slot": "floor_center"
+    },
+    "stamp": {
+     "text": "ALSO NOT THIS",
+     "slot": "high",
+     "at": "0+0.8",
+     "size": 62
+    }
+   }
+  },
+  {
+   "say": "It's a thin, stretchy piece of tissue at the vaginal opening.",
+   "cap": "IT'S A THIN, *STRETCHY* | PIECE OF TISSUE | AT THE VAGINAL OPENING.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "elastic_band",
+     "size": 1.2,
+     "states": {
+      "0+0.6": "stretch"
+     }
+    }
+   }
+  },
+  {
+   "say": "And it already has an opening. Otherwise, period blood couldn't get out.",
+   "cap": "AND IT *ALREADY HAS* | *AN OPENING.* | OTHERWISE, PERIOD BLOOD | COULDN'T GET OUT."
+  },
+  {
+   "say": "It stretches and thins over time, from everyday activities, sports, or tampons.",
+   "cap": "IT STRETCHES AND THINS | OVER TIME, FROM | *EVERYDAY ACTIVITIES,* | SPORTS, OR TAMPONS."
+  },
+  {
+   "say": "And some people have practically none at all.",
+   "cap": "AND SOME PEOPLE HAVE | *PRACTICALLY NONE* | AT ALL."
+  },
+  {
+   "say": "So can a doctor tell if someone's a virgin?",
+   "cap": "SO CAN A DOCTOR TELL | IF SOMEONE'S | *A VIRGIN?*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "DOCTOR",
+     "CAN TELL?"
+    ]
+   }
+  },
+  {
+   "say": "No. The World Health Organization says virginity testing has no scientific merit.",
+   "cap": "NO. THE *WHO* SAYS | VIRGINITY TESTING HAS | *NO SCIENTIFIC MERIT.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "book",
+     "slot": "center",
+     "size": 1.4,
+     "args": {
+      "title": "WHO"
+     }
+    },
+    "stamp": {
+     "text": "NO SCIENCE",
+     "slot": "low",
+     "at": "0+3.4",
+     "size": 70
+    }
+   }
+  },
+  {
+   "say": "It can't show whether someone has had sex.",
+   "cap": "IT *CAN'T SHOW* WHETHER | SOMEONE HAS HAD SEX."
+  },
+  {
+   "say": "So no. It's not a seal.",
+   "cap": "SO NO. | IT'S *NOT A SEAL.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "HYMEN",
+        "= SEAL"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Your body doesn't come with a receipt.",
+   "cap": "YOUR BODY DOESN'T | COME WITH A *RECEIPT.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "THE HYMEN",
+   "*ISN'T A SEAL.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: the hymen is a small, thin, elastic piece of tissue at the opening of the vagina; it doesn't usually cover the opening entirely because that would prevent menstrual blood from leaving; it stretches and thins over time from day-to-day activities or tampons",
+   "url": "https://my.clevelandclinic.org/health/articles/22718-hymen",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Ohio State Wexner Medical Center: for some women there's practically no tissue at all; the tissue is stretchy and flexible and does not necessarily tear with penetration; the 'intact until broken' virginity marker is the most common myth",
+   "url": "https://health.osu.edu/health/ob-gyn/myths-and-facts-about-hymen",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "WHO: virginity testing has no scientific merit and cannot determine past vaginal penetration; no evidence that hymen inspection can prove whether a woman or girl has had vaginal intercourse",
+   "url": "https://www.who.int/news/item/17-10-2018-united-nations-agencies-call-for-ban-on-virginity-testing",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Healthline: the hymen doesn't 'pop' or 'break' on first penetration; sports and physical activities can stretch it",
+   "url": "https://www.healthline.com/health/healthy-sex/does-it-hurt-when-your-hymen-breaks",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-11T18:30:00+05:30",
+  "instagram_caption": "The hymen breaks the first time, like a seal? Wrong 🦭\n\nIt's a thin, stretchy piece of tissue at the vaginal opening, and it already has an opening (otherwise period blood couldn't get out). It stretches and thins over time from everyday activities, sports or tampons, and some people have practically none at all.\n\nThe World Health Organization says virginity testing has no scientific merit: it can't show whether someone has had sex.\n\nSources: Cleveland Clinic, Ohio State Wexner Medical Center, WHO.\n\nWhere did you first hear the hymen myth?\n\n#docstick #sexeducation #mythbusting #womenshealth #bodyfacts",
+  "youtube_title": "The Hymen Is Not a Seal: The Biggest Virginity Myth",
+  "youtube_description": "The hymen isn't a seal that breaks the first time. It's a thin, stretchy piece of tissue at the vaginal opening that already has an opening, stretches and thins over time from everyday activities, sports or tampons, and some people have practically none. The WHO says virginity testing has no scientific merit and can't show whether someone has had sex.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Hymen\" (fetched Dec 10, 2026)\n• Ohio State Wexner Medical Center, \"The Hymen's Tale: Myths and facts about the hymen\" (fetched Dec 10, 2026)\n• WHO, \"United Nations agencies call for ban on virginity testing\" (fetched Dec 10, 2026)\n• Healthline, \"Does It Hurt When Your Hymen Breaks?\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}
