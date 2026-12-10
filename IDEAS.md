@@ -50,3 +50,4 @@ Everything else about the body
 - [x] Can you get pregnant on your period? Yes, less likely; sperm wait up to 5 days (070, idea slot)
 - [x] (072) Blue balls real? Epididymal hypertension, harmless, never a reason to pressure
 - [x] (071) Hymen 'breaks'? Not a seal; WHO: virginity tests have no scientific merit
+- [x] (073) Shoe size myth: 104 men, no link (idea slot)

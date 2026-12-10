@@ -1269,3 +1269,20 @@ def bouncy_balls(c, st):
         c.restore()
         c.save(); c.translate(x, 2); c.scale(1, 0.2); c.arc(0, 0, 50 - h * 0.2, 0, 2 * math.pi); c.restore()
         c.set_source_rgba(0, 0, 0, 0.12); c.fill()
+
+
+@prop("clown_shoe", (-200, -150, 200, 0), "ground",
+      "giant red cartoon clown shoe lying on the floor, big round toe, yellow laces (silly 'big shoe'). args.color = 'red' (default) or 'blue'")
+def clown_shoe(c, st):
+    col = RED if st.args.get("color", "red") == "red" else (0.30, 0.55, 0.95)
+    dark = tuple(x * 0.6 for x in col)
+    c.move_to(-190, 0); c.line_to(-190, -95); c.curve_to(-190, -140, -110, -145, -80, -110)
+    c.curve_to(-40, -120, 40, -150, 120, -135); c.curve_to(205, -120, 215, -10, 170, 0); c.close_path()
+    fillstroke(c, col, INK, 8)                                                                 # shoe body
+    c.move_to(-120, -112); c.curve_to(-140, -175, -60, -175, -70, -112); fillstroke(c, (0.98, 0.95, 0.88), INK, 6)  # sock
+    for i in range(3):
+        x = -55 + i * 32
+        c.move_to(x, -110 - i * 4); c.line_to(x + 30, -88 - i * 4); stroke(c, YELLOW, 8)
+        c.move_to(x + 30, -110 - i * 4); c.line_to(x, -88 - i * 4); stroke(c, YELLOW, 8)       # laces
+    c.move_to(110, -112); c.curve_to(150, -112, 175, -90, 170, -60); c.set_source_rgba(1, 1, 1, 0.55); c.set_line_width(10); c.stroke()
+    c.rectangle(-190, -14, 375, 14); c.set_source_rgb(*dark); c.fill()                        # sole

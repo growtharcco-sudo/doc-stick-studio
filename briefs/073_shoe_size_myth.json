@@ -1,0 +1,43 @@
+{
+ "id": "073_shoe_size_myth",
+ "beats": [
+  {"say": "Big feet. Big... you know.", "cap": "BIG FEET. | *BIG... YOU KNOW.*", "pause": 0.4,
+   "show": {"kind": "hook", "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["BIG SHOES", "= BIG...?"]}, "states": {"0+1.6": "crossed"}}}},
+  {"say": "Everyone's heard it. Two urologists actually tested it.", "cap": "EVERYONE'S HEARD IT. | TWO UROLOGISTS | *ACTUALLY TESTED IT.*",
+   "show": {"kind": "explain", "prop": {"name": "clown_shoe", "slot": "floor_center", "size": 1.3}}},
+  {"say": "They measured one hundred and four men.", "cap": "THEY MEASURED | *104 MEN.*",
+   "show": {"kind": "number", "number": {"value": 104, "suffix": " MEN"}}},
+  {"say": "Then they compared it to their shoe size.", "cap": "THEN COMPARED IT | TO THEIR *SHOE SIZE.*"},
+  {"say": "The link between them? None.", "cap": "THE LINK BETWEEN THEM? | *NONE.*",
+   "show": {"kind": "stamp", "prop": {"name": "clown_shoe", "slot": "floor_center", "size": 1.3}, "stamp": {"text": "NO LINK", "slot": "high", "at": "0+1.2", "size": 90}}},
+  {"say": "Their exact words? No scientific basis.", "cap": "THEIR EXACT WORDS? | *NO SCIENTIFIC BASIS.*",
+   "show": {"kind": "explain", "prop": {"name": "book", "size": 1.4, "args": {"title": "BJU 2002"}}}},
+  {"say": "So what does predict it?", "cap": "SO WHAT DOES | *PREDICT IT?*",
+   "show": {"kind": "patient", "person": "boy", "question": ["SO WHAT", "PREDICTS IT?"]}},
+  {"say": "Height. A little. Weakly.", "cap": "HEIGHT. *A LITTLE.* | WEAKLY."},
+  {"say": "And the real average? About thirteen centimetres.", "cap": "AND THE REAL AVERAGE? | ABOUT *13 CM.*",
+   "show": {"kind": "number", "number": {"value": 13, "suffix": " CM"}}},
+  {"say": "And most men think they're below it.", "cap": "AND MOST MEN THINK | THEY'RE *BELOW IT.*"},
+  {"say": "So stop staring at his shoes.", "cap": "SO STOP STARING | AT HIS *SHOES.*",
+   "show": {"kind": "verdict", "props": [{"name": "sign", "size": 1.35, "args": {"lines": ["BIG SHOES", "= BIG..."]}}], "pose": "shrug"}},
+  {"say": "Unless you're buying him socks.", "cap": "UNLESS YOU'RE | *BUYING HIM SOCKS.*"}
+ ],
+ "cover": {"big": ["BIG FEET?", "*IT'S A MYTH.*"]},
+ "sources": [
+  {"fact": "Shah and Christopher, BJU International 2002: two urologists measured the stretched penile length of 104 men and related it to shoe size; no statistically significant correlation; 'The supposed association of penile length and shoe size has no scientific basis.' Median stretched length 13 cm", "url": "https://pubmed.ncbi.nlm.nih.gov/12230622/", "fetched": "2026-12-10"},
+  {"fact": "Veale et al., BJU International 2015 (up to 15,521 men, 17 studies): average erect length 13.12 cm; small correlation between erect length and height", "url": "https://investors.wiley.com/news/news-details/2015/Am-I-normal-Review-Analyzes-Data-on-Flaccid-and-Erect-Penis-Lengths-in-Men-2015-3-3/default.aspx", "fetched": "2026-12-10"},
+  {"fact": "Urologist Abraham Morgentaler: 'Most men tend to believe they're smaller than average'", "url": "https://www.wbur.org/commonhealth/2015/03/03/biggest-study-penis-size", "fetched": "2026-12-10"}
+ ],
+ "math": [
+  {"expr": "104", "expect": 104, "note": "men measured (Shah 2002)"},
+  {"expr": "round(13.12)", "expect": 13, "note": "average erect 13.12 cm, said 'about 13 cm' (Veale 2015)"},
+  {"expr": "2002", "expect": 2002, "note": "BJU International 2002 (book title)"}
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-13T18:30:00+05:30",
+  "instagram_caption": "Part 2 of the 6 inch myth 👟 Big feet, big...?\n\nTwo urologists actually tested it. They measured 104 men and compared it to their shoe size. The link? None. Their exact words: \"no scientific basis.\" Height has a small link, but only weakly. And the real average is about 13 cm, while most men think they're below it.\n\nSo stop staring at his shoes. Unless you're buying him socks.\n\nSources: Shah and Christopher, BJU International (2002); Veale et al., BJU International (2015).\n\nWhich myth should Doc Stick bust next?\n\n#docstick #sexeducation #mythbusting #menshealth #bodyfacts",
+  "youtube_title": "Big Feet, Big...? Urologists Tested the Shoe Size Myth",
+  "youtube_description": "Two urologists measured 104 men and compared the results with their shoe size. There was no significant link: the study concluded the shoe size myth has no scientific basis. Height has only a small correlation, and the average erect length across up to 15,521 men is about 13 cm. Most men think they're below average.\n\nEducational only, not medical advice.\n\nSources:\n• Shah and Christopher, \"Can shoe size predict penile length?\", BJU International 2002 (fetched Dec 10, 2026)\n• Veale et al., \"Am I normal?\", BJU International 2015, via Wiley (fetched Dec 10, 2026)\n• WBUR CommonHealth, \"Biggest Study Yet Of Penis Size\" (fetched Dec 10, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}
