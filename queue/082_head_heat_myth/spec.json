@@ -1,0 +1,510 @@
+{
+ "id": "082_head_heat_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You lose most of your body heat through your head?",
+   "cap": "YOU LOSE *MOST* OF | YOUR BODY HEAT | THROUGH YOUR *HEAD?*",
+   "pause": 0.3
+  },
+  {
+   "say": "A US Army survival manual even put it at forty to forty five percent.",
+   "cap": "A *US ARMY* SURVIVAL | MANUAL EVEN PUT IT | AT *40 TO 45%.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The likely source? An old military study.",
+   "cap": "THE LIKELY *SOURCE?* | AN OLD *MILITARY* STUDY.",
+   "pause": 0.45
+  },
+  {
+   "say": "People wore arctic survival suits, but no hats.",
+   "cap": "PEOPLE WORE *ARCTIC* | SURVIVAL SUITS, | BUT *NO HATS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "So of course the heat escaped from the top.",
+   "cap": "SO OF COURSE | THE HEAT ESCAPED | FROM THE *TOP.*",
+   "pause": 0.45
+  },
+  {
+   "say": "In two thousand eight, two doctors in the BMJ filed it under myths.",
+   "cap": "IN *2008,* TWO DOCTORS | IN THE *BMJ* | FILED IT UNDER *MYTHS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Any uncovered skin loses heat.",
+   "cap": "ANY *UNCOVERED* SKIN | LOSES HEAT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Had they worn just swimsuits, the head would have lost no more than about ten percent.",
+   "cap": "HAD THEY WORN | JUST *SWIMSUITS,* | THE HEAD WOULD HAVE LOST | NO MORE THAN ABOUT *10%.*",
+   "pause": 0.45
+  },
+  {
+   "say": "There's nothing special about the head.",
+   "cap": "THERE'S *NOTHING SPECIAL* | ABOUT THE HEAD.",
+   "pause": 0.45
+  },
+  {
+   "say": "So wear the hat. Just also wear trousers.",
+   "cap": "SO WEAR THE *HAT.* | JUST ALSO WEAR *TROUSERS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MOST HEAT",
+       "LOST VIA",
+       "YOUR HEAD?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "beanie",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "ARMY"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "beanie",
+     "x": 640,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO HATS",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      3,
+      1.6
+     ],
+     "until": null
+    },
+    {
+     "type": "particles",
+     "kind": "snow",
+     "area": "all",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 860,
+     "y": 830,
+     "s": 1.3,
+     "slot": "high_right",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "BMJ 2008"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "MYTH",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      5,
+      2.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 10,
+      "line1": "AT MOST",
+      "line2": "VIA THE HEAD"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MOST HEAT",
+       "LOST VIA",
+       "YOUR HEAD"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "beanie",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": [
+      9,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "MOST HEAT LOST",
+   "VIA YOUR *HEAD?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ScienceDaily (Indiana University), Dec 2008: in the Christmas 2008 issue of the BMJ, Aaron Carroll and Rachel Vreeman of Indiana University School of Medicine list 'You lose most of your body heat through your head' as a myth; it likely originated with an old military study where subjects wore arctic survival suits without hats; had subjects worn only swimsuits, they would not have lost more than 10 percent of their body heat through their heads; any uncovered part of the body loses heat; the head does not require special attention",
+   "url": "https://www.sciencedaily.com/releases/2008/12/081218051243.htm",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "NPR, 'Scientists Shed Light On Festive Medical Myths' (Dec 2008): even the U.S. Army survival manual says soldiers lose '40 to 45 percent' of body heat through their heads; any uncovered part of the body loses heat and will drop core temperature proportionately (Vreeman and Carroll, BMJ)",
+   "url": "https://www.npr.org/2008/12/24/98453682/scientists-shed-light-on-festive-medical-myths",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Scientific American (Dec 2008): myth 4, most of our body heat escapes through our heads, is false; Vreeman: 'Heat loss is proportional to the body's surface area that is exposed... By all means wear a hat, but there is nothing special about the head.'",
+   "url": "https://www.scientificamerican.com/blog/news-blog/dont-be-fooled-six-holiday-health-m-2008-12-18/",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "US Army survival manual: 40 to 45 percent (NPR)"
+  },
+  {
+   "expr": "45",
+   "expect": 45,
+   "note": "US Army survival manual: 40 to 45 percent (NPR)"
+  },
+  {
+   "expr": "2008",
+   "expect": 2008,
+   "note": "BMJ Christmas issue year (ScienceDaily)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "no more than 10 percent via the head in swimsuits (ScienceDaily)"
+  },
+  {
+   "expr": "10 < 40",
+   "expect": true,
+   "note": "the real ceiling is well under the myth"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-14T07:30:00+05:30",
+  "instagram_caption": "You lose most of your body heat through your head? 🧢\n\nA US Army survival manual even put it at 40 to 45%. The likely source was an old military study where people wore arctic survival suits but no hats, so of course the heat escaped from the top. In 2008, two doctors in the BMJ filed it under myths: any uncovered skin loses heat, and in just a swimsuit the head would lose no more than about 10%.\n\nThere's nothing special about the head. Wear the hat, just also wear trousers.\n\nSources: Vreeman and Carroll, BMJ (2008), via ScienceDaily; NPR; Scientific American.\n\nWho in your family swears by the hat rule?\n\n#docstick #mythbusting #winter #bodyfacts #science",
+  "youtube_title": "Do You Really Lose Most of Your Body Heat Through Your Head?",
+  "youtube_description": "A US Army survival manual once said we lose 40 to 45% of our body heat through the head. The likely source was an old military study where people wore arctic survival suits but no hats. In the 2008 Christmas BMJ, doctors Rachel Vreeman and Aaron Carroll called it a myth: any uncovered skin loses heat, and in just a swimsuit the head would lose no more than about 10%.\n\nEducational only, not medical advice.\n\nSources:\n• ScienceDaily, \"Medical Myths: Festive Medical Myths\" on Vreeman and Carroll, BMJ 2008 (fetched Dec 13, 2026)\n• NPR, \"Scientists Shed Light On Festive Medical Myths\" (fetched Dec 13, 2026)\n• Scientific American, \"Don't be fooled: six holiday health myths verified or debunked\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MythBusting #Winter #Shorts"
+ }
+}

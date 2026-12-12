@@ -1,0 +1,204 @@
+{
+ "id": "082_head_heat_myth",
+ "beats": [
+  {
+   "say": "You lose most of your body heat through your head?",
+   "cap": "YOU LOSE *MOST* OF | YOUR BODY HEAT | THROUGH YOUR *HEAD?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "MOST HEAT",
+       "LOST VIA",
+       "YOUR HEAD?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "beanie",
+     "size": 0.8,
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "A US Army survival manual even put it at forty to forty five percent.",
+   "cap": "A *US ARMY* SURVIVAL | MANUAL EVEN PUT IT | AT *40 TO 45%.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.3,
+     "args": {
+      "title": "ARMY"
+     }
+    }
+   }
+  },
+  {
+   "say": "The likely source? An old military study.",
+   "cap": "THE LIKELY *SOURCE?* | AN OLD *MILITARY* STUDY."
+  },
+  {
+   "say": "People wore arctic survival suits, but no hats.",
+   "cap": "PEOPLE WORE *ARCTIC* | SURVIVAL SUITS, | BUT *NO HATS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "beanie",
+     "size": 1.4,
+     "slot": "floor_center"
+    },
+    "stamp": {
+     "text": "NO HATS",
+     "at": "0+1.6",
+     "slot": "high"
+    },
+    "particles": [
+     {
+      "kind": "snow",
+      "area": "all",
+      "at": "0"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So of course the heat escaped from the top.",
+   "cap": "SO OF COURSE | THE HEAT ESCAPED | FROM THE *TOP.*"
+  },
+  {
+   "say": "In two thousand eight, two doctors in the BMJ filed it under myths.",
+   "cap": "IN *2008,* TWO DOCTORS | IN THE *BMJ* | FILED IT UNDER *MYTHS.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "book",
+     "size": 1.3,
+     "args": {
+      "title": "BMJ 2008"
+     },
+     "slot": "high_right"
+    },
+    "stamp": {
+     "text": "MYTH",
+     "at": "0+2.0"
+    }
+   }
+  },
+  {
+   "say": "Any uncovered skin loses heat.",
+   "cap": "ANY *UNCOVERED* SKIN | LOSES HEAT."
+  },
+  {
+   "say": "Had they worn just swimsuits, the head would have lost no more than about ten percent.",
+   "cap": "HAD THEY WORN | JUST *SWIMSUITS,* | THE HEAD WOULD HAVE LOST | NO MORE THAN ABOUT *10%.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 10,
+     "line1": "AT MOST",
+     "line2": "VIA THE HEAD"
+    }
+   }
+  },
+  {
+   "say": "There's nothing special about the head.",
+   "cap": "THERE'S *NOTHING SPECIAL* | ABOUT THE HEAD.",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "MOST HEAT",
+        "LOST VIA",
+        "YOUR HEAD"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "So wear the hat. Just also wear trousers.",
+   "cap": "SO WEAR THE *HAT.* | JUST ALSO WEAR *TROUSERS.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "beanie",
+     "size": 1.2
+    },
+    "leave_at": "0+1.6",
+    "pose": "wave"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "MOST HEAT LOST",
+   "VIA YOUR *HEAD?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ScienceDaily (Indiana University), Dec 2008: in the Christmas 2008 issue of the BMJ, Aaron Carroll and Rachel Vreeman of Indiana University School of Medicine list 'You lose most of your body heat through your head' as a myth; it likely originated with an old military study where subjects wore arctic survival suits without hats; had subjects worn only swimsuits, they would not have lost more than 10 percent of their body heat through their heads; any uncovered part of the body loses heat; the head does not require special attention",
+   "url": "https://www.sciencedaily.com/releases/2008/12/081218051243.htm",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "NPR, 'Scientists Shed Light On Festive Medical Myths' (Dec 2008): even the U.S. Army survival manual says soldiers lose '40 to 45 percent' of body heat through their heads; any uncovered part of the body loses heat and will drop core temperature proportionately (Vreeman and Carroll, BMJ)",
+   "url": "https://www.npr.org/2008/12/24/98453682/scientists-shed-light-on-festive-medical-myths",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Scientific American (Dec 2008): myth 4, most of our body heat escapes through our heads, is false; Vreeman: 'Heat loss is proportional to the body's surface area that is exposed... By all means wear a hat, but there is nothing special about the head.'",
+   "url": "https://www.scientificamerican.com/blog/news-blog/dont-be-fooled-six-holiday-health-m-2008-12-18/",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "US Army survival manual: 40 to 45 percent (NPR)"
+  },
+  {
+   "expr": "45",
+   "expect": 45,
+   "note": "US Army survival manual: 40 to 45 percent (NPR)"
+  },
+  {
+   "expr": "2008",
+   "expect": 2008,
+   "note": "BMJ Christmas issue year (ScienceDaily)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "no more than 10 percent via the head in swimsuits (ScienceDaily)"
+  },
+  {
+   "expr": "10 < 40",
+   "expect": true,
+   "note": "the real ceiling is well under the myth"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-14T07:30:00+05:30",
+  "instagram_caption": "You lose most of your body heat through your head? 🧢\n\nA US Army survival manual even put it at 40 to 45%. The likely source was an old military study where people wore arctic survival suits but no hats, so of course the heat escaped from the top. In 2008, two doctors in the BMJ filed it under myths: any uncovered skin loses heat, and in just a swimsuit the head would lose no more than about 10%.\n\nThere's nothing special about the head. Wear the hat, just also wear trousers.\n\nSources: Vreeman and Carroll, BMJ (2008), via ScienceDaily; NPR; Scientific American.\n\nWho in your family swears by the hat rule?\n\n#docstick #mythbusting #winter #bodyfacts #science",
+  "youtube_title": "Do You Really Lose Most of Your Body Heat Through Your Head?",
+  "youtube_description": "A US Army survival manual once said we lose 40 to 45% of our body heat through the head. The likely source was an old military study where people wore arctic survival suits but no hats. In the 2008 Christmas BMJ, doctors Rachel Vreeman and Aaron Carroll called it a myth: any uncovered skin loses heat, and in just a swimsuit the head would lose no more than about 10%.\n\nEducational only, not medical advice.\n\nSources:\n• ScienceDaily, \"Medical Myths: Festive Medical Myths\" on Vreeman and Carroll, BMJ 2008 (fetched Dec 13, 2026)\n• NPR, \"Scientists Shed Light On Festive Medical Myths\" (fetched Dec 13, 2026)\n• Scientific American, \"Don't be fooled: six holiday health myths verified or debunked\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MythBusting #Winter #Shorts"
+ }
+}
