@@ -1,0 +1,556 @@
+{
+ "id": "090_sex_sneeze",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You sneeze because you're sick? Not always.",
+   "cap": "YOU SNEEZE BECAUSE | YOU'RE SICK? | *NOT ALWAYS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Some people sneeze when they look at the sun.",
+   "cap": "SOME PEOPLE SNEEZE | WHEN THEY LOOK | *AT THE SUN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's called ACHOO syndrome. Really. Up to thirty five percent of people have it.",
+   "cap": "IT'S CALLED *ACHOO SYNDROME.* | REALLY. UP TO *35%* | OF PEOPLE HAVE IT.",
+   "pause": 0.2
+  },
+  {
+   "say": "But it gets weirder.",
+   "cap": "BUT IT GETS | *WEIRDER.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Some people sneeze when they think about sex.",
+   "cap": "SOME PEOPLE SNEEZE | WHEN THEY | *THINK ABOUT SEX.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Two doctors wrote it up in a medical journal.",
+   "cap": "TWO DOCTORS WROTE IT UP | IN A *MEDICAL JOURNAL.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It started with one patient who sneezed after every sexual thought.",
+   "cap": "IT STARTED WITH *ONE PATIENT* | WHO SNEEZED AFTER | EVERY SEXUAL THOUGHT.",
+   "pause": 0.2
+  },
+  {
+   "say": "They found seventeen more online. Men and women.",
+   "cap": "THEY FOUND *17 MORE* ONLINE. | MEN AND WOMEN.",
+   "pause": 0.45
+  },
+  {
+   "say": "After the news covered it, a hundred and forty six people came forward.",
+   "cap": "AFTER THE NEWS COVERED IT, | *146 PEOPLE* | CAME FORWARD.",
+   "pause": 0.45
+  },
+  {
+   "say": "Why would that happen?",
+   "cap": "WHY WOULD | *THAT HAPPEN?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Best guess? Crossed wires in the part of your nervous system you can't control.",
+   "cap": "BEST GUESS? *CROSSED WIRES* | IN THE PART OF YOUR | NERVOUS SYSTEM | *YOU CAN'T CONTROL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So if your date sneezes,",
+   "cap": "SO IF YOUR | *DATE SNEEZES,*",
+   "pause": 0.2
+  },
+  {
+   "say": "bless you. And maybe, congratulations.",
+   "cap": "BLESS YOU. AND MAYBE, | *CONGRATULATIONS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       2.0,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SNEEZE =",
+       "SICK?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sun",
+     "x": 660,
+     "y": 1010,
+     "s": 1.8,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 35,
+      "line1": "UP TO",
+      "line2": "OF PEOPLE"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "tissue_box",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       4,
+       1.6,
+       "sneeze"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ACHOO",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 110,
+     "at": [
+      4,
+      1.7
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "JRSM 2008"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 146,
+      "suffix": " PEOPLE"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ],
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       9,
+       0.0,
+       "shocked"
+      ]
+     ],
+     "at": [
+      9,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      9,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WHY WOULD",
+       "THAT HAPPEN?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SNEEZE =",
+       "SICK"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SNEEZE AT SEX?",
+   "*IT'S REAL.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Bhutta and Maxwell, J R Soc Med 2008: sneezing in response to sexual ideation or orgasm, under-recognized; suggested mechanism: indiscrete stimulation of the parasympathetic (autonomic) nervous system",
+   "url": "https://www.nds.ox.ac.uk/publications/148866",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "CBS News: a colleague's middle-aged patient had uncontrollable fits of sneezing immediately after any sexual thought; a 2007 internet search found 17 people, men and women, reporting sneezing after sexual thoughts",
+   "url": "https://www.cbsnews.com/news/think-sex-sneeze-more-22-12-2008",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Bhutta and Maxwell, J R Soc Med 2009 letter: after media coverage, 146 people in total reported sneezing on sexual ideation, plus 7 on orgasm",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2642872",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Cleveland Clinic: ACHOO syndrome (photic sneeze reflex), sneezing on sudden bright light such as sunlight; an estimated 18% to 35% of people have it",
+   "url": "https://health.clevelandclinic.org/why-does-bright-light-make-me-sneeze/",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Fox News: Bhutta says the reflex shows evolutionary relics in the wiring of the autonomic nervous system, the part beyond our control",
+   "url": "https://www.foxnews.com/story/study-for-some-thinking-about-sex-leads-to-sneezing",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "up to 35 percent (Cleveland Clinic 18 to 35)"
+  },
+  {
+   "expr": "17",
+   "expect": 17,
+   "note": "17 people found online (2008)"
+  },
+  {
+   "expr": "146",
+   "expect": 146,
+   "note": "people reporting sneezing on sexual ideation after coverage (2009 letter; total count, said 'came forward')"
+  },
+  {
+   "expr": "2008",
+   "expect": 2008,
+   "note": "J R Soc Med Dec 2008 (book title)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-16T18:30:00+05:30",
+  "instagram_caption": "You sneeze because you're sick? Not always 🤧\n\nSome people sneeze when they look at the sun: it's literally called ACHOO syndrome, and up to 35% of people have it. But it gets weirder. Some people sneeze when they think about sex. Two doctors wrote it up in a medical journal after one patient had uncontrollable sneezing after every sexual thought. They found 17 more online, men and women, and after the news covered it, 146 people in total came forward. Their best guess: crossed wires in the autonomic nervous system.\n\nSources: Journal of the Royal Society of Medicine (2008, 2009), Cleveland Clinic.\n\nDo you sneeze when you look at the sun?\n\n#docstick #weirdscience #bodyfacts #sexeducation #funfacts",
+  "youtube_title": "Some People Sneeze When They Think About Sex (It's Real)",
+  "youtube_description": "18 to 35% of people sneeze in bright sunlight (ACHOO syndrome). Even weirder: in 2008, two doctors described people who sneeze when they think about sex, starting with one patient and 17 more found online. After media coverage, 146 people reported it. Their best guess is crossed wiring in the autonomic nervous system.\n\nEducational only, not medical advice.\n\nSources:\n• Bhutta and Maxwell, \"Sneezing induced by sexual ideation or orgasm\", J R Soc Med 2008 (fetched Dec 13, 2026)\n• Bhutta and Maxwell, \"Further cases of unusual triggers of sneezing\", J R Soc Med 2009 (fetched Dec 13, 2026)\n• CBS News, \"Think Sex, Sneeze More?\" (fetched Dec 13, 2026)\n• Cleveland Clinic, \"Why Does Bright Light Make Me Sneeze?\" (fetched Dec 13, 2026)\n• Fox News, \"Study: For Some, Thinking About Sex Leads to Sneezing\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdScience #BodyFacts #Shorts"
+ }
+}

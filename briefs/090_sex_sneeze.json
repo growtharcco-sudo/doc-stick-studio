@@ -1,0 +1,210 @@
+{
+ "id": "090_sex_sneeze",
+ "beats": [
+  {
+   "say": "You sneeze because you're sick? Not always.",
+   "cap": "YOU SNEEZE BECAUSE | YOU'RE SICK? | *NOT ALWAYS.*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SNEEZE =",
+       "SICK?"
+      ]
+     },
+     "states": {
+      "0+2.0": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "Some people sneeze when they look at the sun.",
+   "cap": "SOME PEOPLE SNEEZE | WHEN THEY LOOK | *AT THE SUN.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sun",
+     "size": 1.8
+    }
+   }
+  },
+  {
+   "say": "It's called ACHOO syndrome. Really. Up to thirty five percent of people have it.",
+   "cap": "IT'S CALLED *ACHOO SYNDROME.* | REALLY. UP TO *35%* | OF PEOPLE HAVE IT.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 35,
+     "line1": "UP TO",
+     "line2": "OF PEOPLE"
+    }
+   }
+  },
+  {
+   "say": "But it gets weirder.",
+   "cap": "BUT IT GETS | *WEIRDER.*"
+  },
+  {
+   "say": "Some people sneeze when they think about sex.",
+   "cap": "SOME PEOPLE SNEEZE | WHEN THEY | *THINK ABOUT SEX.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "tissue_box",
+     "slot": "floor_center",
+     "size": 1.3,
+     "states": {
+      "0+1.6": "sneeze"
+     }
+    },
+    "stamp": {
+     "text": "ACHOO",
+     "slot": "high",
+     "at": "0+1.7",
+     "size": 110
+    }
+   }
+  },
+  {
+   "say": "Two doctors wrote it up in a medical journal.",
+   "cap": "TWO DOCTORS WROTE IT UP | IN A *MEDICAL JOURNAL.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.4,
+     "args": {
+      "title": "JRSM 2008"
+     }
+    }
+   }
+  },
+  {
+   "say": "It started with one patient who sneezed after every sexual thought.",
+   "cap": "IT STARTED WITH *ONE PATIENT* | WHO SNEEZED AFTER | EVERY SEXUAL THOUGHT."
+  },
+  {
+   "say": "They found seventeen more online. Men and women.",
+   "cap": "THEY FOUND *17 MORE* ONLINE. | MEN AND WOMEN."
+  },
+  {
+   "say": "After the news covered it, a hundred and forty six people came forward.",
+   "cap": "AFTER THE NEWS COVERED IT, | *146 PEOPLE* | CAME FORWARD.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 146,
+     "suffix": " PEOPLE"
+    }
+   }
+  },
+  {
+   "say": "Why would that happen?",
+   "cap": "WHY WOULD | *THAT HAPPEN?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "person_pose": "shocked",
+    "question": [
+     "WHY WOULD",
+     "THAT HAPPEN?!"
+    ]
+   }
+  },
+  {
+   "say": "Best guess? Crossed wires in the part of your nervous system you can't control.",
+   "cap": "BEST GUESS? *CROSSED WIRES* | IN THE PART OF YOUR | NERVOUS SYSTEM | *YOU CAN'T CONTROL.*"
+  },
+  {
+   "say": "So if your date sneezes,",
+   "cap": "SO IF YOUR | *DATE SNEEZES,*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "SNEEZE =",
+        "SICK"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "bless you. And maybe, congratulations.",
+   "cap": "BLESS YOU. AND MAYBE, | *CONGRATULATIONS.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SNEEZE AT SEX?",
+   "*IT'S REAL.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Bhutta and Maxwell, J R Soc Med 2008: sneezing in response to sexual ideation or orgasm, under-recognized; suggested mechanism: indiscrete stimulation of the parasympathetic (autonomic) nervous system",
+   "url": "https://www.nds.ox.ac.uk/publications/148866",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "CBS News: a colleague's middle-aged patient had uncontrollable fits of sneezing immediately after any sexual thought; a 2007 internet search found 17 people, men and women, reporting sneezing after sexual thoughts",
+   "url": "https://www.cbsnews.com/news/think-sex-sneeze-more-22-12-2008",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Bhutta and Maxwell, J R Soc Med 2009 letter: after media coverage, 146 people in total reported sneezing on sexual ideation, plus 7 on orgasm",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2642872",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Cleveland Clinic: ACHOO syndrome (photic sneeze reflex), sneezing on sudden bright light such as sunlight; an estimated 18% to 35% of people have it",
+   "url": "https://health.clevelandclinic.org/why-does-bright-light-make-me-sneeze/",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Fox News: Bhutta says the reflex shows evolutionary relics in the wiring of the autonomic nervous system, the part beyond our control",
+   "url": "https://www.foxnews.com/story/study-for-some-thinking-about-sex-leads-to-sneezing",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "up to 35 percent (Cleveland Clinic 18 to 35)"
+  },
+  {
+   "expr": "17",
+   "expect": 17,
+   "note": "17 people found online (2008)"
+  },
+  {
+   "expr": "146",
+   "expect": 146,
+   "note": "people reporting sneezing on sexual ideation after coverage (2009 letter; total count, said 'came forward')"
+  },
+  {
+   "expr": "2008",
+   "expect": 2008,
+   "note": "J R Soc Med Dec 2008 (book title)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-16T18:30:00+05:30",
+  "instagram_caption": "You sneeze because you're sick? Not always 🤧\n\nSome people sneeze when they look at the sun: it's literally called ACHOO syndrome, and up to 35% of people have it. But it gets weirder. Some people sneeze when they think about sex. Two doctors wrote it up in a medical journal after one patient had uncontrollable sneezing after every sexual thought. They found 17 more online, men and women, and after the news covered it, 146 people in total came forward. Their best guess: crossed wires in the autonomic nervous system.\n\nSources: Journal of the Royal Society of Medicine (2008, 2009), Cleveland Clinic.\n\nDo you sneeze when you look at the sun?\n\n#docstick #weirdscience #bodyfacts #sexeducation #funfacts",
+  "youtube_title": "Some People Sneeze When They Think About Sex (It's Real)",
+  "youtube_description": "18 to 35% of people sneeze in bright sunlight (ACHOO syndrome). Even weirder: in 2008, two doctors described people who sneeze when they think about sex, starting with one patient and 17 more found online. After media coverage, 146 people reported it. Their best guess is crossed wiring in the autonomic nervous system.\n\nEducational only, not medical advice.\n\nSources:\n• Bhutta and Maxwell, \"Sneezing induced by sexual ideation or orgasm\", J R Soc Med 2008 (fetched Dec 13, 2026)\n• Bhutta and Maxwell, \"Further cases of unusual triggers of sneezing\", J R Soc Med 2009 (fetched Dec 13, 2026)\n• CBS News, \"Think Sex, Sneeze More?\" (fetched Dec 13, 2026)\n• Cleveland Clinic, \"Why Does Bright Light Make Me Sneeze?\" (fetched Dec 13, 2026)\n• Fox News, \"Study: For Some, Thinking About Sex Leads to Sneezing\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdScience #BodyFacts #Shorts"
+ }
+}

@@ -59,3 +59,4 @@ Everything else about the body
 - [x] (077) Only 10% of your brain? 2% of body weight, 20% of calories, all of it used
 - [x] (078) Condoms 100%? NHS: up to 98% used correctly, about 82% when not, around 1 in 5 a year
 - [x] (079) Kiss = 80 million bacteria, guess-the-number format (idea slot)
+- [x] (090) Sneezing at sexual thoughts + ACHOO sun sneeze (idea slot)

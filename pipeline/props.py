@@ -1448,3 +1448,22 @@ def cow(c, st):
         c.arc(-185 + sx * 18, -192, 6, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
         c.arc(-185 + sx * 22, -255, 8, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()       # eyes
     c.arc(-150, -150, 18, 0, 2 * math.pi); fillstroke(c, YELLOW, INK, 5)                        # bell
+
+@prop("tissue_box", (-150, -250, 150, 0), "ground",
+      "blue tissue box on the floor with a white tissue sticking out. state 'sneeze' = the tissue flaps wildly and a puff of little dots bursts out")
+def tissue_box(c, st):
+    rrect(c, -140, -120, 280, 120, 14); fillstroke(c, (0.45, 0.70, 0.95), INK, 7)
+    rrect(c, -70, -126, 140, 22, 10); fillstroke(c, (0.30, 0.50, 0.75), INK, 5)
+    for x in (-95, 95):
+        c.arc(x, -60, 18, 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, 0.5); c.fill()        # polka dots
+    flap = math.sin(st.t * (14 if st.state == "sneeze" else 2)) * (18 if st.state == "sneeze" else 4)
+    c.move_to(-75, -118)                                                                   # flat wavy tissue
+    pts = [(-90, -165), (-55, -150), (-25, -180), (5, -158), (35, -185), (65, -160), (90, -172)]
+    for i, (x, y) in enumerate(pts): c.line_to(x + flap * (0.4 + 0.1 * i), y + (flap * 0.5 if i % 2 else -flap * 0.3))
+    c.line_to(75, -118); c.close_path(); fillstroke(c, WHITE, INK, 6)
+    if st.state == "sneeze" and st.since < 1.2:
+        k = st.since / 1.2
+        for i in range(10):
+            ang = math.radians(-160 + i * 16); r = 60 + 160 * k
+            c.arc(r * math.cos(ang), -200 + r * math.sin(ang) * 0.6, 9 * (1 - k) + 2, 0, 2 * math.pi)
+            c.set_source_rgba(0.45, 0.70, 0.95, 1 - k); c.fill()
