@@ -1,0 +1,230 @@
+{
+ "id": "081_cycle_28_days_myth",
+ "beats": [
+  {
+   "say": "Every menstrual cycle is twenty eight days?",
+   "cap": "EVERY MENSTRUAL CYCLE | IS *28 DAYS?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "EVERY CYCLE",
+       "28 DAYS?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "calendar",
+     "size": 0.8,
+     "args": {
+      "top": "DAY",
+      "big": "28"
+     },
+     "in": "none",
+     "slot": "low_left"
+    }
+   }
+  },
+  {
+   "say": "Researchers checked over six hundred thousand real cycles.",
+   "cap": "RESEARCHERS CHECKED | OVER *600,000* | REAL CYCLES."
+  },
+  {
+   "say": "Logged in a period tracking app, published in twenty nineteen.",
+   "cap": "LOGGED IN A | PERIOD TRACKING *APP,* | PUBLISHED IN *2019.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "phone",
+     "size": 1.5,
+     "args": {
+      "text": "APP"
+     }
+    }
+   }
+  },
+  {
+   "say": "Only thirteen percent were exactly twenty eight days.",
+   "cap": "ONLY *13%* WERE | EXACTLY *28 DAYS.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 13,
+     "line1": "EXACTLY",
+     "line2": "28 DAYS"
+    }
+   }
+  },
+  {
+   "say": "The average was twenty nine point three.",
+   "cap": "THE AVERAGE WAS | *29.3 DAYS.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 29.3,
+     "decimals": 1,
+     "suffix": " DAYS"
+    }
+   }
+  },
+  {
+   "say": "And ovulation on day fourteen? For most, not that either.",
+   "cap": "AND OVULATION | ON *DAY 14?* | FOR MOST, | NOT THAT *EITHER.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "egg_cell",
+     "size": 1.4,
+     "slot": "high_right"
+    },
+    "stamp": {
+     "text": "NOT DAY 14",
+     "at": "0+1.4"
+    }
+   }
+  },
+  {
+   "say": "The NHS says regular cycles from twenty one to thirty five days are normal.",
+   "cap": "THE *NHS* SAYS | REGULAR CYCLES FROM | *21 TO 35 DAYS* | ARE NORMAL.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "calendar",
+     "size": 1.1,
+     "args": {
+      "top": "DAYS",
+      "big": "21"
+     }
+    },
+    "right": {
+     "name": "calendar",
+     "size": 1.1,
+     "args": {
+      "top": "DAYS",
+      "big": "35"
+     }
+    },
+    "right_at": "0+1.2"
+   }
+  },
+  {
+   "say": "See a doctor if your periods suddenly change, or you bleed between them.",
+   "cap": "SEE A *DOCTOR* IF | YOUR PERIODS | SUDDENLY *CHANGE,* | OR YOU BLEED | *BETWEEN* THEM.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.3
+    }
+   }
+  },
+  {
+   "say": "So twenty eight isn't the rule.",
+   "cap": "SO *28* ISN'T | THE *RULE.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "EVERY CYCLE",
+        "28 DAYS"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "It's just the number that fits nicely on a calendar.",
+   "cap": "IT'S JUST THE NUMBER | THAT FITS NICELY | ON A *CALENDAR.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "EVERY CYCLE",
+   "*28 DAYS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Bull et al., 'Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles', npj Digital Medicine 2019: 612,613 ovulatory cycles from about 124,648 users of a fertility tracking app; mean cycle length 29.3 days; 81,605 cycles (13%) were 28 days long; it is a common belief that ovulation occurs on day 14, but for the majority of women in the real world this is not the case",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710244",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "UCL news, Aug 2019: only around 13% of cycles are 28 days in length; average cycle length 29.3 days; ovulation does not occur consistently on day 14 (Prof Joyce Harper)",
+   "url": "https://www.ucl.ac.uk/news/2019/aug/individualised-approach-fertile-windows-could-benefit-many-women",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "NHS, 'Periods and fertility in the menstrual cycle': the average is to have periods around every 28 days; regular cycles that are longer or shorter than this, from 21 to 35 days, are normal",
+   "url": "https://www.nhs.uk/conditions/periods/fertility-in-the-menstrual-cycle/",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "NHS, 'Periods': ranging from every 21 days to every 35 days; bleeding between periods or after sex needs to be checked by a doctor; changes to periods need to be investigated",
+   "url": "https://www.nhs.uk/conditions/periods/",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "28",
+   "expect": 28,
+   "note": "the belief: 28-day cycle"
+  },
+  {
+   "expr": "612613 > 600000",
+   "expect": true,
+   "note": "612,613 cycles analysed (Bull et al. 2019)"
+  },
+  {
+   "expr": "2019",
+   "expect": 2019,
+   "note": "npj Digital Medicine publication year"
+  },
+  {
+   "expr": "round(81605 / 612613 * 100)",
+   "expect": 13,
+   "note": "81,605 of 612,613 cycles were exactly 28 days (Bull et al.)"
+  },
+  {
+   "expr": "29.3",
+   "expect": 29.3,
+   "note": "mean cycle length (Bull et al.)"
+  },
+  {
+   "expr": "14",
+   "expect": 14,
+   "note": "ovulation day 14 belief (Bull et al., UCL)"
+  },
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "NHS normal range lower end"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "NHS normal range upper end"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-13T23:30:00+05:30",
+  "instagram_caption": "Every menstrual cycle is 28 days? 📅\n\nA 2019 study of over 600,000 real cycles logged in a period tracking app found only 13% were exactly 28 days long. The average was 29.3 days, and for most people ovulation didn't happen on day 14 either. The NHS says regular cycles anywhere from 21 to 35 days are normal.\n\nSee a doctor if your periods suddenly change or you bleed between them. Otherwise, 28 isn't the rule, it's just the number that fits nicely on a calendar.\n\nSources: Bull et al., npj Digital Medicine (2019); UCL; NHS.\n\nWere you taught that every cycle is 28 days?\n\n#docstick #periods #menstrualcycle #sexeducation #mythbusting",
+  "youtube_title": "Is Every Period Cycle 28 Days? 600,000 Cycles Say No",
+  "youtube_description": "A 2019 study in npj Digital Medicine analysed over 600,000 menstrual cycles logged in a tracking app: only 13% were exactly 28 days, the average was 29.3 days, and for most people ovulation did not happen on day 14. The NHS says regular cycles from 21 to 35 days are normal. See a doctor if your periods suddenly change or you bleed between periods.\n\nEducational only, not medical advice.\n\nSources:\n• Bull et al., \"Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles\", npj Digital Medicine 2019, via PubMed Central (fetched Dec 13, 2026)\n• UCL News, \"Individualised approach to fertile windows could benefit many women\" (fetched Dec 13, 2026)\n• NHS, \"Periods and fertility in the menstrual cycle\" (fetched Dec 13, 2026)\n• NHS, \"Periods\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Periods #SexEducation #Shorts"
+ }
+}

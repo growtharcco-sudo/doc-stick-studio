@@ -31,6 +31,7 @@ Everything else about the body
 - [x] Earwax isn't wax: skin oil, dead skin and hair, and ears clean themselves (034)
 - [ ] You shed about a million skin cells a day? (check the real number)
 - [x] (080) Swallowed gum 7 years? Folklore (Mayo); passes in about 40 hours (Cleveland Clinic)
+- [x] (081) Every cycle 28 days? 600k cycles: only 13% exactly 28, mean 29.3; NHS 21 to 35 normal
 - [x] Babies have about 300 bones, adults 206: they fuse (014)
 - [x] Why yawns are contagious (015)
 - [x] Your nose smells in stereo: the nasal cycle, one nostril always on break (027)
