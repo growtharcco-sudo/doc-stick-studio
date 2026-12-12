@@ -1367,3 +1367,20 @@ def tv(c, st):
     c.move_to(-110, -190); c.line_to(-70, -190); stroke(c, (0.85, 0.93, 1), 6)                     # glare
     for y in (-180, -130):
         c.arc(122, y, 14, 0, 2 * math.pi); fillstroke(c, (0.9, 0.85, 0.7), INK, 5)               # knobs
+
+
+@prop("countdown", (-150, -150, 150, 150), "center",
+      "3-2-1 countdown timer: a ring that drains while big digits tick 3, 2, 1, then a red '?' (for 'comment your guess' moments). args.secs = 3 (default)")
+def countdown(c, st):
+    secs = st.args.get("secs", 3); t = st.age
+    left = max(0.0, secs - t)
+    c.arc(0, 0, 135, 0, 2 * math.pi); fillstroke(c, WHITE, INK, 8)
+    if left > 0:
+        c.set_line_width(22); c.set_source_rgb(*RED)
+        c.arc(0, 0, 112, -math.pi / 2, -math.pi / 2 + 2 * math.pi * (left / secs)); c.stroke()
+        n = int(math.ceil(left)); frac = n - left
+        pop = 1 + 0.25 * max(0.0, 1 - frac * 5)
+        c.save(); c.scale(pop, pop); text(c, str(n), 0, 42, 130, INK); c.restore()
+    else:
+        k = ease_out(clamp((t - secs) / 0.3))
+        c.save(); c.scale(0.6 + 0.4 * k, 0.6 + 0.4 * k); text(c, "?", 0, 45, 140, RED); c.restore()

@@ -1,0 +1,215 @@
+{
+ "id": "079_kiss_bacteria",
+ "beats": [
+  {
+   "say": "How many bacteria do you swap in a ten second kiss?",
+   "cap": "HOW MANY *BACTERIA* | DO YOU SWAP IN A | *10 SECOND KISS?*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "10 SEC KISS",
+       "= ? GERMS"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Eighty million.",
+   "cap": "*80 MILLION.*",
+   "pause": 0.4,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 80,
+     "suffix": "M"
+    }
+   }
+  },
+  {
+   "say": "Romantic, right?",
+   "cap": "ROMANTIC, | *RIGHT?*"
+  },
+  {
+   "say": "Scientists tested this on twenty one couples.",
+   "cap": "SCIENTISTS TESTED THIS | ON *21 COUPLES.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "heart",
+     "size": 1.3
+    }
+   }
+  },
+  {
+   "say": "One partner drank a yogurt drink with special bacteria. Then they kissed.",
+   "cap": "ONE PARTNER DRANK | A *YOGURT DRINK* WITH | SPECIAL BACTERIA. | THEN THEY *KISSED.*"
+  },
+  {
+   "say": "And the scientists counted how many crossed over.",
+   "cap": "AND COUNTED HOW MANY | *CROSSED OVER.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bacteria",
+     "size": 1.6
+    }
+   }
+  },
+  {
+   "say": "A small peck? About a thousand. A real kiss? Eighty million.",
+   "cap": "A SMALL PECK? | ABOUT *1,000.* | A REAL KISS? | *80 MILLION.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "big_number",
+     "size": 0.66,
+     "args": {
+      "value": 1000
+     },
+     "label": "PECK"
+    },
+    "right": {
+     "name": "big_number",
+     "size": 0.66,
+     "args": {
+      "value": 80,
+      "suffix": "M",
+      "color": "red"
+     },
+     "label": "REAL KISS"
+    },
+    "right_at": "1+0.1"
+   }
+  },
+  {
+   "say": "Couples who kiss at least nine times a day even end up with similar mouth bacteria.",
+   "cap": "COUPLES WHO KISS | AT LEAST *9 TIMES A DAY* | END UP WITH SIMILAR | *MOUTH BACTERIA.*"
+  },
+  {
+   "say": "So kissing is gross?",
+   "cap": "SO KISSING | IS *GROSS?*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "SO KISSING",
+     "IS GROSS?"
+    ]
+   }
+  },
+  {
+   "say": "Relax. Only a small fraction of them can actually stay.",
+   "cap": "RELAX. ONLY A | *SMALL FRACTION* | CAN ACTUALLY STAY."
+  },
+  {
+   "say": "Fun part? They found the couples at a zoo.",
+   "cap": "FUN PART? | THEY FOUND THE COUPLES | *AT A ZOO.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "walrus",
+     "slot": "floor_center",
+     "size": 1.2
+    },
+    "stamp": {
+     "text": "ZOO",
+     "slot": "high",
+     "at": "1+0.2",
+     "size": 100
+    }
+   }
+  },
+  {
+   "say": "Your mouth? Also a zoo.",
+   "cap": "YOUR MOUTH? | *ALSO A ZOO.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "ONE KISS =",
+   "*80M BACTERIA*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Kort et al., Microbiome 2014: 21 couples; one partner drank a probiotic yoghurt drink with marker bacteria before an intimate kiss; an estimated 80 million bacteria transferred during a 10 second kiss; couples kissing at least nine times a day share similar salivary microbiota",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25408893/",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "BMC press release: 21 couples; at least nine intimate kisses per day led to significantly shared salivary microbiota; 80 million bacteria in a 10 second kiss",
+   "url": "https://biomedcentral.com/about/press-centre/science-press-releases/17-nov-2014",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "NPR (Remco Kort): a very modest kiss exchanges only about 1,000 bacteria; a 10 second kiss can transfer 80 million",
+   "url": "https://www.npr.org/transcripts/364054843",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "NBC News / Live Science: only a minor fraction of the bacteria are able to colonize; the couples were recruited at the Artis Royal Zoo in Amsterdam",
+   "url": "https://www.nbcnews.com/news/amp/wbna56442648",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "10 second kiss"
+  },
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "80 million bacteria"
+  },
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "21 couples"
+  },
+  {
+   "expr": "1000",
+   "expect": 1000,
+   "note": "modest kiss about 1,000 (Kort, NPR)"
+  },
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "at least nine kisses a day"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "on-screen 3-2-1 countdown (not a fact)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-15T18:30:00+05:30",
+  "instagram_caption": "How many bacteria do you swap in a 10 second kiss? 💋 Comment your guess before you check.\n\nAnswer: about 80 million. Scientists tested it on 21 couples: one partner drank a yogurt drink with special bacteria, then they kissed, and the scientists counted how many crossed over. A small peck: about 1,000. Couples who kiss at least 9 times a day even end up with similar mouth bacteria. Only a small fraction can actually stay.\n\nFun part: they found the couples at a zoo.\n\nSource: Kort et al., Microbiome (2014).\n\nBe honest, what was your guess?\n\n#docstick #kissing #bodyfacts #relationships #science",
+  "youtube_title": "How Many Bacteria in One Kiss? Guess Before the Answer",
+  "youtube_description": "A 10 second kiss can transfer about 80 million bacteria. In a 2014 study of 21 couples, one partner drank a yogurt drink with marker bacteria before kissing, and scientists counted how many crossed over. A small peck swaps about 1,000, and couples who kiss at least 9 times a day end up with similar mouth bacteria. The couples were recruited at a zoo in Amsterdam.\n\nEducational only, not medical advice.\n\nSources:\n• Kort et al., \"Shaping the oral microbiota through intimate kissing\", Microbiome 2014 (fetched Dec 13, 2026)\n• BMC press release, \"80 million bacteria sealed with a kiss\" (fetched Dec 13, 2026)\n• NPR, \"What's In His Kiss? 80 Million Bacteria\" (fetched Dec 13, 2026)\n• NBC News, \"French Kissing Can Give You 80 Million New Bacteria\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Kissing #BodyFacts #Shorts"
+ }
+}
