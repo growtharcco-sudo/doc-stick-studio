@@ -33,6 +33,7 @@ Everything else about the body
 - [x] (080) Swallowed gum 7 years? Folklore (Mayo); passes in about 40 hours (Cleveland Clinic)
 - [x] (081) Every cycle 28 days? 600k cycles: only 13% exactly 28, mean 29.3; NHS 21 to 35 normal
 - [x] (082) Most heat lost via the head? Army manual 40 to 45%; BMJ 2008 myth, no more than about 10%
+- [x] (083) Clitoris 8,000 nerve endings? From livestock; OHSU 2022 first human count about 10,280; hand nerve about 18,000
 - [x] Babies have about 300 bones, adults 206: they fuse (014)
 - [x] Why yawns are contagious (015)
 - [x] Your nose smells in stereo: the nasal cycle, one nostril always on break (027)
