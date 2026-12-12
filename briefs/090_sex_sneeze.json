@@ -2,9 +2,9 @@
  "id": "090_sex_sneeze",
  "beats": [
   {
-   "say": "You sneeze because you're sick? Not always.",
-   "cap": "YOU SNEEZE BECAUSE | YOU'RE SICK? | *NOT ALWAYS.*",
-   "pause": 0.2,
+   "say": "Some people sneeze when they think about sex.",
+   "cap": "SOME PEOPLE SNEEZE | WHEN THEY | *THINK ABOUT SEX.*",
+   "pause": 0.3,
    "show": {
     "kind": "hook",
     "prop": {
@@ -13,45 +13,24 @@
      "args": {
       "lines": [
        "SNEEZE =",
-       "SICK?"
+       "TURNED ON?"
       ]
-     },
-     "states": {
-      "0+2.0": "crossed"
      }
-    }
+    },
+    "stamps": [
+     {
+      "text": "ACHOO",
+      "slot": "high",
+      "at": "0+1.9",
+      "size": 110,
+      "rot": -0.1
+     }
+    ]
    }
   },
   {
-   "say": "Some people sneeze when they look at the sun.",
-   "cap": "SOME PEOPLE SNEEZE | WHEN THEY LOOK | *AT THE SUN.*",
-   "show": {
-    "kind": "explain",
-    "prop": {
-     "name": "sun",
-     "size": 1.8
-    }
-   }
-  },
-  {
-   "say": "It's called ACHOO syndrome. Really. Up to thirty five percent of people have it.",
-   "cap": "IT'S CALLED *ACHOO SYNDROME.* | REALLY. UP TO *35%* | OF PEOPLE HAVE IT.",
-   "show": {
-    "kind": "number",
-    "ring": {
-     "value": 35,
-     "line1": "UP TO",
-     "line2": "OF PEOPLE"
-    }
-   }
-  },
-  {
-   "say": "But it gets weirder.",
-   "cap": "BUT IT GETS | *WEIRDER.*"
-  },
-  {
-   "say": "Some people sneeze when they think about sex.",
-   "cap": "SOME PEOPLE SNEEZE | WHEN THEY | *THINK ABOUT SEX.*",
+   "say": "No, really.",
+   "cap": "*NO, REALLY.*",
    "show": {
     "kind": "stamp",
     "prop": {
@@ -59,14 +38,14 @@
      "slot": "floor_center",
      "size": 1.3,
      "states": {
-      "0+1.6": "sneeze"
+      "0+0.2": "sneeze"
      }
     },
     "stamp": {
-     "text": "ACHOO",
+     "text": "REAL",
      "slot": "high",
-     "at": "0+1.7",
-     "size": 110
+     "at": "0+0.4",
+     "size": 100
     }
    }
   },
@@ -121,23 +100,50 @@
    "cap": "BEST GUESS? *CROSSED WIRES* | IN THE PART OF YOUR | NERVOUS SYSTEM | *YOU CAN'T CONTROL.*"
   },
   {
-   "say": "So if your date sneezes,",
-   "cap": "SO IF YOUR | *DATE SNEEZES,*",
+   "say": "And it's not the only weird trigger. Some people sneeze at the sun.",
+   "cap": "AND IT'S NOT THE ONLY | WEIRD TRIGGER. SOME PEOPLE | *SNEEZE AT THE SUN.*",
    "show": {
-    "kind": "verdict",
-    "props": [
-     {
-      "name": "sign",
-      "size": 1.35,
-      "args": {
-       "lines": [
-        "SNEEZE =",
-        "SICK"
-       ]
-      }
+    "kind": "explain",
+    "prop": {
+     "name": "sun",
+     "size": 1.8
+    }
+   }
+  },
+  {
+   "say": "That's called ACHOO syndrome. Up to thirty five percent of people have it.",
+   "cap": "THAT'S CALLED *ACHOO SYNDROME.* | UP TO *35%* | OF PEOPLE HAVE IT.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 35,
+     "line1": "UP TO",
+     "line2": "OF PEOPLE"
+    }
+   }
+  },
+  {
+   "say": "So next time your date sneezes,",
+   "cap": "SO NEXT TIME | YOUR *DATE SNEEZES,*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "tissue_box",
+     "slot": "floor_center",
+     "size": 1.3,
+     "states": {
+      "0+0.4": "sneeze"
      }
-    ],
-    "pose": "shrug"
+    },
+    "stamp": {
+     "text": "BLESS YOU",
+     "slot": "high",
+     "at": "1+0.2",
+     "size": 84
+    },
+    "poses": {
+     "0": "shrug"
+    }
    }
   },
   {
@@ -147,8 +153,8 @@
  ],
  "cover": {
   "big": [
-   "SNEEZE AT SEX?",
-   "*IT'S REAL.*"
+   "SNEEZE WHEN",
+   "*TURNED ON?*"
   ]
  },
  "sources": [
@@ -203,7 +209,7 @@
  "post": {
   "slot": "idea",
   "post_at": "2026-12-16T18:30:00+05:30",
-  "instagram_caption": "You sneeze because you're sick? Not always 🤧\n\nSome people sneeze when they look at the sun: it's literally called ACHOO syndrome, and up to 35% of people have it. But it gets weirder. Some people sneeze when they think about sex. Two doctors wrote it up in a medical journal after one patient had uncontrollable sneezing after every sexual thought. They found 17 more online, men and women, and after the news covered it, 146 people in total came forward. Their best guess: crossed wires in the autonomic nervous system.\n\nSources: Journal of the Royal Society of Medicine (2008, 2009), Cleveland Clinic.\n\nDo you sneeze when you look at the sun?\n\n#docstick #weirdscience #bodyfacts #sexeducation #funfacts",
+  "instagram_caption": "Some people sneeze when they think about sex 🤧 No, really.\n\nTwo doctors wrote it up in a medical journal after one patient had uncontrollable sneezing after every sexual thought. They found 17 more online, men and women, and after the news covered it, 146 people in total came forward. Their best guess: crossed wires in the autonomic nervous system, the part you can't control.\n\nAnd it's not the only weird trigger: up to 35% of people sneeze at the sun (ACHOO syndrome).\n\nSources: Journal of the Royal Society of Medicine (2008, 2009), Cleveland Clinic.\n\nWould you rather sneeze at the sun or at sexy thoughts?\n\n#docstick #weirdscience #bodyfacts #sexeducation #funfacts",
   "youtube_title": "Some People Sneeze When They Think About Sex (It's Real)",
   "youtube_description": "18 to 35% of people sneeze in bright sunlight (ACHOO syndrome). Even weirder: in 2008, two doctors described people who sneeze when they think about sex, starting with one patient and 17 more found online. After media coverage, 146 people reported it. Their best guess is crossed wiring in the autonomic nervous system.\n\nEducational only, not medical advice.\n\nSources:\n• Bhutta and Maxwell, \"Sneezing induced by sexual ideation or orgasm\", J R Soc Med 2008 (fetched Dec 13, 2026)\n• Bhutta and Maxwell, \"Further cases of unusual triggers of sneezing\", J R Soc Med 2009 (fetched Dec 13, 2026)\n• CBS News, \"Think Sex, Sneeze More?\" (fetched Dec 13, 2026)\n• Cleveland Clinic, \"Why Does Bright Light Make Me Sneeze?\" (fetched Dec 13, 2026)\n• Fox News, \"Study: For Some, Thinking About Sex Leads to Sneezing\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdScience #BodyFacts #Shorts"
  }
