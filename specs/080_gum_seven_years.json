@@ -1,0 +1,526 @@
+{
+ "id": "080_gum_seven_years",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Swallowed gum stays in your stomach for seven years?",
+   "cap": "SWALLOWED GUM STAYS | IN YOUR STOMACH | FOR *7 YEARS?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Nope. Mayo Clinic calls that folklore.",
+   "cap": "NOPE. *MAYO CLINIC* | CALLS THAT *FOLKLORE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Here's the true part: you can't digest gum base.",
+   "cap": "THE TRUE PART: | YOU *CAN'T DIGEST* | GUM BASE.",
+   "pause": 0.2
+  },
+  {
+   "say": "Your gut has no enzyme built for it.",
+   "cap": "YOUR GUT HAS *NO ENZYME* | BUILT FOR IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "So it doesn't stay. It just rides through, more or less in one piece.",
+   "cap": "SO IT DOESN'T STAY. | IT JUST *RIDES THROUGH,* | MORE OR LESS | IN ONE PIECE.",
+   "pause": 0.45
+  },
+  {
+   "say": "And leaves in your poop about forty hours later.",
+   "cap": "AND LEAVES IN YOUR *POOP* | ABOUT *40 HOURS* LATER.",
+   "pause": 0.45
+  },
+  {
+   "say": "Not seven years. Under two days.",
+   "cap": "NOT *7 YEARS.* | UNDER *2 DAYS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The rare catch: lots of swallowed gum plus constipation has blocked kids' intestines.",
+   "cap": "THE *RARE* CATCH: | LOTS OF SWALLOWED GUM | PLUS *CONSTIPATION* | HAS BLOCKED | KIDS' INTESTINES.",
+   "pause": 0.2
+  },
+  {
+   "say": "So chew it. Just don't make swallowing it a habit.",
+   "cap": "SO *CHEW* IT. | JUST DON'T MAKE | SWALLOWING IT A *HABIT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The gum leaves in two days. The guilt from your childhood stays seven years.",
+   "cap": "THE GUM LEAVES | IN *2 DAYS.* | THE *GUILT* FROM YOUR | CHILDHOOD STAYS *7 YEARS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "7 YEARS",
+       "IN YOUR",
+       "STOMACH?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "gum_pack",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "gum_pack",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       2,
+       0.5,
+       "chew"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "stomach",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 40,
+      "suffix": " HOURS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "poop",
+     "x": 820,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_right",
+     "at": [
+      5,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 520,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_left",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "YEARS",
+      "big": "7"
+     },
+     "label": "MYTH",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 860,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": "ABOUT 40 H",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 860,
+     "y": 830,
+     "s": 1.3,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "RARE",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      8,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "7 YEARS",
+       "IN YOUR",
+       "STOMACH"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "GUM STAYS",
+   "*7 YEARS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Mayo Clinic, 'Swallowing gum: Is it harmful?': folklore suggests swallowed gum sits in your stomach for seven years, but this isn't true. Your body can't digest chewing gum, but it doesn't stay in your stomach; it moves relatively intact through your digestive system and passes out in your stool. On very rare occasions, large amounts of swallowed gum combined with constipation have blocked intestines in children, so you and especially your children should not swallow gum often",
+   "url": "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Cleveland Clinic, 'What happens when you swallow gum?': gum base can't be digested and doesn't break down; a swallowed piece comes out about 40 hours later in your stool; doing it every day or multiple times a day can cause an intestinal blockage",
+   "url": "https://health.clevelandclinic.org/what-happens-when-you-swallow-gum/",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Duke Health, Dr Nancy McGreal: gum base is insoluble; our bodies do not possess digestive enzymes to specifically break down gum base; it travels the same path as food and is excreted in stool",
+   "url": "https://dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Scientific American, 'Fact or Fiction?: Chewing Gum Takes Seven Years to Digest': pediatric gastroenterologist David Milov says it is false and gum seen in patients is usually not more than a week old; chronic gum swallowing can spell trouble (Pediatrics 1998 case reports in children)",
+   "url": "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/?redirect=1",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "the myth: seven years (Mayo Clinic: folklore)"
+  },
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "about 40 hours later in stool (Cleveland Clinic)"
+  },
+  {
+   "expr": "40 / 24 < 2",
+   "expect": true,
+   "note": "40 hours is under 2 days (1.67 days)"
+  },
+  {
+   "expr": "round(7 * 365 * 24 / 40)",
+   "expect": 1533,
+   "note": "7 years is about 1,500 times longer than 40 hours (not shown, sanity check)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-13T07:30:00+05:30",
+  "instagram_caption": "Swallowed gum stays in your stomach for 7 years? 🍬\n\nMayo Clinic calls that folklore. The true part: your body can't digest gum base, because your gut has no enzyme built for it. So it rides through more or less in one piece and leaves in your poop, about 40 hours later according to Cleveland Clinic.\n\nThe rare catch: large amounts of swallowed gum plus constipation have blocked kids' intestines, so chew it, just don't make swallowing it a habit.\n\nSources: Mayo Clinic; Cleveland Clinic; Duke Health; Scientific American.\n\nWho told you the 7 year thing when you were a kid?\n\n#docstick #chewinggum #mythbusting #digestion #bodyfacts",
+  "youtube_title": "Does Swallowed Gum Really Stay in Your Stomach for 7 Years?",
+  "youtube_description": "Swallowed gum does not sit in your stomach for seven years: Mayo Clinic calls that folklore. Your body can't digest gum base, so it moves through more or less intact and leaves in your stool, about 40 hours later according to Cleveland Clinic. On rare occasions, large amounts of swallowed gum plus constipation have blocked children's intestines, so swallowing it shouldn't be a habit.\n\nEducational only, not medical advice.\n\nSources:\n• Mayo Clinic, \"Swallowing gum: Is it harmful?\" (fetched Dec 13, 2026)\n• Cleveland Clinic, \"What Happens When You Swallow Gum?\" (fetched Dec 13, 2026)\n• Duke Health, \"Myth or Fact: It Takes Seven Years to Digest Chewing Gum\" (fetched Dec 13, 2026)\n• Scientific American, \"Fact or Fiction?: Chewing Gum Takes Seven Years to Digest\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#ChewingGum #MythBusting #Shorts"
+ }
+}

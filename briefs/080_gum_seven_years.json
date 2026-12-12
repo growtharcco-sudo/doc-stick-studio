@@ -1,0 +1,202 @@
+{
+ "id": "080_gum_seven_years",
+ "beats": [
+  {
+   "say": "Swallowed gum stays in your stomach for seven years?",
+   "cap": "SWALLOWED GUM STAYS | IN YOUR STOMACH | FOR *7 YEARS?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "7 YEARS",
+       "IN YOUR",
+       "STOMACH?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "gum_pack",
+     "size": 0.8,
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "Nope. Mayo Clinic calls that folklore.",
+   "cap": "NOPE. *MAYO CLINIC* | CALLS THAT *FOLKLORE.*"
+  },
+  {
+   "say": "Here's the true part: you can't digest gum base.",
+   "cap": "THE TRUE PART: | YOU *CAN'T DIGEST* | GUM BASE.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "gum_pack",
+     "size": 1.3,
+     "states": {
+      "0+0.5": "chew"
+     },
+     "slot": "floor_center"
+    }
+   }
+  },
+  {
+   "say": "Your gut has no enzyme built for it.",
+   "cap": "YOUR GUT HAS *NO ENZYME* | BUILT FOR IT."
+  },
+  {
+   "say": "So it doesn't stay. It just rides through, more or less in one piece.",
+   "cap": "SO IT DOESN'T STAY. | IT JUST *RIDES THROUGH,* | MORE OR LESS | IN ONE PIECE.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "stomach",
+     "size": 1.3
+    }
+   }
+  },
+  {
+   "say": "And leaves in your poop about forty hours later.",
+   "cap": "AND LEAVES IN YOUR *POOP* | ABOUT *40 HOURS* LATER.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 40,
+     "suffix": " HOURS"
+    },
+    "left": {
+     "name": "poop",
+     "size": 1.3,
+     "slot": "floor_right"
+    }
+   }
+  },
+  {
+   "say": "Not seven years. Under two days.",
+   "cap": "NOT *7 YEARS.* | UNDER *2 DAYS.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "calendar",
+     "size": 1.1,
+     "args": {
+      "top": "YEARS",
+      "big": "7"
+     },
+     "label": "MYTH"
+    },
+    "right": {
+     "name": "clock",
+     "size": 1.2,
+     "args": {
+      "fast": true
+     },
+     "label": "ABOUT 40 H"
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "The rare catch: lots of swallowed gum plus constipation has blocked kids' intestines.",
+   "cap": "THE *RARE* CATCH: | LOTS OF SWALLOWED GUM | PLUS *CONSTIPATION* | HAS BLOCKED | KIDS' INTESTINES.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "warning",
+     "size": 1.3,
+     "slot": "high_right"
+    },
+    "stamp": "RARE"
+   }
+  },
+  {
+   "say": "So chew it. Just don't make swallowing it a habit.",
+   "cap": "SO *CHEW* IT. | JUST DON'T MAKE | SWALLOWING IT A *HABIT.*"
+  },
+  {
+   "say": "The gum leaves in two days. The guilt from your childhood stays seven years.",
+   "cap": "THE GUM LEAVES | IN *2 DAYS.* | THE *GUILT* FROM YOUR | CHILDHOOD STAYS *7 YEARS.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "7 YEARS",
+        "IN YOUR",
+        "STOMACH"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "GUM STAYS",
+   "*7 YEARS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Mayo Clinic, 'Swallowing gum: Is it harmful?': folklore suggests swallowed gum sits in your stomach for seven years, but this isn't true. Your body can't digest chewing gum, but it doesn't stay in your stomach; it moves relatively intact through your digestive system and passes out in your stool. On very rare occasions, large amounts of swallowed gum combined with constipation have blocked intestines in children, so you and especially your children should not swallow gum often",
+   "url": "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Cleveland Clinic, 'What happens when you swallow gum?': gum base can't be digested and doesn't break down; a swallowed piece comes out about 40 hours later in your stool; doing it every day or multiple times a day can cause an intestinal blockage",
+   "url": "https://health.clevelandclinic.org/what-happens-when-you-swallow-gum/",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Duke Health, Dr Nancy McGreal: gum base is insoluble; our bodies do not possess digestive enzymes to specifically break down gum base; it travels the same path as food and is excreted in stool",
+   "url": "https://dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum",
+   "fetched": "2026-12-13"
+  },
+  {
+   "fact": "Scientific American, 'Fact or Fiction?: Chewing Gum Takes Seven Years to Digest': pediatric gastroenterologist David Milov says it is false and gum seen in patients is usually not more than a week old; chronic gum swallowing can spell trouble (Pediatrics 1998 case reports in children)",
+   "url": "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/?redirect=1",
+   "fetched": "2026-12-13"
+  }
+ ],
+ "math": [
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "the myth: seven years (Mayo Clinic: folklore)"
+  },
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "about 40 hours later in stool (Cleveland Clinic)"
+  },
+  {
+   "expr": "40 / 24 < 2",
+   "expect": true,
+   "note": "40 hours is under 2 days (1.67 days)"
+  },
+  {
+   "expr": "round(7 * 365 * 24 / 40)",
+   "expect": 1533,
+   "note": "7 years is about 1,500 times longer than 40 hours (not shown, sanity check)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-13T07:30:00+05:30",
+  "instagram_caption": "Swallowed gum stays in your stomach for 7 years? 🍬\n\nMayo Clinic calls that folklore. The true part: your body can't digest gum base, because your gut has no enzyme built for it. So it rides through more or less in one piece and leaves in your poop, about 40 hours later according to Cleveland Clinic.\n\nThe rare catch: large amounts of swallowed gum plus constipation have blocked kids' intestines, so chew it, just don't make swallowing it a habit.\n\nSources: Mayo Clinic; Cleveland Clinic; Duke Health; Scientific American.\n\nWho told you the 7 year thing when you were a kid?\n\n#docstick #chewinggum #mythbusting #digestion #bodyfacts",
+  "youtube_title": "Does Swallowed Gum Really Stay in Your Stomach for 7 Years?",
+  "youtube_description": "Swallowed gum does not sit in your stomach for seven years: Mayo Clinic calls that folklore. Your body can't digest gum base, so it moves through more or less intact and leaves in your stool, about 40 hours later according to Cleveland Clinic. On rare occasions, large amounts of swallowed gum plus constipation have blocked children's intestines, so swallowing it shouldn't be a habit.\n\nEducational only, not medical advice.\n\nSources:\n• Mayo Clinic, \"Swallowing gum: Is it harmful?\" (fetched Dec 13, 2026)\n• Cleveland Clinic, \"What Happens When You Swallow Gum?\" (fetched Dec 13, 2026)\n• Duke Health, \"Myth or Fact: It Takes Seven Years to Digest Chewing Gum\" (fetched Dec 13, 2026)\n• Scientific American, \"Fact or Fiction?: Chewing Gum Takes Seven Years to Digest\" (fetched Dec 13, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#ChewingGum #MythBusting #Shorts"
+ }
+}

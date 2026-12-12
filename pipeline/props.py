@@ -1384,3 +1384,67 @@ def countdown(c, st):
     else:
         k = ease_out(clamp((t - secs) / 0.3))
         c.save(); c.scale(0.6 + 0.4 * k, 0.6 + 0.4 * k); text(c, "?", 0, 45, 140, RED); c.restore()
+
+
+# ------------------------------------------------------------------ Dec 13 2026 run: gum, winter hat, cow
+@prop("gum_pack", (-150, -170, 150, 0), "ground",
+      "pack of chewing gum standing up, one pink stick poking out of the top (gum, chewing, swallowing gum myths). state 'chew' = a pink bubble blows and pops on repeat above it")
+def gum_pack(c, st):
+    rrect(c, -55, -170, 50, 90, 8); fillstroke(c, (0.99, 0.75, 0.82), INK, 6)                   # pink stick
+    c.move_to(-45, -150); c.line_to(-15, -150); stroke(c, WHITE, 5)
+    rrect(c, -140, -120, 280, 120, 16); fillstroke(c, (0.30, 0.72, 0.62), INK, 8)              # pack
+    rrect(c, -120, -95, 240, 70, 12); fillstroke(c, WHITE, INK, 5)                             # label
+    text(c, "GUM", 0, -42, 46, (0.95, 0.40, 0.58))
+    if st.state == "chew":
+        ph = (st.since % 2.0) / 2.0
+        if ph < 0.8:
+            r = 20 + 70 * ease_out(ph / 0.8)
+            c.arc(90, -200 - r, r, 0, 2 * math.pi); fillstroke(c, (0.99, 0.62, 0.75), INK, 6)
+            c.arc(90 - r * 0.4, -200 - r * 1.4, r * 0.18, 0, 2 * math.pi); c.set_source_rgb(1, 0.9, 0.94); c.fill()
+        else:
+            k = (ph - 0.8) / 0.2
+            for a in range(6):
+                ang = a * math.pi / 3
+                c.move_to(90 + math.cos(ang) * (50 + 40 * k), -290 + math.sin(ang) * (50 + 40 * k))
+                c.line_to(90 + math.cos(ang) * (70 + 50 * k), -290 + math.sin(ang) * (70 + 50 * k))
+            stroke(c, (0.99, 0.62, 0.75), 8)
+
+
+@prop("beanie", (-130, -190, 130, 0), "ground",
+      "red knitted winter hat (beanie) with a white folded brim and a bobble on top, sitting on the floor (cold, winter, keeping warm). Bobble wobbles")
+def beanie(c, st):
+    red, dred = (0.86, 0.22, 0.20), (0.62, 0.12, 0.12)
+    c.move_to(-110, -45); c.curve_to(-110, -150, 110, -150, 110, -45); c.close_path(); fillstroke(c, red, INK, 8)
+    for x in (-60, -20, 20, 60):                                                                # knit ribs
+        c.move_to(x, -55); c.curve_to(x * 0.9, -90, x * 0.6, -120, x * 0.4, -130); stroke(c, dred, 5)
+    rrect(c, -125, -55, 250, 55, 18); fillstroke(c, (0.98, 0.96, 0.92), INK, 8)                 # brim
+    for x in range(-100, 101, 25):
+        c.move_to(x, -45); c.line_to(x, -10); stroke(c, (0.85, 0.82, 0.78), 4)
+    wob = 6 * math.sin(st.t * 4)
+    c.arc(wob, -160, 30, 0, 2 * math.pi); fillstroke(c, (0.98, 0.96, 0.92), INK, 7)            # bobble
+
+
+@prop("cow", (-250, -315, 215, 0), "ground",
+      "friendly black and white cartoon cow standing side-on, facing left, with a pink nose and a bell (farm animals, livestock studies). Tail swishes")
+def cow(c, st):
+    wht, pnk = (0.99, 0.98, 0.95), (0.96, 0.66, 0.70)
+    for x in (-120, -70, 80, 130):                                                              # legs
+        c.rectangle(x - 15, -90, 30, 90); fillstroke(c, wht, INK, 6)
+        c.rectangle(x - 15, -20, 30, 20); fillstroke(c, INK, INK, 6)
+    rrect(c, -160, -220, 330, 140, 60); fillstroke(c, wht, INK, 8)                              # body
+    c.save(); rrect(c, -160, -220, 330, 140, 60); c.clip()
+    for (x, y, r) in ((-60, -190, 38), (60, -120, 45), (130, -200, 30)):
+        c.arc(x, y, r, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    c.restore()
+    sw = 0.25 * math.sin(st.t * 3)
+    c.save(); c.translate(168, -190); c.rotate(sw)
+    c.move_to(0, 0); c.curve_to(30, 20, 30, 70, 20, 100); stroke(c, INK, 7)
+    c.arc(20, 108, 12, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill(); c.restore()         # tail
+    c.arc(-185, -235, 62, 0, 2 * math.pi); fillstroke(c, wht, INK, 8)                           # head
+    for sx in (-1, 1):
+        c.move_to(-185 + sx * 35, -285); c.line_to(-185 + sx * 50, -310); stroke(c, (0.90, 0.80, 0.55), 12)  # horns
+    rrect(c, -228, -215, 86, 50, 24); fillstroke(c, pnk, INK, 6)                                 # nose
+    for sx in (-1, 1):
+        c.arc(-185 + sx * 18, -192, 6, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+        c.arc(-185 + sx * 22, -255, 8, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()       # eyes
+    c.arc(-150, -150, 18, 0, 2 * math.pi); fillstroke(c, YELLOW, INK, 5)                        # bell
