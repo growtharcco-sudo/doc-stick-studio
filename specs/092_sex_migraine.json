@@ -1,0 +1,566 @@
+{
+ "id": "092_sex_migraine",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can sex help a migraine? Scientists actually asked.",
+   "cap": "CAN SEX HELP | A *MIGRAINE?* | SCIENTISTS *ACTUALLY ASKED.*",
+   "pause": 0.2
+  },
+  {
+   "say": "German neurologists surveyed hundreds of headache patients.",
+   "cap": "GERMAN NEUROLOGISTS | SURVEYED *HUNDREDS* | OF HEADACHE PATIENTS.",
+   "pause": 0.2
+  },
+  {
+   "say": "Migraine patients who'd had sex during an attack. How many said it helped?",
+   "cap": "MIGRAINE PATIENTS WHO'D | HAD SEX DURING AN ATTACK. | HOW MANY SAID | *IT HELPED?*",
+   "pause": 0.45
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6
+  },
+  {
+   "say": "Sixty percent.",
+   "cap": "*60%.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Their best guess why? Endorphins. Your brain's own painkillers.",
+   "cap": "THEIR BEST GUESS WHY? | *ENDORPHINS.* | YOUR BRAIN'S OWN | *PAINKILLERS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "But thirty three percent said it made it worse.",
+   "cap": "BUT *33%* SAID | IT MADE IT *WORSE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So it's a cure?",
+   "cap": "SO IT'S | A *CURE?*",
+   "pause": 0.2
+  },
+  {
+   "say": "No. It's one survey. And for some people, sex actually causes headaches.",
+   "cap": "NO. IT'S *ONE SURVEY.* | AND FOR SOME PEOPLE, | SEX ACTUALLY | *CAUSES HEADACHES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A headache during sex that hits suddenly, or is your first one like it? See a doctor right away.",
+   "cap": "A HEADACHE DURING SEX | THAT HITS *SUDDENLY,* | OR IS YOUR FIRST ONE LIKE IT? | *SEE A DOCTOR RIGHT AWAY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And not tonight, I have a headache?",
+   "cap": "AND *NOT TONIGHT,* | I HAVE A HEADACHE?",
+   "pause": 0.2
+  },
+  {
+   "say": "Still a complete sentence.",
+   "cap": "STILL A | *COMPLETE SENTENCE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "SEX VS",
+       "MIGRAINE?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "REAL STUDY",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 80,
+     "at": [
+      0,
+      1.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "STUDY '13"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 60,
+      "line1": "SAID IT",
+      "line2": "HELPED"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 33,
+      "line1": "SAID",
+      "line2": "WORSE"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "SO IT'S",
+       "A CURE?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SEE A DOCTOR",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 56,
+     "at": [
+      9,
+      3.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "STILL VALID",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 80,
+     "at": [
+      11,
+      0.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX VS",
+   "*MIGRAINE?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Hambach, Evers, Summ, Husstedt, Frese, Cephalalgia 2013 (University of Münster): in migraine, 34% of responders had sexual activity during an attack; of these, 60% reported improvement and 33% reported worsening",
+   "url": "https://cris-portal.uni-muenster.de/portal/de/publication/21137502",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "Questionnaire sent to 800 migraine and 200 cluster headache patients; 38% and 48% responded",
+   "url": "https://www.koreaherald.com/article/5198",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "Live Science: researchers hypothesize endorphins, the brain's natural painkillers, released during sex may numb migraine pain",
+   "url": "https://www.livescience.com/27642-sex-relieves-migraine-pain.html",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "Cleveland Clinic: headaches can happen during sex, at orgasm or right after (headache associated with sexual activity)",
+   "url": "https://health.clevelandclinic.org/orgasm-headache",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "Mayo Clinic: most sex headaches are nothing to worry about, but consult your health care provider right away if you get a headache during sexual activity, especially if it begins abruptly or it's your first headache of this type",
+   "url": "https://www.mayoclinic.com/health/sex-headaches/DS00645",
+   "fetched": "2026-12-14"
+  }
+ ],
+ "math": [
+  {
+   "expr": "60",
+   "expect": 60,
+   "note": "60% reported improvement (Hambach 2013)"
+  },
+  {
+   "expr": "33",
+   "expect": 33,
+   "note": "33% reported worsening (Hambach 2013)"
+  },
+  {
+   "expr": "2013",
+   "expect": 2013,
+   "note": "Cephalalgia 2013 (book title)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "on-screen 3-2-1 countdown (not a fact)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-18T18:30:00+05:30",
+  "instagram_caption": "Can sex help a migraine? Scientists actually asked 🧠 Guess the number before you watch.\n\nGerman neurologists surveyed hundreds of headache patients. Of the migraine patients who'd had sex during an attack, 60% said it helped (their best guess: endorphins, your brain's own painkillers). But 33% said it made it worse. It's one survey, and for some people sex actually causes headaches. A headache during sex that hits suddenly, or is your first one like it? See a doctor right away.\n\nAnd \"not tonight, I have a headache\"? Still a complete sentence.\n\nSources: Hambach et al., Cephalalgia (2013); Mayo Clinic; Cleveland Clinic.\n\nWhat was your guess?\n\n#docstick #sexeducation #migraine #bodyfacts #consent",
+  "youtube_title": "Can Sex Help a Migraine? Scientists Asked",
+  "youtube_description": "In a 2013 University of Münster survey, 60% of migraine patients who'd had sex during an attack said it helped, possibly thanks to endorphins, but 33% said it made things worse. It's one survey, and sex can also cause headaches: see a doctor right away for a headache during sex that starts suddenly or is your first of its kind. And \"not tonight, I have a headache\" is still a complete sentence.\n\nEducational only, not medical advice.\n\nSources:\n• Hambach et al., \"The impact of sexual activity on idiopathic headaches: an observational study\", Cephalalgia 2013 (fetched Dec 14, 2026)\n• Korea Herald / UPI summary of the study (fetched Dec 14, 2026)\n• Live Science, \"Sex Relieves Migraine Pain for Some\" (fetched Dec 14, 2026)\n• Mayo Clinic, \"Sex headaches\" (fetched Dec 14, 2026)\n• Cleveland Clinic, \"Can an Orgasm Cause a Headache?\" (fetched Dec 14, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Migraine #Shorts"
+ }
+}

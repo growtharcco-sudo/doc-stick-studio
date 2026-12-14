@@ -63,3 +63,4 @@ Everything else about the body
 - [x] (079) Kiss = 80 million bacteria, guess-the-number format (idea slot)
 - [x] (090) Sneezing at sexual thoughts + ACHOO sun sneeze (idea slot)
 - [x] (091) Testicle asymmetry + Greek statues got it wrong (McManus 1976, Ig Nobel 2002) (idea slot)
+- [x] (092) Sex vs migraine: 60% helped, 33% worse (Cephalalgia 2013), guess-the-number (idea slot)
