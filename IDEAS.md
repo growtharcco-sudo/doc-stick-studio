@@ -64,3 +64,4 @@ Everything else about the body
 - [x] (090) Sneezing at sexual thoughts + ACHOO sun sneeze (idea slot)
 - [x] (091) Testicle asymmetry + Greek statues got it wrong (McManus 1976, Ig Nobel 2002) (idea slot)
 - [x] (092) Sex vs migraine: 60% helped, 33% worse (Cephalalgia 2013), guess-the-number (idea slot)
+- [x] (093) Bacteria outnumber you 10 to 1? Luckey 1972 guess; PLOS Biol 2016: 38T bacteria vs 30T cells, about 1.3:1; toilet may flip it

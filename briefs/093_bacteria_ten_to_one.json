@@ -1,0 +1,51 @@
+{
+ "id": "093_bacteria_ten_to_one",
+ "beats": [
+  {"say": "Ten bacteria for every one of your cells?", "cap": "*10* BACTERIA FOR | EVERY *1* OF YOUR CELLS?", "pause": 0.3,
+   "show": {"kind": "hook",
+            "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["10 GERMS", "FOR EVERY", "1 OF YOU?"]}, "states": {"0+1.5": "crossed"}},
+            "prop2": {"name": "qmark", "size": 0.8, "slot": "high_left", "in": "none"}}},
+  {"say": "So you're basically a bacteria hotel?", "cap": "SO YOU'RE BASICALLY | A *BACTERIA HOTEL?*"},
+  {"say": "That claim got repeated for decades.", "cap": "THAT CLAIM GOT | REPEATED FOR *DECADES.*",
+   "show": {"kind": "explain", "prop": {"name": "book", "size": 1.3, "args": {"title": "1972"}},
+            "stamp": {"text": "ROUGH GUESS", "at": "1+0.6"}}},
+  {"say": "It traces back to a rough estimate from nineteen seventy two.", "cap": "IT TRACES BACK TO | A *ROUGH ESTIMATE* | FROM *1972.*"},
+  {"say": "In twenty sixteen, scientists did a proper recount.", "cap": "IN *2016,* SCIENTISTS | DID A PROPER *RECOUNT.*",
+   "show": {"kind": "explain", "prop": {"name": "microscope", "size": 1.2, "slot": "floor_center", "states": {"0+1.0": "look"}}}},
+  {"say": "For a typical man: about thirty eight trillion bacteria,", "cap": "FOR A TYPICAL MAN: | ABOUT *38 TRILLION* | BACTERIA,",
+   "show": {"kind": "pair", "left": {"name": "bacteria", "size": 1.7, "label": "38 TRILLION"},
+            "right": {"name": "heart", "size": 1.4, "label": "30 TRILLION"}, "right_at": "1"}},
+  {"say": "and about thirty trillion of his own cells.", "cap": "AND ABOUT *30 TRILLION* | OF HIS OWN CELLS."},
+  {"say": "That's about one point three to one.", "cap": "THAT'S ABOUT *1.3 TO 1.*",
+   "show": {"kind": "number", "number": {"value": 1.3, "decimals": 1, "suffix": " : 1", "color": "green"}}},
+  {"say": "Basically a tie.", "cap": "BASICALLY A *TIE.*"},
+  {"say": "So ten to one? Myth.", "cap": "SO *10 TO 1?* | *MYTH.*",
+   "show": {"kind": "verdict", "props": [{"name": "sign", "size": 1.35, "args": {"lines": ["10 GERMS", "FOR EVERY", "1 OF YOU"]}}], "pose": "shrug"}},
+  {"say": "And the researchers noted one more thing.", "cap": "AND THE RESEARCHERS | NOTED *ONE MORE THING.*",
+   "show": {"kind": "exit", "prop": {"name": "poop", "size": 1.1}, "leave_at": "2+0.3", "pose": "deadpan", "poses": {"2+0.5": "wave"}}},
+  {"say": "Each trip to the toilet may flip the ratio back in your favour.", "cap": "EACH TRIP TO THE *TOILET* | MAY FLIP THE RATIO | BACK IN *YOUR FAVOUR.*"},
+  {"say": "Congratulations. You're mostly you again.", "cap": "CONGRATULATIONS. | YOU'RE *MOSTLY YOU* AGAIN."}
+ ],
+ "cover": {"big": ["10 GERMS PER", "*1 OF YOU?*"]},
+ "sources": [
+  {"fact": "Sender, Fuchs and Milo, 'Revised Estimates for the Number of Human and Bacteria Cells in the Body', PLOS Biology 14(8): e1002533 (2016): total number of bacteria in the 70 kg reference man 3.8x10^13; human cells 3.0x10^13; updated B/H = 1.3 with 25% uncertainty, about 1:1, should replace the 10:1 or 100:1 values; the bacteria count behind 10:1 goes back to a back-of-the-envelope estimate (Luckey 1972)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/4991899", "fetched": "2026-12-15"},
+  {"fact": "Scientific American: reference man has about 30 trillion human cells and 39 trillion bacteria, ratio 1.3:1 with wide uncertainty; 10:1 came from a 1972 estimate by Thomas Luckey; authors: 'each defecation event may flip the ratio to favour human cells over bacteria'", "url": "https://www.scientificamerican.com/article/scientists-bust-myth-that-our-bodies-have-more-bacteria-than-human-cells/", "fetched": "2026-12-15"},
+  {"fact": "Science News (Jan 2016): about 40 trillion bacteria and 30 trillion human cells, 1.3 bacteria per human cell; 10:1 traces to a back-of-the-envelope calculation in a 1972 paper; 'each defecation event may flip the ratio to favor human cells over bacteria'", "url": "https://www.sciencenews.org/article/bodys-bacteria-dont-outnumber-human-cells-so-much-after-all", "fetched": "2026-12-15"}
+ ],
+ "math": [
+  {"expr": "10", "expect": 10, "note": "the old 10:1 claim (PLOS Biology 2016)"},
+  {"expr": "1972", "expect": 1972, "note": "Luckey 1972 estimate (Scientific American, Science News)"},
+  {"expr": "2016", "expect": 2016, "note": "Sender, Fuchs and Milo, PLOS Biology 2016"},
+  {"expr": "3.8e13 / 1e12", "expect": 38, "note": "3.8x10^13 bacteria = 38 trillion (PLOS Biology)"},
+  {"expr": "3.0e13 / 1e12", "expect": 30, "note": "3.0x10^13 human cells = 30 trillion (PLOS Biology)"},
+  {"expr": "round(38 / 30, 1)", "expect": 1.3, "note": "B/H about 1.3 (PLOS Biology)"},
+  {"expr": "1", "expect": 1, "note": "the 1 in 1.3 to 1 and 10 for every 1"}
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-15T07:30:00+05:30",
+  "instagram_caption": "10 bacteria for every one of your cells? 🦠\n\nThat claim got repeated for decades, and it traces back to a rough estimate from 1972. In 2016, scientists did a proper recount: a typical man carries about 38 trillion bacteria and about 30 trillion of his own cells. That's about 1.3 to 1, basically a tie.\n\nAnd the researchers noted that each trip to the toilet may flip the ratio back in your favour. You're mostly you again.\n\nSources: Sender, Fuchs and Milo, PLOS Biology (2016); Scientific American; Science News.\n\nWhich body 'fact' did you believe the longest?\n\n#docstick #microbiome #bodyfacts #mythbusting #science",
+  "youtube_title": "Are You Really 10 Times More Bacteria Than Human?",
+  "youtube_description": "For decades people said bacteria outnumber our own cells 10 to 1, a figure that traces back to a rough 1972 estimate. A 2016 recount in PLOS Biology found a typical man has about 38 trillion bacteria and about 30 trillion human cells, roughly 1.3 to 1. The researchers even noted that each trip to the toilet may flip the ratio in favour of human cells.\n\nEducational only, not medical advice.\n\nSources:\n• Sender, Fuchs and Milo, \"Revised Estimates for the Number of Human and Bacteria Cells in the Body\", PLOS Biology 2016 (fetched Dec 15, 2026)\n• Scientific American, \"Scientists Bust Myth That Our Bodies Have More Bacteria Than Human Cells\" (fetched Dec 15, 2026)\n• Science News, \"Body's bacteria don't outnumber human cells so much after all\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Microbiome #BodyFacts #Shorts"
+ }
+}
