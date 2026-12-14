@@ -1,0 +1,189 @@
+{
+ "id": "094_pull_out_myth",
+ "beats": [
+  {
+   "say": "Pulling out is a hundred percent safe?",
+   "cap": "PULLING OUT IS | *100%* SAFE?",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "PULLING OUT",
+       "= 100%",
+       "SAFE?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "qmark",
+     "size": 0.8,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "Not even close.",
+   "cap": "NOT EVEN *CLOSE.*"
+  },
+  {
+   "say": "In real life, about twenty two in every hundred people relying on it get pregnant within a year.",
+   "cap": "IN REAL LIFE, ABOUT *22* | IN EVERY *100* PEOPLE | RELYING ON IT GET PREGNANT | WITHIN A *YEAR.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 22,
+     "line1": "PREGNANT",
+     "line2": "IN A YEAR"
+    },
+    "left": {
+     "name": "calendar",
+     "args": {
+      "top": "YEAR",
+      "big": "1"
+     }
+    }
+   }
+  },
+  {
+   "say": "That's about one in five.",
+   "cap": "THAT'S ABOUT | *1 IN 5.*"
+  },
+  {
+   "say": "Even done perfectly, it's about four in a hundred.",
+   "cap": "EVEN DONE *PERFECTLY,* | IT'S ABOUT *4 IN 100.*"
+  },
+  {
+   "say": "Why? Pre-cum can carry a little sperm in some people.",
+   "cap": "WHY? *PRE-CUM* CAN CARRY | A LITTLE *SPERM* | IN SOME PEOPLE.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sperm",
+     "size": 1.4,
+     "args": {
+      "count": 2
+     }
+    }
+   }
+  },
+  {
+   "say": "And pulling out on time doesn't stop that.",
+   "cap": "AND PULLING OUT *ON TIME* | DOESN'T STOP THAT."
+  },
+  {
+   "say": "It also does nothing against sexually transmitted infections.",
+   "cap": "IT ALSO DOES *NOTHING* | AGAINST SEXUALLY | TRANSMITTED *INFECTIONS.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "STI",
+       "SHIELD?"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "NONE",
+     "at": "0+1.4"
+    }
+   }
+  },
+  {
+   "say": "So, is it a method? Technically.",
+   "cap": "SO, IS IT A *METHOD?* | *TECHNICALLY.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "PULLING OUT",
+        "= 100%",
+        "SAFE"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "But one in five isn't a safety net.",
+   "cap": "BUT *1 IN 5* | ISN'T A SAFETY NET."
+  },
+  {
+   "say": "It's baby shower odds.",
+   "cap": "IT'S *BABY SHOWER* | ODDS."
+  }
+ ],
+ "cover": {
+  "big": [
+   "PULLING OUT",
+   "*100% SAFE?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Planned Parenthood, 'How effective is the pull out method?': for every 100 people who use the pull out method perfectly, 4 will get pregnant; about 22 out of 100 people who use withdrawal get pregnant every year, that's about 1 in 5; works about 78% of the time overall; some people may have a tiny bit of sperm in their pre-cum; pulling out doesn't protect against STDs",
+   "url": "https://www.plannedparenthood.org/learn/birth-control/withdrawal-pull-out-method/how-effective-is-withdrawal-method-pulling-out",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "CDC MMWR Recommendations and Reports 63(RR-4), 2014, Appendix D 'Contraceptive Effectiveness': percentage of women experiencing an unintended pregnancy during the first year of use, withdrawal: typical use 22, perfect use 4",
+   "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr6304a5.htm",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Guttmacher Institute, 'Contraceptive Effectiveness in the United States': male and internal condoms are the only contraceptive methods that both prevent pregnancy and protect against STIs, including HIV",
+   "url": "https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "the myth on the sign"
+  },
+  {
+   "expr": "22",
+   "expect": 22,
+   "note": "typical use: 22 in 100 per year (CDC MMWR 2014, Planned Parenthood)"
+  },
+  {
+   "expr": "round(100 / 22)",
+   "expect": 5,
+   "note": "22 in 100 is about 1 in 5 (Planned Parenthood)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "the 1 in '1 in 5' and the 1 year"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "perfect use: 4 in 100 (CDC MMWR 2014, Planned Parenthood)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-15T23:30:00+05:30",
+  "instagram_caption": "Pulling out is 100% safe? 🙅\n\nNot even close. In real life, about 22 in every 100 people relying on withdrawal get pregnant within a year, about 1 in 5. Even done perfectly it's about 4 in 100, partly because pre-cum can carry a little sperm in some people. And it does nothing against STIs.\n\nIt's technically a method. But 1 in 5 isn't a safety net, it's baby shower odds.\n\nSources: CDC (MMWR 2014); Planned Parenthood; Guttmacher Institute.\n\nWhat's the biggest birth control myth you heard growing up?\n\n#docstick #sexeducation #contraception #mythbusting #sexualhealth",
+  "youtube_title": "Is Pulling Out Really Safe? The Real Numbers",
+  "youtube_description": "With typical use, about 22 in every 100 people relying on withdrawal (pulling out) get pregnant within a year, about 1 in 5. With perfect use it's about 4 in 100, partly because pre-ejaculate can carry some sperm in some people. Withdrawal also gives no protection against STIs; condoms are the only methods that do both.\n\nEducational only, not medical advice.\n\nSources:\n• CDC, \"Appendix D: Contraceptive Effectiveness\", MMWR Recommendations and Reports 2014 (fetched Dec 15, 2026)\n• Planned Parenthood, \"How effective is the pull out method?\" (fetched Dec 15, 2026)\n• Guttmacher Institute, \"Contraceptive Effectiveness in the United States\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Contraception #Shorts"
+ }
+}

@@ -65,3 +65,4 @@ Everything else about the body
 - [x] (091) Testicle asymmetry + Greek statues got it wrong (McManus 1976, Ig Nobel 2002) (idea slot)
 - [x] (092) Sex vs migraine: 60% helped, 33% worse (Cephalalgia 2013), guess-the-number (idea slot)
 - [x] (093) Bacteria outnumber you 10 to 1? Luckey 1972 guess; PLOS Biol 2016: 38T bacteria vs 30T cells, about 1.3:1; toilet may flip it
+- [x] (094) Pulling out 100% safe? CDC/Planned Parenthood: 22 in 100 a year typical (1 in 5), 4 perfect; pre-cum; no STI protection
