@@ -1,0 +1,219 @@
+{
+ "id": "096_sex_every_night_myth",
+ "beats": [
+  {
+   "say": "Everyone else is having sex every night?",
+   "cap": "EVERYONE ELSE IS | HAVING SEX *EVERY NIGHT?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "EVERYONE",
+       "DOES IT",
+       "NIGHTLY?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "calendar",
+     "size": 0.8,
+     "slot": "high_left",
+     "in": "none",
+     "args": {
+      "top": "NIGHTS",
+      "big": "365"
+     }
+    }
+   }
+  },
+  {
+   "say": "Movies say yes. The data says no.",
+   "cap": "MOVIES SAY *YES.* | THE DATA SAYS *NO.*"
+  },
+  {
+   "say": "A national survey asked over twenty six thousand American adults.",
+   "cap": "A NATIONAL SURVEY ASKED | OVER *26,000* | AMERICAN ADULTS.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.3,
+     "args": {
+      "title": "SURVEY"
+     }
+    },
+    "stamp": {
+     "text": "26,620 ADULTS",
+     "at": "0+1.6"
+    }
+   }
+  },
+  {
+   "say": "Between twenty ten and twenty fourteen, the average adult had sex about fifty four times a year.",
+   "cap": "BETWEEN *2010 AND 2014,* | THE AVERAGE ADULT HAD SEX | ABOUT *54 TIMES* A YEAR.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 54,
+     "suffix": " / YEAR",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "That's roughly once a week. Not every night.",
+   "cap": "THAT'S ROUGHLY | *ONCE A WEEK.* | NOT EVERY NIGHT."
+  },
+  {
+   "say": "People in their twenties: more than eighty times a year.",
+   "cap": "PEOPLE IN THEIR *TWENTIES:* | MORE THAN *80* | TIMES A YEAR.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "AGE 20-29",
+      "big": "80+"
+     }
+    },
+    "right": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "AGE 65",
+      "big": "20"
+     }
+    },
+    "right_at": "1"
+   }
+  },
+  {
+   "say": "By sixty five: about twenty.",
+   "cap": "BY *65:* | ABOUT *20.*"
+  },
+  {
+   "say": "So every night? Myth.",
+   "cap": "SO EVERY NIGHT? | *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "EVERYONE",
+        "DOES IT",
+        "NIGHTLY"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "If you're not doing it nightly, you're not behind.",
+   "cap": "IF YOU'RE NOT DOING IT | NIGHTLY, YOU'RE | *NOT BEHIND.*"
+  },
+  {
+   "say": "You're average. Like everyone who says otherwise.",
+   "cap": "YOU'RE *AVERAGE.* | LIKE EVERYONE WHO | SAYS *OTHERWISE.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX EVERY",
+   "*NIGHT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Twenge, Sherman and Wells, 'Declines in Sexual Frequency among American Adults, 1989-2014', Archives of Sexual Behavior 2017;46(8):2389-2401: nationally representative General Social Survey, N = 26,620, 1989-2014; about nine fewer times per year in the early 2010s compared to the late 1990s",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28265779",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "APA Monitor, 'By the numbers: What's happening in the bedroom?' (June 2017), citing Twenge, Sherman and Wells 2017: 54 = the number of times per year the average American adult had sex between 2010 and 2014, a decrease from 60 between 1989 and 1994; representative sample of 26,620 U.S. adults",
+   "url": "https://www.apa.org/monitor/2017/06/numbers",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Florida Atlantic University news release (Mar 7, 2017): representative sample of 26,620 American adults from 1989-2014 (General Social Survey); more than 80 times a year for people in their 20s, about 60 times a year by 45, and 20 times a year by 65",
+   "url": "https://www.fau.edu/newsdesk/articles/sex-study.php",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "365",
+   "expect": 365,
+   "note": "every night for a year (the myth on the calendar)"
+  },
+  {
+   "expr": "26620 > 26000",
+   "expect": true,
+   "note": "N = 26,620 (PubMed, APA, FAU)"
+  },
+  {
+   "expr": "26620",
+   "expect": 26620,
+   "note": "survey size (PubMed)"
+  },
+  {
+   "expr": "54",
+   "expect": 54,
+   "note": "average adult 2010 to 2014 (APA Monitor)"
+  },
+  {
+   "expr": "round(54 / 52)",
+   "expect": 1,
+   "note": "54 a year is roughly once a week (52 weeks)"
+  },
+  {
+   "expr": "54 < 365",
+   "expect": true,
+   "note": "not every night"
+  },
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "people in their 20s: more than 80 a year (FAU)"
+  },
+  {
+   "expr": "65",
+   "expect": 65,
+   "note": "age 65 (FAU)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "about 20 a year by 65 (FAU)"
+  },
+  {
+   "expr": "2010",
+   "expect": 2010,
+   "note": "period 2010 to 2014 (APA)"
+  },
+  {
+   "expr": "2014",
+   "expect": 2014,
+   "note": "period 2010 to 2014 (APA)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-16T23:30:00+05:30",
+  "instagram_caption": "Everyone else is having sex every night? 🛏️\n\nMovies say yes, the data says no. A national survey of 26,620 American adults found that in 2010 to 2014 the average adult had sex about 54 times a year: roughly once a week. People in their 20s: more than 80 times a year. By 65: about 20.\n\nIf you're not doing it nightly, you're not behind. You're average, like everyone who says otherwise.\n\nSources: Twenge, Sherman and Wells, Archives of Sexual Behavior (2017); APA Monitor; Florida Atlantic University.\n\nWhat number did you think the average was?\n\n#docstick #sexeducation #relationships #mythbusting #science",
+  "youtube_title": "Is Everyone Having Sex Every Night? What the Data Says",
+  "youtube_description": "A study of 26,620 American adults in the General Social Survey found that in 2010 to 2014 the average adult had sex about 54 times a year, roughly once a week. People in their 20s averaged more than 80 times a year, and people around 65 about 20.\n\nEducational only, not medical advice.\n\nSources:\n• Twenge, Sherman and Wells, \"Declines in Sexual Frequency among American Adults, 1989-2014\", Archives of Sexual Behavior 2017 (fetched Dec 15, 2026)\n• APA Monitor, \"By the numbers: What's happening in the bedroom?\" (fetched Dec 15, 2026)\n• Florida Atlantic University, \"Americans Are Having Less Sex than Ever Before Study Shows\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Relationships #Shorts"
+ }
+}

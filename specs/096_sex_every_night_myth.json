@@ -1,0 +1,462 @@
+{
+ "id": "096_sex_every_night_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Everyone else is having sex every night?",
+   "cap": "EVERYONE ELSE IS | HAVING SEX *EVERY NIGHT?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Movies say yes. The data says no.",
+   "cap": "MOVIES SAY *YES.* | THE DATA SAYS *NO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A national survey asked over twenty six thousand American adults.",
+   "cap": "A NATIONAL SURVEY ASKED | OVER *26,000* | AMERICAN ADULTS.",
+   "pause": 0.45
+  },
+  {
+   "say": "Between twenty ten and twenty fourteen, the average adult had sex about fifty four times a year.",
+   "cap": "BETWEEN *2010 AND 2014,* | THE AVERAGE ADULT HAD SEX | ABOUT *54 TIMES* A YEAR.",
+   "pause": 0.2
+  },
+  {
+   "say": "That's roughly once a week. Not every night.",
+   "cap": "THAT'S ROUGHLY | *ONCE A WEEK.* | NOT EVERY NIGHT.",
+   "pause": 0.45
+  },
+  {
+   "say": "People in their twenties: more than eighty times a year.",
+   "cap": "PEOPLE IN THEIR *TWENTIES:* | MORE THAN *80* | TIMES A YEAR.",
+   "pause": 0.2
+  },
+  {
+   "say": "By sixty five: about twenty.",
+   "cap": "BY *65:* | ABOUT *20.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So every night? Myth.",
+   "cap": "SO EVERY NIGHT? | *MYTH.*",
+   "pause": 0.2
+  },
+  {
+   "say": "If you're not doing it nightly, you're not behind.",
+   "cap": "IF YOU'RE NOT DOING IT | NIGHTLY, YOU'RE | *NOT BEHIND.*",
+   "pause": 0.2
+  },
+  {
+   "say": "You're average. Like everyone who says otherwise.",
+   "cap": "YOU'RE *AVERAGE.* | LIKE EVERYONE WHO | SAYS *OTHERWISE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "EVERYONE",
+       "DOES IT",
+       "NIGHTLY?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 500,
+     "y": 830,
+     "s": 0.8,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "NIGHTS",
+      "big": "365"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "SURVEY"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "26,620 ADULTS",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      2,
+      1.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 54,
+      "suffix": " / YEAR",
+      "color": "green"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 520,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_left",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "AGE 20-29",
+      "big": "80+"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "AGE 65",
+      "big": "20"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       7,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "EVERYONE",
+       "DOES IT",
+       "NIGHTLY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX EVERY",
+   "*NIGHT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Twenge, Sherman and Wells, 'Declines in Sexual Frequency among American Adults, 1989-2014', Archives of Sexual Behavior 2017;46(8):2389-2401: nationally representative General Social Survey, N = 26,620, 1989-2014; about nine fewer times per year in the early 2010s compared to the late 1990s",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28265779",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "APA Monitor, 'By the numbers: What's happening in the bedroom?' (June 2017), citing Twenge, Sherman and Wells 2017: 54 = the number of times per year the average American adult had sex between 2010 and 2014, a decrease from 60 between 1989 and 1994; representative sample of 26,620 U.S. adults",
+   "url": "https://www.apa.org/monitor/2017/06/numbers",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Florida Atlantic University news release (Mar 7, 2017): representative sample of 26,620 American adults from 1989-2014 (General Social Survey); more than 80 times a year for people in their 20s, about 60 times a year by 45, and 20 times a year by 65",
+   "url": "https://www.fau.edu/newsdesk/articles/sex-study.php",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "365",
+   "expect": 365,
+   "note": "every night for a year (the myth on the calendar)"
+  },
+  {
+   "expr": "26620 > 26000",
+   "expect": true,
+   "note": "N = 26,620 (PubMed, APA, FAU)"
+  },
+  {
+   "expr": "26620",
+   "expect": 26620,
+   "note": "survey size (PubMed)"
+  },
+  {
+   "expr": "54",
+   "expect": 54,
+   "note": "average adult 2010 to 2014 (APA Monitor)"
+  },
+  {
+   "expr": "round(54 / 52)",
+   "expect": 1,
+   "note": "54 a year is roughly once a week (52 weeks)"
+  },
+  {
+   "expr": "54 < 365",
+   "expect": true,
+   "note": "not every night"
+  },
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "people in their 20s: more than 80 a year (FAU)"
+  },
+  {
+   "expr": "65",
+   "expect": 65,
+   "note": "age 65 (FAU)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "about 20 a year by 65 (FAU)"
+  },
+  {
+   "expr": "2010",
+   "expect": 2010,
+   "note": "period 2010 to 2014 (APA)"
+  },
+  {
+   "expr": "2014",
+   "expect": 2014,
+   "note": "period 2010 to 2014 (APA)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-16T23:30:00+05:30",
+  "instagram_caption": "Everyone else is having sex every night? 🛏️\n\nMovies say yes, the data says no. A national survey of 26,620 American adults found that in 2010 to 2014 the average adult had sex about 54 times a year: roughly once a week. People in their 20s: more than 80 times a year. By 65: about 20.\n\nIf you're not doing it nightly, you're not behind. You're average, like everyone who says otherwise.\n\nSources: Twenge, Sherman and Wells, Archives of Sexual Behavior (2017); APA Monitor; Florida Atlantic University.\n\nWhat number did you think the average was?\n\n#docstick #sexeducation #relationships #mythbusting #science",
+  "youtube_title": "Is Everyone Having Sex Every Night? What the Data Says",
+  "youtube_description": "A study of 26,620 American adults in the General Social Survey found that in 2010 to 2014 the average adult had sex about 54 times a year, roughly once a week. People in their 20s averaged more than 80 times a year, and people around 65 about 20.\n\nEducational only, not medical advice.\n\nSources:\n• Twenge, Sherman and Wells, \"Declines in Sexual Frequency among American Adults, 1989-2014\", Archives of Sexual Behavior 2017 (fetched Dec 15, 2026)\n• APA Monitor, \"By the numbers: What's happening in the bedroom?\" (fetched Dec 15, 2026)\n• Florida Atlantic University, \"Americans Are Having Less Sex than Ever Before Study Shows\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Relationships #Shorts"
+ }
+}

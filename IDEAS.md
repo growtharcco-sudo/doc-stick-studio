@@ -67,3 +67,4 @@ Everything else about the body
 - [x] (093) Bacteria outnumber you 10 to 1? Luckey 1972 guess; PLOS Biol 2016: 38T bacteria vs 30T cells, about 1.3:1; toilet may flip it
 - [x] (094) Pulling out 100% safe? CDC/Planned Parenthood: 22 in 100 a year typical (1 in 5), 4 perfect; pre-cum; no STI protection
 - [x] (095) Sugar makes kids hyper? JAMA 1995: 23 blinded studies, no effect; Hoover and Milich 1994: 35 boys all placebo, 'sugar' mothers saw hyper
+- [x] (096) Everyone has sex every night? GSS 26,620 adults: about 54 a year (2010 to 2014), 20s 80+, age 65 about 20 (Twenge 2017)
