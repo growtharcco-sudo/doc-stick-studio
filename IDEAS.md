@@ -3,7 +3,7 @@
 Sex ed / relationships (about 1 in 3)
 - [x] Ancient Egypt's crocodile poop birth control (001)
 - [x] Testicles: the built-in air conditioner (002)
-- [ ] Sperm can't swim straight: they spin like a corkscrew (NOTE: the 2020 Bristol 3D study was retracted in 2021, do not use)
+- [x] RETRACTED, never use: sperm spin like a corkscrew (2020 Bristol 3D study retracted May 2021)
 - [x] The egg chooses: eggs release chemicals that attract some sperm over others (011)
 - [x] Period myths: Romans thought period blood soured wine and dulled mirrors (Pliny the Elder) (007)
 - [ ] Your heart rate during a kiss / kissing burns calories (check the real number)
@@ -62,3 +62,4 @@ Everything else about the body
 - [x] (078) Condoms 100%? NHS: up to 98% used correctly, about 82% when not, around 1 in 5 a year
 - [x] (079) Kiss = 80 million bacteria, guess-the-number format (idea slot)
 - [x] (090) Sneezing at sexual thoughts + ACHOO sun sneeze (idea slot)
+- [x] (091) Testicle asymmetry + Greek statues got it wrong (McManus 1976, Ig Nobel 2002) (idea slot)

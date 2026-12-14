@@ -1,0 +1,210 @@
+{
+ "id": "091_greek_statue_balls",
+ "beats": [
+  {
+   "say": "Your balls are the same height? Almost never.",
+   "cap": "YOUR BALLS ARE THE | SAME HEIGHT? | *ALMOST NEVER.*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "BALLS =",
+       "SAME HEIGHT?"
+      ]
+     },
+     "states": {
+      "0+1.8": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "The left one usually hangs lower. And one is often a little bigger.",
+   "cap": "THE *LEFT ONE* USUALLY | HANGS LOWER. AND ONE IS | OFTEN A *LITTLE BIGGER.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "bouncy_balls",
+     "slot": "floor_center",
+     "size": 1.2,
+     "args": {
+      "color": "grey"
+     }
+    },
+    "stamp": {
+     "text": "NORMAL",
+     "slot": "high",
+     "at": "1+0.3",
+     "size": 90
+    }
+   }
+  },
+  {
+   "say": "And in most right-handed men, the higher one is the bigger one.",
+   "cap": "AND IN MOST RIGHT-HANDED MEN, | THE *HIGHER ONE* | IS THE *BIGGER ONE.*"
+  },
+  {
+   "say": "Ancient Greek sculptors noticed one hangs lower.",
+   "cap": "ANCIENT *GREEK SCULPTORS* | NOTICED ONE | HANGS LOWER.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "greek_bust",
+     "slot": "floor_center",
+     "size": 1.1,
+     "states": {
+      "2+0.4": "crack"
+     }
+    },
+    "stamp": {
+     "text": "WRONG",
+     "slot": "high",
+     "at": "2+0.4",
+     "size": 100
+    }
+   }
+  },
+  {
+   "say": "So they carved the lower one bigger.",
+   "cap": "SO THEY CARVED | THE *LOWER ONE* BIGGER."
+  },
+  {
+   "say": "Wrong.",
+   "cap": "*WRONG.*"
+  },
+  {
+   "say": "In nineteen seventy six, a scientist checked a hundred and seven ancient statues.",
+   "cap": "IN 1976, A SCIENTIST | CHECKED *107* | *ANCIENT STATUES.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 107,
+     "suffix": " STATUES"
+    }
+   }
+  },
+  {
+   "say": "Same mistake, again and again. He won an Ig Nobel Prize for it.",
+   "cap": "SAME MISTAKE, | AGAIN AND AGAIN. | HE WON AN *IG NOBEL PRIZE.*"
+  },
+  {
+   "say": "So why does one hang lower?",
+   "cap": "SO WHY DOES | ONE *HANG LOWER?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "question": [
+     "SO WHY IS",
+     "ONE LOWER?"
+    ]
+   }
+  },
+  {
+   "say": "One idea: the blood vessels drain differently on each side. Still debated.",
+   "cap": "ONE IDEA: THE *BLOOD VESSELS* | DRAIN DIFFERENTLY | ON EACH SIDE. *STILL DEBATED.*"
+  },
+  {
+   "say": "But a new lump, swelling, or pain? See a doctor.",
+   "cap": "BUT A *NEW LUMP,* | SWELLING, OR PAIN? | *SEE A DOCTOR.*",
+   "show": {
+    "kind": "explain",
+    "prop": "warning",
+    "stamp": {
+     "text": "SEE A DOCTOR",
+     "at": "0+1.8",
+     "size": 56
+    }
+   }
+  },
+  {
+   "say": "So if yours don't match,",
+   "cap": "SO IF YOURS | *DON'T MATCH,*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "BALLS =",
+        "SAME HEIGHT"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "congrats. You're more accurate than a Greek statue.",
+   "cap": "CONGRATS. YOU'RE MORE | ACCURATE THAN A | *GREEK STATUE.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "GREEK STATUES",
+   "*GOT THIS WRONG*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: it's normal for one testicle to be a little bigger than the other; one may hang a little lower",
+   "url": "https://my.clevelandclinic.org/health/body/23964-testicles",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "Elsevier Complete Anatomy: the left testis normally lies lower than the right; the left testicular vein drains into the left renal vein, the right directly into the inferior vena cava",
+   "url": "https://www.elsevier.com/resources/anatomy/urogenital-system/male-genital-system/testis-lateral-part-left/25407",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "McManus, Nature 1976: in right-handed subjects the right testis tends to be higher; in cadavers the right (higher) testicle was also heavier and larger",
+   "url": "https://www.nature.com/articles/259426a0.pdf",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "Stewart, Nature 1976: ancient artists noticed the right testis is usually higher and inferred (apparently incorrectly) that the other ought to be larger",
+   "url": "https://www.nature.com/articles/262155a0.pdf",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "CMAJ 2002: Chris McManus examined 107 antique sculptures; Greek sculptures show left testicles lower and larger, though the right is usually higher and larger; he won the 2002 Ig Nobel Prize for Medicine for his 1976 Nature letter",
+   "url": "https://www.cmaj.ca/content/167/12/1340",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "KidsHealth (Nemours): one testicle being lower or slightly larger is normal; tell a doctor about pain, swelling or lumps",
+   "url": "https://kidshealth.org/en/kids/one-lower.html",
+   "fetched": "2026-12-14"
+  },
+  {
+   "fact": "Thermal asymmetry study (PubMed): left scrotal temperature higher; reasons for asymmetry still discussed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17623724/",
+   "fetched": "2026-12-14"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1976",
+   "expect": 1976,
+   "note": "McManus Nature letter"
+  },
+  {
+   "expr": "107",
+   "expect": 107,
+   "note": "antique sculptures examined (CMAJ)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-17T18:30:00+05:30",
+  "instagram_caption": "Your balls are the same height? Almost never 🏛️\n\nThe left one usually hangs lower, and one is often a little bigger: totally normal. In right-handed men, the higher one tends to be the bigger one.\n\nThe crazy part: ancient Greek sculptors noticed one hangs lower, assumed the lower one was bigger, and carved it that way. Wrong. In 1976 a scientist checked 107 ancient statues, found the same mistake again and again, and later won an Ig Nobel Prize for it.\n\nA new lump, swelling or pain? See a doctor.\n\nSources: Nature (1976), CMAJ (2002), Cleveland Clinic, KidsHealth.\n\nDid you know ancient statues got this wrong?\n\n#docstick #menshealth #bodyfacts #history #weirdscience",
+  "youtube_title": "Ancient Greek Statues Got Men's Balls Wrong",
+  "youtube_description": "It's normal for testicles to differ: the left usually hangs lower and one is often a little bigger. In right-handed men the higher one tends to be the bigger one. Ancient Greek sculptors assumed the lower one was bigger and carved it that way; in 1976 Chris McManus checked 107 ancient statues and found the mistake, later winning a 2002 Ig Nobel Prize. See a doctor for a new lump, swelling or pain.\n\nEducational only, not medical advice.\n\nSources:\n• McManus, \"Scrotal asymmetry in man and in ancient sculpture\", Nature 1976 (fetched Dec 14, 2026)\n• Stewart, \"Scrotal asymmetry: an appendix\", Nature 1976 (fetched Dec 14, 2026)\n• CMAJ 2002, Ig Nobel Prizes report (fetched Dec 14, 2026)\n• Cleveland Clinic, \"Testicles\" (fetched Dec 14, 2026)\n• Elsevier Complete Anatomy, \"Testis\" (fetched Dec 14, 2026)\n• KidsHealth, \"Is It Normal for One Testicle to Be Lower Than the Other?\" (fetched Dec 14, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #History #Shorts"
+ }
+}

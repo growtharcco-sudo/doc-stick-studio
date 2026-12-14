@@ -1467,3 +1467,28 @@ def tissue_box(c, st):
             ang = math.radians(-160 + i * 16); r = 60 + 160 * k
             c.arc(r * math.cos(ang), -200 + r * math.sin(ang) * 0.6, 9 * (1 - k) + 2, 0, 2 * math.pi)
             c.set_source_rgba(0.45, 0.70, 0.95, 1 - k); c.fill()
+
+
+@prop("greek_bust", (-120, -330, 120, 0), "ground",
+      "white marble ancient Greek bust (curly-haired head and shoulders, no body) on a fluted column plinth. state 'crack' = a crack line runs across the plinth")
+def greek_bust(c, st):
+    marble, shade = (0.96, 0.95, 0.92), (0.82, 0.80, 0.76)
+    rrect(c, -95, -20, 190, 20, 4); fillstroke(c, shade, INK, 6)                             # base
+    c.rectangle(-70, -190, 140, 170); fillstroke(c, marble, INK, 6)                          # column
+    for x in (-40, -13, 13, 40):
+        c.move_to(x, -180); c.line_to(x, -30); stroke(c, shade, 6)                           # flutes
+    rrect(c, -95, -210, 190, 22, 4); fillstroke(c, shade, INK, 6)                            # capital
+    c.move_to(-80, -210); c.curve_to(-80, -250, -40, -258, 0, -258); c.curve_to(40, -258, 80, -250, 80, -210)
+    c.close_path(); fillstroke(c, marble, INK, 6)                                            # shoulders
+    c.arc(0, -290, 42, 0, 2 * math.pi); fillstroke(c, marble, INK, 6)                        # head
+    for i in range(7):
+        a = math.radians(200 + i * 23); c.arc(48 * math.cos(a), -290 + 48 * math.sin(a), 13, 0, 2 * math.pi)
+        fillstroke(c, marble, INK, 4)                                                        # curls
+    for sx in (-1, 1):
+        c.move_to(sx * 18, -292); c.line_to(sx * 8, -292); stroke(c, INK, 4)                 # blank eyes
+    c.move_to(-10, -270); c.curve_to(-4, -266, 4, -266, 10, -270); stroke(c, INK, 4)
+    if st.state == "crack":
+        k = clamp(st.since / 0.3)
+        c.move_to(-70, -150); pts = [(-40, -120), (-20, -140), (10, -100), (35, -118), (70, -80)]
+        for (x, y) in pts[:max(1, int(len(pts) * k))]: c.line_to(x, y)
+        stroke(c, INK, 6)
