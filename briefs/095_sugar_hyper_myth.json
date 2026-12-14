@@ -1,0 +1,181 @@
+{
+ "id": "095_sugar_hyper_myth",
+ "beats": [
+  {
+   "say": "Sugar makes kids hyper?",
+   "cap": "SUGAR MAKES | KIDS *HYPER?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SUGAR",
+       "RUSH?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "ice_cream",
+     "size": 0.8,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "Every parent swears by it.",
+   "cap": "EVERY PARENT | *SWEARS* BY IT."
+  },
+  {
+   "say": "In nineteen ninety five, researchers pooled twenty three studies.",
+   "cap": "IN *1995,* RESEARCHERS | POOLED *23 STUDIES.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.3,
+     "args": {
+      "title": "JAMA 1995"
+     }
+    },
+    "stamp": {
+     "text": "DOUBLE BLIND",
+     "at": "1+0.4"
+    }
+   }
+  },
+  {
+   "say": "Some kids got sugar, some got a sweetener, and nobody knew which.",
+   "cap": "SOME KIDS GOT *SUGAR,* | SOME GOT A *SWEETENER,* | AND NOBODY KNEW WHICH."
+  },
+  {
+   "say": "Result: sugar did not affect their behavior or thinking.",
+   "cap": "RESULT: SUGAR | DID *NOT* AFFECT | THEIR BEHAVIOR | OR THINKING.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "EFFECT?"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "NONE FOUND",
+     "at": "0+2.2"
+    }
+   }
+  },
+  {
+   "say": "A tiny effect in some kids can't be fully ruled out.",
+   "cap": "A *TINY* EFFECT IN SOME KIDS | CAN'T BE FULLY RULED OUT."
+  },
+  {
+   "say": "Then came the best experiment.",
+   "cap": "THEN CAME THE | *BEST* EXPERIMENT.",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "question": [
+     "I HAD",
+     "NO SUGAR!"
+    ]
+   }
+  },
+  {
+   "say": "Thirty five boys. Every single one got a sweetener. Zero sugar.",
+   "cap": "*35* BOYS. EVERY SINGLE ONE | GOT A SWEETENER. | *ZERO SUGAR.*"
+  },
+  {
+   "say": "But some mothers were told: big dose of sugar.",
+   "cap": "BUT SOME MOTHERS | WERE TOLD: | *BIG DOSE OF SUGAR.*"
+  },
+  {
+   "say": "Those mothers rated their sons as more hyperactive.",
+   "cap": "THOSE MOTHERS RATED | THEIR SONS AS | MORE *HYPERACTIVE.*"
+  },
+  {
+   "say": "So the sugar rush?",
+   "cap": "SO THE *SUGAR RUSH?*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "SUGAR",
+        "RUSH"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Mostly in the parents' heads.",
+   "cap": "MOSTLY IN THE | *PARENTS' HEADS.*"
+  },
+  {
+   "say": "The kids were just being kids.",
+   "cap": "THE KIDS WERE JUST | *BEING KIDS.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SUGAR MAKES",
+   "KIDS *HYPER?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Wolraich, Wilson and White, 'The effect of sugar on behavior or cognition in children. A meta-analysis', JAMA 1995;274(20):1617-21: sixteen reports met the inclusion criteria for a total of 23 within-subject design studies; required a placebo (artificial sweetener) with subjects, parents and research staff blinded; sugar does not affect the behavior or cognitive performance of children; a small effect of sugar or effects on subsets of children cannot be ruled out",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7474248/",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Hoover and Milich, 'Effects of sugar ingestion expectancies on mother-child interactions' (1994): thirty-five 5- to 7-year-old boys reported by their mothers to be behaviorally sugar sensitive; all children actually received the placebo (aspartame); mothers in the sugar expectancy condition were told their children had received a large dose of sugar and rated their children as significantly more hyperactive",
+   "url": "https://uknowledge.uky.edu/psychology_facpub/13",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Medical News Today, 'Medical myths: Does sugar make children hyperactive?': JAMA 1995 meta-analysis of 23 experiments across 16 papers found sugar does not affect behavior or cognitive performance; 1994 study of 35 boys aged 5 to 7, all given a placebo, half the mothers told sugar, who rated their sons as more hyperactive",
+   "url": "https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1995",
+   "expect": 1995,
+   "note": "JAMA meta-analysis year (PubMed)"
+  },
+  {
+   "expr": "23",
+   "expect": 23,
+   "note": "23 within-subject studies from 16 reports (PubMed)"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "35 boys aged 5 to 7 (Hoover and Milich 1994)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-16T07:30:00+05:30",
+  "instagram_caption": "Sugar makes kids hyper? 🍦\n\nIn 1995, researchers pooled 23 double blind studies: some kids got sugar, some got a sweetener, and nobody knew which. Sugar did not affect their behavior or thinking (a tiny effect in some kids can't be fully ruled out). Then in another study, 35 boys all got a sweetener with zero sugar, but some mothers were told it was a big dose of sugar. Those mothers rated their sons as more hyperactive.\n\nThe sugar rush is mostly in the parents' heads. The kids were just being kids.\n\nSources: Wolraich et al., JAMA (1995); Hoover and Milich (1994); Medical News Today.\n\nDid your parents blame sugar for everything too?\n\n#docstick #mythbusting #parenting #bodyfacts #psychology",
+  "youtube_title": "Does Sugar Really Make Kids Hyper? The Experiment Says No",
+  "youtube_description": "A 1995 JAMA meta-analysis of 23 double blind studies found that sugar does not affect children's behavior or thinking, though a small effect in some children cannot be ruled out. In a 1994 study, 35 boys all received a sweetener placebo with zero sugar, yet mothers told their sons had a big dose of sugar rated them as more hyperactive.\n\nEducational only, not medical advice.\n\nSources:\n• Wolraich, Wilson and White, \"The effect of sugar on behavior or cognition in children: a meta-analysis\", JAMA 1995 (fetched Dec 15, 2026)\n• Hoover and Milich, \"Effects of sugar ingestion expectancies on mother-child interactions\", 1994 (fetched Dec 15, 2026)\n• Medical News Today, \"Medical myths: Does sugar make children hyperactive?\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MythBusting #Parenting #Shorts"
+ }
+}

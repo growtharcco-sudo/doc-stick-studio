@@ -1,0 +1,452 @@
+{
+ "id": "095_sugar_hyper_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Sugar makes kids hyper?",
+   "cap": "SUGAR MAKES | KIDS *HYPER?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Every parent swears by it.",
+   "cap": "EVERY PARENT | *SWEARS* BY IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "In nineteen ninety five, researchers pooled twenty three studies.",
+   "cap": "IN *1995,* RESEARCHERS | POOLED *23 STUDIES.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Some kids got sugar, some got a sweetener, and nobody knew which.",
+   "cap": "SOME KIDS GOT *SUGAR,* | SOME GOT A *SWEETENER,* | AND NOBODY KNEW WHICH.",
+   "pause": 0.45
+  },
+  {
+   "say": "Result: sugar did not affect their behavior or thinking.",
+   "cap": "RESULT: SUGAR | DID *NOT* AFFECT | THEIR BEHAVIOR | OR THINKING.",
+   "pause": 0.2
+  },
+  {
+   "say": "A tiny effect in some kids can't be fully ruled out.",
+   "cap": "A *TINY* EFFECT IN SOME KIDS | CAN'T BE FULLY RULED OUT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then came the best experiment.",
+   "cap": "THEN CAME THE | *BEST* EXPERIMENT.",
+   "pause": 0.2
+  },
+  {
+   "say": "Thirty five boys. Every single one got a sweetener. Zero sugar.",
+   "cap": "*35* BOYS. EVERY SINGLE ONE | GOT A SWEETENER. | *ZERO SUGAR.*",
+   "pause": 0.2
+  },
+  {
+   "say": "But some mothers were told: big dose of sugar.",
+   "cap": "BUT SOME MOTHERS | WERE TOLD: | *BIG DOSE OF SUGAR.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Those mothers rated their sons as more hyperactive.",
+   "cap": "THOSE MOTHERS RATED | THEIR SONS AS | MORE *HYPERACTIVE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So the sugar rush?",
+   "cap": "SO THE *SUGAR RUSH?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Mostly in the parents' heads.",
+   "cap": "MOSTLY IN THE | *PARENTS' HEADS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The kids were just being kids.",
+   "cap": "THE KIDS WERE JUST | *BEING KIDS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SUGAR",
+       "RUSH?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "ice_cream",
+     "x": 500,
+     "y": 830,
+     "s": 0.8,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "JAMA 1995"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "DOUBLE BLIND",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      3,
+      0.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "EFFECT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NONE FOUND",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      4,
+      2.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ],
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       6,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      6,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      6,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "I HAD",
+       "NO SUGAR!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SUGAR",
+       "RUSH"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SUGAR MAKES",
+   "KIDS *HYPER?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Wolraich, Wilson and White, 'The effect of sugar on behavior or cognition in children. A meta-analysis', JAMA 1995;274(20):1617-21: sixteen reports met the inclusion criteria for a total of 23 within-subject design studies; required a placebo (artificial sweetener) with subjects, parents and research staff blinded; sugar does not affect the behavior or cognitive performance of children; a small effect of sugar or effects on subsets of children cannot be ruled out",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7474248/",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Hoover and Milich, 'Effects of sugar ingestion expectancies on mother-child interactions' (1994): thirty-five 5- to 7-year-old boys reported by their mothers to be behaviorally sugar sensitive; all children actually received the placebo (aspartame); mothers in the sugar expectancy condition were told their children had received a large dose of sugar and rated their children as significantly more hyperactive",
+   "url": "https://uknowledge.uky.edu/psychology_facpub/13",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Medical News Today, 'Medical myths: Does sugar make children hyperactive?': JAMA 1995 meta-analysis of 23 experiments across 16 papers found sugar does not affect behavior or cognitive performance; 1994 study of 35 boys aged 5 to 7, all given a placebo, half the mothers told sugar, who rated their sons as more hyperactive",
+   "url": "https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1995",
+   "expect": 1995,
+   "note": "JAMA meta-analysis year (PubMed)"
+  },
+  {
+   "expr": "23",
+   "expect": 23,
+   "note": "23 within-subject studies from 16 reports (PubMed)"
+  },
+  {
+   "expr": "35",
+   "expect": 35,
+   "note": "35 boys aged 5 to 7 (Hoover and Milich 1994)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-16T07:30:00+05:30",
+  "instagram_caption": "Sugar makes kids hyper? 🍦\n\nIn 1995, researchers pooled 23 double blind studies: some kids got sugar, some got a sweetener, and nobody knew which. Sugar did not affect their behavior or thinking (a tiny effect in some kids can't be fully ruled out). Then in another study, 35 boys all got a sweetener with zero sugar, but some mothers were told it was a big dose of sugar. Those mothers rated their sons as more hyperactive.\n\nThe sugar rush is mostly in the parents' heads. The kids were just being kids.\n\nSources: Wolraich et al., JAMA (1995); Hoover and Milich (1994); Medical News Today.\n\nDid your parents blame sugar for everything too?\n\n#docstick #mythbusting #parenting #bodyfacts #psychology",
+  "youtube_title": "Does Sugar Really Make Kids Hyper? The Experiment Says No",
+  "youtube_description": "A 1995 JAMA meta-analysis of 23 double blind studies found that sugar does not affect children's behavior or thinking, though a small effect in some children cannot be ruled out. In a 1994 study, 35 boys all received a sweetener placebo with zero sugar, yet mothers told their sons had a big dose of sugar rated them as more hyperactive.\n\nEducational only, not medical advice.\n\nSources:\n• Wolraich, Wilson and White, \"The effect of sugar on behavior or cognition in children: a meta-analysis\", JAMA 1995 (fetched Dec 15, 2026)\n• Hoover and Milich, \"Effects of sugar ingestion expectancies on mother-child interactions\", 1994 (fetched Dec 15, 2026)\n• Medical News Today, \"Medical myths: Does sugar make children hyperactive?\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MythBusting #Parenting #Shorts"
+ }
+}
