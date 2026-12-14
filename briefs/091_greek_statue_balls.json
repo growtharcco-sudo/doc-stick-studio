@@ -55,7 +55,7 @@
     "prop": {
      "name": "greek_bust",
      "slot": "floor_center",
-     "size": 1.1,
+     "size": 1.45,
      "states": {
       "2+0.4": "crack"
      }
