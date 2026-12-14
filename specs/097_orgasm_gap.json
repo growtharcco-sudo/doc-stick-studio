@@ -1,0 +1,532 @@
+{
+ "id": "097_orgasm_gap",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Men and women finish equally often? Not even close.",
+   "cap": "MEN AND WOMEN FINISH | EQUALLY OFTEN? | *NOT EVEN CLOSE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Scientists asked over fifty two thousand adults.",
+   "cap": "SCIENTISTS ASKED | OVER *52,000 ADULTS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Do you usually or always orgasm during sex?",
+   "cap": "DO YOU *USUALLY OR ALWAYS* | ORGASM DURING SEX?",
+   "pause": 0.45
+  },
+  {
+   "say": "Straight men? Ninety five percent. Straight women? Sixty five.",
+   "cap": "STRAIGHT MEN? *95%.* | STRAIGHT WOMEN? *65%.*",
+   "pause": 0.2
+  },
+  {
+   "say": "A thirty point gap.",
+   "cap": "A *30 POINT GAP.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So is it just biology?",
+   "cap": "SO IS IT | JUST *BIOLOGY?*",
+   "pause": 0.45
+  },
+  {
+   "say": "Here's the twist. Lesbian women? Eighty six percent.",
+   "cap": "HERE'S THE *TWIST.* | LESBIAN WOMEN? | *86%.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Same kind of body. Very different number.",
+   "cap": "SAME KIND OF BODY. | *VERY DIFFERENT NUMBER.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Women were more likely to orgasm when sex was more than just intercourse.",
+   "cap": "WOMEN WERE MORE LIKELY | TO ORGASM WHEN SEX WAS | *MORE THAN JUST* | *INTERCOURSE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "And straight men thought their partners finished more often than the women said.",
+   "cap": "AND STRAIGHT MEN THOUGHT | THEIR PARTNERS FINISHED | *MORE OFTEN* THAN | THE WOMEN SAID.",
+   "pause": 0.45
+  },
+  {
+   "say": "So it's not just biology.",
+   "cap": "SO IT'S NOT | *JUST BIOLOGY.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Gentlemen. There is homework.",
+   "cap": "GENTLEMEN. | THERE IS *HOMEWORK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       2.0,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "EQUAL",
+       "ORGASMS?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 52000,
+      "suffix": "+"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 520,
+     "y": 1300,
+     "s": 0.6,
+     "slot": "low_left",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 95,
+      "suffix": "%"
+     },
+     "label": "MEN",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 860,
+     "y": 1300,
+     "s": 0.6,
+     "slot": "low_right",
+     "at": [
+      3,
+      1.9
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 65,
+      "suffix": "%",
+      "color": "red"
+     },
+     "label": "WOMEN",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "deadpan"
+     ],
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       5,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      5,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      5,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "IS IT JUST",
+       "BIOLOGY?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 86,
+      "line1": "LESBIAN",
+      "line2": "WOMEN"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "NOT JUST",
+       "INTERCOURSE"
+      ],
+      "tail": "left"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "EQUAL",
+       "ORGASMS"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "ORGASM GAP",
+   "*95% VS 65%*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Frederick, St. John, Garcia and Lloyd, Archives of Sexual Behavior 2018 (online 2017): heterosexual men most likely to usually-always orgasm when sexually intimate (95%), then gay men 89%, bisexual men 88%, lesbian women 86%, bisexual women 66%, heterosexual women 65%",
+   "url": "https://link.springer.com/doi/10.1007/s10508-017-0939-z",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "National online survey of 52,588 adults who had sex in the past month",
+   "url": "https://www.vice.com/en/article/kinsey-orgasm-gap-study-by-sexual-orientation",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Chapman University abstract: women more likely to orgasm if their last encounter included deep kissing, manual genital stimulation and/or oral sex in addition to vaginal intercourse; sociocultural and evolutionary explanations considered",
+   "url": "https://digitalcommons.chapman.edu/psychology_articles/74",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Psychology Today: straight men somewhat overestimated their partner's orgasm rate: 73% thought she usually/always orgasmed vs 65% reported by straight women",
+   "url": "https://psychologytoday.com/us/blog/sex-sexuality-and-romance/201804/who-s-most-likely-have-orgasm-men-and-lesbians",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "CBS News: more than 52,000 people surveyed; 95% of heterosexual men vs 65% of heterosexual women",
+   "url": "https://www.cbsnews.com/news/orgasm-gap-sex-study-straight-women-have-fewer-orgasms-than-men",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "52588 > 52000",
+   "expect": true,
+   "note": "over 52,000 adults"
+  },
+  {
+   "expr": "52000",
+   "expect": 52000,
+   "note": "on-screen '52,000+'"
+  },
+  {
+   "expr": "95",
+   "expect": 95,
+   "note": "heterosexual men"
+  },
+  {
+   "expr": "65",
+   "expect": 65,
+   "note": "heterosexual women"
+  },
+  {
+   "expr": "95 - 65",
+   "expect": 30,
+   "note": "30 point gap"
+  },
+  {
+   "expr": "86",
+   "expect": 86,
+   "note": "lesbian women"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-19T18:30:00+05:30",
+  "instagram_caption": "Men and women finish equally often? Not even close 📊\n\nScientists asked over 52,000 adults: do you usually or always orgasm during sex? Straight men: 95%. Straight women: 65%. A 30 point gap.\n\nThe twist: lesbian women, 86%. Same kind of body, very different number. Women were more likely to orgasm when sex was more than just intercourse, and straight men thought their partners finished more often than the women said.\n\nSo it's not just biology. Gentlemen, there is homework.\n\nSource: Frederick et al., Archives of Sexual Behavior (2018).\n\nWhy do you think the gap exists?\n\n#docstick #sexeducation #relationships #orgasmgap #science",
+  "youtube_title": "The Orgasm Gap: 95% vs 65% (52,000 People Asked)",
+  "youtube_description": "In a survey of 52,588 US adults, 95% of straight men said they usually or always orgasm during sex, compared with 65% of straight women: a 30 point gap. Lesbian women reported 86%, so it's not just biology. Women were more likely to orgasm when sex included more than intercourse, and straight men overestimated how often their partners finished.\n\nEducational only, not medical advice.\n\nSources:\n• Frederick et al., \"Differences in Orgasm Frequency Among Gay, Lesbian, Bisexual, and Heterosexual Men and Women in a U.S. National Sample\", Archives of Sexual Behavior 2018 (fetched Dec 15, 2026)\n• Chapman University Digital Commons, abstract (fetched Dec 15, 2026)\n• Psychology Today, \"Who's Most Likely to Have an Orgasm?\" (fetched Dec 15, 2026)\n• CBS News, \"Study seeks answers to the orgasm gap\" (fetched Dec 15, 2026)\n• Vice, Kinsey orgasm gap study summary (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Relationships #Shorts"
+ }
+}
