@@ -1,0 +1,233 @@
+{
+ "id": "101_testicle_six_hours",
+ "beats": [
+  {
+   "say": "Your testicle can twist. And you have about six hours.",
+   "cap": "YOUR TESTICLE CAN *TWIST.* | AND YOU HAVE ABOUT | *6 HOURS.*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "clock",
+     "slot": "center",
+     "size": 1.6,
+     "args": {
+      "fast": true
+     }
+    },
+    "stamps": [
+     {
+      "text": "6 HOURS",
+      "slot": "low",
+      "at": "0+2.4",
+      "size": 100,
+      "rot": -0.08
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called testicular torsion.",
+   "cap": "IT'S CALLED | *TESTICULAR TORSION.*"
+  },
+  {
+   "say": "The cord that carries its blood supply twists, and cuts the blood off.",
+   "cap": "THE CORD THAT CARRIES | ITS BLOOD SUPPLY *TWISTS,* | AND CUTS THE BLOOD OFF.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "elastic_band",
+     "size": 1.2,
+     "states": {
+      "0+0.4": "stretch"
+     }
+    }
+   }
+  },
+  {
+   "say": "It's not common. About one in four thousand males under twenty five.",
+   "cap": "IT'S NOT COMMON. | ABOUT *1 IN 4,000* | MALES UNDER 25.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 4000,
+     "prefix": "1 IN "
+    }
+   }
+  },
+  {
+   "say": "It's most common in teens. It can even start while you're asleep.",
+   "cap": "IT'S MOST COMMON | IN *TEENS.* IT CAN EVEN START | *WHILE YOU'RE ASLEEP.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bed",
+     "slot": "floor_center",
+     "size": 1.2,
+     "states": {
+      "0": "zzz"
+     }
+    }
+   }
+  },
+  {
+   "say": "Treated within six hours? Over ninety percent are saved.",
+   "cap": "TREATED WITHIN *6 HOURS?* | OVER *90%* ARE SAVED.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 90,
+     "line1": "SAVED",
+     "line2": "IN 6 HRS"
+    }
+   }
+  },
+  {
+   "say": "After twenty four hours? Less than ten percent.",
+   "cap": "AFTER *24 HOURS?* | LESS THAN *10%.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 10,
+     "line1": "SAVED",
+     "line2": "AFTER 24 HRS"
+    }
+   }
+  },
+  {
+   "say": "So what do I do?",
+   "cap": "SO WHAT | *DO I DO?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "person_pose": "shocked",
+    "question": [
+     "SO WHAT",
+     "DO I DO?!"
+    ]
+   }
+  },
+  {
+   "say": "Sudden, severe pain in a testicle? Go to the emergency room. Now.",
+   "cap": "SUDDEN, *SEVERE PAIN* | IN A TESTICLE? | GO TO THE *EMERGENCY ROOM.* | *NOW.*",
+   "show": {
+    "kind": "explain",
+    "prop": "warning",
+    "stamp": {
+     "text": "EMERGENCY",
+     "at": "0+2.6",
+     "size": 80
+    }
+   }
+  },
+  {
+   "say": "Don't wait. Don't hide it. Even if the pain eases, still get checked.",
+   "cap": "DON'T WAIT. *DON'T HIDE IT.* | EVEN IF THE PAIN EASES, | *STILL GET CHECKED.*"
+  },
+  {
+   "say": "Embarrassment wears off.",
+   "cap": "EMBARRASSMENT | *WEARS OFF.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "clock",
+     "slot": "center",
+     "size": 1.4,
+     "args": {
+      "fast": true
+     }
+    },
+    "stamp": {
+     "text": "DON'T WAIT",
+     "slot": "low",
+     "at": "1+0.3",
+     "size": 84
+    },
+    "poses": {
+     "0": "point"
+    }
+   }
+  },
+  {
+   "say": "A dead testicle doesn't.",
+   "cap": "A DEAD TESTICLE | *DOESN'T.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "TWISTED BALL?",
+   "*6 HOURS.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: testicular torsion is when the spermatic cord twists and cuts off blood supply to the testicle; affects about 1 in 4,000 males under 25; the testicle can only survive about six hours without blood flow; almost everyone keeps their testicle if treated within four to six hours; for sudden intense pain go to an emergency room right away; the pain may go away and come back",
+   "url": "https://my.clevelandclinic.org/health/diseases/15382-testicular-torsion",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "HealthyChildren.org (American Academy of Pediatrics): most common in teenage boys; treated within 6 hours of pain, over 90% chance of saving the testicle; after 24 hours, less than 10%; torsion can occur at any time, even when asleep; many boys try to ignore the pain",
+   "url": "https://www.healthychildren.org/English/health-issues/conditions/genitourinary-tract/pages/Testicular-Torsion.aspx",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "NHS: go to A&E immediately or call 999 for sudden, severe pain in a testicle; sudden severe testicle pain can be caused by testicular torsion",
+   "url": "https://www.nhs.uk/symptoms/testicle-pain",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Patient.info: easing pain is not necessarily a good sign; pain can ease as the testicle starts to die; any severe, sudden testicular pain should be evaluated immediately",
+   "url": "https://patient.info/health/scrotal-lumps-pain-and-swelling/torsion-of-the-testis",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "American Family Physician: annual incidence one in 4,000 males younger than 25; optimal time frame less than six hours",
+   "url": "https://www.aafp.org/pubs/afp/issues/2006/1115/p1739.html",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "about six hours (Cleveland Clinic, AAP)"
+  },
+  {
+   "expr": "1/4000",
+   "expect": 0.00025,
+   "note": "1 in 4,000 males under 25"
+  },
+  {
+   "expr": "4000",
+   "expect": 4000,
+   "note": "on-screen 1 IN 4,000"
+  },
+  {
+   "expr": "25",
+   "expect": 25,
+   "note": "under 25"
+  },
+  {
+   "expr": "90",
+   "expect": 90,
+   "note": "over 90% saved within 6 hours (AAP)"
+  },
+  {
+   "expr": "24",
+   "expect": 24,
+   "note": "after 24 hours"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "less than 10% after 24 hours (AAP)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-23T18:30:00+05:30",
+  "instagram_caption": "Your testicle can twist. And you have about 6 hours ⏰\n\nIt's called testicular torsion: the cord carrying its blood supply twists and cuts the blood off. It's not common (about 1 in 4,000 males under 25), it's most common in teens, and it can even start while you're asleep. Treated within 6 hours, over 90% are saved. After 24 hours, less than 10%.\n\nSudden, severe pain in a testicle? Go to the emergency room. Now. Don't wait, don't hide it, and even if the pain eases, still get checked.\n\nEmbarrassment wears off. A dead testicle doesn't.\n\nSources: Cleveland Clinic, American Academy of Pediatrics (HealthyChildren.org), NHS.\n\nDid you know you only have about 6 hours?\n\n#docstick #menshealth #health #emergency #bodyfacts",
+  "youtube_title": "Your Testicle Can Twist. You Have 6 Hours.",
+  "youtube_description": "Testicular torsion is when the cord carrying a testicle's blood supply twists and cuts it off. It affects about 1 in 4,000 males under 25, is most common in teens and can start during sleep. Treated within 6 hours, over 90% of testicles are saved; after 24 hours, less than 10%. Sudden, severe testicle pain means go to the emergency room right away, even if the pain eases.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Testicular Torsion\" (fetched Dec 15, 2026)\n• HealthyChildren.org (AAP), \"Testicle Pain & Testicular Torsion: Why It's an Emergency\" (fetched Dec 15, 2026)\n• NHS, \"Testicle pain\" (fetched Dec 15, 2026)\n• Patient.info, \"Testicular torsion\" (fetched Dec 15, 2026)\n• American Family Physician, \"Testicular Torsion\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #Health #Shorts"
+ }
+}

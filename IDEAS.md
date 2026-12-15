@@ -72,3 +72,4 @@ Everything else about the body
 - [x] (098) Oral sex is not risk-free: STIs, HPV 70% of throat cancers (CDC) (idea slot)
 - [x] (099) Sperm counts halved 1973 to 2018? 51.6% (Levine 2022), disputed (idea slot)
 - [x] (100) Vagina is self-cleaning, don't douche (Cleveland Clinic, womenshealth.gov) (idea slot)
+- [x] (101) Testicular torsion: 6 hours, 90% saved vs <10% after 24h (idea slot)
