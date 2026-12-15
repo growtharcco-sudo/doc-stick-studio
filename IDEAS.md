@@ -71,3 +71,4 @@ Everything else about the body
 - [x] (097) Orgasm gap: 95% vs 65%, lesbian women 86% (Frederick 2018) (idea slot)
 - [x] (098) Oral sex is not risk-free: STIs, HPV 70% of throat cancers (CDC) (idea slot)
 - [x] (099) Sperm counts halved 1973 to 2018? 51.6% (Levine 2022), disputed (idea slot)
+- [x] (100) Vagina is self-cleaning, don't douche (Cleveland Clinic, womenshealth.gov) (idea slot)

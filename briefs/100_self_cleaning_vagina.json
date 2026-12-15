@@ -1,0 +1,215 @@
+{
+ "id": "100_self_cleaning_vagina",
+ "beats": [
+  {
+   "say": "The vagina needs washing inside? No.",
+   "cap": "THE VAGINA NEEDS | WASHING INSIDE? | *NO.*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "WASH IT",
+       "INSIDE?"
+      ]
+     },
+     "states": {
+      "0+1.6": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "It cleans itself.",
+   "cap": "IT *CLEANS ITSELF.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "shield",
+     "slot": "center",
+     "size": 1.4
+    },
+    "stamp": {
+     "text": "SELF-CLEANING",
+     "slot": "low",
+     "at": "0+0.4",
+     "size": 70
+    }
+   }
+  },
+  {
+   "say": "Good bacteria called lactobacilli make lactic acid.",
+   "cap": "GOOD BACTERIA CALLED | *LACTOBACILLI* | MAKE LACTIC ACID.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bacteria",
+     "size": 2.4
+    }
+   }
+  },
+  {
+   "say": "That keeps it acidic. A pH of about three point eight to four point five.",
+   "cap": "THAT KEEPS IT *ACIDIC.* | A pH OF ABOUT | *3.8 TO 4.5.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bubble",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "pH",
+       "3.8 TO 4.5"
+      ],
+      "tail": "left"
+     }
+    }
+   }
+  },
+  {
+   "say": "That acid keeps bad bacteria and yeast out. Like a security guard.",
+   "cap": "THAT ACID KEEPS | *BAD BACTERIA AND YEAST* OUT. | LIKE A *SECURITY GUARD.*"
+  },
+  {
+   "say": "Yet almost one in five American women aged fifteen to forty four douche. They wash out the inside.",
+   "cap": "YET ALMOST *1 IN 5* AMERICAN | WOMEN AGED 15 TO 44 *DOUCHE.* | THEY WASH OUT THE INSIDE.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 5,
+     "prefix": "1 IN "
+    }
+   }
+  },
+  {
+   "say": "Is that bad?",
+   "cap": "IS THAT | *BAD?*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "IS THAT",
+     "BAD?"
+    ]
+   }
+  },
+  {
+   "say": "Doctors say don't. It's linked to infections like bacterial vaginosis.",
+   "cap": "DOCTORS SAY *DON'T.* | IT'S LINKED TO INFECTIONS LIKE | *BACTERIAL VAGINOSIS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "virus",
+     "size": 1.4
+    }
+   }
+  },
+  {
+   "say": "And no proven benefit. Rinsing the outside with warm water is fine.",
+   "cap": "AND *NO PROVEN BENEFIT.* | RINSING THE *OUTSIDE* | WITH WARM WATER IS FINE."
+  },
+  {
+   "say": "Strong smell or itching that lasts more than a few days? See a doctor.",
+   "cap": "STRONG SMELL OR ITCHING | THAT LASTS MORE | THAN A FEW DAYS? | *SEE A DOCTOR.*",
+   "show": {
+    "kind": "explain",
+    "prop": "warning",
+    "stamp": {
+     "text": "SEE A DOCTOR",
+     "at": "0+2.6",
+     "size": 56
+    }
+   }
+  },
+  {
+   "say": "It's a self-cleaning oven. Leave it alone.",
+   "cap": "IT'S A *SELF-CLEANING OVEN.* | LEAVE IT ALONE.",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "WASH IT",
+        "INSIDE"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "WASH INSIDE?",
+   "*IT CLEANS ITSELF*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: vaginal flora is mostly Lactobacillus, which produces lactic acid and keeps the pH slightly acidic, making it hard for unhealthy bacteria and yeast to grow; 'like the security guard for your vagina'",
+   "url": "https://my.clevelandclinic.org/health/body/vaginal-flora",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Cleveland Clinic: a typical vaginal pH is between 3.8 and 4.5; douching can unbalance it; if symptoms like odor or itching last more than a few days, see your healthcare provider; the vagina can often balance its pH on its own",
+   "url": "https://my.clevelandclinic.org/health/diagnostics/vaginal-ph",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Office on Women's Health (womenshealth.gov): douching is washing or cleaning out the vagina with water or other fluids; almost one in five US women aged 15 to 44 douche; doctors recommend you do not douche; it is linked to vaginal infections and STIs; studies have not found any health benefit; rinsing the outside with warm water will not harm",
+   "url": "https://womenshealth.gov/a-z-topics/douching",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Ness et al., Obstet Gynecol 2002: douching at least once a month was associated with more bacterial vaginosis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12383547/",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Cleveland Clinic Health Essentials: your vagina does a good job of cleaning itself",
+   "url": "https://health.clevelandclinic.org/tag/vaginal-health/?page=2",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3.8",
+   "expect": 3.8,
+   "note": "typical vaginal pH low end (Cleveland Clinic)"
+  },
+  {
+   "expr": "4.5",
+   "expect": 4.5,
+   "note": "typical vaginal pH high end (Cleveland Clinic)"
+  },
+  {
+   "expr": "1/5",
+   "expect": 0.2,
+   "note": "almost one in five US women 15 to 44 douche (womenshealth.gov)"
+  },
+  {
+   "expr": "15",
+   "expect": 15,
+   "note": "age range start"
+  },
+  {
+   "expr": "44",
+   "expect": 44,
+   "note": "age range end"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-22T18:30:00+05:30",
+  "instagram_caption": "The vagina needs washing inside? No. It cleans itself 🛡️\n\nGood bacteria called lactobacilli make lactic acid, keeping a pH of about 3.8 to 4.5, and that acid keeps bad bacteria and yeast out, like a security guard. Yet almost 1 in 5 American women aged 15 to 44 douche (wash out the inside with water or other liquids).\n\nDoctors recommend you don't: it can upset the balance and is linked to infections like bacterial vaginosis, and studies have found no health benefit. Rinsing the outside with warm water is fine. Strong smell, itching or unusual discharge for more than a few days? See a doctor.\n\nIt's a self-cleaning oven. Leave it alone.\n\nSources: Cleveland Clinic, Office on Women's Health (US).\n\nWho needs to hear this?\n\n#docstick #womenshealth #sexeducation #mythbusting #bodyfacts",
+  "youtube_title": "The Vagina Cleans Itself: Why Doctors Say Don't Douche",
+  "youtube_description": "The vagina is self-cleaning: lactobacilli make lactic acid that keeps the pH around 3.8 to 4.5, which keeps bad bacteria and yeast out. Almost 1 in 5 US women aged 15 to 44 douche, but doctors recommend against it: it can upset the balance, is linked to infections like bacterial vaginosis, and has no proven health benefit. Rinsing the outside with warm water is fine. See a doctor for strong odor, itching or unusual discharge lasting more than a few days.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Vaginal Flora\" (fetched Dec 15, 2026)\n• Cleveland Clinic, \"Vaginal pH\" (fetched Dec 15, 2026)\n• Office on Women's Health, \"Douching\" (fetched Dec 15, 2026)\n• Ness et al., \"Douching in relation to bacterial vaginosis\", Obstet Gynecol 2002 (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WomensHealth #MythBusting #Shorts"
+ }
+}
