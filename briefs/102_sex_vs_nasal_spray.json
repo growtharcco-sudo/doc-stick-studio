@@ -1,0 +1,222 @@
+{
+ "id": "102_sex_vs_nasal_spray",
+ "beats": [
+  {
+   "say": "Sex versus nasal spray. Scientists actually tested it.",
+   "cap": "SEX VERSUS *NASAL SPRAY.* | SCIENTISTS | *ACTUALLY TESTED IT.*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SEX VS",
+       "NOSE SPRAY?"
+      ]
+     }
+    },
+    "stamps": [
+     {
+      "text": "REAL STUDY",
+      "slot": "high",
+      "at": "0+2.0",
+      "size": 80,
+      "rot": -0.1
+     }
+    ]
+   }
+  },
+  {
+   "say": "Eighteen couples with stuffy noses.",
+   "cap": "*18 COUPLES* | WITH STUFFY NOSES.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "tissue_box",
+     "slot": "floor_center",
+     "size": 1.3,
+     "states": {
+      "0+0.6": "sneeze"
+     }
+    }
+   }
+  },
+  {
+   "say": "Day one: sex. Day two: nasal spray. They measured breathing both times.",
+   "cap": "DAY ONE: *SEX.* | DAY TWO: *NASAL SPRAY.* | THEY MEASURED BREATHING | BOTH TIMES."
+  },
+  {
+   "say": "The result? Sex cleared noses about as well as the spray.",
+   "cap": "THE RESULT? SEX CLEARED NOSES | *ABOUT AS WELL* | AS THE SPRAY.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SEX VS",
+       "NOSE SPRAY"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "TIE",
+     "slot": "high",
+     "at": "0+1.6",
+     "size": 110
+    }
+   }
+  },
+  {
+   "say": "For how long? Comment your guess.",
+   "cap": "FOR HOW LONG? | *COMMENT* YOUR GUESS.",
+   "pause": 2.4,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Up to sixty minutes.",
+   "cap": "UP TO | *60 MINUTES.*",
+   "pause": 0.6,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 60,
+     "suffix": " MIN"
+    }
+   }
+  },
+  {
+   "say": "Then it faded, back to normal within three hours. And only people with blocked noses improved.",
+   "cap": "THEN IT FADED WITHIN | *3 HOURS.* AND ONLY PEOPLE | WITH *BLOCKED NOSES* IMPROVED."
+  },
+  {
+   "say": "But why would that work?",
+   "cap": "BUT WHY WOULD | *THAT WORK?*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "WHY WOULD",
+     "THAT WORK?!"
+    ]
+   }
+  },
+  {
+   "say": "One idea: your nose has erectile tissue too. Yes. Really.",
+   "cap": "ONE IDEA: YOUR NOSE HAS | *ERECTILE TISSUE* TOO. | YES. *REALLY.*"
+  },
+  {
+   "say": "The study won an Ig Nobel Prize in twenty twenty one.",
+   "cap": "THE STUDY WON AN | *IG NOBEL PRIZE* | IN 2021.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.4,
+     "args": {
+      "title": "IG NOBEL"
+     }
+    }
+   }
+  },
+  {
+   "say": "Tiny study. Not a prescription.",
+   "cap": "TINY STUDY. | *NOT A PRESCRIPTION.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "clock",
+     "slot": "center",
+     "size": 1.3
+    },
+    "stamp": {
+     "text": "60 MIN",
+     "slot": "low",
+     "at": "0+0.4",
+     "size": 90
+    },
+    "poses": {
+     "0": "shrug"
+    }
+   }
+  },
+  {
+   "say": "But your nasal spray has competition.",
+   "cap": "BUT YOUR NASAL SPRAY | HAS *COMPETITION.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX VS",
+   "*NASAL SPRAY*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Bulut, Oladokun, Lippert, Hohenberger, Ear Nose Throat J (online 2021): nasal breathing improved significantly after sexual intercourse with climax to the same degree as nasal decongestant for up to 60 minutes; measurements before, immediately after, 30 min, 1 h and 3 h; spray measured on the second day",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33393816/",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "The Conversation / University of Queensland (David King): small study of 18 heterosexual couples, not double-blind; each person compared with a decongestant spray the following day; won the Ig Nobel Prize for medicine",
+   "url": "https://medical-school.uq.edu.au/node/16511",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "IntraMed summary: effect returned to baseline within three hours; only participants with nasal obstruction (NOSE score above 30) improved after sex",
+   "url": "https://www.intramed.net/content/puede-el-sexo-mejorar-la-funcion-nasal",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Medical Xpress: the study won the 2021 Ig Nobel prize for medicine",
+   "url": "https://medicalxpress.com/news/2021-09-nose-good-sex-stuffy-effectively.pdf",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Hektoen International: there is erectile tissue in the nose and the genital organs, proposed to explain the nose and sex link",
+   "url": "https://hekint.org/2024/01/02/honeymoon-rhinitis-my-love-is-like-a-red-red-nose/",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "18",
+   "expect": 18,
+   "note": "couples"
+  },
+  {
+   "expr": "60",
+   "expect": 60,
+   "note": "up to 60 minutes"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "back to baseline within 3 hours; also the 3-2-1 countdown"
+  },
+  {
+   "expr": "2021",
+   "expect": 2021,
+   "note": "Ig Nobel Prize year"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-24T18:30:00+05:30",
+  "instagram_caption": "Sex versus nasal spray. Scientists actually tested it 👃 Guess the number before you watch.\n\n18 couples with stuffy noses. Day one: sex. Day two: nasal spray. Result: sex cleared noses about as well as the spray, for up to 60 minutes, back to normal within 3 hours, and only people with blocked noses improved. One idea why: your nose has erectile tissue too. The study won an Ig Nobel Prize in 2021.\n\nTiny study. Not a prescription. But your nasal spray has competition.\n\nSource: Bulut et al., Ear, Nose & Throat Journal (2021).\n\nWhat was your guess?\n\n#docstick #weirdscience #bodyfacts #ignobel #sexeducation",
+  "youtube_title": "Sex vs Nasal Spray: The Ig Nobel Study",
+  "youtube_description": "In a small 2021 study of 18 couples, sex with orgasm cleared stuffy noses about as well as a decongestant spray for up to 60 minutes, returning to normal within 3 hours; only people with blocked noses improved. One proposed reason: the nose contains erectile tissue. The study won the 2021 Ig Nobel Prize in medicine. Tiny study, not a prescription.\n\nEducational only, not medical advice.\n\nSources:\n• Bulut et al., \"Can Sex Improve Nasal Function?\", Ear Nose Throat J 2021 (fetched Dec 15, 2026)\n• The Conversation / University of Queensland, \"Forget nose spray...\" (fetched Dec 15, 2026)\n• IntraMed summary (fetched Dec 15, 2026)\n• Medical Xpress, Ig Nobel coverage (fetched Dec 15, 2026)\n• Hektoen International, \"Honeymoon rhinitis\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdScience #IgNobel #Shorts"
+ }
+}

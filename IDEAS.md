@@ -73,3 +73,5 @@ Everything else about the body
 - [x] (099) Sperm counts halved 1973 to 2018? 51.6% (Levine 2022), disputed (idea slot)
 - [x] (100) Vagina is self-cleaning, don't douche (Cleveland Clinic, womenshealth.gov) (idea slot)
 - [x] (101) Testicular torsion: 6 hours, 90% saved vs <10% after 24h (idea slot)
+
+- 102_sex_vs_nasal_spray: DONE (idea slot Dec 24). Ig Nobel 2021 sex vs decongestant study, guess format.
