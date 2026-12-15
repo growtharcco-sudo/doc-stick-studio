@@ -82,6 +82,13 @@ def main():
     wav = os.path.join(out, "voice.wav")
     _, times, total = voice.synth(spec["phrases"], wav, spec["voice"], spec.get("speed", 1.0))
     json.dump({"phrase_times": times, "total": total}, open(os.path.join(out, "timing.json"), "w"), indent=1)
+    clk = engine.Clock(spec, times, total); short = []
+    for i, sc in enumerate(spec["scenes"]):                     # count-up numbers must finish before their scene ends
+        for e in sc["els"]:
+            if e.get("name") in ("big_number", "ring", "clicker"):
+                left = clk.scene_t[i][1] - clk.at(e["at"])
+                if left < 1.5: short.append(f"{e['name']} {e.get('args')} has only {left:.2f}s before its scene ends (needs 1.5s): lengthen that line or add a pause")
+    if short: raise SystemExit("NUMBER NOT FINISHED:\n- " + "\n- ".join(short))
     cov = os.path.join(out, "cover.png"); engine.cover(spec, times, total, wav, cov)
     if "--sheet" in sys.argv:
         clock = engine.Clock(spec, times, total)

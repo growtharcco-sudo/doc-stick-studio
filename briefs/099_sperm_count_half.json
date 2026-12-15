@@ -1,0 +1,254 @@
+{
+ "id": "099_sperm_count_half",
+ "beats": [
+  {
+   "say": "Since nineteen seventy three, how much have sperm counts dropped?",
+   "cap": "SINCE 1973, HOW MUCH | HAVE *SPERM COUNTS* | DROPPED?",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SPERM COUNT",
+       "1973 VS NOW"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "About half. Fifty one point six percent.",
+   "cap": "ABOUT HALF. | *51.6%.*",
+   "pause": 0.5,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 51.6,
+     "decimals": 1,
+     "suffix": "%"
+    }
+   }
+  },
+  {
+   "say": "A big review pooled two hundred and twenty three studies. Fifty seven thousand men. Fifty three countries.",
+   "cap": "A BIG REVIEW POOLED | *223 STUDIES.* | *57,000 MEN.* | 53 COUNTRIES.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sperm",
+     "size": 3.0
+    }
+   }
+  },
+  {
+   "say": "The average fell from about a hundred and one million per millilitre, to forty nine.",
+   "cap": "THE AVERAGE FELL FROM | ABOUT *101 MILLION* PER ML, | TO *49.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "big_number",
+     "size": 0.62,
+     "args": {
+      "value": 101,
+      "suffix": "M"
+     },
+     "label": "1973"
+    },
+    "right": {
+     "name": "big_number",
+     "size": 0.62,
+     "args": {
+      "value": 49,
+      "suffix": "M",
+      "color": "red"
+     },
+     "label": "2018"
+    },
+    "right_at": "0+3.0"
+   }
+  },
+  {
+   "say": "And the authors say the drop is speeding up.",
+   "cap": "AND THE AUTHORS SAY | THE DROP IS | *SPEEDING UP.*"
+  },
+  {
+   "say": "So we're doomed?",
+   "cap": "SO WE'RE | *DOOMED?*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "person_pose": "shocked",
+    "question": [
+     "SO WE'RE",
+     "DOOMED?!"
+    ]
+   }
+  },
+  {
+   "say": "Not so fast. Many fertility experts don't agree with these conclusions.",
+   "cap": "NOT SO FAST. | MANY FERTILITY EXPERTS | *DON'T AGREE.*"
+  },
+  {
+   "say": "And above about forty million per millilitre, extra sperm doesn't seem to boost fertility.",
+   "cap": "AND ABOVE ABOUT | *40 MILLION* PER ML, | EXTRA SPERM DOESN'T SEEM | TO BOOST FERTILITY.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "check",
+     "slot": "center",
+     "size": 1.3
+    },
+    "stamp": {
+     "text": "STILL ENOUGH",
+     "slot": "high",
+     "at": "0+2.6",
+     "size": 70
+    }
+   }
+  },
+  {
+   "say": "Worried about fertility? See a doctor. It can be checked.",
+   "cap": "WORRIED ABOUT FERTILITY? | *SEE A DOCTOR.* | IT CAN BE CHECKED."
+  },
+  {
+   "say": "So, half? Maybe. Doomed? No.",
+   "cap": "SO, HALF? *MAYBE.* | DOOMED? *NO.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sperm",
+     "slot": "center",
+     "size": 2.6
+    },
+    "stamp": {
+     "text": "NOT DOOMED",
+     "slot": "low",
+     "at": "1+0.3",
+     "size": 76
+    },
+    "poses": {
+     "0": "shrug"
+    }
+   }
+  },
+  {
+   "say": "Grandpa was just showing off.",
+   "cap": "GRANDPA WAS JUST | *SHOWING OFF.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SPERM COUNTS",
+   "*HALVED?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Levine et al., Human Reproduction Update 2023 (online Nov 2022): among unselected men from all continents, mean sperm concentration declined by 51.6% between 1973 and 2018; 223 studies, 288 estimates; total sperm count down 62.3%; decline accelerating",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36377604/",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Smithsonian: 223 papers, about 57,000 men in 53 countries; as long as concentration is at least 40 million per millilitre, additional sperm doesn't increase fertility",
+   "url": "https://www.smithsonianmag.com/smart-news/human-sperm-counts-declining-worldwide-study-finds-180981138/",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Average concentration fell from an estimated 101.2 million/ml in 1973 to 49 million/ml in 2018",
+   "url": "https://www.alternet.org/2022/11/declining-sperm-counts-mankind/",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "Fox News: 'The conclusions of the Levine group ... are not shared by many in the andrology community'; the pace of decline increased from 1.2% a year to 2.6% a year since 2000",
+   "url": "https://www.foxnews.com/health/sperm-counts-concentrations-declining-globally-since-1970s-fertility-implications-unknown-study",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "NBC News: sperm count is an imperfect measure of fertility; some outside researchers have reservations about the analysis",
+   "url": "https://www.nbcnews.com/science/science-news/falling-sperm-count-observed-world-study-finds-rcna57302",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1973",
+   "expect": 1973,
+   "note": "start of samples"
+  },
+  {
+   "expr": "51.6",
+   "expect": 51.6,
+   "note": "decline in mean sperm concentration"
+  },
+  {
+   "expr": "round((101.2 - 49) / 101.2 * 100, 1)",
+   "expect": 51.6,
+   "note": "101.2 to 49 million/ml is a 51.6% drop"
+  },
+  {
+   "expr": "223",
+   "expect": 223,
+   "note": "studies"
+  },
+  {
+   "expr": "57000",
+   "expect": 57000,
+   "note": "men (about)"
+  },
+  {
+   "expr": "53",
+   "expect": 53,
+   "note": "countries"
+  },
+  {
+   "expr": "round(101.2)",
+   "expect": 101,
+   "note": "1973 average, said 'about 101 million'"
+  },
+  {
+   "expr": "49",
+   "expect": 49,
+   "note": "2018 average"
+  },
+  {
+   "expr": "2018",
+   "expect": 2018,
+   "note": "end of samples (pair label)"
+  },
+  {
+   "expr": "40",
+   "expect": 40,
+   "note": "40 million/ml threshold (Smithsonian)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "on-screen 3-2-1 countdown (not a fact)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-21T18:30:00+05:30",
+  "instagram_caption": "Since 1973, how much have sperm counts dropped? 🧪 Guess before you watch.\n\nAbout half. A big review pooled 223 studies of about 57,000 men in 53 countries: the average fell from about 101 million per ml in 1973 to 49 million in 2018, a 51.6% drop, and the authors say it's speeding up.\n\nBut many fertility experts don't agree with these conclusions, and above about 40 million per ml, extra sperm doesn't seem to boost fertility. Worried about fertility? See a doctor: it can be checked.\n\nHalf? Maybe. Doomed? No.\n\nSources: Levine et al., Human Reproduction Update (2023); Smithsonian; NBC News.\n\nWhat was your guess?\n\n#docstick #menshealth #fertility #science #bodyfacts",
+  "youtube_title": "Have Sperm Counts Really Halved Since 1973?",
+  "youtube_description": "A 2022 meta-analysis of 223 studies (about 57,000 men, 53 countries) found average sperm concentration fell 51.6% from 1973 to 2018, from about 101 million to 49 million per ml, with the decline speeding up. Many fertility experts dispute the conclusions, and above about 40 million per ml extra sperm doesn't seem to boost fertility. Worried about fertility? See a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Levine et al., \"Temporal trends in sperm count\", Human Reproduction Update 2023 (fetched Dec 15, 2026)\n• Smithsonian, \"Human Sperm Counts Declining Worldwide, Study Finds\" (fetched Dec 15, 2026)\n• NBC News, \"Falling sperm count observed around the world\" (fetched Dec 15, 2026)\n• Fox News, \"Sperm counts declining globally since 1970s\" (fetched Dec 15, 2026)\n• AlterNet / Common Dreams summary of the study (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #Fertility #Shorts"
+ }
+}
