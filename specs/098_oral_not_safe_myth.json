@@ -1,0 +1,477 @@
+{
+ "id": "098_oral_not_safe_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Oral sex is safe sex? Not quite.",
+   "cap": "ORAL SEX IS SAFE SEX? | *NOT QUITE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Many STIs spread through oral sex.",
+   "cap": "MANY *STIs* SPREAD | THROUGH ORAL SEX.",
+   "pause": 0.2
+  },
+  {
+   "say": "Chlamydia. Gonorrhea. Syphilis. Herpes. HPV.",
+   "cap": "CHLAMYDIA. GONORRHEA. | SYPHILIS. HERPES. | *HPV.*",
+   "pause": 0.2
+  },
+  {
+   "say": "And yes, you can get them in your throat.",
+   "cap": "AND YES, YOU CAN | GET THEM IN | *YOUR THROAT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "HPV is thought to cause seventy percent of cancers in the back of the throat in the US.",
+   "cap": "HPV IS THOUGHT TO CAUSE | *70%* OF CANCERS IN THE | BACK OF THE THROAT | IN THE US.",
+   "pause": 0.45
+  },
+  {
+   "say": "What about HIV?",
+   "cap": "WHAT ABOUT | *HIV?*",
+   "pause": 0.2
+  },
+  {
+   "say": "From oral sex, the risk is very low. But HIV isn't the only STI.",
+   "cap": "FROM ORAL SEX, | THE RISK IS *VERY LOW.* | BUT HIV ISN'T | *THE ONLY STI.*",
+   "pause": 0.45
+  },
+  {
+   "say": "To lower the risk, the CDC says: a condom or a dental dam, every time.",
+   "cap": "TO LOWER THE RISK, THE CDC SAYS: | A *CONDOM* OR A *DENTAL DAM,* | EVERY TIME.",
+   "pause": 0.45
+  },
+  {
+   "say": "Get tested regularly. And there's a vaccine for the HPV types behind those cancers.",
+   "cap": "GET *TESTED* REGULARLY. | AND THERE'S A *VACCINE* | FOR THE HPV TYPES | BEHIND THOSE CANCERS.",
+   "pause": 0.45
+  },
+  {
+   "say": "So, lower risk? Sometimes. No risk? No.",
+   "cap": "SO, LOWER RISK? *SOMETIMES.* | NO RISK? *NO.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Your mouth is not a loophole.",
+   "cap": "YOUR MOUTH IS | *NOT A LOOPHOLE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "ORAL =",
+       "SAFE SEX?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "virus",
+     "x": 660,
+     "y": 1010,
+     "s": 1.6,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 70,
+      "line1": "THROAT",
+      "line2": "CANCERS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "deadpan"
+     ],
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       5,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      5,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      5,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WHAT ABOUT",
+       "HIV?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "condom",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "GET TESTED",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 80,
+     "at": [
+      8,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "ORAL =",
+       "SAFE SEX"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "ORAL = SAFE?",
+   "*NOT QUITE.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "CDC: many STIs spread through oral sex: chlamydia, gonorrhea, syphilis, herpes (HSV 1 and 2), HPV, HIV; anyone exposed can get an STI in the mouth, throat, genitals or rectum; use a condom, dental dam or other barrier every time; there is little to no risk of HIV from oral sex, much lower than anal or vaginal sex; ask your provider to test you regularly",
+   "url": "https://www.cdc.gov/std/healthcomm/stdfact-stdriskandoralsex.htm",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "CDC (Division of Oral Health): HPV is thought to cause 70% of oropharyngeal cancers (back of the throat, base of tongue, tonsils) in the United States",
+   "url": "https://cdc.gov/oral-health/data-research/facts-stats/fast-facts-hpv-and-oral-cancer.html",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "CDC: HPV can infect the mouth and throat; the HPV vaccine protects against the types of HPV that can cause oropharyngeal cancers",
+   "url": "https://www.cdc.gov/cancer/hpv/basic_info/hpv_oropharyngeal.htm",
+   "fetched": "2026-12-15"
+  },
+  {
+   "fact": "National Cancer Institute: about 70% of oropharyngeal cancers are caused by high-risk HPV infection",
+   "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2017/hpv-vaccine-oral-infection",
+   "fetched": "2026-12-15"
+  }
+ ],
+ "math": [
+  {
+   "expr": "70",
+   "expect": 70,
+   "note": "HPV thought to cause 70% of oropharyngeal cancers in the US (CDC)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-20T18:30:00+05:30",
+  "instagram_caption": "Oral sex is safe sex? Not quite 🦠\n\nMany STIs spread through oral sex: chlamydia, gonorrhea, syphilis, herpes and HPV, and yes, you can get them in your throat. HPV is thought to cause 70% of cancers in the back of the throat in the US. The HIV risk from oral sex is very low, but HIV isn't the only STI.\n\nThe CDC says to lower the risk with a condom or dental dam every time, get tested regularly, and there's a vaccine for the HPV types behind those cancers.\n\nLower risk? Sometimes. No risk? No.\n\nSources: CDC, National Cancer Institute.\n\nDid you think oral sex was risk-free?\n\n#docstick #sexeducation #sexualhealth #mythbusting #hpv",
+  "youtube_title": "Oral Sex Is Safe Sex? Not Quite (CDC Facts)",
+  "youtube_description": "Many STIs spread through oral sex, including chlamydia, gonorrhea, syphilis, herpes and HPV, and they can infect the throat. HPV is thought to cause 70% of oropharyngeal (back of the throat) cancers in the US. HIV risk from oral sex is very low, but other STIs still spread. The CDC recommends a condom or dental dam every time and regular testing, and the HPV vaccine protects against the types behind these cancers.\n\nEducational only, not medical advice.\n\nSources:\n• CDC, \"About STI Risk and Oral Sex\" (fetched Dec 15, 2026)\n• CDC Division of Oral Health, \"Fast Facts: HPV and Oral Cancer\" (fetched Dec 15, 2026)\n• CDC, \"HPV and Oropharyngeal Cancer\" (fetched Dec 15, 2026)\n• National Cancer Institute, \"HPV Vaccine May Reduce Oral HPV Infections\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexualHealth #HPV #Shorts"
+ }
+}

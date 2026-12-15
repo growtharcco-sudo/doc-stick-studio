@@ -1,0 +1,40 @@
+{
+ "id": "098_oral_not_safe_myth",
+ "beats": [
+  {"say": "Oral sex is safe sex? Not quite.", "cap": "ORAL SEX IS SAFE SEX? | *NOT QUITE.*", "pause": 0.2,
+   "show": {"kind": "hook", "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["ORAL =", "SAFE SEX?"]}, "states": {"0+1.7": "crossed"}}}},
+  {"say": "Many STIs spread through oral sex.", "cap": "MANY *STIs* SPREAD | THROUGH ORAL SEX.",
+   "show": {"kind": "explain", "prop": {"name": "virus", "size": 1.6}}},
+  {"say": "Chlamydia. Gonorrhea. Syphilis. Herpes. HPV.", "cap": "CHLAMYDIA. GONORRHEA. | SYPHILIS. HERPES. | *HPV.*"},
+  {"say": "And yes, you can get them in your throat.", "cap": "AND YES, YOU CAN | GET THEM IN | *YOUR THROAT.*"},
+  {"say": "HPV is thought to cause seventy percent of cancers in the back of the throat in the US.", "cap": "HPV IS THOUGHT TO CAUSE | *70%* OF CANCERS IN THE | BACK OF THE THROAT | IN THE US.",
+   "show": {"kind": "number", "ring": {"value": 70, "line1": "THROAT", "line2": "CANCERS"}}},
+  {"say": "What about HIV?", "cap": "WHAT ABOUT | *HIV?*",
+   "show": {"kind": "patient", "person": "boy", "question": ["WHAT ABOUT", "HIV?"]}},
+  {"say": "From oral sex, the risk is very low. But HIV isn't the only STI.", "cap": "FROM ORAL SEX, | THE RISK IS *VERY LOW.* | BUT HIV ISN'T | *THE ONLY STI.*"},
+  {"say": "To lower the risk, the CDC says: a condom or a dental dam, every time.", "cap": "TO LOWER THE RISK, THE CDC SAYS: | A *CONDOM* OR A *DENTAL DAM,* | EVERY TIME.",
+   "show": {"kind": "explain", "prop": {"name": "condom", "size": 1.3}}},
+  {"say": "Get tested regularly. And there's a vaccine for the HPV types behind those cancers.", "cap": "GET *TESTED* REGULARLY. | AND THERE'S A *VACCINE* | FOR THE HPV TYPES | BEHIND THOSE CANCERS.",
+   "show": {"kind": "stamp", "prop": {"name": "check", "slot": "center", "size": 1.3}, "stamp": {"text": "GET TESTED", "slot": "high", "at": "0+0.6", "size": 80}}},
+  {"say": "So, lower risk? Sometimes. No risk? No.", "cap": "SO, LOWER RISK? *SOMETIMES.* | NO RISK? *NO.*",
+   "show": {"kind": "verdict", "props": [{"name": "sign", "size": 1.35, "args": {"lines": ["ORAL =", "SAFE SEX"]}}], "pose": "shrug"}},
+  {"say": "Your mouth is not a loophole.", "cap": "YOUR MOUTH IS | *NOT A LOOPHOLE.*"}
+ ],
+ "cover": {"big": ["ORAL = SAFE?", "*NOT QUITE.*"]},
+ "sources": [
+  {"fact": "CDC: many STIs spread through oral sex: chlamydia, gonorrhea, syphilis, herpes (HSV 1 and 2), HPV, HIV; anyone exposed can get an STI in the mouth, throat, genitals or rectum; use a condom, dental dam or other barrier every time; there is little to no risk of HIV from oral sex, much lower than anal or vaginal sex; ask your provider to test you regularly", "url": "https://www.cdc.gov/std/healthcomm/stdfact-stdriskandoralsex.htm", "fetched": "2026-12-15"},
+  {"fact": "CDC (Division of Oral Health): HPV is thought to cause 70% of oropharyngeal cancers (back of the throat, base of tongue, tonsils) in the United States", "url": "https://cdc.gov/oral-health/data-research/facts-stats/fast-facts-hpv-and-oral-cancer.html", "fetched": "2026-12-15"},
+  {"fact": "CDC: HPV can infect the mouth and throat; the HPV vaccine protects against the types of HPV that can cause oropharyngeal cancers", "url": "https://www.cdc.gov/cancer/hpv/basic_info/hpv_oropharyngeal.htm", "fetched": "2026-12-15"},
+  {"fact": "National Cancer Institute: about 70% of oropharyngeal cancers are caused by high-risk HPV infection", "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2017/hpv-vaccine-oral-infection", "fetched": "2026-12-15"}
+ ],
+ "math": [
+  {"expr": "70", "expect": 70, "note": "HPV thought to cause 70% of oropharyngeal cancers in the US (CDC)"}
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-20T18:30:00+05:30",
+  "instagram_caption": "Oral sex is safe sex? Not quite 🦠\n\nMany STIs spread through oral sex: chlamydia, gonorrhea, syphilis, herpes and HPV, and yes, you can get them in your throat. HPV is thought to cause 70% of cancers in the back of the throat in the US. The HIV risk from oral sex is very low, but HIV isn't the only STI.\n\nThe CDC says to lower the risk with a condom or dental dam every time, get tested regularly, and there's a vaccine for the HPV types behind those cancers.\n\nLower risk? Sometimes. No risk? No.\n\nSources: CDC, National Cancer Institute.\n\nDid you think oral sex was risk-free?\n\n#docstick #sexeducation #sexualhealth #mythbusting #hpv",
+  "youtube_title": "Oral Sex Is Safe Sex? Not Quite (CDC Facts)",
+  "youtube_description": "Many STIs spread through oral sex, including chlamydia, gonorrhea, syphilis, herpes and HPV, and they can infect the throat. HPV is thought to cause 70% of oropharyngeal (back of the throat) cancers in the US. HIV risk from oral sex is very low, but other STIs still spread. The CDC recommends a condom or dental dam every time and regular testing, and the HPV vaccine protects against the types behind these cancers.\n\nEducational only, not medical advice.\n\nSources:\n• CDC, \"About STI Risk and Oral Sex\" (fetched Dec 15, 2026)\n• CDC Division of Oral Health, \"Fast Facts: HPV and Oral Cancer\" (fetched Dec 15, 2026)\n• CDC, \"HPV and Oropharyngeal Cancer\" (fetched Dec 15, 2026)\n• National Cancer Institute, \"HPV Vaccine May Reduce Oral HPV Infections\" (fetched Dec 15, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexualHealth #HPV #Shorts"
+ }
+}

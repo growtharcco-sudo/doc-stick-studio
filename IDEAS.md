@@ -69,3 +69,4 @@ Everything else about the body
 - [x] (095) Sugar makes kids hyper? JAMA 1995: 23 blinded studies, no effect; Hoover and Milich 1994: 35 boys all placebo, 'sugar' mothers saw hyper
 - [x] (096) Everyone has sex every night? GSS 26,620 adults: about 54 a year (2010 to 2014), 20s 80+, age 65 about 20 (Twenge 2017)
 - [x] (097) Orgasm gap: 95% vs 65%, lesbian women 86% (Frederick 2018) (idea slot)
+- [x] (098) Oral sex is not risk-free: STIs, HPV 70% of throat cancers (CDC) (idea slot)
