@@ -1,0 +1,561 @@
+{
+ "id": "104_partner_count_lie_detector",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Men have way more sexual partners than women?",
+   "cap": "MEN HAVE *WAY MORE* | SEXUAL PARTNERS | THAN WOMEN?",
+   "pause": 0.3
+  },
+  {
+   "say": "Surveys say so. Until you add a lie detector.",
+   "cap": "SURVEYS SAY SO. | UNTIL YOU ADD | A *LIE DETECTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "In a two thousand three study, two hundred and one students answered questions about sex.",
+   "cap": "IN A *2003* STUDY, | *201* STUDENTS | ANSWERED QUESTIONS | ABOUT SEX.",
+   "pause": 0.45
+  },
+  {
+   "say": "When they thought a classmate might see their answers, men reported three point seven partners.",
+   "cap": "WHEN THEY THOUGHT | A CLASSMATE MIGHT SEE, | MEN REPORTED *3.7* PARTNERS.",
+   "pause": 0.2
+  },
+  {
+   "say": "Women: two point six.",
+   "cap": "WOMEN: *2.6.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then some were hooked up to a lie detector.",
+   "cap": "THEN SOME WERE | HOOKED UP TO | A *LIE DETECTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Women's answer jumped to four point four. Men's: four point oh.",
+   "cap": "WOMEN JUMPED | TO *4.4.* | MEN: *4.0.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The gap didn't just shrink. It flipped.",
+   "cap": "THE GAP DIDN'T | JUST SHRINK. | IT *FLIPPED.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's one small study. But the gap looks more like pressure than reality.",
+   "cap": "ONE *SMALL* STUDY. | BUT THE GAP LOOKS LIKE | *PRESSURE,* NOT REALITY.",
+   "pause": 0.45
+  },
+  {
+   "say": "Oh, and the lie detector? It wasn't even working.",
+   "cap": "OH, AND THE LIE DETECTOR? | IT WASN'T | *EVEN WORKING.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Honesty did all the work.",
+   "cap": "*HONESTY* DID | ALL THE WORK.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MEN HAVE",
+       "MORE",
+       "PARTNERS?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "polygraph",
+     "x": 470,
+     "y": 1560,
+     "s": 0.6,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "2003"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "201 STUDENTS",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      2,
+      2.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 520,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_left",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MEN",
+      "big": "3.7"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_right",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "WOMEN",
+      "big": "2.6"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "polygraph",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       5,
+       0.8,
+       "beep"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 520,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_left",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MEN",
+      "big": "4.0"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "WOMEN",
+      "big": "4.4"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MEN HAVE",
+       "MORE",
+       "PARTNERS"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "polygraph",
+     "x": 820,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": [
+      10,
+      0.3
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [
+      [
+       9,
+       0.0,
+       "beep"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "MEN: MORE",
+   "*PARTNERS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Alexander MG, Fisher TD, 'Truth and consequences: Using the bogus pipeline to examine sex differences in self-reported sexuality', Journal of Sex Research 2003;40(1):27-35: 201 unmarried heterosexual students aged 18 to 25 (96 men, 105 women); exposure threat (a peer research assistant might view responses), anonymous, and bogus pipeline (attached to a non-functioning polygraph) conditions; mean partners men 3.7 vs women 2.6 in exposure threat, 4.2 vs 3.4 anonymous, and 4.0 vs 4.4 in bogus pipeline, where the direction reversed; abstract: sex differences in self-reported sexual behavior were negligible in a bogus pipeline condition; the overall interaction for partner number was not significant, so interpret cautiously",
+   "url": "https://www.amherst.edu/system/files/media/0768/Alexander%20%26%20Fisher%20%282003%29.pdf",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Ohio State University news release (June 30, 2003): 201 students (96 men, 105 women) aged 18 to 25; women reported 2.6 partners when they thought others might see, 3.4 anonymous, 4.4 hooked to a lie detector; men 3.7 and 4.0; women's answers were closer to men's when they thought lies could be detected",
+   "url": "https://news.osu.edu/womens-sexual-behaviors-may-be-closer-to-mens-than-previously-thought/",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "APA gradPSYCH, 'Gender expectations' (Sept 2013): a later Fisher study (Sex Roles) with a fake polygraph found men not hooked up reported more partners and women not hooked up reported fewer; 'There is something unique about sexuality that leads people to care more about matching the stereotypes for their gender'",
+   "url": "https://www.apa.org/gradpsych/2013/09/gender-expectations",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2003",
+   "expect": 2003,
+   "note": "study year (Journal of Sex Research, OSU)"
+  },
+  {
+   "expr": "96 + 105",
+   "expect": 201,
+   "note": "96 men + 105 women = 201 students (paper, OSU)"
+  },
+  {
+   "expr": "3.7",
+   "expect": 3.7,
+   "note": "men, exposure threat (paper)"
+  },
+  {
+   "expr": "2.6",
+   "expect": 2.6,
+   "note": "women, exposure threat (paper)"
+  },
+  {
+   "expr": "4.4",
+   "expect": 4.4,
+   "note": "women, fake lie detector (paper)"
+  },
+  {
+   "expr": "4.0",
+   "expect": 4.0,
+   "note": "men, fake lie detector (paper)"
+  },
+  {
+   "expr": "4.4 > 4.0",
+   "expect": true,
+   "note": "the gap flipped under the lie detector"
+  },
+  {
+   "expr": "3.7 > 2.6",
+   "expect": true,
+   "note": "men ahead when a classmate might see"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-17T23:30:00+05:30",
+  "instagram_caption": "Men have way more partners than women? 🕵️\n\nIn a 2003 study, 201 college students answered questions about their sex lives. When they thought a classmate might see their answers, men reported 3.7 partners and women 2.6. Hooked up to a lie detector, women reported 4.4 and men 4.0. The gap flipped.\n\nOne small study, but the gap looks more like pressure than reality. And the lie detector wasn't even working.\n\nSources: Alexander and Fisher, Journal of Sex Research (2003); Ohio State University; APA.\n\nWhy do you think people bend the number?\n\n#docstick #sexeducation #relationships #mythbusting #psychology",
+  "youtube_title": "Men Have More Partners Than Women? The Fake Lie Detector Test",
+  "youtube_description": "In a 2003 study of 201 college students, men reported 3.7 sexual partners and women 2.6 when they thought a classmate might see their answers. Hooked up to a lie detector that didn't actually work, women reported 4.4 and men 4.0. One small study, but it suggests much of the gap is about pressure to match expectations.\n\nEducational only, not medical advice.\n\nSources:\n• Alexander and Fisher, \"Truth and consequences: Using the bogus pipeline to examine sex differences in self-reported sexuality\", Journal of Sex Research 2003 (fetched Dec 17, 2026)\n• Ohio State University, \"Women's sexual behaviors may be closer to men's than previously thought\" (fetched Dec 17, 2026)\n• APA gradPSYCH, \"Gender expectations\" (fetched Dec 17, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Psychology #Shorts"
+ }
+}
