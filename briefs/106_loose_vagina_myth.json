@@ -1,0 +1,147 @@
+{
+ "id": "106_loose_vagina_myth",
+ "beats": [
+  {
+   "say": "Too much sex makes a vagina loose?",
+   "cap": "TOO MUCH SEX | MAKES A VAGINA | *LOOSE?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "TOO MUCH SEX",
+       "= LOOSE",
+       "FOREVER?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "elastic_band",
+     "size": 0.85,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "It's an old insult. It's also a myth.",
+   "cap": "IT'S AN OLD *INSULT.* | IT'S ALSO A *MYTH.*"
+  },
+  {
+   "say": "The vagina is an elastic canal, made of muscle and ligaments.",
+   "cap": "THE VAGINA IS | AN *ELASTIC* CANAL, | MADE OF MUSCLE | AND LIGAMENTS.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "elastic_band",
+     "size": 1.4,
+     "states": {
+      "1": "stretch"
+     }
+    }
+   }
+  },
+  {
+   "say": "When someone is aroused, the muscles around it relax, and it widens for a while.",
+   "cap": "WHEN SOMEONE IS AROUSED, | THE MUSCLES *RELAX,* | AND IT WIDENS | *FOR A WHILE.*"
+  },
+  {
+   "say": "Afterwards, it moves back into place. Like a rubber band.",
+   "cap": "AFTERWARDS, IT MOVES | *BACK INTO PLACE.* | LIKE A RUBBER BAND."
+  },
+  {
+   "say": "Sex can't permanently loosen or stretch it.",
+   "cap": "SEX *CAN'T* PERMANENTLY | LOOSEN OR STRETCH IT.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.3,
+     "args": {
+      "title": "ISSM"
+     }
+    },
+    "stamp": {
+     "text": "NO LASTING CHANGE",
+     "at": "0+1.4"
+    }
+   }
+  },
+  {
+   "say": "What can change muscle tone over time? Childbirth, and getting older.",
+   "cap": "WHAT CAN CHANGE | MUSCLE TONE OVER TIME? | *CHILDBIRTH,* AND | *GETTING OLDER.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "clock",
+     "size": 1.2
+    },
+    "stamp": {
+     "text": "NOT PARTNERS",
+     "at": "2+0.2"
+    }
+   }
+  },
+  {
+   "say": "Not how often. Not how many partners.",
+   "cap": "NOT *HOW OFTEN.* | NOT *HOW MANY PARTNERS.*"
+  },
+  {
+   "say": "So loose from too much sex? Myth.",
+   "cap": "SO LOOSE FROM | TOO MUCH SEX? | *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "TOO MUCH SEX",
+        "= LOOSE",
+        "FOREVER"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "The only thing that got stretched here was the truth.",
+   "cap": "THE ONLY THING | THAT GOT STRETCHED | WAS *THE TRUTH.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "LOOSE FROM",
+   "*TOO MUCH SEX?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Center for Young Women's Health (Boston Children's Hospital), 'Is it normal for my vagina to be loose and look different after having sex a few times?' (July 29, 2022): the idea that PIV sex causes the vagina to become loose or stretched-out is a myth; it is NOT possible to permanently loosen or stretch the vagina by having PIV sex or other forms of penetrative sex; the vagina is an elastic canal made up of muscle and ligaments; it relaxes when aroused; after sex the muscle moves back into place, like a rubber band; the only events that may change vaginal elasticity in a permanent way are childbirth and perimenopause",
+   "url": "https://youngwomenshealth.org/askus/is-it-normal-for-vagina-to-look-different-after-sex/",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "International Society for Sexual Medicine (ISSM), 'Does sex change the size of a person's vagina?': having sex does not change the size of a person's vagina, nor does it have a lasting impact on vaginal tension; when aroused the pelvic floor muscles slowly relax; before, during and immediately after sex the vagina is temporarily wider than usual; the elastic muscles return to their original position and shape; over time with advancing age or after childbirth the pelvic floor muscles may weaken",
+   "url": "https://issm.info/sexual-health-qa/does-sex-change-the-size-of-a-person-s-vagina",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-18T23:30:00+05:30",
+  "instagram_caption": "Too much sex makes a vagina loose? 🙄\n\nIt's an old insult, and a myth. The vagina is an elastic canal of muscle and ligaments: when someone is aroused the muscles relax and it widens for a while, then it moves back into place, like a rubber band. Sex can't permanently loosen or stretch it. What can change muscle tone over time is childbirth and getting older, not how often or how many partners.\n\nThe only thing that got stretched here was the truth.\n\nSources: Center for Young Women's Health (Boston Children's Hospital); International Society for Sexual Medicine.\n\nWhere did you first hear this myth?\n\n#docstick #sexeducation #mythbusting #womenshealth #bodypositivity",
+  "youtube_title": "Does Too Much Sex Make a Vagina Loose? The Myth Explained",
+  "youtube_description": "The vagina is an elastic canal of muscle and ligaments. It relaxes and widens temporarily when someone is aroused, then returns to its usual shape. Sex can't permanently loosen or stretch it; childbirth and ageing are what can change muscle tone over time.\n\nEducational only, not medical advice.\n\nSources:\n• Center for Young Women's Health (Boston Children's Hospital), \"Is it normal for my vagina to be loose and look different after having sex a few times?\" (fetched Dec 17, 2026)\n• International Society for Sexual Medicine, \"Does sex change the size of a person's vagina?\" (fetched Dec 17, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ }
+}

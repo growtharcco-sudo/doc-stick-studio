@@ -1,0 +1,390 @@
+{
+ "id": "106_loose_vagina_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Too much sex makes a vagina loose?",
+   "cap": "TOO MUCH SEX | MAKES A VAGINA | *LOOSE?*",
+   "pause": 0.3
+  },
+  {
+   "say": "It's an old insult. It's also a myth.",
+   "cap": "IT'S AN OLD *INSULT.* | IT'S ALSO A *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The vagina is an elastic canal, made of muscle and ligaments.",
+   "cap": "THE VAGINA IS | AN *ELASTIC* CANAL, | MADE OF MUSCLE | AND LIGAMENTS.",
+   "pause": 0.2
+  },
+  {
+   "say": "When someone is aroused, the muscles around it relax, and it widens for a while.",
+   "cap": "WHEN SOMEONE IS AROUSED, | THE MUSCLES *RELAX,* | AND IT WIDENS | *FOR A WHILE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Afterwards, it moves back into place. Like a rubber band.",
+   "cap": "AFTERWARDS, IT MOVES | *BACK INTO PLACE.* | LIKE A RUBBER BAND.",
+   "pause": 0.45
+  },
+  {
+   "say": "Sex can't permanently loosen or stretch it.",
+   "cap": "SEX *CAN'T* PERMANENTLY | LOOSEN OR STRETCH IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "What can change muscle tone over time? Childbirth, and getting older.",
+   "cap": "WHAT CAN CHANGE | MUSCLE TONE OVER TIME? | *CHILDBIRTH,* AND | *GETTING OLDER.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Not how often. Not how many partners.",
+   "cap": "NOT *HOW OFTEN.* | NOT *HOW MANY PARTNERS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So loose from too much sex? Myth.",
+   "cap": "SO LOOSE FROM | TOO MUCH SEX? | *MYTH.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The only thing that got stretched here was the truth.",
+   "cap": "THE ONLY THING | THAT GOT STRETCHED | WAS *THE TRUTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "TOO MUCH SEX",
+       "= LOOSE",
+       "FOREVER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "elastic_band",
+     "x": 500,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "elastic_band",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       3,
+       0.0,
+       "stretch"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "ISSM"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO LASTING CHANGE",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      5,
+      1.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOT PARTNERS",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      8,
+      0.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "TOO MUCH SEX",
+       "= LOOSE",
+       "FOREVER"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "LOOSE FROM",
+   "*TOO MUCH SEX?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Center for Young Women's Health (Boston Children's Hospital), 'Is it normal for my vagina to be loose and look different after having sex a few times?' (July 29, 2022): the idea that PIV sex causes the vagina to become loose or stretched-out is a myth; it is NOT possible to permanently loosen or stretch the vagina by having PIV sex or other forms of penetrative sex; the vagina is an elastic canal made up of muscle and ligaments; it relaxes when aroused; after sex the muscle moves back into place, like a rubber band; the only events that may change vaginal elasticity in a permanent way are childbirth and perimenopause",
+   "url": "https://youngwomenshealth.org/askus/is-it-normal-for-vagina-to-look-different-after-sex/",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "International Society for Sexual Medicine (ISSM), 'Does sex change the size of a person's vagina?': having sex does not change the size of a person's vagina, nor does it have a lasting impact on vaginal tension; when aroused the pelvic floor muscles slowly relax; before, during and immediately after sex the vagina is temporarily wider than usual; the elastic muscles return to their original position and shape; over time with advancing age or after childbirth the pelvic floor muscles may weaken",
+   "url": "https://issm.info/sexual-health-qa/does-sex-change-the-size-of-a-person-s-vagina",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-18T23:30:00+05:30",
+  "instagram_caption": "Too much sex makes a vagina loose? 🙄\n\nIt's an old insult, and a myth. The vagina is an elastic canal of muscle and ligaments: when someone is aroused the muscles relax and it widens for a while, then it moves back into place, like a rubber band. Sex can't permanently loosen or stretch it. What can change muscle tone over time is childbirth and getting older, not how often or how many partners.\n\nThe only thing that got stretched here was the truth.\n\nSources: Center for Young Women's Health (Boston Children's Hospital); International Society for Sexual Medicine.\n\nWhere did you first hear this myth?\n\n#docstick #sexeducation #mythbusting #womenshealth #bodypositivity",
+  "youtube_title": "Does Too Much Sex Make a Vagina Loose? The Myth Explained",
+  "youtube_description": "The vagina is an elastic canal of muscle and ligaments. It relaxes and widens temporarily when someone is aroused, then returns to its usual shape. Sex can't permanently loosen or stretch it; childbirth and ageing are what can change muscle tone over time.\n\nEducational only, not medical advice.\n\nSources:\n• Center for Young Women's Health (Boston Children's Hospital), \"Is it normal for my vagina to be loose and look different after having sex a few times?\" (fetched Dec 17, 2026)\n• International Society for Sexual Medicine, \"Does sex change the size of a person's vagina?\" (fetched Dec 17, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ }
+}
