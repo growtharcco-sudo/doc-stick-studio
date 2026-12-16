@@ -1492,3 +1492,80 @@ def greek_bust(c, st):
         c.move_to(-70, -150); pts = [(-40, -120), (-20, -140), (10, -100), (35, -118), (70, -80)]
         for (x, y) in pts[:max(1, int(len(pts) * k))]: c.line_to(x, y)
         stroke(c, INK, 6)
+
+
+@prop("tongue", (-170, -260, 170, 0), "ground",
+      "big pink cartoon tongue sticking up from the floor, tip on top, with little taste-bud dots all over. "
+      "args.map true = the old school 'tongue map': four coloured zones labelled SWEET (tip), SALTY, SOUR (sides), BITTER (back). "
+      "state 'all' = every taste bud dot pulses yellow everywhere (all tastes, all over)")
+def tongue(c, st):
+    pink, dpink = (0.95, 0.52, 0.58), (0.62, 0.22, 0.30)
+    def shape():
+        c.move_to(-150, 0); c.curve_to(-160, -120, -120, -250, 0, -250)
+        c.curve_to(120, -250, 160, -120, 150, 0); c.close_path()
+    shape(); fillstroke(c, pink, INK, 8)
+    if st.args.get("map") and st.state != "all":
+        c.save(); shape(); c.clip()
+        zones = [((-170, -270, 340, 80), (0.99, 0.85, 0.30), "SWEET", (0, -205)),
+                 ((-170, -190, 110, 120), (0.55, 0.80, 0.95), "SALTY", (-92, -130)),
+                 ((60, -190, 110, 120), (0.62, 0.86, 0.45), "SOUR", (95, -130)),
+                 ((-170, -70, 340, 70), (0.75, 0.62, 0.90), "BITTER", (0, -25))]
+        for (x, y, w, h), fc, _, _ in zones:
+            c.rectangle(x, y, w, h); c.set_source_rgb(*fc); c.fill()
+        c.restore(); shape(); stroke(c, INK, 8)
+        for _, _, lab, (lx, ly) in zones:
+            text(c, lab, lx, ly + 10, 26, INK)
+        return
+    c.move_to(0, -215); c.line_to(0, -40); stroke(c, dpink, 6)                              # middle groove
+    on = st.state == "all"
+    for i, (x, y) in enumerate([(-90, -60), (-60, -110), (-100, -150), (-40, -175), (40, -175), (100, -150), (60, -110),
+                                (90, -60), (-45, -40), (45, -40), (-30, -210), (30, -210), (-110, -100), (110, -100)]):
+        pul = 0.5 + 0.5 * math.sin(st.t * 6 + i)
+        r = 11 + (5 * pul if on else 0)
+        c.arc(x, y, r, 0, 2 * math.pi)
+        fillstroke(c, YELLOW if on else (0.99, 0.72, 0.76), INK if on else dpink, 4)
+
+
+@prop("polygraph", (-190, -300, 190, 0), "ground",
+      "cartoon lie detector (polygraph) machine on a little table: a box with a paper strip and a needle scribbling a zigzag line, "
+      "and a cable with a plug lying on the floor (NOT plugged in, the 'fake lie detector' gag). state 'beep' = a red light blinks on top")
+def polygraph(c, st):
+    c.rectangle(-150, -120, 22, 120); fillstroke(c, BROWN, INK, 5)                          # table legs
+    c.rectangle(128, -120, 22, 120); fillstroke(c, BROWN, INK, 5)
+    rrect(c, -175, -140, 350, 30, 8); fillstroke(c, BROWN, INK, 6)                           # table top
+    rrect(c, -150, -270, 300, 130, 16); fillstroke(c, (0.75, 0.78, 0.82), INK, 7)            # box
+    rrect(c, -125, -250, 200, 90, 8); fillstroke(c, WHITE, INK, 5)                           # paper strip
+    c.save(); rrect(c, -125, -250, 200, 90, 8); c.clip()
+    c.move_to(-125, -205)
+    for i in range(26):
+        x = -125 + i * 8; y = -205 + 26 * math.sin(i * 1.7 + st.t * 9) * (0.4 + 0.6 * abs(math.sin(i * 0.9)))
+        c.line_to(x, y)
+    stroke(c, RED, 4); c.restore()
+    nx = 75; ny = -205 + 26 * math.sin(25 * 1.7 + st.t * 9) * 0.6
+    c.move_to(125, -215); c.line_to(nx, ny); stroke(c, INK, 5)                                # needle
+    c.arc(125, -215, 9, 0, 2 * math.pi); fillstroke(c, INK, INK, 3)
+    on = st.state == "beep" and (st.t % 0.8) < 0.4
+    c.arc(110, -285, 14, 0, 2 * math.pi); fillstroke(c, RED if on else (0.55, 0.25, 0.25), INK, 5)
+    c.move_to(150, -180); c.curve_to(200, -170, 180, -20, 120, -12); stroke(c, INK, 6)       # cable
+    rrect(c, 90, -26, 34, 24, 5); fillstroke(c, (0.3, 0.3, 0.32), INK, 4)                     # unplugged plug
+    for dy in (-20, -8):
+        c.move_to(90, dy); c.line_to(76, dy); stroke(c, (0.7, 0.7, 0.7), 4)
+
+
+@prop("dust_bunny", (-140, -190, 140, 0), "ground",
+      "big fluffy grey dust bunny (a ball of house dust) sitting on the floor with two dot eyes and a little smug mouth. Fluff wobbles gently")
+def dust_bunny(c, st):
+    grey, dgrey = (0.72, 0.72, 0.74), (0.40, 0.40, 0.43)
+    wob = math.sin(st.t * 2.5) * 3
+    c.move_to(-120, -10)
+    n = 22
+    for i in range(n + 1):
+        a = math.pi - math.pi * i / n
+        r = 120 + (14 if i % 2 else 0) + wob * (1 if i % 3 else -1)
+        c.line_to(r * math.cos(a), -10 - 1.35 * r * math.sin(a) * 0.95)
+    c.close_path(); fillstroke(c, grey, INK, 7)
+    for (x, y) in ((-60, -60), (30, -110), (70, -50), (-30, -140), (-80, -110)):
+        c.move_to(x, y); c.curve_to(x + 10, y - 12, x + 22, y + 4, x + 30, y - 6); stroke(c, dgrey, 4)
+    for sx in (-1, 1):
+        c.arc(sx * 32, -95, 10, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    c.move_to(-14, -66); c.curve_to(-4, -58, 10, -58, 18, -68); stroke(c, INK, 5)

@@ -75,3 +75,4 @@ Everything else about the body
 - [x] (101) Testicular torsion: 6 hours, 90% saved vs <10% after 24h (idea slot)
 
 - 102_sex_vs_nasal_spray: DONE (idea slot Dec 24). Ig Nobel 2021 sex vs decongestant study, guess format.
+- [x] (103) Tongue map myth: Hanig 1901, Boring 1942 replot; all 5 tastes everywhere; about 8,000 taste buds (morning Dec 17)

@@ -1,0 +1,530 @@
+{
+ "id": "103_tongue_map_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Your tongue has a taste map?",
+   "cap": "YOUR TONGUE HAS | A *TASTE MAP?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Sweet on the tip. Bitter at the back. Salty and sour on the sides.",
+   "cap": "*SWEET* ON THE TIP. | *BITTER* AT THE BACK. | SALTY AND SOUR | ON THE SIDES.",
+   "pause": 0.45
+  },
+  {
+   "say": "It started with a German study in nineteen oh one.",
+   "cap": "IT STARTED WITH | A GERMAN STUDY | IN *1901.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It found tiny differences in sensitivity.",
+   "cap": "IT FOUND *TINY* | DIFFERENCES | IN SENSITIVITY.",
+   "pause": 0.2
+  },
+  {
+   "say": "Then in nineteen forty two, a Harvard psychologist replotted the data.",
+   "cap": "THEN IN *1942,* | A HARVARD PSYCHOLOGIST | *REPLOTTED* THE DATA.",
+   "pause": 0.2
+  },
+  {
+   "say": "And later readers turned a bit less sensitive into can't taste it at all.",
+   "cap": "LATER READERS TURNED | *A BIT LESS SENSITIVE* | INTO *CAN'T TASTE IT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The truth? Every part of the tongue with taste buds can sense all five basic tastes.",
+   "cap": "THE TRUTH? EVERY PART | WITH TASTE BUDS CAN SENSE | *ALL FIVE* BASIC TASTES.",
+   "pause": 0.2
+  },
+  {
+   "say": "Sweet, salty, sour, bitter and umami.",
+   "cap": "SWEET, SALTY, SOUR, | BITTER AND *UMAMI.*",
+   "pause": 0.45
+  },
+  {
+   "say": "One estimate puts it at about eight thousand taste buds.",
+   "cap": "ONE ESTIMATE: | ABOUT *8,000* | TASTE BUDS.",
+   "pause": 0.45
+  },
+  {
+   "say": "So the tongue map? Myth.",
+   "cap": "SO THE TONGUE MAP? | *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The only real thing on that map was the tongue.",
+   "cap": "THE ONLY REAL THING | ON THAT MAP | WAS *THE TONGUE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "TONGUE MAP:",
+       "4 TASTE",
+       "ZONES?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "tongue",
+     "x": 470,
+     "y": 1560,
+     "s": 0.75,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "map": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "tongue",
+     "x": 640,
+     "y": 1560,
+     "s": 1.5,
+     "slot": "floor_center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "map": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 520,
+     "y": 1300,
+     "s": 1.0,
+     "slot": "low_left",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "1901"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 860,
+     "y": 1300,
+     "s": 1.0,
+     "slot": "low_right",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "1942"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "tongue",
+     "x": 640,
+     "y": 1560,
+     "s": 1.5,
+     "slot": "floor_center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       6,
+       1.2,
+       "all"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ALL 5 TASTES",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      6,
+      2.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 8000,
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "TONGUE MAP:",
+       "4 TASTE",
+       "ZONES"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "tongue",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      1.8
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {
+      "map": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "TONGUE MAP?",
+   "*MYTH.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Smithsonian Magazine, 'The Neat and Tidy Map of Tastes on Your Tongue You Learned in School Is All Wrong': the map has its roots in a 1901 paper, Zur Psychophysik des Geschmackssinnes, by German scientist David P. Hanig; in the 1940s the graph was reimagined by Edwin Boring and had no meaningful scale; all areas of the mouth containing taste buds are sensitive to all taste qualities; Hanig never tested umami; regional differences are minute",
+   "url": "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Wikipedia, 'Tongue map': originated from a 1942 book by Harvard psychologist Edwin Boring that included a translation of Hanig's 1901 paper; Boring replotted and normalized the graphs and later authors read minimum sensitivity as no sensation; every taste can come from all regions of the tongue, though certain parts are more sensitive",
+   "url": "https://en.wikipedia.org/wiki/Tongue_map",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Live Science, 'The Tongue Map: Tasteless Myth Debunked': in 1942 Edwin Boring took Hanig's raw data; five basic tastes; the entire tongue can sense all of these tastes more or less equally",
+   "url": "https://www.livescience.com/7113-tongue-map-tasteless-myth-debunked.html",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Spence C, 'The tongue map and the spatial modulation of taste perception', Current Research in Food Science 2022 (PMC8956797): responsiveness to the five basic modalities (bitter, sweet, salty, sour and umami) is present in all areas of the tongue; total number of taste buds estimated at 8000 (Hammond 2017); taste buds are onion-shaped structures of between 50 and 100 taste cells (Breslin and Spector 2008); regional differences significant but small",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956797",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "the map's four zones: sweet, salty, sour, bitter"
+  },
+  {
+   "expr": "1901",
+   "expect": 1901,
+   "note": "Hanig's paper (Smithsonian, Wikipedia)"
+  },
+  {
+   "expr": "1942",
+   "expect": 1942,
+   "note": "Boring's book (Wikipedia, Live Science, PMC)"
+  },
+  {
+   "expr": "1+1+1+1+1",
+   "expect": 5,
+   "note": "sweet+salty+sour+bitter+umami (PMC8956797)"
+  },
+  {
+   "expr": "8000",
+   "expect": 8000,
+   "note": "estimated total taste buds (PMC8956797 citing Hammond 2017)"
+  },
+  {
+   "expr": "1942 - 1901",
+   "expect": 41,
+   "note": "41 years between the study and the book"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-17T07:30:00+05:30",
+  "instagram_caption": "Your tongue has a taste map? 👅\n\nThe classic map (sweet on the tip, bitter at the back) came from a 1901 German study that found only tiny differences in sensitivity. In 1942 a Harvard psychologist replotted the data, and later readers took \"a bit less sensitive\" to mean \"can't taste it at all\". Every part of the tongue with taste buds can sense all five basic tastes: sweet, salty, sour, bitter and umami.\n\nThe only real thing on that map was the tongue.\n\nSources: Smithsonian Magazine; Spence, Current Research in Food Science (2022); Live Science; Wikipedia.\n\nDid your school teach you the tongue map too?\n\n#docstick #tongue #taste #mythbusting #science",
+  "youtube_title": "The Tongue Taste Map Is a Myth. Here's Where It Came From",
+  "youtube_description": "Sweet on the tip and bitter at the back? The tongue map came from a 1901 German study that found only tiny differences, replotted in a 1942 textbook and misread for decades. Every part of the tongue with taste buds can sense all five basic tastes.\n\nEducational only, not medical advice.\n\nSources:\n• Smithsonian Magazine, \"The Neat and Tidy Map of Tastes on Your Tongue You Learned in School Is All Wrong\" (fetched Dec 17, 2026)\n• Spence, \"The tongue map and the spatial modulation of taste perception\", Current Research in Food Science 2022 (fetched Dec 17, 2026)\n• Live Science, \"The Tongue Map: Tasteless Myth Debunked\" (fetched Dec 17, 2026)\n• Wikipedia, \"Tongue map\" (fetched Dec 17, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Tongue #Science #Shorts"
+ }
+}

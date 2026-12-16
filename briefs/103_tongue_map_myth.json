@@ -1,0 +1,223 @@
+{
+ "id": "103_tongue_map_myth",
+ "beats": [
+  {
+   "say": "Your tongue has a taste map?",
+   "cap": "YOUR TONGUE HAS | A *TASTE MAP?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "TONGUE MAP:",
+       "4 TASTE",
+       "ZONES?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "tongue",
+     "size": 0.75,
+     "in": "none",
+     "args": {
+      "map": true
+     }
+    }
+   }
+  },
+  {
+   "say": "Sweet on the tip. Bitter at the back. Salty and sour on the sides.",
+   "cap": "*SWEET* ON THE TIP. | *BITTER* AT THE BACK. | SALTY AND SOUR | ON THE SIDES.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "tongue",
+     "size": 1.5,
+     "slot": "floor_center",
+     "args": {
+      "map": true
+     }
+    }
+   }
+  },
+  {
+   "say": "It started with a German study in nineteen oh one.",
+   "cap": "IT STARTED WITH | A GERMAN STUDY | IN *1901.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "book",
+     "size": 1.0,
+     "args": {
+      "title": "1901"
+     }
+    },
+    "right": {
+     "name": "book",
+     "size": 1.0,
+     "args": {
+      "title": "1942"
+     }
+    },
+    "right_at": "2"
+   }
+  },
+  {
+   "say": "It found tiny differences in sensitivity.",
+   "cap": "IT FOUND *TINY* | DIFFERENCES | IN SENSITIVITY."
+  },
+  {
+   "say": "Then in nineteen forty two, a Harvard psychologist replotted the data.",
+   "cap": "THEN IN *1942,* | A HARVARD PSYCHOLOGIST | *REPLOTTED* THE DATA."
+  },
+  {
+   "say": "And later readers turned a bit less sensitive into can't taste it at all.",
+   "cap": "LATER READERS TURNED | *A BIT LESS SENSITIVE* | INTO *CAN'T TASTE IT.*"
+  },
+  {
+   "say": "The truth? Every part of the tongue with taste buds can sense all five basic tastes.",
+   "cap": "THE TRUTH? EVERY PART | WITH TASTE BUDS CAN SENSE | *ALL FIVE* BASIC TASTES.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "tongue",
+     "size": 1.5,
+     "slot": "floor_center",
+     "states": {
+      "0+1.2": "all"
+     }
+    },
+    "stamp": {
+     "text": "ALL 5 TASTES",
+     "at": "0+2.0",
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "Sweet, salty, sour, bitter and umami.",
+   "cap": "SWEET, SALTY, SOUR, | BITTER AND *UMAMI.*"
+  },
+  {
+   "say": "One estimate puts it at about eight thousand taste buds.",
+   "cap": "ONE ESTIMATE: | ABOUT *8,000* | TASTE BUDS.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 8000,
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "So the tongue map? Myth.",
+   "cap": "SO THE TONGUE MAP? | *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "TONGUE MAP:",
+        "4 TASTE",
+        "ZONES"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "The only real thing on that map was the tongue.",
+   "cap": "THE ONLY REAL THING | ON THAT MAP | WAS *THE TONGUE.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "tongue",
+     "size": 1.2,
+     "args": {
+      "map": true
+     }
+    },
+    "leave_at": "0+1.8",
+    "pose": "wave"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "TONGUE MAP?",
+   "*MYTH.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Smithsonian Magazine, 'The Neat and Tidy Map of Tastes on Your Tongue You Learned in School Is All Wrong': the map has its roots in a 1901 paper, Zur Psychophysik des Geschmackssinnes, by German scientist David P. Hanig; in the 1940s the graph was reimagined by Edwin Boring and had no meaningful scale; all areas of the mouth containing taste buds are sensitive to all taste qualities; Hanig never tested umami; regional differences are minute",
+   "url": "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Wikipedia, 'Tongue map': originated from a 1942 book by Harvard psychologist Edwin Boring that included a translation of Hanig's 1901 paper; Boring replotted and normalized the graphs and later authors read minimum sensitivity as no sensation; every taste can come from all regions of the tongue, though certain parts are more sensitive",
+   "url": "https://en.wikipedia.org/wiki/Tongue_map",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Live Science, 'The Tongue Map: Tasteless Myth Debunked': in 1942 Edwin Boring took Hanig's raw data; five basic tastes; the entire tongue can sense all of these tastes more or less equally",
+   "url": "https://www.livescience.com/7113-tongue-map-tasteless-myth-debunked.html",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Spence C, 'The tongue map and the spatial modulation of taste perception', Current Research in Food Science 2022 (PMC8956797): responsiveness to the five basic modalities (bitter, sweet, salty, sour and umami) is present in all areas of the tongue; total number of taste buds estimated at 8000 (Hammond 2017); taste buds are onion-shaped structures of between 50 and 100 taste cells (Breslin and Spector 2008); regional differences significant but small",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956797",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "the map's four zones: sweet, salty, sour, bitter"
+  },
+  {
+   "expr": "1901",
+   "expect": 1901,
+   "note": "Hanig's paper (Smithsonian, Wikipedia)"
+  },
+  {
+   "expr": "1942",
+   "expect": 1942,
+   "note": "Boring's book (Wikipedia, Live Science, PMC)"
+  },
+  {
+   "expr": "1+1+1+1+1",
+   "expect": 5,
+   "note": "sweet+salty+sour+bitter+umami (PMC8956797)"
+  },
+  {
+   "expr": "8000",
+   "expect": 8000,
+   "note": "estimated total taste buds (PMC8956797 citing Hammond 2017)"
+  },
+  {
+   "expr": "1942 - 1901",
+   "expect": 41,
+   "note": "41 years between the study and the book"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-17T07:30:00+05:30",
+  "instagram_caption": "Your tongue has a taste map? 👅\n\nThe classic map (sweet on the tip, bitter at the back) came from a 1901 German study that found only tiny differences in sensitivity. In 1942 a Harvard psychologist replotted the data, and later readers took \"a bit less sensitive\" to mean \"can't taste it at all\". Every part of the tongue with taste buds can sense all five basic tastes: sweet, salty, sour, bitter and umami.\n\nThe only real thing on that map was the tongue.\n\nSources: Smithsonian Magazine; Spence, Current Research in Food Science (2022); Live Science; Wikipedia.\n\nDid your school teach you the tongue map too?\n\n#docstick #tongue #taste #mythbusting #science",
+  "youtube_title": "The Tongue Taste Map Is a Myth. Here's Where It Came From",
+  "youtube_description": "Sweet on the tip and bitter at the back? The tongue map came from a 1901 German study that found only tiny differences, replotted in a 1942 textbook and misread for decades. Every part of the tongue with taste buds can sense all five basic tastes.\n\nEducational only, not medical advice.\n\nSources:\n• Smithsonian Magazine, \"The Neat and Tidy Map of Tastes on Your Tongue You Learned in School Is All Wrong\" (fetched Dec 17, 2026)\n• Spence, \"The tongue map and the spatial modulation of taste perception\", Current Research in Food Science 2022 (fetched Dec 17, 2026)\n• Live Science, \"The Tongue Map: Tasteless Myth Debunked\" (fetched Dec 17, 2026)\n• Wikipedia, \"Tongue map\" (fetched Dec 17, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Tongue #Science #Shorts"
+ }
+}
