@@ -1,0 +1,205 @@
+{
+ "id": "105_dust_dead_skin_myth",
+ "beats": [
+  {
+   "say": "House dust is mostly dead skin?",
+   "cap": "HOUSE DUST IS | MOSTLY *DEAD SKIN?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "DUST =",
+       "80% DEAD",
+       "SKIN?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "dust_bunny",
+     "size": 0.7,
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "You've probably heard seventy or eighty percent.",
+   "cap": "YOU'VE PROBABLY HEARD | *70 OR 80%.*"
+  },
+  {
+   "say": "For most homes, that's likely not true.",
+   "cap": "FOR MOST HOMES, | THAT'S LIKELY *NOT TRUE.*"
+  },
+  {
+   "say": "A two thousand nine study from Arizona looked at where house dust comes from.",
+   "cap": "A *2009* STUDY | FROM ARIZONA LOOKED AT | WHERE HOUSE DUST | COMES FROM.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.3,
+     "args": {
+      "title": "2009"
+     }
+    }
+   }
+  },
+  {
+   "say": "Over sixty percent of it came from outdoors.",
+   "cap": "OVER *60%* OF IT | CAME FROM *OUTDOORS.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 60,
+     "line1": "OVER",
+     "line2": "FROM OUTSIDE"
+    }
+   }
+  },
+  {
+   "say": "Soil tracked in on your shoes, and tiny particles that drift in from outside.",
+   "cap": "SOIL TRACKED IN | ON YOUR *SHOES,* | AND TINY PARTICLES | THAT *DRIFT IN.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "shoe",
+     "size": 0.8,
+     "slot": "floor_mid"
+    },
+    "right": {
+     "name": "flower",
+     "size": 0.9,
+     "slot": "floor_far"
+    },
+    "right_at": "0+1.8"
+   }
+  },
+  {
+   "say": "Plus carpet fibres, pet dander, and yes, some skin.",
+   "cap": "PLUS CARPET FIBRES, | PET DANDER, | AND YES, *SOME SKIN.*"
+  },
+  {
+   "say": "You do shed about five hundred million skin cells a day.",
+   "cap": "YOU DO SHED ABOUT | *500 MILLION* | SKIN CELLS A DAY.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 500,
+     "suffix": " MILLION",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "They're just not most of the dust.",
+   "cap": "THEY'RE JUST NOT | *MOST* OF THE DUST."
+  },
+  {
+   "say": "So, mostly dead skin? Myth.",
+   "cap": "SO, MOSTLY DEAD SKIN? | *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "DUST =",
+        "80% DEAD",
+        "SKIN"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Your dust bunny isn't you. It's mostly the outdoors.",
+   "cap": "YOUR DUST BUNNY | ISN'T YOU. | IT'S MOSTLY *THE OUTDOORS.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "dust_bunny",
+     "size": 1.1
+    },
+    "leave_at": "0+2.0",
+    "pose": "wave"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "DUST = DEAD",
+   "*SKIN?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ScienceDaily / American Chemical Society news release (Oct 29, 2009), 'Answering That Age-Old Lament: Where Does All This Dust Come From?': David Layton and Paloma Beamer (Environmental Science & Technology); household dust is a potpourri of dead skin, carpet and upholstery fibers, tracked-in soil and airborne particles blown in from outdoors; they found that over 60 percent of house dust originates outdoors",
+   "url": "https://www.sciencedaily.com/releases/2009/10/091028114023.htm",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "phys.org, same ACS release: report 'Migration of Contaminated Soil and Airborne Particulates to Indoor Dust' in Environmental Science & Technology; over 60 percent of house dust originates outdoors",
+   "url": "https://phys.org/news/2009-10-age-old-lament.amp",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "NPR, 'The Dirt On Dust' (Nov 16, 2009): Paloma Beamer of the University of Arizona: two-thirds comes from soil tracked in on shoes and outdoor air particles; indoor sources include carpet fiber, furniture, bedding, skin flakes and pet dander",
+   "url": "https://www.npr.org/2009/11/16/120252957/the-dirt-on-dust",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Live Science, 'Is house dust mostly dead skin?': the commonly cited number that 70% or 80% of house dust is human skin is likely not true for most houses; the average adult loses about 500 million skin cells each day (citing the American Chemical Society)",
+   "url": "https://www.livescience.com/32337-is-house-dust-mostly-dead-skin.html",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "the myth figure on the sign (Live Science: 70% or 80% commonly cited)"
+  },
+  {
+   "expr": "70",
+   "expect": 70,
+   "note": "commonly cited (Live Science)"
+  },
+  {
+   "expr": "2009",
+   "expect": 2009,
+   "note": "Layton and Beamer study year (ScienceDaily, NPR)"
+  },
+  {
+   "expr": "60",
+   "expect": 60,
+   "note": "over 60% from outdoors (ACS release via ScienceDaily and phys.org)"
+  },
+  {
+   "expr": "round(2/3*100) > 60",
+   "expect": true,
+   "note": "Beamer on NPR: two-thirds from outside, consistent with over 60%"
+  },
+  {
+   "expr": "500 * 10**6",
+   "expect": 500000000,
+   "note": "about 500 million skin cells a day (Live Science citing ACS)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-18T07:30:00+05:30",
+  "instagram_caption": "House dust is mostly dead skin? 🧹\n\nYou've probably heard 70 or 80%, but for most homes that's likely not true. A 2009 study from Arizona found over 60% of house dust comes from outdoors: soil tracked in on shoes and tiny particles that drift in. The rest is carpet fibres, pet dander and, yes, some skin. You do shed about 500 million skin cells a day, they're just not most of the dust.\n\nYour dust bunny isn't you. It's mostly the outdoors.\n\nSources: Layton and Beamer, Environmental Science & Technology (2009) via ACS; NPR; Live Science.\n\nDo you take your shoes off at the door?\n\n#docstick #skin #funfacts #mythbusting #science",
+  "youtube_title": "Is House Dust Mostly Dead Skin? Not Really",
+  "youtube_description": "The claim that 70 or 80% of house dust is dead skin is likely not true for most homes. A 2009 study from Arizona found over 60% of house dust comes from outdoors, mostly soil tracked in on shoes and particles that drift in. You do shed about 500 million skin cells a day, they're just not most of the dust.\n\nEducational only, not medical advice.\n\nSources:\n• ScienceDaily (American Chemical Society), \"Answering That Age-Old Lament: Where Does All This Dust Come From?\" (fetched Dec 17, 2026)\n• NPR, \"The Dirt On Dust\" (fetched Dec 17, 2026)\n• Live Science, \"Is house dust mostly dead skin?\" (fetched Dec 17, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Skin #Science #Shorts"
+ }
+}

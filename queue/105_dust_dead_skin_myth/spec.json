@@ -1,0 +1,506 @@
+{
+ "id": "105_dust_dead_skin_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "House dust is mostly dead skin?",
+   "cap": "HOUSE DUST IS | MOSTLY *DEAD SKIN?*",
+   "pause": 0.3
+  },
+  {
+   "say": "You've probably heard seventy or eighty percent.",
+   "cap": "YOU'VE PROBABLY HEARD | *70 OR 80%.*",
+   "pause": 0.2
+  },
+  {
+   "say": "For most homes, that's likely not true.",
+   "cap": "FOR MOST HOMES, | THAT'S LIKELY *NOT TRUE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A two thousand nine study from Arizona looked at where house dust comes from.",
+   "cap": "A *2009* STUDY | FROM ARIZONA LOOKED AT | WHERE HOUSE DUST | COMES FROM.",
+   "pause": 0.45
+  },
+  {
+   "say": "Over sixty percent of it came from outdoors.",
+   "cap": "OVER *60%* OF IT | CAME FROM *OUTDOORS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Soil tracked in on your shoes, and tiny particles that drift in from outside.",
+   "cap": "SOIL TRACKED IN | ON YOUR *SHOES,* | AND TINY PARTICLES | THAT *DRIFT IN.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Plus carpet fibres, pet dander, and yes, some skin.",
+   "cap": "PLUS CARPET FIBRES, | PET DANDER, | AND YES, *SOME SKIN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "You do shed about five hundred million skin cells a day.",
+   "cap": "YOU DO SHED ABOUT | *500 MILLION* | SKIN CELLS A DAY.",
+   "pause": 0.2
+  },
+  {
+   "say": "They're just not most of the dust.",
+   "cap": "THEY'RE JUST NOT | *MOST* OF THE DUST.",
+   "pause": 0.45
+  },
+  {
+   "say": "So, mostly dead skin? Myth.",
+   "cap": "SO, MOSTLY DEAD SKIN? | *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Your dust bunny isn't you. It's mostly the outdoors.",
+   "cap": "YOUR DUST BUNNY | ISN'T YOU. | IT'S MOSTLY *THE OUTDOORS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "DUST =",
+       "80% DEAD",
+       "SKIN?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "dust_bunny",
+     "x": 470,
+     "y": 1560,
+     "s": 0.7,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "2009"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 60,
+      "line1": "OVER",
+      "line2": "FROM OUTSIDE"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "shoe",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_mid",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "flower",
+     "x": 940,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_far",
+     "at": [
+      5,
+      1.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 500,
+      "suffix": " MILLION",
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "DUST =",
+       "80% DEAD",
+       "SKIN"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "dust_bunny",
+     "x": 820,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      2.0
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "DUST = DEAD",
+   "*SKIN?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ScienceDaily / American Chemical Society news release (Oct 29, 2009), 'Answering That Age-Old Lament: Where Does All This Dust Come From?': David Layton and Paloma Beamer (Environmental Science & Technology); household dust is a potpourri of dead skin, carpet and upholstery fibers, tracked-in soil and airborne particles blown in from outdoors; they found that over 60 percent of house dust originates outdoors",
+   "url": "https://www.sciencedaily.com/releases/2009/10/091028114023.htm",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "phys.org, same ACS release: report 'Migration of Contaminated Soil and Airborne Particulates to Indoor Dust' in Environmental Science & Technology; over 60 percent of house dust originates outdoors",
+   "url": "https://phys.org/news/2009-10-age-old-lament.amp",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "NPR, 'The Dirt On Dust' (Nov 16, 2009): Paloma Beamer of the University of Arizona: two-thirds comes from soil tracked in on shoes and outdoor air particles; indoor sources include carpet fiber, furniture, bedding, skin flakes and pet dander",
+   "url": "https://www.npr.org/2009/11/16/120252957/the-dirt-on-dust",
+   "fetched": "2026-12-17"
+  },
+  {
+   "fact": "Live Science, 'Is house dust mostly dead skin?': the commonly cited number that 70% or 80% of house dust is human skin is likely not true for most houses; the average adult loses about 500 million skin cells each day (citing the American Chemical Society)",
+   "url": "https://www.livescience.com/32337-is-house-dust-mostly-dead-skin.html",
+   "fetched": "2026-12-17"
+  }
+ ],
+ "math": [
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "the myth figure on the sign (Live Science: 70% or 80% commonly cited)"
+  },
+  {
+   "expr": "70",
+   "expect": 70,
+   "note": "commonly cited (Live Science)"
+  },
+  {
+   "expr": "2009",
+   "expect": 2009,
+   "note": "Layton and Beamer study year (ScienceDaily, NPR)"
+  },
+  {
+   "expr": "60",
+   "expect": 60,
+   "note": "over 60% from outdoors (ACS release via ScienceDaily and phys.org)"
+  },
+  {
+   "expr": "round(2/3*100) > 60",
+   "expect": true,
+   "note": "Beamer on NPR: two-thirds from outside, consistent with over 60%"
+  },
+  {
+   "expr": "500 * 10**6",
+   "expect": 500000000,
+   "note": "about 500 million skin cells a day (Live Science citing ACS)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-18T07:30:00+05:30",
+  "instagram_caption": "House dust is mostly dead skin? 🧹\n\nYou've probably heard 70 or 80%, but for most homes that's likely not true. A 2009 study from Arizona found over 60% of house dust comes from outdoors: soil tracked in on shoes and tiny particles that drift in. The rest is carpet fibres, pet dander and, yes, some skin. You do shed about 500 million skin cells a day, they're just not most of the dust.\n\nYour dust bunny isn't you. It's mostly the outdoors.\n\nSources: Layton and Beamer, Environmental Science & Technology (2009) via ACS; NPR; Live Science.\n\nDo you take your shoes off at the door?\n\n#docstick #skin #funfacts #mythbusting #science",
+  "youtube_title": "Is House Dust Mostly Dead Skin? Not Really",
+  "youtube_description": "The claim that 70 or 80% of house dust is dead skin is likely not true for most homes. A 2009 study from Arizona found over 60% of house dust comes from outdoors, mostly soil tracked in on shoes and particles that drift in. You do shed about 500 million skin cells a day, they're just not most of the dust.\n\nEducational only, not medical advice.\n\nSources:\n• ScienceDaily (American Chemical Society), \"Answering That Age-Old Lament: Where Does All This Dust Come From?\" (fetched Dec 17, 2026)\n• NPR, \"The Dirt On Dust\" (fetched Dec 17, 2026)\n• Live Science, \"Is house dust mostly dead skin?\" (fetched Dec 17, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Skin #Science #Shorts"
+ }
+}
