@@ -1,0 +1,508 @@
+{
+ "id": "107_shaving_thicker_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Shaving makes your hair grow back thicker?",
+   "cap": "SHAVING MAKES HAIR | GROW BACK *THICKER?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Everyone's heard it. It's a myth.",
+   "cap": "EVERYONE'S HEARD IT. | IT'S A *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Shaving doesn't change how thick, how dark, or how fast hair grows.",
+   "cap": "SHAVING DOESN'T CHANGE | HOW *THICK,* HOW *DARK,* | OR HOW *FAST* HAIR GROWS.",
+   "pause": 0.45
+  },
+  {
+   "say": "So why does stubble feel so rough?",
+   "cap": "SO WHY DOES STUBBLE | FEEL SO *ROUGH?*",
+   "pause": 0.2
+  },
+  {
+   "say": "A hair is tapered at the end, like a pencil.",
+   "cap": "A HAIR IS *TAPERED* | AT THE END, | LIKE A PENCIL.",
+   "pause": 0.2
+  },
+  {
+   "say": "A razor cuts it straight across, and leaves a blunt tip.",
+   "cap": "A RAZOR CUTS IT | STRAIGHT ACROSS, | AND LEAVES A *BLUNT TIP.*",
+   "pause": 0.2
+  },
+  {
+   "say": "That blunt tip feels coarse, and can look darker for a while.",
+   "cap": "THAT BLUNT TIP | FEELS *COARSE,* AND CAN | LOOK DARKER *FOR A WHILE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Scientists tested this back in nineteen twenty eight.",
+   "cap": "SCIENTISTS TESTED THIS | BACK IN *1928.*",
+   "pause": 0.45
+  },
+  {
+   "say": "In nineteen seventy, five men shaved one leg every week for months.",
+   "cap": "IN *1970,* FIVE MEN | SHAVED *ONE LEG* | EVERY WEEK FOR MONTHS.",
+   "pause": 0.2
+  },
+  {
+   "say": "No difference in width, coarseness, or growth rate.",
+   "cap": "NO DIFFERENCE IN *WIDTH,* | *COARSENESS,* OR | *GROWTH RATE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So shaving makes it thicker? Myth.",
+   "cap": "SO SHAVING MAKES | IT THICKER? *MYTH.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Same hair. Just blunter. Like most of us before coffee.",
+   "cap": "SAME HAIR. | JUST *BLUNTER.* | LIKE MOST OF US | *BEFORE COFFEE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SHAVE IT =",
+       "GROWS BACK",
+       "THICKER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "razor",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "razor",
+     "x": 640,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       2,
+       0.8,
+       "shave"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO CHANGE",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      2,
+      2.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "hair_strand",
+     "x": 470,
+     "y": 1560,
+     "s": 1.5,
+     "slot": "floor_mid",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "tip": "tapered"
+     },
+     "label": "UNCUT",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "hair_strand",
+     "x": 820,
+     "y": 1560,
+     "s": 1.5,
+     "slot": "floor_right",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "tip": "blunt"
+     },
+     "label": "SHAVED",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "1928"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO FASTER GROWTH",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      7,
+      2.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.0,
+       "look"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO DIFFERENCE",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      9,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SHAVE IT =",
+       "GROWS BACK",
+       "THICKER"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHAVING MAKES",
+   "*HAIR THICKER?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Mayo Clinic, 'Shaving hair: Does shaved hair grow back thicker?' (June 14, 2024): 'No, shaving hair doesn't change its thickness, color or rate of growth.' Shaving gives the hair a blunt tip; the tip might feel coarse or stubbly as it grows out, and during that time the hair might be more noticeable and perhaps appear darker or thicker.",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/expert-answers/hair-removal/faq-20058427",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Scientific American, 'Fact or Fiction?: If You Shave (or Wax), Your Hair Will Come Back Thicker': a hair shaft tapers at the end like a pencil; shaving removes the tapered tip so stubble may appear thicker, darker or coarser; a 1928 study (four men, part of the face shaved, 100 hairs measured) found no evidence that shaving accelerates beard growth; a 1970 study of five healthy young men who shaved one leg weekly for several months found no significant differences in hair width, coarseness or rate of growth.",
+   "url": "https://scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Cleveland Clinic, 'Will Shaving Make Your Hair Grow Back Thicker?' (Jan 11, 2023): shaving won't make your hair regrow any thicker or faster; stubble feels stiff because shorter lengths resist bending.",
+   "url": "https://health.clevelandclinic.org/does-shaving-make-hair-thicker/",
+   "fetched": "2026-12-19"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1928",
+   "expect": 1928,
+   "note": "first study year (Scientific American; UT Austin Think Twice: 1928 study in the Anatomical Record)"
+  },
+  {
+   "expr": "1970",
+   "expect": 1970,
+   "note": "leg-shaving study year (Scientific American)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "five young men in the 1970 study (Scientific American)"
+  },
+  {
+   "expr": "2026 - 1928",
+   "expect": 98,
+   "note": "nearly 100 years of evidence, used in the caption"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-19T07:30:00+05:30",
+  "instagram_caption": "Shaving makes your hair grow back thicker? 🪒\n\nIt doesn't. Shaving doesn't change how thick, dark or fast hair grows. A hair tapers at the end like a pencil, and a razor cuts it straight across, leaving a blunt tip that feels coarse and can look darker for a while. A 1928 study and a 1970 study, where five men shaved one leg every week for months, found no difference in width, coarseness or growth rate.\n\nNearly 100 years of evidence: same hair, just blunter.\n\nSources: Mayo Clinic; Scientific American; Cleveland Clinic.\n\nWho told you this one first?\n\n#docstick #mythbusting #shaving #hairfacts #bodyfacts",
+  "youtube_title": "Does Shaving Make Hair Grow Back Thicker? The Myth Explained",
+  "youtube_description": "Shaving doesn't change how thick, dark or fast hair grows. A razor cuts the tapered tip off each hair, so stubble has a blunt end that feels coarse and can look darker for a while. Studies from 1928 and 1970 found no difference in width, coarseness or growth rate.\n\nEducational only, not medical advice.\n\nSources:\n• Mayo Clinic, \"Shaving hair: Does shaved hair grow back thicker?\" (fetched Dec 19, 2026)\n• Scientific American, \"Fact or Fiction?: If You Shave (or Wax), Your Hair Will Come Back Thicker\" (fetched Dec 19, 2026)\n• Cleveland Clinic, \"Will Shaving Make Your Hair Grow Back Thicker?\" (fetched Dec 19, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MythBusting #Shaving #Shorts"
+ }
+}

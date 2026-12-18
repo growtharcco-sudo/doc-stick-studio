@@ -1569,3 +1569,37 @@ def dust_bunny(c, st):
     for sx in (-1, 1):
         c.arc(sx * 32, -95, 10, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
     c.move_to(-14, -66); c.curve_to(-4, -58, 10, -58, 18, -68); stroke(c, INK, 5)
+
+
+@prop("razor", (-120, -330, 120, 0), "ground",
+      "blue disposable razor standing upright on its handle, wide head on top with a silver blade (shaving, hair removal). state 'shave' = it wiggles side to side and little hair bits fly off the blade")
+def razor(c, st):
+    wig = 10 * math.sin(st.since * 10) if st.state == "shave" else 0
+    c.save(); c.translate(wig, 0)
+    rrect(c, -22, -240, 44, 240, 18); fillstroke(c, BLUE, INK, 8)                              # handle
+    for y in (-190, -150, -110, -70):                                                           # grip ridges
+        c.move_to(-12, y); c.line_to(12, y); stroke(c, NAVY, 5)
+    c.move_to(-14, -245); c.line_to(-30, -265); c.line_to(30, -265); c.line_to(14, -245); c.close_path()
+    fillstroke(c, BLUE, INK, 7)                                                                 # neck
+    rrect(c, -110, -320, 220, 60, 14); fillstroke(c, BLUE, INK, 8)                             # head
+    rrect(c, -95, -308, 190, 18, 5); fillstroke(c, (0.86, 0.88, 0.92), INK, 5)                 # blade
+    c.restore()
+    if st.state == "shave":
+        for i in range(6):
+            ph = (st.since * 1.2 + i / 6) % 1
+            x = -90 + i * 36 + 30 * ph * (1 if i % 2 else -1); y = -330 - 90 * ph
+            c.save(); c.translate(x, y); c.rotate(ph * 3 + i)
+            c.move_to(-9, 0); c.line_to(9, 0); c.set_source_rgba(*INK, 1 - ph); c.set_line_width(5); c.stroke(); c.restore()
+
+
+@prop("hair_strand", (-40, -340, 40, 0), "ground",
+      "one big brown hair standing up out of a little skin bump (close-up of a single hair). args.tip 'tapered' (default, fine pointed tip like a pencil) or 'blunt' (cut flat straight across, shorter)")
+def hair_strand(c, st):
+    brown = (0.40, 0.24, 0.12)
+    c.move_to(-40, 0); c.curve_to(-30, -30, 30, -30, 40, 0); c.close_path(); fillstroke(c, PEACH, DPEACH, 6)   # skin bump
+    if st.args.get("tip") == "blunt":
+        c.move_to(-14, -18); c.line_to(-14, -230); c.line_to(14, -230); c.line_to(14, -18); c.close_path()
+        fillstroke(c, brown, INK, 6)
+    else:
+        c.move_to(-14, -18); c.line_to(-14, -200); c.curve_to(-12, -270, -3, -320, 0, -338)
+        c.curve_to(3, -320, 12, -270, 14, -200); c.line_to(14, -18); c.close_path(); fillstroke(c, brown, INK, 6)

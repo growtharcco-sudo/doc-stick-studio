@@ -79,3 +79,4 @@ Everything else about the body
 - [x] (104) Men have more partners? Fake lie detector: women 2.6 to 4.4, men 3.7 to 4.0 (Alexander and Fisher 2003) (evening Dec 17)
 - [x] (105) Dust = 80% dead skin? Over 60% from outdoors (Layton and Beamer 2009); 500 million skin cells a day (morning Dec 18)
 - [x] (106) Too much sex = loose? Myth: elastic, returns to shape; childbirth and age change tone (CYWH, ISSM) (evening Dec 18)
+- [x] (107) Shaving makes hair thicker? Mayo: no change in thickness, colour, rate; blunt tip; 1928 and 1970 studies (SciAm) (morning Dec 19)
