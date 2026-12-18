@@ -1,0 +1,441 @@
+{
+ "id": "108_first_time_pregnancy_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You can't get pregnant your first time?",
+   "cap": "YOU CAN'T GET PREGNANT | YOUR *FIRST TIME?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Very popular belief. Completely wrong.",
+   "cap": "VERY POPULAR BELIEF. | *COMPLETELY WRONG.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Getting pregnant has nothing to do with how many times you've had sex.",
+   "cap": "GETTING PREGNANT HAS | *NOTHING* TO DO WITH | HOW MANY TIMES | YOU'VE HAD SEX.",
+   "pause": 0.2
+  },
+  {
+   "say": "If it happens near ovulation, pregnancy is possible.",
+   "cap": "IF IT HAPPENS NEAR | *OVULATION,* PREGNANCY | IS *POSSIBLE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "First time, or fiftieth.",
+   "cap": "*FIRST* TIME, | OR *FIFTIETH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "For a healthy, fertile thirty year old trying for a baby,",
+   "cap": "FOR A HEALTHY, FERTILE | *30 YEAR OLD* | TRYING FOR A BABY,",
+   "pause": 0.2
+  },
+  {
+   "say": "the chance is about twenty percent each month.",
+   "cap": "THE CHANCE IS ABOUT | *20%* EACH MONTH.",
+   "pause": 0.2
+  },
+  {
+   "say": "About one in five. Not zero.",
+   "cap": "ABOUT *1 IN 5.* | NOT *ZERO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So protection counts from the very first time.",
+   "cap": "SO PROTECTION COUNTS | FROM THE *VERY FIRST* TIME.",
+   "pause": 0.45
+  },
+  {
+   "say": "So first time, zero percent? Myth.",
+   "cap": "SO FIRST TIME, | *0%?* *MYTH.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Sperm don't ask if it's your first time.",
+   "cap": "SPERM DON'T ASK | IF IT'S YOUR *FIRST TIME.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "FIRST TIME",
+       "= 0%",
+       "CHANCE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 500,
+     "y": 830,
+     "s": 0.8,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "DAY",
+      "big": "1"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sperm",
+     "x": 520,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_left",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "count": 3
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 860,
+     "y": 1300,
+     "s": 1.3,
+     "slot": "low_right",
+     "at": [
+      2,
+      1.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 20,
+      "suffix": "%",
+      "line1": "EACH MONTH",
+      "line2": "AGE 30, TRYING"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "condom",
+     "x": 520,
+     "y": 1300,
+     "s": 1.0,
+     "slot": "low_left",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "shield",
+     "x": 860,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_right",
+     "at": [
+      8,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "FIRST TIME",
+       "= 0%",
+       "CHANCE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PREGNANT YOUR",
+   "*FIRST TIME?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "HealthLink BC (Healthwise), 'Birth Control: Myths About Sex and Pregnancy' (current as of Nov 9, 2022): Myth: 'I can't get pregnant the first time I have vaginal intercourse.' Truth: 'Getting pregnant has nothing to do with how many times you have sex.' 'If you are near the time of ovulation when you have sexual intercourse, you can get pregnant.'",
+   "url": "https://www.healthlinkbc.ca/healthwise/birth-control-myths-about-sex-and-pregnancy",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Southern Nevada Health District, 'Can I get pregnant the first time I have sex?': 'Yes. You can get pregnant the first time you have sex.' 'It doesn't matter how many times you have sex, there is always a chance of getting pregnant.'",
+   "url": "https://www.southernnevadahealthdistrict.org/faq-items/can-i-get-pregnant-the-first-time-i-have-sex",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "American Society for Reproductive Medicine, ReproductiveFacts.org, 'Age and Fertility' booklet: 'Each month that she tries, a healthy, fertile 30-year-old woman has a 20% chance of getting pregnant.'",
+   "url": "https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/age-and-fertility-booklet",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "WebMD, 'Teen Sex and Pregnancy Myths' (reviewed Feb 3, 2026): 'You can't get pregnant if it's your first time having sex' is listed as false.",
+   "url": "https://www.webmd.com/teens/sex-pregnancy-myths",
+   "fetched": "2026-12-19"
+  }
+ ],
+ "math": [
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "the myth figure on the sign"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "ASRM: healthy fertile 30-year-old, 20% chance each month she tries"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "age in the ASRM figure"
+  },
+  {
+   "expr": "100 / 20",
+   "expect": 5,
+   "note": "20% = about 1 in 5"
+  },
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "'fiftieth' is a figure of speech: number of times doesn't matter (HealthLink BC)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-19T23:30:00+05:30",
+  "instagram_caption": "You can't get pregnant your first time? 🙅\n\nCompletely wrong. Getting pregnant has nothing to do with how many times you've had sex: if it happens near ovulation, pregnancy is possible, first time or fiftieth. For a healthy, fertile 30 year old trying for a baby, the chance is about 20% each month. About 1 in 5, not zero.\n\nProtection counts from the very first time. Sperm don't ask.\n\nSources: HealthLink BC; Southern Nevada Health District; American Society for Reproductive Medicine; WebMD.\n\nWhat other first time myth did you grow up hearing?\n\n#docstick #sexeducation #mythbusting #contraception #sexualhealth",
+  "youtube_title": "Can You Get Pregnant Your First Time? The Myth Explained",
+  "youtube_description": "Getting pregnant has nothing to do with how many times someone has had sex. Near ovulation, pregnancy is possible the first time or any time. For a healthy, fertile 30 year old trying for a baby, the chance is about 20% each month, so protection counts from the very first time.\n\nEducational only, not medical advice.\n\nSources:\n• HealthLink BC, \"Birth Control: Myths About Sex and Pregnancy\" (fetched Dec 19, 2026)\n• Southern Nevada Health District, \"Can I get pregnant the first time I have sex?\" (fetched Dec 19, 2026)\n• American Society for Reproductive Medicine, \"Age and Fertility\" (fetched Dec 19, 2026)\n• WebMD, \"Teen Sex and Pregnancy Myths\" (fetched Dec 19, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}

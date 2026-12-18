@@ -1,0 +1,192 @@
+{
+ "id": "108_first_time_pregnancy_myth",
+ "beats": [
+  {
+   "say": "You can't get pregnant your first time?",
+   "cap": "YOU CAN'T GET PREGNANT | YOUR *FIRST TIME?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "FIRST TIME",
+       "= 0%",
+       "CHANCE"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "calendar",
+     "size": 0.8,
+     "slot": "high_left",
+     "in": "none",
+     "args": {
+      "top": "DAY",
+      "big": "1"
+     }
+    }
+   }
+  },
+  {
+   "say": "Very popular belief. Completely wrong.",
+   "cap": "VERY POPULAR BELIEF. | *COMPLETELY WRONG.*"
+  },
+  {
+   "say": "Getting pregnant has nothing to do with how many times you've had sex.",
+   "cap": "GETTING PREGNANT HAS | *NOTHING* TO DO WITH | HOW MANY TIMES | YOU'VE HAD SEX.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "sperm",
+     "size": 1.2,
+     "args": {
+      "count": 3
+     }
+    },
+    "right": {
+     "name": "egg_cell",
+     "size": 1.3
+    },
+    "right_at": "0+1.0"
+   }
+  },
+  {
+   "say": "If it happens near ovulation, pregnancy is possible.",
+   "cap": "IF IT HAPPENS NEAR | *OVULATION,* PREGNANCY | IS *POSSIBLE.*"
+  },
+  {
+   "say": "First time, or fiftieth.",
+   "cap": "*FIRST* TIME, | OR *FIFTIETH.*"
+  },
+  {
+   "say": "For a healthy, fertile thirty year old trying for a baby,",
+   "cap": "FOR A HEALTHY, FERTILE | *30 YEAR OLD* | TRYING FOR A BABY,",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 20,
+     "suffix": "%",
+     "line1": "EACH MONTH",
+     "line2": "AGE 30, TRYING"
+    }
+   }
+  },
+  {
+   "say": "the chance is about twenty percent each month.",
+   "cap": "THE CHANCE IS ABOUT | *20%* EACH MONTH."
+  },
+  {
+   "say": "About one in five. Not zero.",
+   "cap": "ABOUT *1 IN 5.* | NOT *ZERO.*"
+  },
+  {
+   "say": "So protection counts from the very first time.",
+   "cap": "SO PROTECTION COUNTS | FROM THE *VERY FIRST* TIME.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "condom",
+     "size": 1.0
+    },
+    "right": {
+     "name": "shield",
+     "size": 1.1
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "So first time, zero percent? Myth.",
+   "cap": "SO FIRST TIME, | *0%?* *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "FIRST TIME",
+        "= 0%",
+        "CHANCE"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Sperm don't ask if it's your first time.",
+   "cap": "SPERM DON'T ASK | IF IT'S YOUR *FIRST TIME.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "PREGNANT YOUR",
+   "*FIRST TIME?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "HealthLink BC (Healthwise), 'Birth Control: Myths About Sex and Pregnancy' (current as of Nov 9, 2022): Myth: 'I can't get pregnant the first time I have vaginal intercourse.' Truth: 'Getting pregnant has nothing to do with how many times you have sex.' 'If you are near the time of ovulation when you have sexual intercourse, you can get pregnant.'",
+   "url": "https://www.healthlinkbc.ca/healthwise/birth-control-myths-about-sex-and-pregnancy",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Southern Nevada Health District, 'Can I get pregnant the first time I have sex?': 'Yes. You can get pregnant the first time you have sex.' 'It doesn't matter how many times you have sex, there is always a chance of getting pregnant.'",
+   "url": "https://www.southernnevadahealthdistrict.org/faq-items/can-i-get-pregnant-the-first-time-i-have-sex",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "American Society for Reproductive Medicine, ReproductiveFacts.org, 'Age and Fertility' booklet: 'Each month that she tries, a healthy, fertile 30-year-old woman has a 20% chance of getting pregnant.'",
+   "url": "https://www.reproductivefacts.org/news-and-publications/fact-sheets-and-infographics/age-and-fertility-booklet",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "WebMD, 'Teen Sex and Pregnancy Myths' (reviewed Feb 3, 2026): 'You can't get pregnant if it's your first time having sex' is listed as false.",
+   "url": "https://www.webmd.com/teens/sex-pregnancy-myths",
+   "fetched": "2026-12-19"
+  }
+ ],
+ "math": [
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "the myth figure on the sign"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "ASRM: healthy fertile 30-year-old, 20% chance each month she tries"
+  },
+  {
+   "expr": "30",
+   "expect": 30,
+   "note": "age in the ASRM figure"
+  },
+  {
+   "expr": "100 / 20",
+   "expect": 5,
+   "note": "20% = about 1 in 5"
+  },
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "'fiftieth' is a figure of speech: number of times doesn't matter (HealthLink BC)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-19T23:30:00+05:30",
+  "instagram_caption": "You can't get pregnant your first time? 🙅\n\nCompletely wrong. Getting pregnant has nothing to do with how many times you've had sex: if it happens near ovulation, pregnancy is possible, first time or fiftieth. For a healthy, fertile 30 year old trying for a baby, the chance is about 20% each month. About 1 in 5, not zero.\n\nProtection counts from the very first time. Sperm don't ask.\n\nSources: HealthLink BC; Southern Nevada Health District; American Society for Reproductive Medicine; WebMD.\n\nWhat other first time myth did you grow up hearing?\n\n#docstick #sexeducation #mythbusting #contraception #sexualhealth",
+  "youtube_title": "Can You Get Pregnant Your First Time? The Myth Explained",
+  "youtube_description": "Getting pregnant has nothing to do with how many times someone has had sex. Near ovulation, pregnancy is possible the first time or any time. For a healthy, fertile 30 year old trying for a baby, the chance is about 20% each month, so protection counts from the very first time.\n\nEducational only, not medical advice.\n\nSources:\n• HealthLink BC, \"Birth Control: Myths About Sex and Pregnancy\" (fetched Dec 19, 2026)\n• Southern Nevada Health District, \"Can I get pregnant the first time I have sex?\" (fetched Dec 19, 2026)\n• American Society for Reproductive Medicine, \"Age and Fertility\" (fetched Dec 19, 2026)\n• WebMD, \"Teen Sex and Pregnancy Myths\" (fetched Dec 19, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}

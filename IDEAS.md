@@ -80,3 +80,4 @@ Everything else about the body
 - [x] (105) Dust = 80% dead skin? Over 60% from outdoors (Layton and Beamer 2009); 500 million skin cells a day (morning Dec 18)
 - [x] (106) Too much sex = loose? Myth: elastic, returns to shape; childbirth and age change tone (CYWH, ISSM) (evening Dec 18)
 - [x] (107) Shaving makes hair thicker? Mayo: no change in thickness, colour, rate; blunt tip; 1928 and 1970 studies (SciAm) (morning Dec 19)
+- [x] (108) Pregnant first time? Yes: HealthLink BC, nothing to do with how many times; ASRM 20% a month at 30 (evening Dec 19)
