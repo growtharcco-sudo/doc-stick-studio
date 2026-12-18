@@ -81,3 +81,4 @@ Everything else about the body
 - [x] (106) Too much sex = loose? Myth: elastic, returns to shape; childbirth and age change tone (CYWH, ISSM) (evening Dec 18)
 - [x] (107) Shaving makes hair thicker? Mayo: no change in thickness, colour, rate; blunt tip; 1928 and 1970 studies (SciAm) (morning Dec 19)
 - [x] (108) Pregnant first time? Yes: HealthLink BC, nothing to do with how many times; ASRM 20% a month at 30 (evening Dec 19)
+- [x] (109) Zero farts a day? NIDDK 8 to 14 average, up to 25 normal; MedlinePlus mostly odorless, sulfur; Merck 0.5 to 1.5 L (morning Dec 20)

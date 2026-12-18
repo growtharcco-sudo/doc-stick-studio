@@ -1,0 +1,217 @@
+{
+ "id": "109_fart_count_myth",
+ "beats": [
+  {
+   "say": "Zero farts a day? Sure you don't.",
+   "cap": "*ZERO* FARTS A DAY? | SURE YOU DON'T.",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "I FART",
+       "0 TIMES",
+       "A DAY"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "Doctors would like a word.",
+   "cap": "DOCTORS WOULD | LIKE A *WORD.*"
+  },
+  {
+   "say": "The average person passes gas eight to fourteen times a day.",
+   "cap": "THE AVERAGE PERSON | PASSES GAS | *8 TO 14 TIMES* A DAY.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 14,
+     "prefix": "8 TO "
+    },
+    "right": {
+     "name": "clicker",
+     "size": 0.9,
+     "args": {
+      "count_to": 14
+     },
+     "states": {
+      "0+0.6": "click"
+     }
+    }
+   }
+  },
+  {
+   "say": "And up to twenty five times a day still counts as normal.",
+   "cap": "AND UP TO *25 TIMES* | A DAY STILL COUNTS | AS *NORMAL.*"
+  },
+  {
+   "say": "It comes from air you swallow,",
+   "cap": "IT COMES FROM | *AIR* YOU SWALLOW,",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "stomach",
+     "size": 0.9,
+     "label": "SWALLOWED AIR"
+    },
+    "right": {
+     "name": "bacteria",
+     "size": 1.3,
+     "label": "GUT BACTERIA"
+    },
+    "right_at": "1"
+   }
+  },
+  {
+   "say": "and from gut bacteria breaking down food you didn't digest.",
+   "cap": "AND FROM *GUT BACTERIA* | BREAKING DOWN FOOD | YOU DIDN'T DIGEST."
+  },
+  {
+   "say": "Most of the time, it doesn't even smell.",
+   "cap": "MOST OF THE TIME, | IT DOESN'T EVEN *SMELL.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "flower",
+     "size": 1.8,
+     "slot": "floor_center"
+    }
+   }
+  },
+  {
+   "say": "The smell comes from small amounts of gas containing sulfur.",
+   "cap": "THE SMELL COMES FROM | SMALL AMOUNTS OF GAS | CONTAINING *SULFUR.*"
+  },
+  {
+   "say": "All together, about half a litre to one and a half litres a day.",
+   "cap": "ALL TOGETHER, ABOUT | *0.5 TO 1.5 LITRES* | A DAY.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 1.5,
+     "prefix": "0.5 TO ",
+     "suffix": " L",
+     "decimals": 1
+    }
+   }
+  },
+  {
+   "say": "See a doctor if gas suddenly changes, or comes with pain, diarrhea or weight loss.",
+   "cap": "SEE A DOCTOR IF GAS | *SUDDENLY CHANGES,* OR COMES | WITH *PAIN, DIARRHEA* | OR *WEIGHT LOSS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "So zero farts a day? Myth.",
+   "cap": "SO ZERO FARTS | A DAY? *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.2,
+      "args": {
+       "lines": [
+        "I FART",
+        "0 TIMES",
+        "A DAY"
+       ]
+      }
+     },
+     {
+      "name": "cat",
+      "size": 0.6,
+      "states": {
+       "1": "puffed"
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Everyone farts. Some people just blame the cat.",
+   "cap": "EVERYONE FARTS. | SOME PEOPLE JUST | *BLAME THE CAT.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "FARTS",
+   "*PER DAY?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NIDDK (NIH), 'Symptoms & Causes of Gas in the Digestive Tract' (reviewed June 2021): people pass gas through the anus an average of 8 to 14 times a day; experts consider passing gas up to 25 times a day to be normal; gas enters when you swallow air and when bacteria in your large intestine break down undigested carbohydrates; odor may be due to sulfur; talk with your doctor if gas symptoms bother you, change suddenly, or come with other symptoms such as abdominal pain, constipation, diarrhea or weight loss.",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "MedlinePlus (NIH), 'Gas': most people pass gas 13 to 21 times a day; gas comes from air you swallow and the breakdown of undigested food by bacteria in the large intestine; 'Most of the time gas does not have an odor'; the odor comes from bacteria in the large intestine that release small amounts of gases that contain sulfur.",
+   "url": "https://medlineplus.gov/gas.html",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Merck Manual Consumer Version, 'Gas' (updated Apr 2026): people typically have flatus about 10 to 20 times a day, amounting to 0.5 to 1.5 liters; flatus results from hydrogen, methane and carbon dioxide made by bacteria in the large intestine.",
+   "url": "https://www.merckmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/gas",
+   "fetched": "2026-12-19"
+  }
+ ],
+ "math": [
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "the myth figure on the sign"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "NIDDK average low end per day"
+  },
+  {
+   "expr": "14",
+   "expect": 14,
+   "note": "NIDDK average high end per day"
+  },
+  {
+   "expr": "25",
+   "expect": 25,
+   "note": "NIDDK: up to 25 a day considered normal"
+  },
+  {
+   "expr": "25 >= 21",
+   "expect": true,
+   "note": "MedlinePlus 13 to 21 a day sits inside the NIDDK normal range"
+  },
+  {
+   "expr": "0.5",
+   "expect": 0.5,
+   "note": "Merck Manual: low end, litres a day"
+  },
+  {
+   "expr": "1.5",
+   "expect": 1.5,
+   "note": "Merck Manual: high end, litres a day"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-20T07:30:00+05:30",
+  "instagram_caption": "Zero farts a day? Sure you don't. 💨\n\nThe average person passes gas 8 to 14 times a day, and up to 25 still counts as normal (NIDDK). It comes from air you swallow and from gut bacteria breaking down food you didn't digest, about 0.5 to 1.5 litres a day. Most of it doesn't even smell: the smell is small amounts of sulfur gases. See a doctor if gas suddenly changes or comes with pain, diarrhea or weight loss.\n\nEveryone farts. Some people just blame the cat.\n\nSources: NIDDK; MedlinePlus; Merck Manual.\n\nWho in your house blames the pet?\n\n#docstick #bodyfacts #guthealth #digestion #funfacts",
+  "youtube_title": "How Many Times a Day Do People Fart? The Real Number",
+  "youtube_description": "The average person passes gas 8 to 14 times a day, and up to 25 times is still considered normal. Gas comes from swallowed air and from gut bacteria breaking down undigested food, adding up to about 0.5 to 1.5 litres a day, and most of it has no smell. See a doctor if gas suddenly changes or comes with pain, diarrhea or weight loss.\n\nEducational only, not medical advice.\n\nSources:\n• NIDDK, \"Symptoms & Causes of Gas in the Digestive Tract\" (fetched Dec 19, 2026)\n• MedlinePlus, \"Gas\" (fetched Dec 19, 2026)\n• Merck Manual Consumer Version, \"Gas\" (fetched Dec 19, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #Digestion #Shorts"
+ }
+}

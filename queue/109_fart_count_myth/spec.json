@@ -1,0 +1,539 @@
+{
+ "id": "109_fart_count_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Zero farts a day? Sure you don't.",
+   "cap": "*ZERO* FARTS A DAY? | SURE YOU DON'T.",
+   "pause": 0.3
+  },
+  {
+   "say": "Doctors would like a word.",
+   "cap": "DOCTORS WOULD | LIKE A *WORD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The average person passes gas eight to fourteen times a day.",
+   "cap": "THE AVERAGE PERSON | PASSES GAS | *8 TO 14 TIMES* A DAY.",
+   "pause": 0.2
+  },
+  {
+   "say": "And up to twenty five times a day still counts as normal.",
+   "cap": "AND UP TO *25 TIMES* | A DAY STILL COUNTS | AS *NORMAL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It comes from air you swallow,",
+   "cap": "IT COMES FROM | *AIR* YOU SWALLOW,",
+   "pause": 0.2
+  },
+  {
+   "say": "and from gut bacteria breaking down food you didn't digest.",
+   "cap": "AND FROM *GUT BACTERIA* | BREAKING DOWN FOOD | YOU DIDN'T DIGEST.",
+   "pause": 0.45
+  },
+  {
+   "say": "Most of the time, it doesn't even smell.",
+   "cap": "MOST OF THE TIME, | IT DOESN'T EVEN *SMELL.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The smell comes from small amounts of gas containing sulfur.",
+   "cap": "THE SMELL COMES FROM | SMALL AMOUNTS OF GAS | CONTAINING *SULFUR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "All together, about half a litre to one and a half litres a day.",
+   "cap": "ALL TOGETHER, ABOUT | *0.5 TO 1.5 LITRES* | A DAY.",
+   "pause": 0.45
+  },
+  {
+   "say": "See a doctor if gas suddenly changes, or comes with pain, diarrhea or weight loss.",
+   "cap": "SEE A DOCTOR IF GAS | *SUDDENLY CHANGES,* OR COMES | WITH *PAIN, DIARRHEA* | OR *WEIGHT LOSS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So zero farts a day? Myth.",
+   "cap": "SO ZERO FARTS | A DAY? *MYTH.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Everyone farts. Some people just blame the cat.",
+   "cap": "EVERYONE FARTS. | SOME PEOPLE JUST | *BLAME THE CAT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "I FART",
+       "0 TIMES",
+       "A DAY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 14,
+      "prefix": "8 TO "
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clicker",
+     "x": 860,
+     "y": 1300,
+     "s": 0.9,
+     "slot": "low_right",
+     "at": [
+      3,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       2,
+       0.6,
+       "click"
+      ]
+     ],
+     "args": {
+      "count_to": 14
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "stomach",
+     "x": 520,
+     "y": 1300,
+     "s": 0.9,
+     "slot": "low_left",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "SWALLOWED AIR",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "bacteria",
+     "x": 860,
+     "y": 1300,
+     "s": 1.3,
+     "slot": "low_right",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "GUT BACTERIA",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "flower",
+     "x": 640,
+     "y": 1560,
+     "s": 1.8,
+     "slot": "floor_center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 1.5,
+      "prefix": "0.5 TO ",
+      "suffix": " L",
+      "decimals": 1
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "I FART",
+       "0 TIMES",
+       "A DAY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "cat",
+     "x": 940,
+     "y": 1560,
+     "s": 0.6,
+     "slot": "floor_far",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.0,
+       "puffed"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "FARTS",
+   "*PER DAY?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NIDDK (NIH), 'Symptoms & Causes of Gas in the Digestive Tract' (reviewed June 2021): people pass gas through the anus an average of 8 to 14 times a day; experts consider passing gas up to 25 times a day to be normal; gas enters when you swallow air and when bacteria in your large intestine break down undigested carbohydrates; odor may be due to sulfur; talk with your doctor if gas symptoms bother you, change suddenly, or come with other symptoms such as abdominal pain, constipation, diarrhea or weight loss.",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "MedlinePlus (NIH), 'Gas': most people pass gas 13 to 21 times a day; gas comes from air you swallow and the breakdown of undigested food by bacteria in the large intestine; 'Most of the time gas does not have an odor'; the odor comes from bacteria in the large intestine that release small amounts of gases that contain sulfur.",
+   "url": "https://medlineplus.gov/gas.html",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Merck Manual Consumer Version, 'Gas' (updated Apr 2026): people typically have flatus about 10 to 20 times a day, amounting to 0.5 to 1.5 liters; flatus results from hydrogen, methane and carbon dioxide made by bacteria in the large intestine.",
+   "url": "https://www.merckmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/gas",
+   "fetched": "2026-12-19"
+  }
+ ],
+ "math": [
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "the myth figure on the sign"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "NIDDK average low end per day"
+  },
+  {
+   "expr": "14",
+   "expect": 14,
+   "note": "NIDDK average high end per day"
+  },
+  {
+   "expr": "25",
+   "expect": 25,
+   "note": "NIDDK: up to 25 a day considered normal"
+  },
+  {
+   "expr": "25 >= 21",
+   "expect": true,
+   "note": "MedlinePlus 13 to 21 a day sits inside the NIDDK normal range"
+  },
+  {
+   "expr": "0.5",
+   "expect": 0.5,
+   "note": "Merck Manual: low end, litres a day"
+  },
+  {
+   "expr": "1.5",
+   "expect": 1.5,
+   "note": "Merck Manual: high end, litres a day"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-20T07:30:00+05:30",
+  "instagram_caption": "Zero farts a day? Sure you don't. 💨\n\nThe average person passes gas 8 to 14 times a day, and up to 25 still counts as normal (NIDDK). It comes from air you swallow and from gut bacteria breaking down food you didn't digest, about 0.5 to 1.5 litres a day. Most of it doesn't even smell: the smell is small amounts of sulfur gases. See a doctor if gas suddenly changes or comes with pain, diarrhea or weight loss.\n\nEveryone farts. Some people just blame the cat.\n\nSources: NIDDK; MedlinePlus; Merck Manual.\n\nWho in your house blames the pet?\n\n#docstick #bodyfacts #guthealth #digestion #funfacts",
+  "youtube_title": "How Many Times a Day Do People Fart? The Real Number",
+  "youtube_description": "The average person passes gas 8 to 14 times a day, and up to 25 times is still considered normal. Gas comes from swallowed air and from gut bacteria breaking down undigested food, adding up to about 0.5 to 1.5 litres a day, and most of it has no smell. See a doctor if gas suddenly changes or comes with pain, diarrhea or weight loss.\n\nEducational only, not medical advice.\n\nSources:\n• NIDDK, \"Symptoms & Causes of Gas in the Digestive Tract\" (fetched Dec 19, 2026)\n• MedlinePlus, \"Gas\" (fetched Dec 19, 2026)\n• Merck Manual Consumer Version, \"Gas\" (fetched Dec 19, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #Digestion #Shorts"
+ }
+}
