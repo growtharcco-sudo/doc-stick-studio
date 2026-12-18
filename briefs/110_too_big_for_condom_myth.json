@@ -1,0 +1,168 @@
+{
+ "id": "110_too_big_for_condom_myth",
+ "beats": [
+  {
+   "say": "Too big for a condom? Bold claim.",
+   "cap": "TOO BIG FOR A *CONDOM?* | BOLD CLAIM.",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "TOO BIG",
+       "FOR A",
+       "CONDOM?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "condom",
+     "size": 0.8,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "Doctors call it a myth.",
+   "cap": "DOCTORS CALL IT | A *MYTH.*"
+  },
+  {
+   "say": "Condoms are made to stretch. A lot.",
+   "cap": "CONDOMS ARE MADE | TO *STRETCH.* A LOT.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "elastic_band",
+     "size": 1.4,
+     "states": {
+      "0+0.5": "stretch"
+     }
+    }
+   }
+  },
+  {
+   "say": "There are videos of people pulling one over their whole leg.",
+   "cap": "THERE ARE VIDEOS OF | PEOPLE PULLING ONE | OVER THEIR *WHOLE LEG.*"
+  },
+  {
+   "say": "Under the W H O spec, every condom must hold at least sixteen litres of air before it bursts.",
+   "cap": "UNDER THE *WHO* SPEC, | EVERY CONDOM MUST HOLD | AT LEAST *16 LITRES* OF AIR | BEFORE IT BURSTS.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 16,
+     "suffix": " L"
+    }
+   }
+  },
+  {
+   "say": "That's eight big bottles of soda.",
+   "cap": "THAT'S *8 BIG BOTTLES* | OF SODA."
+  },
+  {
+   "say": "Fit still matters, though.",
+   "cap": "FIT STILL *MATTERS,* | THOUGH.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "condom",
+     "size": 0.8,
+     "label": "TOO LOOSE"
+    },
+    "right": {
+     "name": "condom",
+     "size": 0.8,
+     "label": "TOO TIGHT"
+    },
+    "right_at": "1+0.6"
+   }
+  },
+  {
+   "say": "Too loose, and it can slip off. Too tight, and it can break.",
+   "cap": "TOO LOOSE, IT CAN *SLIP OFF.* | TOO TIGHT, IT CAN *BREAK.*"
+  },
+  {
+   "say": "That's why condoms come in smaller and larger sizes.",
+   "cap": "THAT'S WHY CONDOMS | COME IN *SMALLER* | AND *LARGER* SIZES."
+  },
+  {
+   "say": "So too big for a condom? Myth.",
+   "cap": "SO TOO BIG FOR | A CONDOM? *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "TOO BIG",
+        "FOR A",
+        "CONDOM?"
+       ]
+      }
+     }
+    ],
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "You're not too big. Your excuse is.",
+   "cap": "YOU'RE NOT TOO BIG. | YOUR *EXCUSE* IS."
+  }
+ ],
+ "cover": {
+  "big": [
+   "TOO BIG FOR",
+   "*A CONDOM?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic, 'Condom Size Chart: Does Size Matter?' (Jan 19, 2023): an oft-repeated reason for not wanting to wear a condom is that your penis is 'too big'; in reality, condoms are made to stretch, a lot; there are videos online of people fitting their whole leg into a condom; a condom that's too big could fall off, too small and it could break; external condoms come in a variety of sizes.",
+   "url": "https://health.clevelandclinic.org/condom-size-chart",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Cleveland Clinic, 'Condom Facts and Myths' (Nov 25, 2022): 'Condoms don't fit me' is a myth; there is a condom that can fit every person; there are larger and smaller condom sizes available.",
+   "url": "https://health.clevelandclinic.org/condom-facts-myths",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "WHO Technical Report Series No. 1025 (2020), Annex 10, 'UNFPA-WHO technical specifications for male latex condoms', Table A10.2 bursting volume: minimum 16.0 dm3 for mid-body widths 45.0 to under 50.0 mm, 18.0 dm3 for 50.0 to under 56.0 mm, 22.0 dm3 for 56.0 to under 65.0 mm, 28.0 dm3 for 65.0 to under 75.0 mm; pressure 1.0 kPa for all widths.",
+   "url": "https://aa.unfpa.org/sites/default/files/resource-pdf/WHO_TRS_Report_1025-Annex10_English.pdf",
+   "fetched": "2026-12-19"
+  },
+  {
+   "fact": "Banner Health, '8 Common Condom Myths and the Facts You Should Know' (updated May 4, 2026): before you say you're 'too big', standard-sized condoms can stretch to quite surprising sizes; too small and you risk breakage, too large and you risk slippage.",
+   "url": "https://www.bannerhealth.com/healthcareblog/teach-me/myths-about-condoms-to-stop-believing",
+   "fetched": "2026-12-19"
+  }
+ ],
+ "math": [
+  {
+   "expr": "min(16.0, 18.0, 22.0, 28.0)",
+   "expect": 16.0,
+   "note": "WHO/UNFPA minimum burst volume across all width brackets, litres (1 dm3 = 1 L)"
+  },
+  {
+   "expr": "16 / 2",
+   "expect": 8,
+   "note": "16 litres = 8 two-litre soda bottles"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-20T23:30:00+05:30",
+  "instagram_caption": "Too big for a condom? Bold claim. 🙄\n\nDoctors call it a myth. Condoms are made to stretch, a lot: Cleveland Clinic notes there are videos of people pulling one over their whole leg. Under the WHO and UNFPA spec, every condom must hold at least 16 litres of air before it bursts, about 8 big soda bottles. Fit still matters: too loose can slip off, too tight can break, which is why condoms come in smaller and larger sizes.\n\nYou're not too big. Your excuse is.\n\nSources: Cleveland Clinic; WHO and UNFPA condom specification; Banner Health.\n\nWhat's the worst condom excuse you've ever heard?\n\n#docstick #sexeducation #mythbusting #safesex #sexualhealth",
+  "youtube_title": "Too Big for a Condom? Why That's a Myth",
+  "youtube_description": "Condoms are made to stretch: under the WHO and UNFPA specification every condom must hold at least 16 litres of air before it bursts. Fit still matters, since a loose condom can slip and a tight one can break, so condoms come in smaller and larger sizes.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Condom Size Chart: Does Size Matter?\" (fetched Dec 19, 2026)\n• Cleveland Clinic, \"Condom Facts and Myths\" (fetched Dec 19, 2026)\n• WHO, \"UNFPA-WHO technical specifications for male latex condoms\" (TRS 1025, Annex 10) (fetched Dec 19, 2026)\n• Banner Health, \"8 Common Condom Myths and the Facts You Should Know\" (fetched Dec 19, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #SafeSex #Shorts"
+ }
+}
