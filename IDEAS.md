@@ -92,5 +92,5 @@ Everything else about the body
 - IDEA (Samrit): Genghis Khan descendants (Y-chromosome 0.5
 - 112_anal_pregnancy_myth: DONE (idea slot Dec 26).
 - 113_swallow_pregnancy_myth: DONE (idea slot Dec 27).
-- IDEA (Samrit): everyone is a little inbred (ancestor math). Reserved for the idea slot.
-- IDEA (Samrit): Genghis Khan descendants (Y-chromosome, about 0.5% of men). Reserved for the idea slot.
+- 114_everyone_inbred: DONE (idea slot Dec 28).
+- 115_genghis_khan_descendants: DONE (idea slot Dec 29).

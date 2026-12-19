@@ -1,0 +1,443 @@
+{
+ "id": "114_everyone_inbred",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Are you inbred?",
+   "cap": "ARE YOU | *INBRED?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Yes. And so is everyone you know.",
+   "cap": "*YES.* AND SO IS | *EVERYONE* YOU KNOW.",
+   "pause": 0.2
+  },
+  {
+   "say": "Two parents. Four grandparents. It doubles every generation.",
+   "cap": "TWO PARENTS. | *FOUR* GRANDPARENTS. | IT *DOUBLES* | EVERY GENERATION.",
+   "pause": 0.45
+  },
+  {
+   "say": "Go back forty generations. How many ancestor slots? Guess.",
+   "cap": "GO BACK *40 GENERATIONS.* | HOW MANY ANCESTOR SLOTS? | *GUESS.*",
+   "pause": 2.4
+  },
+  {
+   "say": "About one trillion.",
+   "cap": "ABOUT | *1 TRILLION.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Problem. Only about a hundred and seventeen billion people have ever been born.",
+   "cap": "PROBLEM. ONLY ABOUT | *117 BILLION* PEOPLE | HAVE *EVER* BEEN BORN.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your tree has more slots than there were people.",
+   "cap": "YOUR TREE HAS MORE SLOTS | THAN THERE *WERE PEOPLE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "So the same people fill lots of slots. Your tree loops. It's called pedigree collapse.",
+   "cap": "THE SAME PEOPLE FILL LOTS | OF SLOTS. YOUR TREE *LOOPS.* | IT'S CALLED *PEDIGREE COLLAPSE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Nearly everyone in Europe shares the same ancestors from about a thousand years ago.",
+   "cap": "NEARLY EVERYONE IN *EUROPE* | SHARES THE SAME ANCESTORS | FROM *1,000 YEARS* AGO.",
+   "pause": 0.45
+  },
+  {
+   "say": "Not the scary kind of inbred. Just very, very distant cousins.",
+   "cap": "NOT THE SCARY KIND. | JUST *VERY, VERY DISTANT* | COUSINS.",
+   "pause": 0.2
+  },
+  {
+   "say": "So yes, you're a little inbred. Tag your cousin.",
+   "cap": "SO YES, YOU'RE A | *LITTLE INBRED.* | *TAG YOUR COUSIN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "ARE YOU",
+       "INBRED?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "ARE YOU",
+       "INBRED?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "YES",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 110,
+     "at": [
+      1,
+      0.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 1,
+      "suffix": " TRILLION"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ],
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       6,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      6,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      6,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WAIT,",
+       "WHAT?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "ARE YOU",
+   "*INBRED?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Peter Ralph (USC Dornsife): ancestors double every generation; ten generations ago about a thousand, 20 about a million, and 40 generations ago (time of Charlemagne) about a trillion, more ancestors than there were people",
+   "url": "https://dornsife.usc.edu/news/?p=9343",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Population Reference Bureau: about 117 billion members of our species have ever been born on Earth",
+   "url": "https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Ralph and Coop, PLOS Biology 2013: virtually everyone in Europe shares a common set of ancestors who lived about 1,000 years ago",
+   "url": "https://www.sciencenews.org/article/europe-one-big-family",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "UC Davis (Graham Coop): on a genealogical level, everyone in Europe traces back to nearly the same set of ancestors only a thousand years ago",
+   "url": "https://www.ucdavis.edu/news/one-big-european-family-video",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(2**40/1e12, 1)",
+   "expect": 1.1,
+   "note": "40 generations of doubling is about 1.1 trillion ancestor slots"
+  },
+  {
+   "expr": "round(2**40/117e9)",
+   "expect": 9,
+   "note": "about 9 times more slots than people ever born"
+  },
+  {
+   "expr": "40*25",
+   "expect": 1000,
+   "note": "40 generations at about 25 years each is about 1,000 years"
+  },
+  {
+   "expr": "2**2",
+   "expect": 4,
+   "note": "grandparents"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-28T18:30:00+05:30",
+  "instagram_caption": "Are you inbred? Yes. And so is everyone you know 🌳\n\nYour ancestors double every generation. Go back 40 generations, about 1,000 years, and you get about 1 trillion ancestor slots. But only about 117 billion people have ever been born. So the same people fill lots of slots: your family tree loops back on itself. Scientists call it pedigree collapse.\n\nOne study found nearly everyone in Europe shares the same ancestors from about 1,000 years ago. Not the scary kind of inbred. Just very, very distant cousins.\n\nWho's the cousin you're tagging?\n\n#docstick #weirdscience #genetics #familytree #funfacts",
+  "youtube_title": "You Are Inbred (Science Says So)",
+  "youtube_description": "Your ancestors double every generation, so 40 generations back (about 1,000 years) you have about 1 trillion ancestor slots. Only about 117 billion people have ever been born, so the same ancestors fill many slots and every family tree loops back on itself: pedigree collapse. A 2013 study found nearly everyone in Europe shares the same set of ancestors from about 1,000 years ago. Not the harmful kind of inbreeding, just very distant cousins.\n\nEducational only, not medical advice.\n\nSources:\n• USC Dornsife, \"We Are Family\" (Peter Ralph) (fetched Dec 20, 2026)\n• Population Reference Bureau, How Many People Have Ever Lived on Earth? (fetched Dec 20, 2026)\n• Science News, \"Europe is one big family\" (Ralph and Coop, PLOS Biology 2013) (fetched Dec 20, 2026)\n• UC Davis, One big European family (fetched Dec 20, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Genetics #WeirdScience #Shorts"
+ }
+}

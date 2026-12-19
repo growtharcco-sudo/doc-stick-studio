@@ -1,0 +1,483 @@
+{
+ "id": "115_genghis_khan_descendants",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "One in two hundred men alive today might share one family line. Possibly Genghis Khan's.",
+   "cap": "*1 IN 200* MEN ALIVE MIGHT | SHARE ONE FAMILY LINE. | POSSIBLY *GENGHIS KHAN'S.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Scientists tested the Y chromosomes of over two thousand men across Asia.",
+   "cap": "SCIENTISTS TESTED THE | *Y CHROMOSOMES* OF OVER | *2,000 MEN* ACROSS ASIA.",
+   "pause": 0.45
+  },
+  {
+   "say": "One male line showed up in about eight percent of them, from the Pacific to the Caspian Sea.",
+   "cap": "ONE MALE LINE IN ABOUT | *8% OF MEN,* FROM THE PACIFIC | TO THE *CASPIAN SEA.*",
+   "pause": 0.45
+  },
+  {
+   "say": "How many men worldwide is that? Guess.",
+   "cap": "HOW MANY MEN | *WORLDWIDE?* GUESS.",
+   "pause": 2.4
+  },
+  {
+   "say": "About sixteen million.",
+   "cap": "ABOUT | *16 MILLION.*",
+   "pause": 0.6
+  },
+  {
+   "say": "It started in Mongolia about a thousand years ago. Too fast to be chance.",
+   "cap": "IT STARTED IN *MONGOLIA* ABOUT | *1,000 YEARS AGO* AND SPREAD | TOO FAST TO BE CHANCE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Whose line? Best suspect: Genghis Khan and his male relatives. His empire covered that exact region.",
+   "cap": "WHOSE LINE? *GENGHIS KHAN* | AND HIS MALE RELATIVES. | HIS EMPIRE COVERED | *THAT EXACT REGION.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The history is dark. Conquest, harems, and wartime violence.",
+   "cap": "THE HISTORY IS *DARK.* | CONQUEST, HAREMS, | *WARTIME VIOLENCE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "But it's circumstantial. Not proven. And ten other men left lines like this.",
+   "cap": "BUT IT'S *CIRCUMSTANTIAL.* | *NOT PROVEN.* AND *10 OTHER MEN* | LEFT LINES LIKE THIS.",
+   "pause": 0.2
+  },
+  {
+   "say": "One man. Sixteen million descendants. Maybe.",
+   "cap": "ONE MAN. *16 MILLION* | DESCENDANTS. *MAYBE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "RELATED TO",
+       "GENGHIS KHAN?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "treasure_map",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "ASIA"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 16,
+      "suffix": " MILLION"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ],
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       6,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      6,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      6,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WHOSE",
+       "LINE?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "RELATED TO",
+       "GENGHIS KHAN?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOT PROVEN",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 80,
+     "at": [
+      8,
+      0.9
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "GENGHIS KHAN:",
+   "*16 MILLION?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Zerjal et al., Am J Hum Genet 2003: 2,123 men typed; a Y-chromosomal lineage found in 16 populations from the Pacific to the Caspian Sea, carried by about 8% of men in the region and about 0.5% of the world total; originated in Mongolia about 1,000 years ago; spread too fast to be chance",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1180246/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "National Geographic: 0.5 percent of the world's men, roughly 16 million descendants; Khan's empire extended from the Pacific Ocean to the Caspian Sea; documents describe looting, pillaging and rape after conquests, and harems and concubines were the norm",
+   "url": "https://www.nationalgeographic.com/culture/article/mongolia-genghis-khan-dna",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Nature News 2015: the case for Genghis Khan's genetic legacy is strong but circumstantial; researchers identified ten other men whose lineages left a lasting impression on present-day populations",
+   "url": "https://www.nature.com/articles/nature.2015.16767",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(1/0.005)",
+   "expect": 200,
+   "note": "0.5% is 1 in 200"
+  },
+  {
+   "expr": "round(0.005*3.2e9/1e6)",
+   "expect": 16,
+   "note": "0.5% of about 3.2 billion men in 2003, matching National Geographic's 16 million"
+  },
+  {
+   "expr": "2123",
+   "expect": 2123,
+   "note": "men tested"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "percent of men in the region"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "other lineages found in 2015"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-29T18:30:00+05:30",
+  "instagram_caption": "1 in 200 men alive might share one family line. Possibly Genghis Khan's 🧬\n\nIn 2003, scientists tested the Y chromosome of 2,123 men across Asia. One male line showed up in about 8% of men from the Pacific to the Caspian Sea: about 0.5% of all men, roughly 16 million. It started in Mongolia about 1,000 years ago and spread too fast to be chance. Best suspect: Genghis Khan and his male relatives. The history is dark: conquest, harems and wartime violence spread it.\n\nThe link is strong but circumstantial, so it's not proven. And a 2015 study found 10 other men with lines like this.\n\nWho do you think has Khan DNA in the group chat?\n\n#docstick #genetics #history #genghiskhan #weirdscience",
+  "youtube_title": "16 Million Men Might Be Related to Genghis Khan",
+  "youtube_description": "A 2003 study of 2,123 men found one Y-chromosome line in about 8% of men from the Pacific to the Caspian Sea, about 0.5% of men worldwide (roughly 16 million). It started in Mongolia about 1,000 years ago and spread too fast to be chance; the best suspect is Genghis Khan and his male relatives, spread through conquest, harems and wartime violence. The link is strong but circumstantial, and a 2015 study found ten other men with similar lineages.\n\nEducational only, not medical advice.\n\nSources:\n• Zerjal et al., \"The Genetic Legacy of the Mongols\", Am J Hum Genet 2003 (fetched Dec 20, 2026)\n• National Geographic, \"Genghis Khan a Prolific Lover, DNA Data Implies\" (fetched Dec 20, 2026)\n• Nature News 2015, Genghis Khan's genetic legacy has competition (fetched Dec 20, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Genetics #History #Shorts"
+ }
+}
