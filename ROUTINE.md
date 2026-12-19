@@ -21,8 +21,11 @@ when he sends one in chat; the daily run never fills or touches the `idea` slot:
 - Mix (from real results, Dec 2026): evening 23:30 Reels are sex-ed MYTH-BUSTERS (sex, bodies, puberty, periods,
   contraception, consent, relationships). Format that won 169k and 29k views: a common belief with a number on a sign
   at frame 0, crossed out (`"states": {"0+1.5": "crossed"}`), then the real study number, then a deadpan punchline.
-  Morning 07:30 Reels are weird non-sexual body facts (fever, sleep, hiccups, digestion, the brain, skin, senses,
-  growth), with a number or myth hook where possible.
+  Morning 07:30 Reels are SHOCKING non-sexual body facts (Samrit, Dec 20: gentle "how X works" facts get few views).
+  Pick the creepiest, grossest or most unbelievable TRUE fact you can verify, the kind people send to a friend with
+  "WTF": mites living on your face, corpses that move or groan, your stomach acid dissolving metal, a man who hiccuped
+  for 68 years, surviving with half a brain, a body record. Hook at frame 0 is the shocking claim on a sign or a
+  guess-the-number countdown, said in under 2 seconds. No gentle explainers, nothing gory on screen.
 - Take the next open idea from `IDEAS.md` or find a better one; check `posted/`, `queue/` and `IDEAS.md` so nothing repeats.
 - Safety: how the body works and surprising facts only. Never doses, never treatment instructions, never diagnosis.
   For symptoms (fever, pain, bleeding), say "see a doctor if..." in the script. Nothing sexual or suggestive on screen:
