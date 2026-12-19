@@ -83,3 +83,5 @@ Everything else about the body
 - [x] (108) Pregnant first time? Yes: HealthLink BC, nothing to do with how many times; ASRM 20% a month at 30 (evening Dec 19)
 - [x] (109) Zero farts a day? NIDDK 8 to 14 average, up to 25 normal; MedlinePlus mostly odorless, sulfur; Merck 0.5 to 1.5 L (morning Dec 20)
 - [x] (110) Too big for a condom? Cleveland Clinic myth; WHO/UNFPA spec: every condom holds at least 16 L of air; fit matters (evening Dec 20)
+
+- 111_gay_son_wrong_question: DONE (idea slot Dec 25). Meme flip: no gay gene + older brother effect, guess format.

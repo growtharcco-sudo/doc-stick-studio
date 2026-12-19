@@ -1,0 +1,492 @@
+{
+ "id": "111_gay_son_wrong_question",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Would you rather have a gay son, or a thot daughter?",
+   "cap": "WOULD YOU RATHER HAVE | A *GAY SON* OR A | *\"THOT\" DAUGHTER?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Wrong question. You don't get to pick.",
+   "cap": "*WRONG QUESTION.* | YOU DON'T GET TO PICK.",
+   "pause": 0.2
+  },
+  {
+   "say": "Scientists checked the DNA of almost half a million people.",
+   "cap": "SCIENTISTS CHECKED THE DNA | OF *477,522* PEOPLE.",
+   "pause": 0.2
+  },
+  {
+   "say": "No gay gene. All the genes together explained only eight to twenty five percent, and they can't predict anyone.",
+   "cap": "*NO GAY GENE.* ALL THE GENES | EXPLAINED ONLY *8 TO 25%* | AND *CAN'T PREDICT* ANYONE.",
+   "pause": 0.45
+  },
+  {
+   "say": "But here's the weird part.",
+   "cap": "BUT HERE'S | THE *WEIRD PART.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Every older brother a boy has raises his odds of being gay by about a third.",
+   "cap": "EVERY *OLDER BROTHER* | RAISES A BOY'S ODDS | OF BEING GAY BY *ABOUT 33%.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Start at about two percent. Five older brothers? Guess the chance.",
+   "cap": "START AT *ABOUT 2%.* | *5 OLDER BROTHERS?* | GUESS THE CHANCE.",
+   "pause": 2.4
+  },
+  {
+   "say": "About eight percent.",
+   "cap": "ABOUT | *8%.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Best guess why: the mother's immune system reacts a bit more to each boy she carries.",
+   "cap": "BEST GUESS WHY: MOM'S | *IMMUNE SYSTEM* REACTS A BIT | MORE TO *EACH BOY* SHE CARRIES.",
+   "pause": 0.2
+  },
+  {
+   "say": "Some scientists think small studies made the effect look bigger.",
+   "cap": "SOME SCIENTISTS THINK | SMALL STUDIES MADE IT | *LOOK BIGGER.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Either way, parenting isn't on the list.",
+   "cap": "EITHER WAY, *PARENTING* | ISN'T ON THE LIST.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "GAY SON",
+       "OR \"THOT\"",
+       "DAUGHTER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       1,
+       0.0,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "GAY SON",
+       "OR \"THOT\"",
+       "DAUGHTER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "WRONG QUESTION",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 62,
+     "at": [
+      1,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ],
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       4,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      4,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      4,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WEIRD",
+       "PART?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 8,
+      "suffix": "%"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      10,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.4,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "PARENTING",
+       "CHOOSES IT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOPE",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 100,
+     "at": [
+      10,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "WRONG",
+   "*QUESTION.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Ganna et al., Science 2019: genome-wide study of 477,522 people; all tested genetic variants accounted for 8 to 25% of variation in same-sex sexual behavior and do not allow meaningful prediction of an individual's behavior; no single gay gene",
+   "url": "https://www.ukbiobank.ac.uk/publications/large-scale-gwas-reveals-insights-into-the-genetic-architecture-of-same-sex-sexual-behavior/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Blanchard and Bogaert, Am J Psychiatry 1996: each additional older brother increased the odds of homosexuality by 33%; older sisters and younger siblings had no effect",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8540587/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Blanchard, Horm Behav 2001: maternal immune hypothesis, progressive immunization of some mothers to male-specific antigens with each male fetus",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11534970/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "NPR Short Wave (Scott Semenyna): baseline chance about 2%; with five older brothers about 8%; found consistently across studies",
+   "url": "https://www.npr.org/transcripts/nx-s1-5742476",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Specification-curve meta-analysis (2023, 64 male samples): existing evidence for the fraternal birth order effect seems exaggerated by small-study effects",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10441532/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "The question became a TikTok street-interview trend around 2023; widely criticised as homophobic and slut-shaming",
+   "url": "https://fizzymag.com/articles/thought-daughter-vs-thot-daughter",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "477522",
+   "expect": 477522,
+   "note": "people in Ganna 2019"
+  },
+  {
+   "expr": "round((0.02/0.98)*1.33**5/(1+(0.02/0.98)*1.33**5)*100)",
+   "expect": 8,
+   "note": "2% baseline, odds x1.33 per older brother, five brothers -> about 8%"
+  },
+  {
+   "expr": "33",
+   "expect": 33,
+   "note": "odds increase per older brother"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "older brothers"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-25T18:30:00+05:30",
+  "instagram_caption": "\"Gay son or thot daughter?\" Wrong question. You don't get to pick 🧬\n\nThe biggest study ever checked the DNA of 477,522 people: no gay gene. All the genes together explained only 8 to 25%, and they can't predict anyone.\n\nThe weird part: every older brother a boy has raises his odds of being gay by about 33%. From about 2% to about 8% with five older brothers. Best guess why: the mother's immune system reacts a bit more to each boy she carries. Some scientists think small studies made the effect look bigger.\n\nEither way, parenting isn't on the list.\n\nHow many older brothers do you have?\n\n#docstick #bodyfacts #science #genetics #lgbtq",
+  "youtube_title": "Gay Son or Thot Daughter? Wrong Question",
+  "youtube_description": "The viral question assumes parents get to choose. Science says otherwise. A 2019 study of 477,522 people found no single gay gene: all genetic variants together explained 8 to 25% and cannot predict any individual. Each older brother raises a boy's odds of being gay by about 33%, from about 2% to about 8% with five older brothers, possibly due to the mother's immune response. Some researchers think small studies exaggerate the effect.\n\nEducational only, not medical advice.\n\nSources:\n• Ganna et al., Science 2019 (fetched Dec 20, 2026)\n• Blanchard and Bogaert, Am J Psychiatry 1996 (fetched Dec 20, 2026)\n• Blanchard, Hormones and Behavior 2001 (fetched Dec 20, 2026)\n• NPR Short Wave, fraternal birth order effect (fetched Dec 20, 2026)\n• Specification-curve meta-analysis, 2023 (fetched Dec 20, 2026)\n• Fizzy Mag, Thought Daughter vs Thot Daughter (fetched Dec 20, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Science #Genetics #Shorts"
+ }
+}
