@@ -85,3 +85,12 @@ Everything else about the body
 - [x] (110) Too big for a condom? Cleveland Clinic myth; WHO/UNFPA spec: every condom holds at least 16 L of air; fit matters (evening Dec 20)
 
 - 111_gay_son_wrong_question: DONE (idea slot Dec 25). Meme flip: no gay gene + older brother effect, guess format.
+
+- 112_anal_pregnancy_myth: DONE (idea slot Dec 26).
+- 113_swallow_pregnancy_myth: DONE (idea slot Dec 27).
+- IDEA (Samrit): everyone is a little inbred (ancestor math) - reserved.
+- IDEA (Samrit): Genghis Khan descendants (Y-chromosome 0.5
+- 112_anal_pregnancy_myth: DONE (idea slot Dec 26).
+- 113_swallow_pregnancy_myth: DONE (idea slot Dec 27).
+- IDEA (Samrit): everyone is a little inbred (ancestor math). Reserved for the idea slot.
+- IDEA (Samrit): Genghis Khan descendants (Y-chromosome, about 0.5% of men). Reserved for the idea slot.

@@ -1,0 +1,171 @@
+{
+ "id": "112_anal_pregnancy_myth",
+ "beats": [
+  {
+   "say": "Can anal sex get you pregnant?",
+   "cap": "CAN *ANAL SEX* | GET YOU *PREGNANT?*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "CAN ANAL",
+       "GET YOU",
+       "PREGNANT?"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Short answer: not directly.",
+   "cap": "SHORT ANSWER: | *NOT DIRECTLY.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "CAN ANAL",
+       "GET YOU",
+       "PREGNANT?"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "NOT DIRECTLY",
+     "slot": "high",
+     "at": "0+0.3",
+     "size": 70,
+     "rot": -0.1
+    }
+   }
+  },
+  {
+   "say": "The rectum is not connected to the uterus. Sperm need the vagina to reach an egg.",
+   "cap": "THE RECTUM ISN'T CONNECTED | TO THE *UTERUS.* SPERM NEED | THE *VAGINA* TO REACH AN EGG."
+  },
+  {
+   "say": "But the vagina is right next door. Semen can spill near the opening, and it carries millions of sperm.",
+   "cap": "BUT THE VAGINA IS | *RIGHT NEXT DOOR.* SEMEN | CAN SPILL NEAR IT, | WITH *MILLIONS* OF SPERM."
+  },
+  {
+   "say": "So pregnancy is unlikely. Not impossible.",
+   "cap": "SO PREGNANCY IS *UNLIKELY.* | *NOT IMPOSSIBLE.*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "SO THAT'S",
+     "THE RISK?"
+    ]
+   }
+  },
+  {
+   "say": "The bigger risk isn't a baby. It's HIV.",
+   "cap": "THE BIGGER RISK | ISN'T A BABY. | IT'S *HIV.*"
+  },
+  {
+   "say": "Receptive anal sex, no condom, partner with untreated HIV. One time. Guess the odds.",
+   "cap": "RECEPTIVE ANAL, *NO CONDOM,* | PARTNER WITH UNTREATED HIV. | *ONE TIME.* GUESS THE ODDS.",
+   "pause": 2.4,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "About one in seventy two.",
+   "cap": "ABOUT | *1 IN 72.*",
+   "pause": 0.6,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 72,
+     "prefix": "1 IN "
+    }
+   }
+  },
+  {
+   "say": "That's about seventeen times the risk of vaginal sex. The riskiest kind of sex there is.",
+   "cap": "ABOUT *17 TIMES* THE RISK | OF VAGINAL SEX. THE | *RISKIEST* KIND OF SEX."
+  },
+  {
+   "say": "Condoms cut that risk a lot.",
+   "cap": "*CONDOMS* CUT THAT | RISK A LOT.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "condom",
+     "size": 1.4
+    }
+   }
+  },
+  {
+   "say": "Not a pregnancy loophole. And definitely not a risk free one.",
+   "cap": "NOT A PREGNANCY LOOPHOLE. | AND *DEFINITELY NOT* | A RISK FREE ONE."
+  }
+ ],
+ "cover": {
+  "big": [
+   "ANAL SEX:",
+   "*PREGNANT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "KidsHealth (Nemours, medically reviewed April 2024): getting pregnant through anal sex is unlikely, though it could happen if semen from the anus gets into the vagina; the bigger concern is STDs; HIV risk is higher with anal sex",
+   "url": "https://kidshealth.org/en/teens/al-pregnancy.html",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Center for Young Women's Health (Boston Children's Hospital): no direct path from the anus/rectum to the reproductive organs, but semen full of millions of live sperm can spill near the vaginal opening, so there is a small chance",
+   "url": "https://youngwomenshealth.org/askus/anal_sex_and_pregnancy/",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "CDC HIV Risk tool: receptive anal sex without condoms, PrEP or ART is about 138 per 10,000 sex acts, displayed as 1 in 72; receptive vaginal sex is 8 per 10,000",
+   "url": "https://hivrisk.cdc.gov/about-the-data",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Patel et al., AIDS 2014 (CDC systematic review): sexual exposure risks ranged from low for oral sex to 138 per 10,000 for receptive anal intercourse; risk reduced most by condoms plus antiretroviral treatment",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24809629/",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(10000/138)",
+   "expect": 72,
+   "note": "138 per 10,000 is about 1 in 72"
+  },
+  {
+   "expr": "round(138/8)",
+   "expect": 17,
+   "note": "receptive anal vs receptive vaginal risk"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "countdown"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-26T18:30:00+05:30",
+  "instagram_caption": "Can anal sex get you pregnant? Not directly. The rectum isn't connected to the uterus. But the vagina is right next door, and semen can spill near the opening with millions of sperm. So: unlikely, not impossible.\n\nThe bigger risk is HIV. Receptive anal sex with no condom and a partner with untreated HIV is about 1 in 72 per act (CDC), about 17 times the risk of vaginal sex. Condoms cut that risk a lot.\n\nNot a pregnancy loophole. And definitely not a risk free one.\n\nSources: KidsHealth, Boston Children's Hospital, CDC.\n\nWhat other sex myth should we bust next?\n\n#docstick #sexeducation #sexed #hivawareness #mythbusting",
+  "youtube_title": "Can Anal Sex Get You Pregnant?",
+  "youtube_description": "Not directly: the rectum isn't connected to the uterus. But semen can spill near the vaginal opening, so pregnancy is unlikely, not impossible. The bigger risk is HIV: receptive anal sex without a condom with a partner who has untreated HIV is about 138 per 10,000 acts (about 1 in 72), around 17 times the risk of receptive vaginal sex, per the CDC. Condoms cut that risk a lot.\n\nEducational only, not medical advice.\n\nSources:\n• KidsHealth (Nemours), \"Can I Get Pregnant Through Anal Sex?\" (fetched Dec 20, 2026)\n• Center for Young Women's Health, Boston Children's Hospital (fetched Dec 20, 2026)\n• CDC HIV Risk tool, About the Data (fetched Dec 20, 2026)\n• Patel et al., AIDS 2014, per-act HIV transmission risk (fetched Dec 20, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #HIVAwareness #Shorts"
+ }
+}

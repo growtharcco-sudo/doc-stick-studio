@@ -1,0 +1,465 @@
+{
+ "id": "113_swallow_pregnancy_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can swallowing semen get you pregnant?",
+   "cap": "CAN *SWALLOWING SEMEN* | GET YOU *PREGNANT?*",
+   "pause": 0.2
+  },
+  {
+   "say": "No. Zero chance.",
+   "cap": "NO. | *ZERO CHANCE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Your mouth leads to your stomach. Not your uterus. They are not connected. At all.",
+   "cap": "YOUR MOUTH LEADS TO YOUR | *STOMACH.* NOT YOUR *UTERUS.* | NOT CONNECTED. *AT ALL.*",
+   "pause": 0.2
+  },
+  {
+   "say": "And your stomach is hostile. Its acid sits around p H one and a half to three and a half.",
+   "cap": "YOUR STOMACH IS *HOSTILE.* | ITS ACID SITS AROUND | *pH 1.5 TO 3.5.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So those sperm get digested. Like lunch.",
+   "cap": "SO THOSE SPERM | GET *DIGESTED.* | *LIKE LUNCH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Now, inside the vagina? How long can sperm survive? Guess.",
+   "cap": "INSIDE THE *VAGINA?* | HOW LONG CAN SPERM | SURVIVE? *GUESS.*",
+   "pause": 2.4
+  },
+  {
+   "say": "Up to five days.",
+   "cap": "UP TO | *5 DAYS.*",
+   "pause": 0.6
+  },
+  {
+   "say": "That's the only way in. Sperm have to get into the vagina.",
+   "cap": "THAT'S *THE ONLY WAY IN.* | SPERM HAVE TO GET | INTO THE *VAGINA.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Pregnancy from swallowing? No. S T I s from oral sex? Yes. Gonorrhea, herpes, H P V.",
+   "cap": "PREGNANCY? *NO.* | STIs FROM ORAL SEX? *YES.* | GONORRHEA, HERPES, HPV.",
+   "pause": 0.2
+  },
+  {
+   "say": "Your stomach is not a uterus.",
+   "cap": "YOUR STOMACH | IS *NOT A UTERUS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       2.2,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SWALLOW",
+       "= PREGNANT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       1,
+       0.0,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SWALLOW",
+       "= PREGNANT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ZERO",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 110,
+     "at": [
+      1,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ],
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       4,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      4,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      4,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "LIKE",
+       "LUNCH?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 5,
+      "suffix": " DAYS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "condom",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "STIs: YES",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 80,
+     "at": [
+      8,
+      1.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SWALLOWING =",
+   "*PREGNANT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Planned Parenthood: it's not possible to get pregnant from oral sex, whether or not you swallow, because your mouth isn't connected to your reproductive organs; unprotected oral sex can spread STDs including gonorrhea, hepatitis B, herpes and HPV",
+   "url": "https://plannedparenthood.org/blog/is-it-okay-to-swallow-semen",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Bedsider: you cannot get pregnant from oral sex; semen has to be in the vagina, which is connected to the uterus; the mouth is not connected to the vagina",
+   "url": "https://www.bedsider.org/questions/2067-can-i-get-pregnant-from-oral-sex",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Gastric acid pH is 1.5 to 3.5 in the human stomach lumen",
+   "url": "https://en.wikipedia.org/wiki/Gastric_acid",
+   "fetched": "2026-12-20"
+  },
+  {
+   "fact": "Cleveland Clinic: sperm can stay alive within the female reproductive system for up to five days",
+   "url": "https://my.clevelandclinic.org/health/body/sperm",
+   "fetched": "2026-12-20"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1.5",
+   "expect": 1.5,
+   "note": "low end of stomach pH"
+  },
+  {
+   "expr": "3.5",
+   "expect": 3.5,
+   "note": "high end of stomach pH"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "days sperm can survive in the female reproductive system"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "countdown"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-27T18:30:00+05:30",
+  "instagram_caption": "Can swallowing semen get you pregnant? No. Zero chance. Your mouth leads to your stomach, not your uterus, and stomach acid (around pH 1.5 to 3.5) digests those sperm like lunch.\n\nInside the vagina, sperm can survive up to 5 days. That's the only way in.\n\nPregnancy from swallowing? No. STIs from oral sex? Yes: gonorrhea, herpes, HPV.\n\nYour stomach is not a uterus.\n\nSources: Planned Parenthood, Bedsider, Cleveland Clinic.\n\nDid you believe this one growing up?\n\n#docstick #sexeducation #sexed #mythbusting #bodyfacts",
+  "youtube_title": "Can Swallowing Semen Get You Pregnant?",
+  "youtube_description": "No. The mouth leads to the digestive system, which isn't connected to the reproductive organs, and stomach acid (around pH 1.5 to 3.5) digests sperm. Sperm can only cause pregnancy by getting into the vagina, where they can survive up to 5 days. But oral sex can still spread STIs like gonorrhea, herpes and HPV.\n\nEducational only, not medical advice.\n\nSources:\n• Planned Parenthood, \"Is it okay if u swallow semen?\" (fetched Dec 20, 2026)\n• Bedsider, \"Can I get pregnant from oral sex?\" (fetched Dec 20, 2026)\n• Wikipedia, Gastric acid (fetched Dec 20, 2026)\n• Cleveland Clinic, Sperm (fetched Dec 20, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}
