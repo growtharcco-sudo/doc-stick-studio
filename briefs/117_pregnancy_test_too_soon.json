@@ -1,0 +1,202 @@
+{
+ "id": "117_pregnancy_test_too_soon",
+ "beats": [
+  {
+   "say": "A pregnancy test the morning after? Too soon.",
+   "cap": "A PREGNANCY TEST | THE *MORNING AFTER?* | TOO SOON.",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "TEST THE",
+       "MORNING",
+       "AFTER?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "preg_test",
+     "size": 0.6,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "The test can't see anything yet.",
+   "cap": "THE TEST CAN'T | SEE *ANYTHING* YET."
+  },
+  {
+   "say": "Pregnancy tests look for a hormone called h C G.",
+   "cap": "PREGNANCY TESTS | LOOK FOR A HORMONE | CALLED *hCG.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "preg_test",
+     "size": 1.1,
+     "states": {
+      "0+0.4": "wait"
+     }
+    }
+   }
+  },
+  {
+   "say": "Your body only starts making it about six days after fertilisation.",
+   "cap": "YOUR BODY ONLY STARTS | MAKING IT ABOUT | *6 DAYS* AFTER FERTILISATION.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 6,
+     "suffix": " DAYS"
+    },
+    "right": {
+     "name": "egg_cell",
+     "size": 0.6
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "Test too early, and you can get a negative, even if you are pregnant.",
+   "cap": "TEST TOO EARLY, AND | YOU CAN GET A *NEGATIVE,* | EVEN IF YOU *ARE* PREGNANT.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "preg_test",
+     "size": 0.9,
+     "slot": "low"
+    },
+    "stamp": {
+     "text": "TOO EARLY",
+     "slot": "high",
+     "at": "0+1.2",
+     "size": 72
+    }
+   }
+  },
+  {
+   "say": "The N H S says: test from the first day of a missed period.",
+   "cap": "THE *NHS* SAYS: TEST FROM | THE *FIRST DAY* OF A | MISSED PERIOD.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "MISSED",
+      "big": "1"
+     }
+    }
+   }
+  },
+  {
+   "say": "Don't know when that is? Test at least twenty one days after sex.",
+   "cap": "DON'T KNOW WHEN THAT IS? | TEST AT LEAST | *21 DAYS* AFTER SEX.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 21,
+     "suffix": " DAYS"
+    },
+    "right": {
+     "name": "clock",
+     "size": 0.7,
+     "args": {
+      "fast": true
+     }
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "Still negative, and still no period? Test again, then talk to a doctor.",
+   "cap": "STILL NEGATIVE, AND | STILL *NO PERIOD?* | TEST AGAIN, THEN | TALK TO A *DOCTOR.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "So a test the morning after? Myth.",
+   "cap": "SO A TEST THE | MORNING AFTER? *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "TEST THE",
+        "MORNING",
+        "AFTER?"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's a test. Not a fortune teller.",
+   "cap": "IT'S A TEST. | NOT A *FORTUNE TELLER.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "TEST THE",
+   "*NEXT DAY?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NHS, 'Doing a pregnancy test': 'All pregnancy tests detect the hormone human chorionic gonadotrophin (hCG), which starts to be produced around 6 days after fertilisation'; 'You can carry out most pregnancy tests from the first day of a missed period'; 'If you don't know when your next period is due, do the test at least 21 days after you last had unprotected sex'; a negative result may be unreliable if you take the test too early; 'If you get a negative result and still think you're pregnant, wait a few days and try again'; 'Speak to your GP if you get a negative result after a second test but your period has not arrived.'",
+   "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "NHS, 'How soon can I do a pregnancy test?': same guidance, test from the first day of a missed period, or at least 21 days after unprotected sex if you don't know when your period is due.",
+   "url": "https://www.nhs.uk/common-health-questions/pregnancy/how-soon-can-i-do-a-pregnancy-test/",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Tommy's, 'When to take a pregnancy test and how they work': tests look for hCG; traces of hCG can be found in urine from 6 days after the fertilised egg implants; most tests give an accurate result from the first day of your missed period; if periods are irregular, do the test at least 21 days after you last had unprotected sex; the result may not be reliable if you take the test too early.",
+   "url": "https://www.tommys.org/pregnancy-information/getting-pregnant/taking-pregnancy-test",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "NHS: hCG starts to be produced around 6 days after fertilisation"
+  },
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "NHS and Tommy's: at least 21 days after unprotected sex"
+  },
+  {
+   "expr": "21 // 7",
+   "expect": 3,
+   "note": "21 days = 3 weeks (caption)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-21T23:30:00+05:30",
+  "instagram_caption": "A pregnancy test the morning after? Too soon. ⏳\n\nPregnancy tests look for the hormone hCG, and the NHS says your body only starts making it around 6 days after fertilisation. Test too early and you can get a negative even if you are pregnant. The NHS says most tests work from the first day of a missed period, or at least 21 days after unprotected sex if you don't know when your period is due. Still negative and still no period? Test again, then talk to a doctor.\n\nIt's a test. Not a fortune teller.\n\nSources: NHS; Tommy's.\n\nWhat else did you think a pregnancy test could do?\n\n#docstick #sexeducation #mythbusting #pregnancy #sexualhealth",
+  "youtube_title": "Can a Pregnancy Test Work the Morning After? No, Here's Why",
+  "youtube_description": "Pregnancy tests detect the hormone hCG, which the body starts making around 6 days after fertilisation, so a test the morning after is far too early and can show a negative even in a pregnancy. The NHS says to test from the first day of a missed period, or at least 21 days after unprotected sex if you don't know when your period is due, and to talk to a doctor if tests stay negative and your period still hasn't come.\n\nEducational only, not medical advice.\n\nSources:\n• NHS, \"Doing a pregnancy test\" (fetched Dec 21, 2026)\n• NHS, \"How soon can I do a pregnancy test?\" (fetched Dec 21, 2026)\n• Tommy's, \"When to take a pregnancy test and how they work\" (fetched Dec 21, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Pregnancy #Shorts"
+ }
+}

@@ -95,3 +95,4 @@ Everything else about the body
 - 114_everyone_inbred: DONE (idea slot Dec 28).
 - 115_genghis_khan_descendants: DONE (idea slot Dec 29).
 - [x] (116) Mites live on your face: Demodex 0.3 mm, mate at night, 100% of adults 18+ (Thoemmes 2014), Reading 2022 (morning Dec 21)
+- [x] (117) Pregnancy test the morning after? NHS: hCG from about 6 days after fertilisation; test from first missed day or 21+ days after sex (evening Dec 21)

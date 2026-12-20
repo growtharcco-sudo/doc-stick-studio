@@ -1,0 +1,557 @@
+{
+ "id": "117_pregnancy_test_too_soon",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "A pregnancy test the morning after? Too soon.",
+   "cap": "A PREGNANCY TEST | THE *MORNING AFTER?* | TOO SOON.",
+   "pause": 0.3
+  },
+  {
+   "say": "The test can't see anything yet.",
+   "cap": "THE TEST CAN'T | SEE *ANYTHING* YET.",
+   "pause": 0.45
+  },
+  {
+   "say": "Pregnancy tests look for a hormone called h C G.",
+   "cap": "PREGNANCY TESTS | LOOK FOR A HORMONE | CALLED *hCG.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Your body only starts making it about six days after fertilisation.",
+   "cap": "YOUR BODY ONLY STARTS | MAKING IT ABOUT | *6 DAYS* AFTER FERTILISATION.",
+   "pause": 0.45
+  },
+  {
+   "say": "Test too early, and you can get a negative, even if you are pregnant.",
+   "cap": "TEST TOO EARLY, AND | YOU CAN GET A *NEGATIVE,* | EVEN IF YOU *ARE* PREGNANT.",
+   "pause": 0.45
+  },
+  {
+   "say": "The N H S says: test from the first day of a missed period.",
+   "cap": "THE *NHS* SAYS: TEST FROM | THE *FIRST DAY* OF A | MISSED PERIOD.",
+   "pause": 0.45
+  },
+  {
+   "say": "Don't know when that is? Test at least twenty one days after sex.",
+   "cap": "DON'T KNOW WHEN THAT IS? | TEST AT LEAST | *21 DAYS* AFTER SEX.",
+   "pause": 0.45
+  },
+  {
+   "say": "Still negative, and still no period? Test again, then talk to a doctor.",
+   "cap": "STILL NEGATIVE, AND | STILL *NO PERIOD?* | TEST AGAIN, THEN | TALK TO A *DOCTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So a test the morning after? Myth.",
+   "cap": "SO A TEST THE | MORNING AFTER? *MYTH.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It's a test. Not a fortune teller.",
+   "cap": "IT'S A TEST. | NOT A *FORTUNE TELLER.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "TEST THE",
+       "MORNING",
+       "AFTER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "preg_test",
+     "x": 500,
+     "y": 830,
+     "s": 0.6,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "preg_test",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       2,
+       0.4,
+       "wait"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 6,
+      "suffix": " DAYS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 860,
+     "y": 1300,
+     "s": 0.6,
+     "slot": "low_right",
+     "at": [
+      3,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "preg_test",
+     "x": 680,
+     "y": 1300,
+     "s": 0.9,
+     "slot": "low",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "TOO EARLY",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 72,
+     "at": [
+      4,
+      1.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MISSED",
+      "big": "1"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 21,
+      "suffix": " DAYS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 860,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "TEST THE",
+       "MORNING",
+       "AFTER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "TEST THE",
+   "*NEXT DAY?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NHS, 'Doing a pregnancy test': 'All pregnancy tests detect the hormone human chorionic gonadotrophin (hCG), which starts to be produced around 6 days after fertilisation'; 'You can carry out most pregnancy tests from the first day of a missed period'; 'If you don't know when your next period is due, do the test at least 21 days after you last had unprotected sex'; a negative result may be unreliable if you take the test too early; 'If you get a negative result and still think you're pregnant, wait a few days and try again'; 'Speak to your GP if you get a negative result after a second test but your period has not arrived.'",
+   "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "NHS, 'How soon can I do a pregnancy test?': same guidance, test from the first day of a missed period, or at least 21 days after unprotected sex if you don't know when your period is due.",
+   "url": "https://www.nhs.uk/common-health-questions/pregnancy/how-soon-can-i-do-a-pregnancy-test/",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Tommy's, 'When to take a pregnancy test and how they work': tests look for hCG; traces of hCG can be found in urine from 6 days after the fertilised egg implants; most tests give an accurate result from the first day of your missed period; if periods are irregular, do the test at least 21 days after you last had unprotected sex; the result may not be reliable if you take the test too early.",
+   "url": "https://www.tommys.org/pregnancy-information/getting-pregnant/taking-pregnancy-test",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "NHS: hCG starts to be produced around 6 days after fertilisation"
+  },
+  {
+   "expr": "21",
+   "expect": 21,
+   "note": "NHS and Tommy's: at least 21 days after unprotected sex"
+  },
+  {
+   "expr": "21 // 7",
+   "expect": 3,
+   "note": "21 days = 3 weeks (caption)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-21T23:30:00+05:30",
+  "instagram_caption": "A pregnancy test the morning after? Too soon. ⏳\n\nPregnancy tests look for the hormone hCG, and the NHS says your body only starts making it around 6 days after fertilisation. Test too early and you can get a negative even if you are pregnant. The NHS says most tests work from the first day of a missed period, or at least 21 days after unprotected sex if you don't know when your period is due. Still negative and still no period? Test again, then talk to a doctor.\n\nIt's a test. Not a fortune teller.\n\nSources: NHS; Tommy's.\n\nWhat else did you think a pregnancy test could do?\n\n#docstick #sexeducation #mythbusting #pregnancy #sexualhealth",
+  "youtube_title": "Can a Pregnancy Test Work the Morning After? No, Here's Why",
+  "youtube_description": "Pregnancy tests detect the hormone hCG, which the body starts making around 6 days after fertilisation, so a test the morning after is far too early and can show a negative even in a pregnancy. The NHS says to test from the first day of a missed period, or at least 21 days after unprotected sex if you don't know when your period is due, and to talk to a doctor if tests stay negative and your period still hasn't come.\n\nEducational only, not medical advice.\n\nSources:\n• NHS, \"Doing a pregnancy test\" (fetched Dec 21, 2026)\n• NHS, \"How soon can I do a pregnancy test?\" (fetched Dec 21, 2026)\n• Tommy's, \"When to take a pregnancy test and how they work\" (fetched Dec 21, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Pregnancy #Shorts"
+ }
+}
