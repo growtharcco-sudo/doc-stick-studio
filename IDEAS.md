@@ -94,3 +94,4 @@ Everything else about the body
 - 113_swallow_pregnancy_myth: DONE (idea slot Dec 27).
 - 114_everyone_inbred: DONE (idea slot Dec 28).
 - 115_genghis_khan_descendants: DONE (idea slot Dec 29).
+- [x] (116) Mites live on your face: Demodex 0.3 mm, mate at night, 100% of adults 18+ (Thoemmes 2014), Reading 2022 (morning Dec 21)

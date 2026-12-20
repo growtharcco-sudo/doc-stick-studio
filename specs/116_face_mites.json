@@ -1,0 +1,634 @@
+{
+ "id": "116_face_mites",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "There are tiny animals living on your face. Right now.",
+   "cap": "THERE ARE *TINY ANIMALS* | LIVING ON YOUR FACE. | *RIGHT NOW.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Yes, really. They're called Demodex mites.",
+   "cap": "YES, *REALLY.* | THEY'RE CALLED | *DEMODEX MITES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Each one is about a third of a millimetre long.",
+   "cap": "EACH ONE IS ABOUT | *0.3 MM* LONG.",
+   "pause": 0.45
+  },
+  {
+   "say": "They live head down in your pores, eating your skin oil.",
+   "cap": "THEY LIVE *HEAD DOWN* | IN YOUR PORES, | EATING YOUR *SKIN OIL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "At night, they crawl out across your face, looking for a mate.",
+   "cap": "AT *NIGHT,* THEY CRAWL OUT | ACROSS YOUR FACE, | LOOKING FOR A *MATE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Scientists looked for mite D N A on adults.",
+   "cap": "SCIENTISTS LOOKED | FOR *MITE DNA* | ON ADULTS.",
+   "pause": 0.45
+  },
+  {
+   "say": "Every adult over eighteen they tested had them.",
+   "cap": "*EVERY ADULT* OVER 18 | THEY TESTED | *HAD THEM.*",
+   "pause": 0.45
+  },
+  {
+   "say": "You probably got yours from your mum, as a baby.",
+   "cap": "YOU PROBABLY GOT YOURS | FROM YOUR *MUM,* | AS A BABY.",
+   "pause": 0.45
+  },
+  {
+   "say": "Don't panic. Scientists think they may even help keep your pores unplugged.",
+   "cap": "DON'T PANIC. | THEY MAY EVEN HELP | KEEP YOUR PORES *UNPLUGGED.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, mites on your face? True.",
+   "cap": "SO, MITES ON YOUR FACE? | *TRUE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Sweet dreams. All of you.",
+   "cap": "SWEET DREAMS. | *ALL OF YOU.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "MITES",
+       "LIVE ON",
+       "YOUR FACE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "face_mite",
+     "x": 500,
+     "y": 830,
+     "s": 0.7,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 0.3,
+      "suffix": " MM",
+      "decimals": 1
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "face_mite",
+     "x": 860,
+     "y": 1300,
+     "s": 0.6,
+     "slot": "low_right",
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "hair_strand",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_mid",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "YOUR PORE",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "face_mite",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      3,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "THE TENANT",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "moon",
+     "x": 520,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_left",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "NIGHT",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "face_mite",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      4,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "DATE NIGHT",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       5,
+       0.5,
+       "look"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 100,
+      "suffix": "%",
+      "line1": "ADULTS 18+",
+      "line2": "HAD MITES"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "face_mite",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ROOMMATE",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "MITES",
+       "LIVE ON",
+       "YOUR FACE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      9,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "MITES LIVE",
+   "ON YOUR *FACE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Thoemmes, Fergus, Urban, Trautwein and Dunn, 'Ubiquity and diversity of human-associated Demodex mites', PLoS One 2014;9(8):e106265: 'Within our samples, 100% of people over 18 years of age appear to host at least one Demodex species, suggesting that Demodex mites may be universal associates of adult humans.'",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25162399/",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "University of Reading news, 'Secret lives of skin mites in our faces' (22 June 2022, study in Molecular Biology and Evolution): Demodex folliculorum measure around 0.3mm long; found in the hair follicles on the face and nipples, including the eyelashes; eat the sebum released by cells in the pores; become active at night and move between follicles looking to mate; passed on from mother to baby during or after birth; carried by almost every human; could have beneficial roles, for example keeping the pores in our face unplugged.",
+   "url": "https://www.reading.ac.uk/news/2022/Research-News/Secret-lives-of-skin-mites-in-our-faces",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Bangor University news, 'The secret lives of mites in the skin of our faces' (21 June 2022): same study; around 0.3mm long; mate on our faces at night; passed on during birth; carried by almost every human.",
+   "url": "https://www.bangor.ac.uk/news/the-secret-lives-of-mites-in-the-skin-of-our-faces",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "National Geographic, 'You almost certainly have mites on your face' (2014): 'They live in our hair follicles, buried head-down, eating the oils we secrete'; they occasionally crawl about the skin at night.",
+   "url": "https://www.nationalgeographic.com/science/article/you-almost-certainly-have-mites-on-your-face",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "0.3",
+   "expect": 0.3,
+   "note": "Reading/Bangor: around 0.3 mm long"
+  },
+  {
+   "expr": "abs(1/3 - 0.3) < 0.05",
+   "expect": true,
+   "note": "'a third of a millimetre' matches about 0.3 mm"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "Thoemmes 2014: 100% of sampled people over 18"
+  },
+  {
+   "expr": "18",
+   "expect": 18,
+   "note": "Thoemmes 2014: age threshold"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-21T07:30:00+05:30",
+  "instagram_caption": "There are tiny animals living on your face. Right now. 🔬\n\nThey're Demodex mites, about 0.3 mm long. They live head down in your pores and hair follicles, eating your skin oil, and at night they crawl out across your face looking for a mate. In one study, every adult over 18 tested carried mite DNA. Most of us pick them up from mum around birth.\n\nDon't panic: scientists think they may even help keep your pores unplugged. Sweet dreams. All of you.\n\nSources: PLoS One (Thoemmes et al. 2014); University of Reading and Bangor University (Molecular Biology and Evolution, 2022); National Geographic.\n\nWho are you sending this to before bed?\n\n#docstick #bodyfacts #weirdfacts #skin #science",
+  "youtube_title": "There Are Mites Living on Your Face Right Now",
+  "youtube_description": "Demodex mites, about 0.3 mm long, live head down in the hair follicles of your face, eat skin oil and crawl out at night to find a mate. In one study, every adult over 18 tested carried them, and they are usually passed from mother to baby around birth. Scientists think they may even help keep pores unplugged.\n\nEducational only, not medical advice.\n\nSources:\n• PLoS One, \"Ubiquity and diversity of human-associated Demodex mites\" (fetched Dec 21, 2026)\n• University of Reading, \"Secret lives of skin mites in our faces\" (fetched Dec 21, 2026)\n• Bangor University, \"The secret lives of mites in the skin of our faces\" (fetched Dec 21, 2026)\n• National Geographic, \"You almost certainly have mites on your face\" (fetched Dec 21, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #WeirdFacts #Shorts"
+ }
+}

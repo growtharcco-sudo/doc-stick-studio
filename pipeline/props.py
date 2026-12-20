@@ -1609,3 +1609,92 @@ def hair_strand(c, st):
     else:
         c.move_to(-14, -18); c.line_to(-14, -200); c.curve_to(-12, -270, -3, -320, 0, -338)
         c.curve_to(3, -320, 12, -270, 14, -200); c.line_to(14, -18); c.close_path(); fillstroke(c, brown, INK, 6)
+
+
+@prop("face_mite", (-210, -90, 210, 90), "center",
+      "cartoon Demodex face mite: long tan worm-like body with ring lines, a round head on the left with two dot eyes and "
+      "a little smile, eight stubby legs under the front. Legs paddle and the body wiggles gently (face mites, skin). args.size_label = optional tiny text under it")
+def face_mite(c, st):
+    tan, dtan = (0.93, 0.83, 0.62), (0.45, 0.33, 0.18)
+    wig = math.sin(st.t * 4) * 6
+    for i in range(4):                                                                 # 4 pairs of stubby legs
+        x = -120 + i * 34; ph = math.sin(st.t * 10 + i * 1.3) * 8
+        for sy in (1,):
+            c.move_to(x, 30); c.line_to(x - 10 + ph, 70); stroke(c, dtan, 12)
+            c.move_to(x + 8, 28); c.line_to(x + 2 - ph, 64); stroke(c, dtan, 8)
+    c.move_to(-150, -48); c.curve_to(-40, -60, 100, -40 + wig, 205, -6 + wig)          # tapering body
+    c.curve_to(208, 2 + wig, 205, 8 + wig, 198, 10 + wig); c.curve_to(100, 46 + wig, -40, 52, -150, 46); c.close_path()
+    fillstroke(c, tan, INK, 7)
+    for k in range(7):                                                                 # ring lines on the tail
+        x = -10 + k * 28; h = 42 - k * 5
+        c.move_to(x, -h + wig * k / 7); c.curve_to(x + 6, -h / 2, x + 6, h / 2, x, h + wig * k / 7); stroke(c, dtan, 3)
+    c.arc(-150, 0, 52, 0, 2 * math.pi); fillstroke(c, tan, INK, 7)                    # head
+    for ex in (-172, -140):
+        c.arc(ex, -12, 7, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    c.arc(-156, 10, 14, 0.2, math.pi - 0.2); stroke(c, INK, 4)                          # smile
+    if st.args.get("size_label"):
+        text(c, st.args["size_label"], 0, 86, 30, INK)
+
+
+@prop("pig", (-235, -265, 215, 0), "ground",
+      "big pink cartoon pig (a farm hog) standing side-on, facing left, round snout, floppy ear, curly tail that wiggles. state 'hic' = it jolts up with a small HIC! above")
+def pig(c, st):
+    pk, dpk = (0.97, 0.70, 0.74), (0.80, 0.42, 0.50)
+    jolt = 0
+    if st.state == "hic":
+        ph = (st.since % 1.2); jolt = -18 * max(0, 1 - ph / 0.25) if ph < 0.25 else 0
+    c.save(); c.translate(0, jolt)
+    for x in (-110, -60, 70, 120):
+        rrect(c, x - 16, -80, 32, 80, 8); fillstroke(c, pk, INK, 6)
+    ellipse(c, 10, -150, 175, 95); fillstroke(c, pk, INK, 8)                            # body
+    tw = math.sin(st.t * 5) * 0.3
+    c.save(); c.translate(182, -175); c.rotate(tw); c.move_to(0, 0)
+    c.curve_to(30, -20, 40, 10, 20, 15); c.curve_to(5, 18, 10, -10, 28, -14); stroke(c, INK, 6); c.restore()  # curly tail
+    c.arc(-165, -165, 72, 0, 2 * math.pi); fillstroke(c, pk, INK, 8)                    # head
+    c.move_to(-150, -230); c.line_to(-110, -262); c.line_to(-112, -205); c.close_path(); fillstroke(c, dpk, INK, 6)  # ear
+    ellipse(c, -222, -150, 22, 30); fillstroke(c, dpk, INK, 6)                          # snout
+    for sy in (-162, -138):
+        c.arc(-224, sy, 5, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    c.arc(-180, -190, 8, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()            # eye
+    c.restore()
+    if st.state == "hic" and (st.since % 1.2) < 0.6:
+        text(c, "HIC!", -150, -290, 44, RED)
+
+
+@prop("preg_test", (-235, -70, 235, 70), "center",
+      "white home pregnancy test stick lying sideways: a blue cap on the right, a result window with one control line. "
+      "args.second 'none' (default) | 'faint' | 'strong' = the second line; state 'wait' = a little hourglass ticks above the window")
+def preg_test(c, st):
+    c.save(); c.rotate(-0.08)
+    rrect(c, -230, -48, 380, 96, 40); fillstroke(c, WHITE, INK, 7)                      # body
+    rrect(c, 120, -40, 110, 80, 30); fillstroke(c, (0.45, 0.70, 0.95), INK, 7)          # cap
+    rrect(c, -110, -26, 150, 52, 12); fillstroke(c, (0.93, 0.93, 0.95), INK, 5)         # window
+    c.rectangle(-70, -20, 12, 40); c.set_source_rgb(0.85, 0.25, 0.45); c.fill()        # control line
+    sec = st.args.get("second", "none")
+    if sec != "none":
+        c.rectangle(-10, -20, 12, 40); c.set_source_rgba(0.85, 0.25, 0.45, 0.3 if sec == "faint" else 1); c.fill()
+    c.arc(-180, 0, 16, 0, 2 * math.pi); fillstroke(c, (0.93, 0.93, 0.95), INK, 4)      # sample hole
+    c.restore()
+    if st.state == "wait":
+        rot = (st.since * 1.5) % 2 * math.pi / 2
+        c.save(); c.translate(-35, -70); c.rotate(rot)
+        c.move_to(-18, -24); c.line_to(18, -24); c.line_to(-18, 24); c.line_to(18, 24); c.close_path()
+        fillstroke(c, YELLOW, INK, 4); c.restore()
+
+
+@prop("wallet", (-175, -125, 175, 125), "center",
+      "brown leather bifold wallet, front view, stitched edge, a card peeking out. args.ring true = a worn round ring "
+      "imprint in the leather (the old condom-in-the-wallet circle). state 'sit' = it squashes flat and pops back, over and over (being sat on)")
+def wallet(c, st):
+    sq = 1.0
+    if st.state == "sit":
+        ph = st.since % 1.0; sq = 1 - 0.25 * math.sin(math.pi * clamp(ph / 0.5))
+    c.save(); c.scale(1, sq)
+    rrect(c, -110, -118, 130, 60, 8); fillstroke(c, (0.45, 0.70, 0.95), INK, 5)          # card peeking
+    rrect(c, -170, -90, 340, 210, 22); fillstroke(c, BROWN, INK, 8)
+    c.set_dash([10, 8]); rrect(c, -150, -70, 300, 170, 14); stroke(c, (0.85, 0.70, 0.45), 3); c.set_dash([])
+    c.move_to(0, -90); c.line_to(0, 120); stroke(c, DBROWN, 5)                           # fold
+    if st.args.get("ring"):
+        c.arc(85, 15, 42, 0, 2 * math.pi); stroke(c, DBROWN, 9)
+        c.arc(85, 15, 30, 0, 2 * math.pi); stroke(c, (0.68, 0.48, 0.28), 4)
+    c.restore()
