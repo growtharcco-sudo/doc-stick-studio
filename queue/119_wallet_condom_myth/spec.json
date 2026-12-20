@@ -1,0 +1,611 @@
+{
+ "id": "119_wallet_condom_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "A condom in your wallet lasts forever? Nope.",
+   "cap": "A CONDOM IN YOUR *WALLET* | LASTS *FOREVER?* NOPE.",
+   "pause": 0.3
+  },
+  {
+   "say": "Your wallet is one of the worst places to keep one.",
+   "cap": "YOUR WALLET IS ONE OF | THE *WORST PLACES* | TO KEEP ONE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Every time you sit down, it gets bent and squashed.",
+   "cap": "EVERY TIME YOU *SIT DOWN,* | IT GETS BENT | AND SQUASHED.",
+   "pause": 0.45
+  },
+  {
+   "say": "Heat breaks the material down, and the wrapper can tear.",
+   "cap": "*HEAT* BREAKS THE MATERIAL | DOWN, AND THE *WRAPPER* | CAN TEAR.",
+   "pause": 0.45
+  },
+  {
+   "say": "Condoms also expire. Cleveland Clinic says they last one to five years, depending on the material.",
+   "cap": "CONDOMS ALSO *EXPIRE.* | THEY LAST *1 TO 5 YEARS,* | DEPENDING ON | THE MATERIAL.",
+   "pause": 0.45
+  },
+  {
+   "say": "An old or damaged condom is more likely to break.",
+   "cap": "AN OLD OR DAMAGED | CONDOM IS MORE | LIKELY TO *BREAK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Check the date on the wrapper. Sticky, dry or stiff? Don't use it.",
+   "cap": "CHECK THE *DATE* ON THE | WRAPPER. STICKY, DRY | OR STIFF? *DON'T USE IT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Keep them somewhere cool and dry, away from sunlight.",
+   "cap": "KEEP THEM SOMEWHERE | *COOL AND DRY,* | AWAY FROM SUNLIGHT.",
+   "pause": 0.45
+  },
+  {
+   "say": "So a wallet condom lasts forever? Myth.",
+   "cap": "SO A WALLET CONDOM | LASTS FOREVER? *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "If it left a ring in your wallet, it's time to let it go.",
+   "cap": "IF IT LEFT A *RING* | IN YOUR WALLET, IT'S | TIME TO *LET IT GO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "WALLET",
+       "CONDOM:",
+       "GOOD FOREVER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "wallet",
+     "x": 500,
+     "y": 830,
+     "s": 0.6,
+     "slot": "high_left",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "ring": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "wallet",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       2,
+       0.4,
+       "sit"
+      ]
+     ],
+     "args": {
+      "ring": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "flame",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_mid",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "HEAT",
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "condom",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      3,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": "WRAPPER",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 5,
+      "prefix": "1 TO ",
+      "suffix": " YRS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_right",
+     "at": [
+      4,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "EXP",
+      "big": "?"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "elastic_band",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       5,
+       0.8,
+       "snap"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "condom",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "CHECK THE DATE",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      6,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ac_unit",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "WALLET",
+       "CONDOM:",
+       "GOOD FOREVER?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ],
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "wallet",
+     "x": 860,
+     "y": 1300,
+     "s": 0.9,
+     "slot": "low_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": [
+      9,
+      2.2
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {
+      "ring": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "WALLET",
+   "*CONDOM?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic, 'Condoms' (updated 11/18/2025): 'Keep them in a cool, dry place, away from sunlight. Don't keep them in your wallet, purse or pocket, which can cause them to bend or crease'; 'Condoms expire because the material breaks down over time'; 'in general, they can last between one and five years' depending on the material; 'If you open a condom and it feels sticky, dry or stiff, don't use it'; 'Expired condoms are more likely to break'; expiration date is stamped on the wrapper.",
+   "url": "https://my.clevelandclinic.org/health/articles/9404-condoms",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Cleveland Clinic Health Essentials, 'Condom Facts and Myths' (Nov 25, 2022): 'I do not recommend keeping condoms in your wallet because heat lowers the quality of the material over time. Plus, the packaging can get torn or opened'; store condoms in a cool place where the package won't get crushed, folded or punctured; don't use a condom past the printed date or over five years old; an older condom is more likely to tear.",
+   "url": "https://health.clevelandclinic.org/condom-facts-myths",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Go Ask Alice! (Columbia University, last edited Mar 12, 2021): a condom in a wallet may experience constant bending and friction caused by sitting and moving, and long exposure to body heat can cause it to deteriorate; condoms are best stored in a cool, dry, dark place.",
+   "url": "https://goaskalice.columbia.edu/answered-questions/condoms-wallets-safe",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Healthline, 'Do Condoms Expire?' (updated Apr 13, 2023): average shelf life three to five years; latex and polyurethane up to five years, three with spermicide; lambskin one year; don't keep a condom in a pocket, wallet or purse for more than a few hours.",
+   "url": "https://www.healthline.com/health/healthy-sex/do-condoms-expire",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "Cleveland Clinic: low end of shelf life, years (Healthline: lambskin about 1 year)"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "Cleveland Clinic: high end, years; Health Essentials: not over five years old"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-22T23:30:00+05:30",
+  "instagram_caption": "A condom in your wallet lasts forever? Nope. 👛\n\nCleveland Clinic says not to keep condoms in your wallet: sitting on it bends and squashes them, heat breaks the material down, and the wrapper can tear. Condoms also expire, lasting about 1 to 5 years depending on the material, and old or damaged ones are more likely to break. Check the date on the wrapper, and if it feels sticky, dry or stiff, don't use it. Keep them somewhere cool and dry, away from sunlight.\n\nIf it left a ring in your wallet, it's time to let it go.\n\nSources: Cleveland Clinic; Go Ask Alice! (Columbia University); Healthline.\n\nHow long has the one in your wallet been there?\n\n#docstick #sexeducation #mythbusting #safesex #sexualhealth",
+  "youtube_title": "Is It OK to Keep a Condom in Your Wallet? The Real Answer",
+  "youtube_description": "Keeping a condom in your wallet exposes it to bending, friction and body heat, which can weaken the material and tear the wrapper. Condoms also expire, generally lasting 1 to 5 years depending on the material, and old or damaged ones are more likely to break. Check the date, skip any that feel sticky, dry or stiff, and store them somewhere cool and dry.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Condoms\" (fetched Dec 21, 2026)\n• Cleveland Clinic, \"Condom Facts and Myths\" (fetched Dec 21, 2026)\n• Go Ask Alice! (Columbia University), \"Storing a condom in your wallet: Safe?\" (fetched Dec 21, 2026)\n• Healthline, \"Do Condoms Expire?\" (fetched Dec 21, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #SafeSex #Shorts"
+ }
+}
