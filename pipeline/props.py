@@ -1372,17 +1372,23 @@ def tv(c, st):
 @prop("countdown", (-150, -150, 150, 150), "center",
       "3-2-1 countdown timer: a ring that drains while big digits tick 3, 2, 1, then a red '?' (for 'comment your guess' moments). args.secs = 3 (default)")
 def countdown(c, st):
+    """Ticks 3-2-1 so it hits zero right as the scene ends (the reveal), so the silent guess pause never looks frozen."""
     secs = st.args.get("secs", 3); t = st.age
-    left = max(0.0, secs - t)
+    end = getattr(st, "scene_end", None)
+    left = max(0.0, (end - 0.25 - st.t) if end is not None else secs - t)
     c.arc(0, 0, 135, 0, 2 * math.pi); fillstroke(c, WHITE, INK, 8)
-    if left > 0:
+    if left > secs:                                   # still talking: full ring, gentle pulse, waiting to start
+        c.set_line_width(22); c.set_source_rgb(*RED); c.arc(0, 0, 112, 0, 2 * math.pi); c.stroke()
+        p = 1 + 0.05 * math.sin(st.t * 6)
+        c.save(); c.scale(p, p); text(c, str(secs), 0, 42, 130, INK); c.restore()
+    elif left > 0:
         c.set_line_width(22); c.set_source_rgb(*RED)
         c.arc(0, 0, 112, -math.pi / 2, -math.pi / 2 + 2 * math.pi * (left / secs)); c.stroke()
         n = int(math.ceil(left)); frac = n - left
         pop = 1 + 0.25 * max(0.0, 1 - frac * 5)
         c.save(); c.scale(pop, pop); text(c, str(n), 0, 42, 130, INK); c.restore()
     else:
-        k = ease_out(clamp((t - secs) / 0.3))
+        k = ease_out(clamp((0.25 - ((end - st.t) if end is not None else 0)) / 0.25)) if end is not None else ease_out(clamp((t - secs) / 0.3))
         c.save(); c.scale(0.6 + 0.4 * k, 0.6 + 0.4 * k); text(c, "?", 0, 45, 140, RED); c.restore()
 
 

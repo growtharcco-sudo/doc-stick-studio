@@ -2,8 +2,8 @@
  "id": "115_genghis_khan_descendants",
  "beats": [
   {
-   "say": "One in two hundred men alive today might share one family line. Possibly Genghis Khan's.",
-   "cap": "*1 IN 200* MEN ALIVE MIGHT | SHARE ONE FAMILY LINE. | POSSIBLY *GENGHIS KHAN'S.*",
+   "say": "Your great, great, great, great, great, great grandfather might be Genghis Khan.",
+   "cap": "YOUR GREAT, GREAT, GREAT, | GREAT, GREAT, GREAT... | *GRANDFATHER* MIGHT BE | *GENGHIS KHAN.*",
    "pause": 0.2,
    "show": {
     "kind": "hook",
@@ -12,7 +12,8 @@
      "size": 1.35,
      "args": {
       "lines": [
-       "RELATED TO",
+       "GREAT x30",
+       "GRANDPA =",
        "GENGHIS KHAN?"
       ]
      }
@@ -20,8 +21,12 @@
    }
   },
   {
-   "say": "Scientists tested the Y chromosomes of over two thousand men across Asia.",
-   "cap": "SCIENTISTS TESTED THE | *Y CHROMOSOMES* OF OVER | *2,000 MEN* ACROSS ASIA.",
+   "say": "About thirty greats. One in two hundred men might carry his line.",
+   "cap": "ABOUT *30 GREATS.* | *1 IN 200* MEN MIGHT | CARRY HIS LINE."
+  },
+  {
+   "say": "Scientists tested over two thousand men across Asia.",
+   "cap": "SCIENTISTS TESTED | *2,000+ MEN* | ACROSS ASIA.",
    "show": {
     "kind": "explain",
     "prop": {
@@ -32,8 +37,8 @@
    }
   },
   {
-   "say": "One male line showed up in about eight percent of them, from the Pacific to the Caspian Sea.",
-   "cap": "ONE MALE LINE IN ABOUT | *8% OF MEN,* FROM THE PACIFIC | TO THE *CASPIAN SEA.*",
+   "say": "One male line showed up in eight percent of them, from the Pacific to the Caspian.",
+   "cap": "ONE MALE LINE IN *8%* OF THEM, | FROM THE PACIFIC | TO THE *CASPIAN.*",
    "show": {
     "kind": "explain",
     "prop": {
@@ -73,12 +78,8 @@
    }
   },
   {
-   "say": "It started in Mongolia about a thousand years ago. Too fast to be chance.",
-   "cap": "IT STARTED IN *MONGOLIA* ABOUT | *1,000 YEARS AGO* AND SPREAD | TOO FAST TO BE CHANCE."
-  },
-  {
-   "say": "Whose line? Best suspect: Genghis Khan and his male relatives. His empire covered that exact region.",
-   "cap": "WHOSE LINE? *GENGHIS KHAN* | AND HIS MALE RELATIVES. | HIS EMPIRE COVERED | *THAT EXACT REGION.*",
+   "say": "It began in Mongolia about a thousand years ago. Best suspect: Genghis Khan and his male relatives.",
+   "cap": "IT BEGAN IN *MONGOLIA* ABOUT | *1,000 YEARS AGO.* BEST SUSPECT: | *GENGHIS KHAN* AND HIS RELATIVES.",
    "show": {
     "kind": "patient",
     "person": "boy",
@@ -126,8 +127,8 @@
  ],
  "cover": {
   "big": [
-   "GENGHIS KHAN:",
-   "*16 MILLION?*"
+   "GRANDPA =",
+   "*GENGHIS KHAN?*"
   ]
  },
  "sources": [
@@ -142,7 +143,7 @@
    "fetched": "2026-12-20"
   },
   {
-   "fact": "Nature News 2015: the case for Genghis Khan's genetic legacy is strong but circumstantial; researchers identified ten other men whose lineages left a lasting impression on present-day populations",
+   "fact": "Nature News 2015: the case for Genghis Khan's genetic legacy is strong but circumstantial; researchers identified ten other men whose lineages left a lasting impression on present-day populations; Genghis Khan died in 1227",
    "url": "https://www.nature.com/articles/nature.2015.16767",
    "fetched": "2026-12-20"
   }
@@ -172,13 +173,18 @@
    "expr": "10",
    "expect": 10,
    "note": "other lineages found in 2015"
+  },
+  {
+   "expr": "round((2026-1227)/25)",
+   "expect": 32,
+   "note": "Genghis Khan died 1227; about 32 generations at 25 years, so about 30 greats"
   }
  ],
  "post": {
   "slot": "idea",
   "post_at": "2026-12-29T18:30:00+05:30",
-  "instagram_caption": "1 in 200 men alive might share one family line. Possibly Genghis Khan's 🧬\n\nIn 2003, scientists tested the Y chromosome of 2,123 men across Asia. One male line showed up in about 8% of men from the Pacific to the Caspian Sea: about 0.5% of all men, roughly 16 million. It started in Mongolia about 1,000 years ago and spread too fast to be chance. Best suspect: Genghis Khan and his male relatives. The history is dark: conquest, harems and wartime violence spread it.\n\nThe link is strong but circumstantial, so it's not proven. And a 2015 study found 10 other men with lines like this.\n\nWho do you think has Khan DNA in the group chat?\n\n#docstick #genetics #history #genghiskhan #weirdscience",
-  "youtube_title": "16 Million Men Might Be Related to Genghis Khan",
+  "instagram_caption": "Your great great great (about 30 greats) grandfather might be Genghis Khan 🧬 1 in 200 men alive might carry one family line.\n\nIn 2003, scientists tested the Y chromosome of 2,123 men across Asia. One male line showed up in about 8% of men from the Pacific to the Caspian Sea: about 0.5% of all men, roughly 16 million. It started in Mongolia about 1,000 years ago and spread too fast to be chance. Best suspect: Genghis Khan and his male relatives. The history is dark: conquest, harems and wartime violence spread it.\n\nThe link is strong but circumstantial, so it's not proven. And a 2015 study found 10 other men with lines like this.\n\nWho do you think has Khan DNA in the group chat?\n\n#docstick #genetics #history #genghiskhan #weirdscience",
+  "youtube_title": "Your Great x30 Grandpa Might Be Genghis Khan",
   "youtube_description": "A 2003 study of 2,123 men found one Y-chromosome line in about 8% of men from the Pacific to the Caspian Sea, about 0.5% of men worldwide (roughly 16 million). It started in Mongolia about 1,000 years ago and spread too fast to be chance; the best suspect is Genghis Khan and his male relatives, spread through conquest, harems and wartime violence. The link is strong but circumstantial, and a 2015 study found ten other men with similar lineages.\n\nEducational only, not medical advice.\n\nSources:\n• Zerjal et al., \"The Genetic Legacy of the Mongols\", Am J Hum Genet 2003 (fetched Dec 20, 2026)\n• National Geographic, \"Genghis Khan a Prolific Lover, DNA Data Implies\" (fetched Dec 20, 2026)\n• Nature News 2015, Genghis Khan's genetic legacy has competition (fetched Dec 20, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Genetics #History #Shorts"
  }
 }

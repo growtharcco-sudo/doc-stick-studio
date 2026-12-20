@@ -182,7 +182,7 @@ def draw_prop(c, clock, e, t, s_end):
         elif e["out"] == "slide_left": x -= 950 * ease_in(k); moving = True
         elif e["out"] == "pop": s *= 1 - ease_out(k)
     state, prev, since = _state(clock, e.get("states", []), t, e.get("args", {}).get("state"))
-    st = SimpleNamespace(t=t, age=age, state=state, prev=prev, since=since, moving=moving, args=e.get("args", {}))
+    st = SimpleNamespace(t=t, age=age, state=state, prev=prev, since=since, moving=moving, args=e.get("args", {}), scene_end=s_end)
     if abs(s) < 0.002: return
     if alpha < 1: c.push_group()
     c.save(); c.translate(x, y); c.scale(-s if e.get("flip") else s, s); P.draw(c, e["name"], st); c.restore()
