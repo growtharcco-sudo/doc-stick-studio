@@ -1,0 +1,615 @@
+{
+ "id": "118_hiccups_68_years",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "How long did the longest hiccups ever last?",
+   "cap": "HOW LONG DID THE | *LONGEST HICCUPS* | EVER LAST?",
+   "pause": 0.2
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6
+  },
+  {
+   "say": "Sixty eight years.",
+   "cap": "*68 YEARS.*",
+   "pause": 0.4
+  },
+  {
+   "say": "An American farmer, Charles Osborne, started in nineteen twenty two,",
+   "cap": "AN AMERICAN FARMER, | *CHARLES OSBORNE,* | STARTED IN *1922,*",
+   "pause": 0.2
+  },
+  {
+   "say": "while trying to weigh a hog.",
+   "cap": "WHILE TRYING TO | WEIGH A *HOG.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The hiccups didn't stop until nineteen ninety.",
+   "cap": "THE HICCUPS DIDN'T | STOP UNTIL *1990.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Guinness estimates about four hundred and thirty million hiccups.",
+   "cap": "GUINNESS ESTIMATES ABOUT | *430 MILLION* HICCUPS.",
+   "pause": 0.45
+  },
+  {
+   "say": "Somehow, he still married twice and had eight children.",
+   "cap": "SOMEHOW, HE STILL | *MARRIED TWICE* AND | HAD *8 CHILDREN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A hiccup is your diaphragm spasming, then your vocal cords slamming shut. Hic.",
+   "cap": "A HICCUP IS YOUR *DIAPHRAGM* | SPASMING, THEN YOUR | *VOCAL CORDS* SLAMMING SHUT. | *HIC.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Most hiccups last a few minutes. See a doctor if yours last more than two days.",
+   "cap": "MOST HICCUPS LAST | *A FEW MINUTES.* | SEE A DOCTOR IF YOURS | LAST *MORE THAN 2 DAYS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So if you get hiccups today, relax.",
+   "cap": "SO IF YOU GET | HICCUPS TODAY, *RELAX.*",
+   "pause": 0.2
+  },
+  {
+   "say": "You've only got sixty eight years to go.",
+   "cap": "YOU'VE ONLY GOT | *68 YEARS* TO GO.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "LONGEST",
+       "HICCUPS:",
+       "HOW LONG?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 68,
+      "suffix": " YEARS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pig",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       4,
+       0.2,
+       "hic"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "1990",
+      "big": "FEB"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 430,
+      "suffix": "M"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clicker",
+     "x": 860,
+     "y": 1300,
+     "s": 0.9,
+     "slot": "low_right",
+     "at": [
+      6,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       6,
+       0.6,
+       "click"
+      ]
+     ],
+     "args": {
+      "count_to": 430
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pig",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.3,
+       "hic"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pig",
+     "x": 820,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      11,
+      0.3
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [
+      [
+       10,
+       0.0,
+       "hic"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HICCUPS FOR",
+   "*68 YEARS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Guinness World Records, 'Longest attack of hiccups': Charles Osborne (USA, 1894-1991) started hiccoughing in 1922 while attempting to weigh a hog before slaughtering it; he continued until a morning in February 1990.",
+   "url": "https://guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Guinness World Records news (11 July 2023), 'Extreme measures person with 68-year attack of hiccups took to try and stop them': fell while trying to weigh a hog in 1922; hiccupped 20 to 40 times per minute; body text says more than 420 million times, embedded GWR post says an estimated 430 million; married twice and fathered eight children; stopped one morning in February 1990.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/7/extreme-measures-person-with-68-year-attack-of-hiccups-took-to-try-and-stop-them-754877",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Smithsonian Magazine, 'The Curious Case of Charles Osborne, Who Hiccupped for 68 Years Straight' (June 13, 2022): accident on June 13, 1922 while hanging a hog; hiccupped an estimated 430 million times before his death in May 1991 at age 97; hiccups suddenly stopped in 1990; married twice and had eight children.",
+   "url": "https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccupped-for-68-years-straight-180980232/",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Cleveland Clinic, 'Hiccups' (reviewed 04/17/2024): hiccups are repeated spasms of your diaphragm paired with a 'hic' sound from your vocal cords closing; the glottis suddenly closes; call a healthcare provider if your hiccups last longer than two days.",
+   "url": "https://my.clevelandclinic.org/health/symptoms/17672-hiccups",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "NHS, 'Hiccups' (reviewed 23 June 2023): hiccups should only last a few minutes; see a GP if hiccups last longer than 48 hours.",
+   "url": "https://www.nhs.uk/conditions/hiccups/",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1990 - 1922",
+   "expect": 68,
+   "note": "Guinness: 1922 to February 1990"
+  },
+  {
+   "expr": "430",
+   "expect": 430,
+   "note": "Smithsonian and GWR post: estimated 430 million hiccups (GWR article body says more than 420 million)"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "GWR and Smithsonian: eight children"
+  },
+  {
+   "expr": "48 / 24",
+   "expect": 2,
+   "note": "NHS 48 hours = Cleveland Clinic two days"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-22T07:30:00+05:30",
+  "instagram_caption": "How long did the longest hiccups ever last? 😮\n\n68 years. American farmer Charles Osborne started hiccuping in 1922 while trying to weigh a hog, and didn't stop until 1990 (Guinness World Records). Guinness estimates about 430 million hiccups, and he still married twice and had eight children. A hiccup is your diaphragm spasming, then your vocal cords slamming shut. Most hiccups last a few minutes: see a doctor if yours last more than two days.\n\nGot hiccups today? Relax. You've only got 68 years to go.\n\nSources: Guinness World Records; Smithsonian Magazine; Cleveland Clinic; NHS.\n\nWhat was your guess before the reveal?\n\n#docstick #bodyfacts #weirdfacts #hiccups #worldrecord",
+  "youtube_title": "The Man Who Had Hiccups for 68 Years",
+  "youtube_description": "Charles Osborne holds the Guinness World Record for the longest attack of hiccups: from 1922, when he was trying to weigh a hog, until February 1990. Guinness estimates about 430 million hiccups. A hiccup is a spasm of the diaphragm followed by the vocal cords snapping shut, and most attacks last a few minutes; see a doctor if yours last more than two days.\n\nEducational only, not medical advice.\n\nSources:\n• Guinness World Records, \"Longest attack of hiccups\" (fetched Dec 21, 2026)\n• Guinness World Records, \"Extreme measures person with 68-year attack of hiccups took to try and stop them\" (fetched Dec 21, 2026)\n• Smithsonian Magazine, \"The Curious Case of Charles Osborne, Who Hiccupped for 68 Years Straight\" (fetched Dec 21, 2026)\n• Cleveland Clinic, \"Hiccups\" (fetched Dec 21, 2026)\n• NHS, \"Hiccups\" (fetched Dec 21, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #WorldRecord #Shorts"
+ }
+}
