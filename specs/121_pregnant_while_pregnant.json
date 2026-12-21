@@ -1,0 +1,402 @@
+{
+ "id": "121_pregnant_while_pregnant",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can you get pregnant while you're already pregnant?",
+   "cap": "CAN YOU GET PREGNANT | WHILE YOU'RE *ALREADY* | *PREGNANT?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Almost never. Once you're pregnant, your body locks three doors.",
+   "cap": "ALMOST NEVER. ONCE YOU'RE | PREGNANT, YOUR BODY | LOCKS *THREE DOORS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "One: no more eggs get released. Two: a mucus plug blocks the cervix.",
+   "cap": "ONE: *NO MORE EGGS.* | TWO: A *MUCUS PLUG* | BLOCKS THE CERVIX.",
+   "pause": 0.2
+  },
+  {
+   "say": "Three: the womb lining won't let a new embryo stick.",
+   "cap": "THREE: THE LINING WON'T | LET A *NEW EMBRYO* STICK.",
+   "pause": 0.45
+  },
+  {
+   "say": "But very rarely, all three doors fail.",
+   "cap": "BUT VERY RARELY, | *ALL THREE* DOORS FAIL.",
+   "pause": 0.45
+  },
+  {
+   "say": "It's called superfetation. How many confirmed cases in humans? Guess.",
+   "cap": "IT'S CALLED *SUPERFETATION.* | HOW MANY CONFIRMED CASES? | *GUESS.*",
+   "pause": 2.6
+  },
+  {
+   "say": "About ten.",
+   "cap": "ABOUT | *10.*",
+   "pause": 0.6
+  },
+  {
+   "say": "One was a mum in England. Her twins were conceived three weeks apart, and born on the same day.",
+   "cap": "ONE WAS A MUM IN *ENGLAND.* | TWINS CONCEIVED *3 WEEKS APART,* | BORN ON THE *SAME DAY.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The little sister spent ninety five days in intensive care. Both went home healthy.",
+   "cap": "THE SISTER SPENT *95 DAYS* | IN INTENSIVE CARE. | BOTH WENT HOME *HEALTHY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Your chance of this? Near zero.",
+   "cap": "YOUR CHANCE? | *NEAR ZERO.*",
+   "pause": 0.2
+  },
+  {
+   "say": "But technically, a womb can double book.",
+   "cap": "BUT TECHNICALLY, | A WOMB CAN *DOUBLE BOOK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "PREGNANT",
+       "WHILE",
+       "PREGNANT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ],
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       4,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      4,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      4,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "ALL",
+       "THREE?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 10,
+      "suffix": " CASES"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ],
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "PREGNANT",
+       "WHILE",
+       "PREGNANT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NEAR ZERO",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 80,
+     "at": [
+      9,
+      0.5
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PREGNANT",
+   "*TWICE?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: superfetation is getting pregnant while already pregnant; once pregnant, hormones stop the ovaries releasing another egg, a mucus plug forms in the cervix making it difficult for sperm to enter, and hormones prevent an embryo implanting in the lining; only about 10 confirmed cases; your chance is near zero",
+   "url": "https://my.clevelandclinic.org/health/diseases/24590-superfetation",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "CBS News: a woman in the UK gave birth to two babies at the same time who were conceived three weeks apart",
+   "url": "https://www.cbsnews.com/news/super-twins-superfetation-three-weeks-apart",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Live Science: the twins were conceived three weeks apart; the older twin stayed in NICU three weeks and the younger 95 days; both infants are now home and healthy",
+   "url": "https://www.livescience.com/rare-twins-conceived-three-weeks-apart.html",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "about 10 confirmed cases (Cleveland Clinic)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "weeks apart; also three doors and countdown"
+  },
+  {
+   "expr": "95",
+   "expect": 95,
+   "note": "days in NICU"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-31T18:30:00+05:30",
+  "instagram_caption": "Can you get pregnant while you're already pregnant? Almost never. Once you're pregnant, your body locks three doors: no more eggs, a mucus plug in the cervix, and a womb lining that won't let a new embryo stick.\n\nBut very rarely, all three fail. It's called superfetation, and there are only about 10 confirmed cases. One mum in England had twins conceived 3 weeks apart and born on the same day. The little sister spent 95 days in intensive care, and both went home healthy.\n\nYour chance? Near zero. But technically, a womb can double book.\n\nSources: Cleveland Clinic, CBS News, Live Science.\n\nDid you know this was even possible?\n\n#docstick #pregnancy #weirdscience #bodyfacts #twins",
+  "youtube_title": "Pregnant While Already Pregnant? (Superfetation)",
+  "youtube_description": "Once you're pregnant, your body normally stops releasing eggs, forms a mucus plug in the cervix, and changes the uterine lining so a new embryo can't implant. Superfetation is when all three fail and a second pregnancy starts during the first. Cleveland Clinic counts only about 10 confirmed cases. In one UK case, twins were conceived three weeks apart and born on the same day; the younger spent 95 days in intensive care and both went home healthy.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Superfetation (fetched Dec 22, 2026)\n• CBS News, \"super twins\" conceived three weeks apart (fetched Dec 22, 2026)\n• Live Science, rare twins conceived three weeks apart (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #WeirdScience #Shorts"
+ }
+}

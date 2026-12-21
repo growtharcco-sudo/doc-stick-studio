@@ -100,3 +100,6 @@ Everything else about the body
 - [x] (119) Wallet condom lasts forever? Cleveland Clinic: no wallets (bending, heat, torn wrapper); 1 to 5 years shelf life (evening Dec 22)
 
 - 120_sex_during_pregnancy: DONE (idea slot Dec 30).
+
+- 121_pregnant_while_pregnant: DONE (idea slot Dec 31).
+- IDEA: diphallia (1 in 5-6 million), couvade syndrome, pool pregnancy myth, shrinkage. Reserved.
