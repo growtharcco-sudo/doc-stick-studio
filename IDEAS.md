@@ -98,3 +98,5 @@ Everything else about the body
 - [x] (117) Pregnancy test the morning after? NHS: hCG from about 6 days after fertilisation; test from first missed day or 21+ days after sex (evening Dec 21)
 - [x] (118) Hiccups for 68 years: Charles Osborne 1922 to 1990, about 430 million (Guinness, Smithsonian), guess format (morning Dec 22)
 - [x] (119) Wallet condom lasts forever? Cleveland Clinic: no wallets (bending, heat, torn wrapper); 1 to 5 years shelf life (evening Dec 22)
+
+- 120_sex_during_pregnancy: DONE (idea slot Dec 30).

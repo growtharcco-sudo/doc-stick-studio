@@ -1,0 +1,507 @@
+{
+ "id": "120_sex_during_pregnancy",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can you have sex during pregnancy?",
+   "cap": "CAN YOU HAVE SEX | DURING *PREGNANCY?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Lots of people think it can hurt the baby.",
+   "cap": "LOTS OF PEOPLE THINK | IT CAN *HURT THE BABY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It doesn't. In a healthy pregnancy, sex won't affect the baby.",
+   "cap": "IT DOESN'T. IN A *HEALTHY* | PREGNANCY, SEX *WON'T* | AFFECT THE BABY.",
+   "pause": 0.2
+  },
+  {
+   "say": "The baby floats in fluid, inside a wall of strong muscle.",
+   "cap": "THE BABY FLOATS IN *FLUID,* | INSIDE A WALL OF | *STRONG MUSCLE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "How much fluid, at its peak around thirty four weeks? Guess.",
+   "cap": "HOW MUCH FLUID AT ITS | PEAK, AROUND *34 WEEKS?* | *GUESS.*",
+   "pause": 2.6
+  },
+  {
+   "say": "About eight hundred millilitres.",
+   "cap": "ABOUT | *800 ML.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Orgasm can make the uterus tighten. That's normal. It's not labour.",
+   "cap": "ORGASM CAN MAKE THE | UTERUS *TIGHTEN.* THAT'S | NORMAL. *NOT LABOUR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So when is it not okay?",
+   "cap": "SO WHEN IS IT | *NOT OKAY?*",
+   "pause": 0.2
+  },
+  {
+   "say": "When your doctor says no. Like a low lying placenta, waters breaking, or a history of early labour.",
+   "cap": "WHEN YOUR *DOCTOR SAYS NO.* | LIKE A LOW LYING PLACENTA, | WATERS BREAKING, | OR *EARLY LABOUR* BEFORE.",
+   "pause": 0.45
+  },
+  {
+   "say": "And any bleeding? Stop, and see a doctor.",
+   "cap": "ANY *BLEEDING?* | STOP, AND | *SEE A DOCTOR.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Otherwise? The baby has no idea.",
+   "cap": "OTHERWISE? | THE BABY *HAS NO IDEA.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "SEX WHILE",
+       "PREGNANT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       1,
+       1.4,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "IT HURTS",
+       "THE BABY?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       2,
+       0.0,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "IT HURTS",
+       "THE BABY?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "MYTH",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 110,
+     "at": [
+      2,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 800,
+      "suffix": " ML"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "girl",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "WHEN IS IT",
+       "NOT OKAY?"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "BLEEDING?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SEE A DOCTOR",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 70,
+     "at": [
+      9,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX WHILE",
+   "*PREGNANT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Tommy's (UK pregnancy charity, reviewed with NHS guidance): it is safe to have sex when you are pregnant unless your doctor or midwife has told you not to; your baby is safe in your womb and sex will not hurt them; avoid penetrative sex with low-lying placenta or placenta praevia, waters broken, or several previous miscarriages; orgasm can cause Braxton Hicks tightening, which is normal and not the start of labour; any bleeding should be checked",
+   "url": "https://www.tommys.org/pregnancy-information/im-pregnant/sex-pregnancy",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Mayo Clinic: having sex won't affect your baby if you don't have health concerns; the amniotic fluid and the strong muscles of the uterus protect your growing baby; sex or orgasm can cause the uterus to contract, most often not a reason to worry; a clinician might advise against sex with vaginal bleeding, leaking amniotic fluid, placenta previa, or a history of early labor",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/sex-during-pregnancy/art-20045318",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "MedlinePlus: the amount of amniotic fluid is greatest at about 34 weeks, when it averages 800 mL",
+   "url": "https://medlineplus.gov/ency/article/002220.htm",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "800",
+   "expect": 800,
+   "note": "mL amniotic fluid at about 34 weeks"
+  },
+  {
+   "expr": "34",
+   "expect": 34,
+   "note": "weeks"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "countdown"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-30T18:30:00+05:30",
+  "instagram_caption": "Can you have sex during pregnancy? In a healthy pregnancy, yes. It won't hurt the baby 🤰\n\nThe baby floats in fluid (about 800 mL at its peak, around 34 weeks), inside a wall of strong muscle. Orgasm can make the uterus tighten. That's normal, and it's not labour.\n\nNot okay when your doctor or midwife says no, like with a low lying placenta, waters breaking, or a history of early labour. Any bleeding? Stop and see a doctor.\n\nSources: Tommy's, Mayo Clinic, MedlinePlus.\n\nWhat pregnancy myth did you grow up hearing?\n\n#docstick #pregnancy #sexeducation #pregnancyfacts #mythbusting",
+  "youtube_title": "Can You Have Sex During Pregnancy?",
+  "youtube_description": "In a healthy pregnancy, sex won't hurt the baby: amniotic fluid (about 800 mL at its peak, around 34 weeks) and the strong muscles of the uterus protect it. Orgasm can cause the uterus to tighten, which is normal and not labour. Avoid sex if your doctor or midwife says so, for example with a low lying placenta, waters broken, or a history of early labour, and get any bleeding checked.\n\nEducational only, not medical advice.\n\nSources:\n• Tommy's, Sex in pregnancy (fetched Dec 21, 2026)\n• Mayo Clinic, Sex during pregnancy: What's OK, what's not (fetched Dec 21, 2026)\n• MedlinePlus, Amniotic fluid (fetched Dec 21, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #SexEducation #Shorts"
+ }
+}

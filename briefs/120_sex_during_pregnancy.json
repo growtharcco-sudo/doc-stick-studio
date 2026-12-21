@@ -1,0 +1,195 @@
+{
+ "id": "120_sex_during_pregnancy",
+ "beats": [
+  {
+   "say": "Can you have sex during pregnancy?",
+   "cap": "CAN YOU HAVE SEX | DURING *PREGNANCY?*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SEX WHILE",
+       "PREGNANT?"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Lots of people think it can hurt the baby.",
+   "cap": "LOTS OF PEOPLE THINK | IT CAN *HURT THE BABY.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "IT HURTS",
+       "THE BABY?"
+      ]
+     },
+     "states": {
+      "0+1.4": "crossed"
+     },
+     "slot": "floor_center"
+    }
+   }
+  },
+  {
+   "say": "It doesn't. In a healthy pregnancy, sex won't affect the baby.",
+   "cap": "IT DOESN'T. IN A *HEALTHY* | PREGNANCY, SEX *WON'T* | AFFECT THE BABY.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "IT HURTS",
+       "THE BABY?"
+      ]
+     },
+     "states": {
+      "0": "crossed"
+     }
+    },
+    "stamp": {
+     "text": "MYTH",
+     "slot": "high",
+     "at": "0+0.3",
+     "size": 110
+    }
+   }
+  },
+  {
+   "say": "The baby floats in fluid, inside a wall of strong muscle.",
+   "cap": "THE BABY FLOATS IN *FLUID,* | INSIDE A WALL OF | *STRONG MUSCLE.*"
+  },
+  {
+   "say": "How much fluid, at its peak around thirty four weeks? Guess.",
+   "cap": "HOW MUCH FLUID AT ITS | PEAK, AROUND *34 WEEKS?* | *GUESS.*",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "About eight hundred millilitres.",
+   "cap": "ABOUT | *800 ML.*",
+   "pause": 0.6,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 800,
+     "suffix": " ML"
+    }
+   }
+  },
+  {
+   "say": "Orgasm can make the uterus tighten. That's normal. It's not labour.",
+   "cap": "ORGASM CAN MAKE THE | UTERUS *TIGHTEN.* THAT'S | NORMAL. *NOT LABOUR.*"
+  },
+  {
+   "say": "So when is it not okay?",
+   "cap": "SO WHEN IS IT | *NOT OKAY?*",
+   "show": {
+    "kind": "patient",
+    "person": "girl",
+    "question": [
+     "WHEN IS IT",
+     "NOT OKAY?"
+    ]
+   }
+  },
+  {
+   "say": "When your doctor says no. Like a low lying placenta, waters breaking, or a history of early labour.",
+   "cap": "WHEN YOUR *DOCTOR SAYS NO.* | LIKE A LOW LYING PLACENTA, | WATERS BREAKING, | OR *EARLY LABOUR* BEFORE."
+  },
+  {
+   "say": "And any bleeding? Stop, and see a doctor.",
+   "cap": "ANY *BLEEDING?* | STOP, AND | *SEE A DOCTOR.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "BLEEDING?"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "SEE A DOCTOR",
+     "slot": "high",
+     "at": "0+0.8",
+     "size": 70,
+     "rot": -0.1
+    }
+   }
+  },
+  {
+   "say": "Otherwise? The baby has no idea.",
+   "cap": "OTHERWISE? | THE BABY *HAS NO IDEA.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX WHILE",
+   "*PREGNANT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Tommy's (UK pregnancy charity, reviewed with NHS guidance): it is safe to have sex when you are pregnant unless your doctor or midwife has told you not to; your baby is safe in your womb and sex will not hurt them; avoid penetrative sex with low-lying placenta or placenta praevia, waters broken, or several previous miscarriages; orgasm can cause Braxton Hicks tightening, which is normal and not the start of labour; any bleeding should be checked",
+   "url": "https://www.tommys.org/pregnancy-information/im-pregnant/sex-pregnancy",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "Mayo Clinic: having sex won't affect your baby if you don't have health concerns; the amniotic fluid and the strong muscles of the uterus protect your growing baby; sex or orgasm can cause the uterus to contract, most often not a reason to worry; a clinician might advise against sex with vaginal bleeding, leaking amniotic fluid, placenta previa, or a history of early labor",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/sex-during-pregnancy/art-20045318",
+   "fetched": "2026-12-21"
+  },
+  {
+   "fact": "MedlinePlus: the amount of amniotic fluid is greatest at about 34 weeks, when it averages 800 mL",
+   "url": "https://medlineplus.gov/ency/article/002220.htm",
+   "fetched": "2026-12-21"
+  }
+ ],
+ "math": [
+  {
+   "expr": "800",
+   "expect": 800,
+   "note": "mL amniotic fluid at about 34 weeks"
+  },
+  {
+   "expr": "34",
+   "expect": 34,
+   "note": "weeks"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "countdown"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-30T18:30:00+05:30",
+  "instagram_caption": "Can you have sex during pregnancy? In a healthy pregnancy, yes. It won't hurt the baby 🤰\n\nThe baby floats in fluid (about 800 mL at its peak, around 34 weeks), inside a wall of strong muscle. Orgasm can make the uterus tighten. That's normal, and it's not labour.\n\nNot okay when your doctor or midwife says no, like with a low lying placenta, waters breaking, or a history of early labour. Any bleeding? Stop and see a doctor.\n\nSources: Tommy's, Mayo Clinic, MedlinePlus.\n\nWhat pregnancy myth did you grow up hearing?\n\n#docstick #pregnancy #sexeducation #pregnancyfacts #mythbusting",
+  "youtube_title": "Can You Have Sex During Pregnancy?",
+  "youtube_description": "In a healthy pregnancy, sex won't hurt the baby: amniotic fluid (about 800 mL at its peak, around 34 weeks) and the strong muscles of the uterus protect it. Orgasm can cause the uterus to tighten, which is normal and not labour. Avoid sex if your doctor or midwife says so, for example with a low lying placenta, waters broken, or a history of early labour, and get any bleeding checked.\n\nEducational only, not medical advice.\n\nSources:\n• Tommy's, Sex in pregnancy (fetched Dec 21, 2026)\n• Mayo Clinic, Sex during pregnancy: What's OK, what's not (fetched Dec 21, 2026)\n• MedlinePlus, Amniotic fluid (fetched Dec 21, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #SexEducation #Shorts"
+ }
+}
