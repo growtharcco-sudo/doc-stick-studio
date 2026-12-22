@@ -1,0 +1,214 @@
+{
+ "id": "127_post_nut_clarity",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Post nut clarity.",
+   "cap": "*POST-NUT* | *CLARITY.*",
+   "pause": 0.15
+  },
+  {
+   "say": "Real, or fake?",
+   "cap": "REAL, OR *FAKE?*",
+   "pause": 0.5
+  },
+  {
+   "say": "When you're turned on, your judgement gets foggy.",
+   "cap": "WHEN YOU'RE TURNED ON, | YOUR JUDGEMENT | GETS *FOGGY.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Men, and women.",
+   "cap": "MEN *AND* WOMEN.",
+   "pause": 0.6
+  },
+  {
+   "say": "Bad ideas start to look good.",
+   "cap": "BAD IDEAS START | TO *LOOK GOOD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then it's over, and the fog lifts.",
+   "cap": "THEN IT'S OVER, | AND THE *FOG LIFTS.*",
+   "pause": 0.7
+  },
+  {
+   "say": "But for some, it's not clarity.",
+   "cap": "BUT FOR SOME, IT'S | *NOT* CLARITY.",
+   "pause": 0.15
+  },
+  {
+   "say": "It's sadness.",
+   "cap": "IT'S *SADNESS.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Forty one percent of men in one survey had felt it.",
+   "cap": "*41%* OF MEN | IN ONE SURVEY | HAD *FELT IT.*",
+   "pause": 0.5
+  },
+  {
+   "say": "If it keeps happening, talk to a doctor.",
+   "cap": "IF IT KEEPS HAPPENING, | *TALK TO A DOCTOR.*",
+   "pause": 0.3
+  },
+  {
+   "say": "So, is clarity real?",
+   "cap": "SO, IS CLARITY *REAL?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Nobody has properly tested it.",
+   "cap": "NOBODY HAS | *PROPERLY TESTED IT.*",
+   "pause": 0.7
+  },
+  {
+   "say": "Until they do, don't text your ex first.",
+   "cap": "UNTIL THEY DO, | *DON'T TEXT YOUR EX* FIRST.",
+   "pause": 1.0
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "POST-NUT",
+   "*CLARITY?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Imhoff and Schmidt, Sexual Disinhibition under Sexual Arousal: arousal increased self-reported sexual disinhibition in both men and women; no arousal effects for non-sexual behaviour; small student samples, hypothetical behaviour",
+   "url": "https://orbilu.uni.lu/bitstream/10993/17947/1/Imhoff-Schmidt_Sexual-disinhibition_ASEB_peer-version.pdf",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Ariely and Loewenstein 2006: sexual arousal had a strong impact on judgment and decision making in male college students",
+   "url": "https://stafforini.com/works/ariely-2006-heat-moment-effect/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "British Psychological Society: anonymous online survey of 1,208 men from 78 countries; 41 percent had experienced post-coital dysphoria at some point, 20 percent in the last four weeks",
+   "url": "https://bps.org.uk/research-digest/international-survey-finds-over-40-cent-men-have-experienced-post-coital-dysphoria",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Giddy: a urologist says there is no actual research on post-nut clarity",
+   "url": "https://getmegiddy.com/post-orgasm-clarity",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "41",
+   "expect": 41,
+   "note": "percent of 1,208 men, lifetime"
+  },
+  {
+   "expr": "round(1208*0.41)",
+   "expect": 495,
+   "note": "about 495 men (not shown)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-06T18:30:00+05:30",
+  "instagram_caption": "Post-nut clarity: real or fake? 🧠\n\nWhen people are turned on, their judgement about sex shifts. Small studies found it in both men and women. So maybe the clarity is just the fog lifting. But nobody has properly tested it.\n\nAnd for some people it isn't clarity, it's sadness. In an online survey of 1,208 men, 41% had felt it at least once. It's called postcoital dysphoria, and women get it too. If it keeps happening, talk to a doctor.\n\nUntil science catches up, don't text your ex first.\n\nSources: Imhoff and Schmidt, Ariely and Loewenstein, British Psychological Society, Giddy.\n\nWhat's the worst text you've sent in the fog?\n\n#docstick #sexeducation #psychology #menshealth #bodyfacts",
+  "youtube_title": "Post-Nut Clarity: Real or Fake?",
+  "youtube_description": "Small studies found that sexual arousal shifts people's judgement about sex, in men and women, so post-nut clarity may simply be that fog lifting. But nobody has properly tested it. For some people the feeling is sadness instead: in an online survey of 1,208 men, 41% had experienced postcoital dysphoria at least once. If it keeps happening, talk to a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Imhoff and Schmidt, Sexual Disinhibition under Sexual Arousal (fetched Dec 22, 2026)\n• Ariely and Loewenstein 2006, The Heat of the Moment (fetched Dec 22, 2026)\n• British Psychological Society, post-coital dysphoria survey (fetched Dec 22, 2026)\n• Giddy, Is Post-Orgasm Clarity Real? (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Psychology #Shorts"
+ },
+ "film": "clarity"
+}

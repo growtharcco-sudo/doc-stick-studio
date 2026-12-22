@@ -19,8 +19,7 @@ class Mesh:
     def __init__(self): self.q, self.col = [], []
 
     def add(self, pts, col, ref):
-        p = np.array(pts, float); n = np.cross(p[1] - p[0], p[2] - p[0])
-        if np.linalg.norm(n) < 1e-9: n = np.cross(p[2] - p[0], p[3] - p[0])
+        p = np.array(pts, float); n = np.cross(p[2] - p[0], p[3] - p[1])      # diagonals: also right for triangles (two equal corners)
         if np.dot(n, p.mean(0) - np.array(ref, float)) < 0: p = p[::-1]
         self.q.append(p); self.col.append(col); return self
 
@@ -56,8 +55,8 @@ def box(w, h, d, col, div=1):
     return m
 
 
-def draw(c, mesh, x, y, scale, R, persp=7.0, outline=16):
-    q = np.array(mesh.q) @ R.T; n = np.cross(q[:, 1] - q[:, 0], q[:, 2] - q[:, 0])
+def draw(c, mesh, x, y, scale, R, persp=7.0, outline=16, shine=True):
+    q = np.array(mesh.q) @ R.T; n = np.cross(q[:, 2] - q[:, 0], q[:, 3] - q[:, 1])
     n /= np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9)
     f = persp / (persp + q[:, :, 2:3]) if persp else np.ones_like(q[:, :, 2:3])
     s = q[:, :, :2] * f * scale + np.array([x, y])
@@ -72,7 +71,7 @@ def draw(c, mesh, x, y, scale, R, persp=7.0, outline=16):
     c.set_line_width(1.6)
     for i in idx:
         l = lam[i]; k = 0.66 if l < 0.05 else (0.84 if l < 0.45 else 1.0); col = np.array(mesh.col[i]) * k
-        if sp[i] > 0.975: col = col * 0.25 + 0.75
+        if shine and sp[i] > 0.975: col = col * 0.25 + 0.75
         path(s[i]); c.set_source_rgb(*np.clip(col, 0, 1)); c.fill_preserve(); c.stroke()
 
 

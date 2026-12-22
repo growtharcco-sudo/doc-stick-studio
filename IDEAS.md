@@ -113,4 +113,6 @@ Everything else about the body
 - 125_shrinkage_is_real: DONE (idea slot Jan 4).
 
 - 126_stuck_together: DONE (idea slot Dec 23, swapped with 101 which moved to Jan 5). MOTION TEST: hand-animated film (pipeline/films/stuck.py, toon 3D in pipeline/three.py). Compare views and watch time with normal idea-slot Reels before using this style again. Scheduled runs keep using kit.py.
-- IDEA: post-nut clarity, semen allergy, can sex kill you. Reserved for the idea slot.
+- IDEA: semen allergy (planned as third motion test), can sex kill you. Reserved for the idea slot.
+
+- 127_post_nut_clarity: DONE (idea slot Jan 6). Second motion-style test (pipeline/films/clarity.py).

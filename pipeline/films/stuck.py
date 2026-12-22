@@ -353,14 +353,18 @@ DRAW = [s_hook, s_story, s_year, s_signed, s_prank, s_century, s_can, s_clamp, s
 CUT = {1, 3, 6}                                                            # hard cut into these shots; the rest whip-pan
 
 
-def draw(c, ck, lips, t):
+def run(c, ck, lips, t, shots, cut):
+    """Draw the current shot; shots not in `cut` enter with a motion-blurred whip pan. Shared by all films."""
     i = ck.scene(t); a, b = ck.scene_t[i]; dx = v = 0.0
-    if i > 0 and i not in CUT and t - a < 0.20: k = (t - a) / 0.20; dx = W * (1 - ease_out(k)); v = (1 - k) ** 2
-    if i + 1 < len(DRAW) and i + 1 not in CUT and b - t < 0.12: k = 1 - (b - t) / 0.12; dx = -W * 0.7 * ease_in(k); v = k * k
-    c.save(); c.identity_matrix(); c.set_source_rgb(*BG); c.paint(); c.translate(dx, 0); DRAW[i](c, ck, lips, t); c.restore()
+    if i > 0 and i not in cut and t - a < 0.20: k = (t - a) / 0.20; dx = W * (1 - ease_out(k)); v = (1 - k) ** 2
+    if i + 1 < len(shots) and i + 1 not in cut and b - t < 0.12: k = 1 - (b - t) / 0.12; dx = -W * 0.7 * ease_in(k); v = k * k
+    c.save(); c.identity_matrix(); c.set_source_rgb(*BG); c.paint(); c.translate(dx, 0); shots[i](c, ck, lips, t); c.restore()
     if v > 0.02:                                                           # motion blur on the whip
         s = c.get_target(); s.flush(); a_ = np.ndarray((H, W, 4), np.uint8, s.get_data()); n = int(3 + 190 * v) | 1
         a_[:] = cv2.blur(a_, (n, 1)); s.mark_dirty()
+
+
+def draw(c, ck, lips, t): run(c, ck, lips, t, DRAW, CUT)
 
 
 # ------------------------------------------------------------------ sound
