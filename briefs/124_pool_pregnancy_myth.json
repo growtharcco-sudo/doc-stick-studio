@@ -1,0 +1,42 @@
+{
+ "id": "124_pool_pregnancy_myth",
+ "beats": [
+  {"say": "Can you get pregnant in a swimming pool?", "cap": "CAN YOU GET PREGNANT | IN A *SWIMMING POOL?*", "pause": 0.2,
+   "show": {"kind": "hook", "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["PREGNANT", "FROM POOL", "WATER?"]}, "states": {"0+1.8": "crossed"}}}},
+  {"say": "From the water itself? No.", "cap": "FROM THE *WATER ITSELF?* | *NO.*",
+   "show": {"kind": "stamp", "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["PREGNANT", "FROM POOL", "WATER?"]}, "states": {"0": "crossed"}}, "stamp": {"text": "NO", "slot": "high", "at": "0+0.2", "size": 120}}},
+  {"say": "Sperm in a pool get hit by chlorine and a ton of water. How long do they last? Guess.", "cap": "SPERM IN A POOL GET HIT BY | *CHLORINE* AND A TON OF WATER. | HOW LONG DO THEY LAST? *GUESS.*", "pause": 2.6,
+   "show": {"kind": "explain", "prop": {"name": "countdown", "size": 1.3, "args": {"secs": 3}}}},
+  {"say": "A couple of seconds.", "cap": "A COUPLE OF | *SECONDS.*", "pause": 0.6,
+   "show": {"kind": "number", "number": {"value": 2, "prefix": "~", "suffix": " SEC"}}},
+  {"say": "Inside a body, sperm can last up to five days. In a pool? Seconds.", "cap": "INSIDE A BODY: | UP TO *5 DAYS.* | IN A POOL? *SECONDS.*"},
+  {"say": "So swimming with guys can't get you pregnant.", "cap": "SO SWIMMING WITH GUYS | *CAN'T* GET YOU PREGNANT.",
+   "show": {"kind": "patient", "person": "girl", "question": ["SO THE POOL", "IS SAFE?"]}},
+  {"say": "But now the flip myth. Sex in the water can't get you pregnant.", "cap": "NOW THE *FLIP MYTH.* | SEX *IN* THE WATER CAN'T | GET YOU PREGNANT.",
+   "show": {"kind": "explain", "prop": {"name": "sign", "slot": "floor_center", "size": 1.35, "args": {"lines": ["SEX IN", "WATER =", "SAFE?"]}, "states": {"0+3.6": "crossed"}}}},
+  {"say": "Wrong. Once sperm are inside, chlorine and hot water won't stop them.", "cap": "*WRONG.* ONCE SPERM ARE | INSIDE, CHLORINE AND HOT | WATER *WON'T STOP THEM.*",
+   "show": {"kind": "stamp", "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["SEX IN", "WATER =", "SAFE?"]}, "states": {"0": "crossed"}}, "stamp": {"text": "WRONG", "slot": "high", "at": "0+0.2", "size": 100}}},
+  {"say": "And S T I s still spread in water too.", "cap": "AND *STIs* STILL SPREAD | IN WATER TOO."},
+  {"say": "The pool is not birth control.", "cap": "THE POOL IS | *NOT BIRTH CONTROL.*"}
+ ],
+ "cover": {"big": ["POOL", "*PREGNANCY?*"]},
+ "sources": [
+  {"fact": "Planned Parenthood: you can't get pregnant from sperm in a swimming pool; unprotected sex in a pool is a different story", "url": "https://plannedparenthood.org/blog/can-sperm-live-in-pool-water-can-a-girl-get-pregnant-if-theres-sperm-in-the-pool", "fetched": "2026-12-22"},
+  {"fact": "Bedsider: if a man ejaculates into a pool it is extremely unlikely to cause a pregnancy; pools and Jacuzzis have chlorine and other chemicals, so sperm don't stand a chance for more than a couple of seconds; you can still get STIs in the water", "url": "https://bedsider.org/features/910", "fetched": "2026-12-22"},
+  {"fact": "Bedsider: you can still get pregnant having sex in a pool or hot tub; the heat or chlorine will not kill sperm or make it harder for sperm to swim once the penis ejaculates inside the vagina", "url": "https://www.bedsider.org/questions/1896-can-i-get-pregnant-if-i-have-sex-in-a-pool-or-hot-tub", "fetched": "2026-12-22"},
+  {"fact": "Business Insider: sperm can survive within a person's reproductive system for up to five days after entering; loose sperm dispersed in water is no longer protected by semen and quickly dies", "url": "https://businessinsider.nl/can-you-get-pregnant-in-a-hot-tub-from-free-floating-sperm-why-your-chances-are-extremely-low/", "fetched": "2026-12-22"},
+  {"fact": "Refinery29: you can still get STIs or become pregnant when having sex in water", "url": "https://www.refinery29.com/en-gb/sex-in-water-guide", "fetched": "2026-12-22"}
+ ],
+ "math": [
+  {"expr": "2", "expect": 2, "note": "a couple of seconds in pool water (Bedsider)"},
+  {"expr": "5", "expect": 5, "note": "days inside the body"},
+  {"expr": "5*24*3600//2", "expect": 216000, "note": "5 days is about 216,000 times longer than 2 seconds (not shown)"}
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-03T18:30:00+05:30",
+  "instagram_caption": "Can you get pregnant in a swimming pool? From the water itself? No 🏊\n\nSperm in a pool get hit by chlorine and a ton of water, and last a couple of seconds. Inside a body, they can last up to 5 days. So swimming with guys can't get you pregnant.\n\nBut the flip myth is wrong too: sex IN the water can get you pregnant. Once sperm are inside, chlorine and hot water won't stop them. And STIs still spread in water.\n\nThe pool is not birth control.\n\nSources: Planned Parenthood, Bedsider, Business Insider.\n\nWhich version of this myth did you hear?\n\n#docstick #sexeducation #mythbusting #sexed #bodyfacts",
+  "youtube_title": "Can You Get Pregnant in a Swimming Pool?",
+  "youtube_description": "Not from the water: sperm in chlorinated pool water last only a couple of seconds, versus up to 5 days inside the body, so swimming can't get you pregnant. But sex in the water can: once sperm are inside, chlorine and hot water won't stop them, and STIs still spread in water.\n\nEducational only, not medical advice.\n\nSources:\n• Planned Parenthood, sperm in pool water (fetched Dec 22, 2026)\n• Bedsider, What you should know about sex in the water (fetched Dec 22, 2026)\n• Bedsider, Can I get pregnant if I have sex in a pool or hot tub? (fetched Dec 22, 2026)\n• Business Insider, hot tub pregnancy (fetched Dec 22, 2026)\n• Refinery29, sex in water guide (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}

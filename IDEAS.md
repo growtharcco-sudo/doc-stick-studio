@@ -107,3 +107,5 @@ Everything else about the body
 - 122_two_penises: DONE (idea slot Jan 1).
 
 - 123_dads_pregnancy_symptoms: DONE (idea slot Jan 2).
+
+- 124_pool_pregnancy_myth: DONE (idea slot Jan 3).
