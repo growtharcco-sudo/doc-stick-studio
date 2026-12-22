@@ -1,0 +1,251 @@
+{
+ "id": "126_stuck_together",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can you get stuck together during sex?",
+   "cap": "CAN YOU GET | *STUCK TOGETHER* | DURING SEX?",
+   "pause": 0.35
+  },
+  {
+   "say": "You've heard the story.",
+   "cap": "YOU'VE HEARD | THE STORY.",
+   "pause": 0.12
+  },
+  {
+   "say": "Ambulance.",
+   "cap": "*AMBULANCE.*",
+   "pause": 0.35
+  },
+  {
+   "say": "Blanket.",
+   "cap": "*BLANKET.*",
+   "pause": 0.35
+  },
+  {
+   "say": "Very quiet neighbours.",
+   "cap": "VERY QUIET | *NEIGHBOURS.*",
+   "pause": 0.55
+  },
+  {
+   "say": "The famous case? A medical journal, eighteen eighty four.",
+   "cap": "THE FAMOUS CASE? | A MEDICAL JOURNAL, | *1884.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Signed, Doctor Davis.",
+   "cap": "SIGNED, | *DR. DAVIS.*",
+   "pause": 0.25
+  },
+  {
+   "say": "One problem.",
+   "cap": "ONE *PROBLEM.*",
+   "pause": 0.25
+  },
+  {
+   "say": "He didn't exist.",
+   "cap": "HE *DIDN'T EXIST.*",
+   "pause": 0.7
+  },
+  {
+   "say": "It was a prank, by William Osler.",
+   "cap": "IT WAS A *PRANK,* | BY WILLIAM OSLER.",
+   "pause": 0.15
+  },
+  {
+   "say": "A medical legend.",
+   "cap": "A MEDICAL *LEGEND.*",
+   "pause": 0.3
+  },
+  {
+   "say": "People cited it as real for a century.",
+   "cap": "PEOPLE CITED IT | AS REAL FOR | *A CENTURY.*",
+   "pause": 0.6
+  },
+  {
+   "say": "So, can it happen?",
+   "cap": "SO, *CAN IT* | HAPPEN?",
+   "pause": 0.3
+  },
+  {
+   "say": "Very rarely, muscles can clamp.",
+   "cap": "VERY RARELY, | MUSCLES CAN *CLAMP.*",
+   "pause": 0.3
+  },
+  {
+   "say": "For seconds, maybe minutes.",
+   "cap": "FOR *SECONDS,* | MAYBE MINUTES.",
+   "pause": 0.2
+  },
+  {
+   "say": "Then they relax.",
+   "cap": "THEN THEY *RELAX.*",
+   "pause": 0.5
+  },
+  {
+   "say": "The wild versions?",
+   "cap": "THE *WILD* VERSIONS?",
+   "pause": 0.15
+  },
+  {
+   "say": "Mostly hearsay.",
+   "cap": "MOSTLY *HEARSAY.*",
+   "pause": 0.6
+  },
+  {
+   "say": "The only thing really stuck is the story.",
+   "cap": "THE ONLY THING REALLY | *STUCK* IS THE STORY.",
+   "pause": 0.75
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 13,
+   "end": 16,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 16,
+   "end": 18,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 18,
+   "end": 19,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 19,
+   "end": 21,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      19,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "STUCK",
+   "*TOGETHER?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Thomas Jefferson University Archives: letter published in Philadelphia Medical News, Dec 13, 1884, signed Egerton Y. Davis, written by William Osler; for the next century it was cited as evidence for penis captivus",
+   "url": "https://library.jefferson.edu/archives/collections/highlights/Tomfoolery/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Museum of Hoaxes: the case never occurred; Dr. Egerton Yorrick Davis was not real but the pseudonym of Sir William Osler, one of the most highly respected figures in modern medical history",
+   "url": "https://hoaxes.org/archive/permalink/dr._egerton_yorrick_davis",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Medical News Today: real but extremely rare; involuntary muscle contractions; likely lasts a few seconds or minutes, then the muscles relax; a 1980 letter recalled a 1947 ambulance case (anecdotal)",
+   "url": "https://www.medicalnewstoday.com/articles/325940.php",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "BMJ 1979, Kraupl Taylor, Penis captivus, did it occur?: great rarity; almost all cases in medical publications rest on hearsay and rumour (quoted via Wikipedia)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1596579",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1884",
+   "expect": 1884,
+   "note": "year of the letter"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "the next century"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-05T18:30:00+05:30",
+  "instagram_caption": "Can two people get stuck together during sex? 🧲\n\nThe most famous case ran in a medical journal in 1884, signed by Dr. Egerton Yorrick Davis. One problem: he didn't exist. It was a prank by William Osler, one of the most respected doctors in history, and people cited it as real for the next century.\n\nSo can it happen? Very rarely, muscles can clamp for seconds, maybe minutes, then they relax. One doctor did recall an ambulance case from 1947, but a 1979 review found most stories were hearsay. If sex is painful or muscles keep tightening, see a doctor.\n\nSources: Thomas Jefferson University, Museum of Hoaxes, BMJ, Medical News Today.\n\nWhat's the wildest version of this story you've heard?\n\n#docstick #sexeducation #mythbusting #medicalhistory #bodyfacts",
+  "youtube_title": "Can You Get Stuck Together During Sex?",
+  "youtube_description": "The most famous case of a couple getting stuck was published in 1884 by a doctor who didn't exist. It was a prank by William Osler, and it was cited as real for the next century. It may happen very rarely, for seconds or minutes, until the muscles relax. One doctor recalled an ambulance case from 1947, but a 1979 BMJ review found most stories were hearsay. If sex is painful, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Thomas Jefferson University Archives, Tomfoolery (fetched Dec 22, 2026)\n• Museum of Hoaxes, Dr. Egerton Yorrick Davis (fetched Dec 22, 2026)\n• Medical News Today, Penis captivus (fetched Dec 22, 2026)\n• BMJ 1979, Penis captivus, did it occur? (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ },
+ "film": "stuck"
+}

@@ -192,7 +192,19 @@ def draw_prop(c, clock, e, t, s_end):
     if alpha < 1: c.pop_group_to_source(); c.paint_with_alpha(alpha)
 
 
+def film_of(spec):
+    """Hand-animated Reels ("film" in the brief) live in pipeline/films/<name>.py; None for normal kit Reels."""
+    if not spec.get("film"): return None
+    import importlib
+    return importlib.import_module("films." + spec["film"])
+
+
 def frame(c, spec, clock, chunks, lips, t, captions=True):
+    film = film_of(spec)
+    if film and not spec["scenes"][clock.scene(t)].get("outro"):
+        film.draw(c, clock, lips, t)
+        if captions: caption(c, chunks, t)
+        return
     c.set_source_rgb(*BG); c.paint()
     c.set_source_rgb(*FLOOR); c.rectangle(0, GROUND, W, H - GROUND); c.fill()
     c.move_to(0, GROUND); c.line_to(W, GROUND); stroke(c, (0.80, 0.76, 0.68), 4)
@@ -264,8 +276,9 @@ def mix(spec, clock, wav, out_wav):
             m = int(0.04 * sr); t = np.arange(m) / sr; return 0.4 * np.sin(2 * np.pi * 2200 * t) * np.exp(-t * 120)
         if kind == "ding":
             m = int(0.5 * sr); t = np.arange(m) / sr; return 0.25 * (np.sin(2 * np.pi * 1320 * t) + 0.5 * np.sin(2 * np.pi * 1980 * t)) * np.exp(-t * 7)
-    for t0, kind in sfx_events(spec, clock):
-        s = snd(kind); i = int(max(0, t0) * sr)
+    film = film_of(spec)
+    for t0, kind in sfx_events(spec, clock) + (film.events(clock) if film else []):
+        s = film.sound(kind, sr, rng) if film and kind in film.SOUNDS else snd(kind); i = int(max(0, t0) * sr)
         if i < n: out[i:i + len(s)] += s[:n - i]
     out = out[:int(clock.end * sr)]; out /= max(1, np.abs(out).max() / 0.95)
     sf.write(out_wav, out, sr)

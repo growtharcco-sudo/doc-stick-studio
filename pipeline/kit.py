@@ -225,6 +225,7 @@ def build(brief):
     spec = {"id": brief["id"], "voice": "am_michael", "speed": brief.get("speed", 1.0), "phrases": phrases, "scenes": scenes,
             "cover": brief.get("cover", {}), "sources": brief.get("sources", []), "math": brief.get("math", []),
             "post": brief.get("post", {})}
+    if brief.get("film"): spec["film"] = brief["film"]        # hand-animated Reel: pipeline/films/<film>.py draws every scene but the outro
     return spec
 
 

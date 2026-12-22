@@ -65,7 +65,7 @@ def check_spec(spec, allow_old_sources=False):
     s0 = spec["scenes"][0]
     early = [e for e in s0["els"] if e["type"] == "prop" and e["at"] == [0, 0.0] and e["in"] == "none"] + \
             [p for p in s0["people"] if p["at"] == [0, 0.0] and p["in"] == "none"]
-    if not early: errs.append("frame 0 is empty: the hook scene needs a prop or person with \"at\": \"0\" and \"in\": \"none\" (the hook image)")
+    if not early and not spec.get("film"): errs.append("frame 0 is empty: the hook scene needs a prop or person with \"at\": \"0\" and \"in\": \"none\" (the hook image)")
     big = spec.get("cover", {}).get("big", [])
     if not big or len(big) > 2: errs.append("cover.big needs 1 or 2 short lines")
     import kit
