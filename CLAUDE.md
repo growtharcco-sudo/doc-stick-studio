@@ -16,3 +16,6 @@ Hard rules:
   New props for new topics are fine (pipeline/props.py, same style).
 - If Samrit replies "skip", create `queue/<id>/SKIP`, commit and push.
 - Never put tokens or passwords in files or chat: they live only in GitHub Secrets.
+- Storage rule (Samrit): once a Reel is live on both Instagram and YouTube, its video and cover are deleted from our storage
+  (media branch and local copies). The post workflow does this itself; every run also starts with `python poster/media_branch.py clean`.
+  Never delete anything from Instagram or YouTube, never delete a queued Reel, and keep briefs, specs and posted/ links.

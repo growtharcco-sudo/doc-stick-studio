@@ -126,6 +126,8 @@ python poster/media_branch.py add <id> queue/<id>/video.mp4 queue/<id>/cover.png
 python poster/media_branch.py check <id>        # must print "on media branch"
 git add briefs specs queue IDEAS.md pipeline/props.py && git commit -m "queue <id>" && git pull --rebase && git push
 ```
+Storage: once a Reel is live on both Instagram and YouTube its video is deleted from our storage automatically. At the start of
+every run also do `python poster/media_branch.py clean`. It only removes Reels confirmed on both; never delete queued ones by hand.
 
 ## 7. Tell Samrit
 Send the video and cover with SendUserFile (status proactive) right after queueing each Reel, with one line:
