@@ -117,3 +117,4 @@ Everything else about the body
 
 - 127_post_nut_clarity: DONE (idea slot Dec 24, swapped with 102_sex_vs_nasal_spray which moved to Jan 6). Second motion-style test (pipeline/films/clarity.py).
 - [x] (128) Corpses move: CQUniversity time-lapse of a donated body at AFTER, arms moved out to the side over 17 months (morning Dec 23)
+- [x] (129) Lost tampon myth: NHS inform, Cleveland Clinic (3 or 4 inches, dead end), healthdirect (cervix tiny opening) (evening Dec 23)

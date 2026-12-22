@@ -1,0 +1,209 @@
+{
+ "id": "129_lost_tampon_myth",
+ "beats": [
+  {
+   "say": "A tampon can get lost inside you forever? Nope.",
+   "cap": "A TAMPON CAN GET *LOST* | INSIDE YOU *FOREVER?* NOPE.",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "TAMPON:",
+       "LOST INSIDE",
+       "FOREVER?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "tampon",
+     "size": 1.0,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "It physically can't happen.",
+   "cap": "IT *PHYSICALLY* | CAN'T HAPPEN."
+  },
+  {
+   "say": "A tampon sits in the vagina, and the vagina is a dead end.",
+   "cap": "A TAMPON SITS IN THE VAGINA, | AND THE VAGINA IS | A *DEAD END.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sign",
+     "size": 1.3,
+     "slot": "floor_center",
+     "args": {
+      "lines": [
+       "DEAD END"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Cleveland Clinic says it's only about three or four inches long.",
+   "cap": "CLEVELAND CLINIC SAYS | IT'S ONLY ABOUT | *3 OR 4 INCHES* LONG.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 4,
+     "prefix": "3 OR ",
+     "suffix": " IN"
+    },
+    "right": {
+     "name": "ruler_stick",
+     "size": 0.8
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "At the top is the cervix. Its opening is tiny,",
+   "cap": "AT THE TOP IS THE *CERVIX.* | ITS OPENING IS *TINY,*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "drop",
+     "size": 0.9,
+     "args": {
+      "color": "red"
+     },
+     "label": "BLOOD: FITS"
+    },
+    "right": {
+     "name": "tampon",
+     "size": 1.0,
+     "label": "TAMPON: NOPE"
+    },
+    "right_at": "1"
+   }
+  },
+  {
+   "say": "just big enough for blood or semen to get through. A tampon is way too big.",
+   "cap": "JUST BIG ENOUGH FOR BLOOD | OR SEMEN TO GET THROUGH. | A TAMPON IS *WAY TOO BIG.*"
+  },
+  {
+   "say": "So it can't wander off into your stomach.",
+   "cap": "SO IT CAN'T WANDER OFF | INTO YOUR *STOMACH.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "stomach",
+     "size": 1.1
+    },
+    "add_props": [
+     {
+      "name": "bigx",
+      "slot": "center",
+      "at": "0+1.0"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It can get stuck, or forgotten, though.",
+   "cap": "IT CAN GET *STUCK,* | OR *FORGOTTEN,* THOUGH.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "See a doctor if you can't get it out, or you notice a bad smell, unusual discharge, or pain.",
+   "cap": "*SEE A DOCTOR* IF YOU CAN'T | GET IT OUT, OR NOTICE A | BAD SMELL, UNUSUAL | DISCHARGE, OR PAIN."
+  },
+  {
+   "say": "So, lost inside you forever? Myth.",
+   "cap": "SO, LOST INSIDE YOU | FOREVER? *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "TAMPON:",
+        "LOST INSIDE",
+        "FOREVER?"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's a cul de sac, not the Bermuda Triangle.",
+   "cap": "IT'S A *CUL-DE-SAC,* | NOT THE *BERMUDA TRIANGLE.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "sign",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "DEAD END"
+      ]
+     }
+    },
+    "leave_at": "0+2.2"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "LOST",
+   "*TAMPON?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NHS inform (Scotland), 'Stuck or lost tampon' (last updated 22 February 2024): 'A tampon cannot get lost in your body'; 'Your cervix (at the top of your vagina) is too small for a tampon to pass through'; a forgotten tampon may cause a strong smell and an unpleasant discharge.",
+   "url": "https://nhsinform.scot/healthy-living/womens-health/girls-and-young-women-puberty-to-around-25/periods-and-menstrual-health/stuck-or-lost-tampon",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Cleveland Clinic Health Essentials, 'Can a Tampon Get Stuck? Here’s How To Remove It' (Sep 7, 2022): 'There's absolutely no way to lose a tampon in your body'; the vagina is 'only three or four inches long'; 'The opening to the cervix isn't even remotely big enough to let a tampon into the uterus'; if you can't get a stuck tampon out, see a medical professional.",
+   "url": "https://health.clevelandclinic.org/tampon-stuck/",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "healthdirect (Australia), 'Retained tampon or other object' (last reviewed February 2026): 'It's not possible for a tampon to get lost inside you'; 'Your cervix, at the end of your vagina, only has a tiny opening to allow blood or semen through'; see a doctor if you can't remove it or have an unpleasant smell, abnormal discharge or pelvic pain.",
+   "url": "https://www.healthdirect.gov.au/accidents-and-injuries/retained-object-or-tampon",
+   "fetched": "2026-12-23"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "Cleveland Clinic: vagina about three or four inches long (low end)"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "Cleveland Clinic: high end, inches"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-23T23:30:00+05:30",
+  "instagram_caption": "A tampon can get lost inside you forever? Nope. 🧭\n\nA tampon sits in the vagina, which is a dead end only about 3 or 4 inches long (Cleveland Clinic). At the top is the cervix, whose opening is tiny: just big enough for blood or semen to get through, so a tampon can't wander off anywhere. It can get stuck or forgotten, though: see a doctor if you can't get it out, or you notice a bad smell, unusual discharge or pain.\n\nIt's a cul-de-sac, not the Bermuda Triangle.\n\nSources: NHS inform; Cleveland Clinic; healthdirect.\n\nWho told you a tampon could get lost?\n\n#docstick #periods #mythbusting #periodtalk #womenshealth",
+  "youtube_title": "Can a Tampon Get Lost Inside You? Doctors Say No",
+  "youtube_description": "A tampon can't get lost inside your body. The vagina is a dead end about 3 or 4 inches long, and the cervix at the top has only a tiny opening, big enough for blood or semen but far too small for a tampon. A tampon can get stuck or forgotten, so see a doctor if you can't get it out or notice a bad smell, unusual discharge or pain.\n\nEducational only, not medical advice.\n\nSources:\n• NHS inform, \"Stuck or lost tampon\" (fetched Dec 23, 2026)\n• Cleveland Clinic, \"Can a Tampon Get Stuck? Here’s How To Remove It\" (fetched Dec 23, 2026)\n• healthdirect, \"Retained tampon or other object\" (fetched Dec 23, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Periods #WomensHealth #Shorts"
+ }
+}
