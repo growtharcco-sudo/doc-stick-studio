@@ -103,3 +103,5 @@ Everything else about the body
 
 - 121_pregnant_while_pregnant: DONE (idea slot Dec 31).
 - IDEA: diphallia (1 in 5-6 million), couvade syndrome, pool pregnancy myth, shrinkage. Reserved.
+
+- 122_two_penises: DONE (idea slot Jan 1).

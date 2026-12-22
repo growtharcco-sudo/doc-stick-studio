@@ -1,0 +1,512 @@
+{
+ "id": "122_two_penises",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can someone be born with two penises?",
+   "cap": "CAN SOMEONE BE BORN | WITH *TWO PENISES?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Yes. It's real. It's called diphallia.",
+   "cap": "YES. IT'S *REAL.* | IT'S CALLED *DIPHALLIA.*",
+   "pause": 0.45
+  },
+  {
+   "say": "How rare is it? One in how many baby boys? Guess.",
+   "cap": "HOW RARE? ONE IN | HOW MANY BABY BOYS? | *GUESS.*",
+   "pause": 2.6
+  },
+  {
+   "say": "About one in five and a half million.",
+   "cap": "ABOUT | *1 IN 5.5 MILLION.*",
+   "pause": 0.6
+  },
+  {
+   "say": "The first case was written up in sixteen oh nine, from a body in Bologna, Italy.",
+   "cap": "FIRST WRITTEN UP | IN *1609,* FROM A BODY | IN *BOLOGNA, ITALY.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Since then? Only about a hundred cases. In over four hundred years.",
+   "cap": "SINCE THEN? ONLY ABOUT | *100 CASES.* IN OVER | *400 YEARS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Most scientists think it starts around week three in the womb.",
+   "cap": "MOST SCIENTISTS THINK | IT STARTS AROUND | *WEEK 3* IN THE WOMB.",
+   "pause": 0.45
+  },
+  {
+   "say": "So is that a bonus?",
+   "cap": "SO IS THAT | A *BONUS?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Not really. It often comes with other problems, like a doubled bladder or a blocked bottom. Doctors usually fix it with surgery.",
+   "cap": "NOT REALLY. IT OFTEN COMES | WITH A *DOUBLED BLADDER* OR | *BLOCKED BOTTOM.* DOCTORS | USUALLY FIX IT WITH *SURGERY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Two is not a flex. It's a surgery.",
+   "cap": "TWO IS *NOT A FLEX.* | IT'S A *SURGERY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "BORN WITH",
+       "TWO",
+       "PENISES?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "BORN WITH",
+       "TWO",
+       "PENISES?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "REAL",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 110,
+     "at": [
+      1,
+      0.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 5.5,
+      "prefix": "1 IN ",
+      "suffix": "M"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "1609"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       7,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      7,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      7,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "IS THAT",
+       "A BONUS?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ],
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "BORN WITH",
+       "TWO",
+       "PENISES?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOT A FLEX",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 80,
+     "at": [
+      9,
+      0.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "BORN WITH",
+   "*TWO PENISES?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Journal of Pediatric Surgery Case Reports (PMC7841225): diphallia is extremely rare, incidence 1 in 5-6 million live births; about 100 cases described; reported associated anomalies include duplication of bladder, urethra and/or colon, anorectal malformations and vertebral anomalies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841225",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Tirtayasa et al. (PMC3870645): penile duplication occurs once in every 5.5 million live births; first case reported in 1609 by Wecker in Bologna, Italy; only about 100 cases reported",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3870645",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Healthline: first written about by Johannes Jacob Wecker when he encountered a cadaver with the condition in 1609; about 100 cases recorded over the past 400+ years",
+   "url": "https://www.healthline.com/health/diphallia",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Wikipedia (Diphallia): most scientists agree it is a defect of the genital tubercle occurring at about week three of gestation; usually accompanied by renal, vertebral, hindgut or anorectal anomalies",
+   "url": "https://en.wikipedia.org/wiki/Diphallia",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Mirshemirani et al. (PMC3446048): 6 cases over 20 years; associated anomalies included duplicated bladder and imperforate anus; surgical reconstruction (phalloplasty) was performed for all but one",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3446048",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "(5+6)/2",
+   "expect": 5.5,
+   "note": "1 in 5 to 6 million, about 5.5 million"
+  },
+  {
+   "expr": "2026-1609",
+   "expect": 417,
+   "note": "over 400 years since the first case"
+  },
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "about 100 cases"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "week of gestation; also the countdown"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-01T18:30:00+05:30",
+  "instagram_caption": "Can someone be born with two penises? Yes. It's real, and it's called diphallia 😳\n\nIt happens in about 1 in 5.5 million baby boys. The first case was written up in 1609, from a body in Bologna, Italy, and there have only been about 100 cases in over 400 years. Most scientists think it starts around week 3 in the womb.\n\nA bonus? Not really. It often comes with other problems, like a doubled bladder or a blocked bottom, and doctors usually fix it with surgery.\n\nTwo is not a flex. It's a surgery.\n\nSources: case reports in PubMed Central, Healthline.\n\nWhat's the rarest body fact you know?\n\n#docstick #bodyfacts #weirdscience #rareconditions #medicalfacts",
+  "youtube_title": "Born With Two Penises? It's Real (Diphallia)",
+  "youtube_description": "Diphallia, being born with two penises, happens in about 1 in 5 to 6 million live births. The first case was described in 1609 in Bologna, and only about 100 cases have been reported since. Most scientists think it begins around week 3 of gestation. It often comes with other anomalies such as bladder duplication or anorectal malformations, and is usually treated with surgery.\n\nEducational only, not medical advice.\n\nSources:\n• Penile duplication case report, PMC7841225 (fetched Dec 22, 2026)\n• Tirtayasa et al., bifid diphallia, PMC3870645 (fetched Dec 22, 2026)\n• Healthline, Diphallia (fetched Dec 22, 2026)\n• Wikipedia, Diphallia (fetched Dec 22, 2026)\n• Mirshemirani et al., six cases of diphallus, PMC3446048 (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #WeirdScience #Shorts"
+ }
+}

@@ -250,7 +250,7 @@ def ring(c, st):
 @prop("big_number", (-260, -110, 260, 40), "center", "a big number that counts up. args: value, prefix, suffix, decimals, color")
 def big_number(c, st):
     a = st.args; k = ease_out(st.age / 1.2); v = a.get("value", 0) * k
-    d = a.get("decimals", 0)
+    d = a.get("decimals", 0 if float(a.get("value", 0)).is_integer() else 1)
     s = a.get("prefix", "") + (f"{v:,.{d}f}" if d else f"{int(round(v)):,}") + a.get("suffix", "")
     text(c, s, 0, 0, 150 if len(s) <= 6 else 110, col(a.get("color"), INK), outline=16)
 
