@@ -1,0 +1,605 @@
+{
+ "id": "125_shrinkage_is_real",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Shrinkage is real. Science says so.",
+   "cap": "*SHRINKAGE* IS REAL. | SCIENCE SAYS SO.",
+   "pause": 0.2
+  },
+  {
+   "say": "When you're cold, your body sends blood to your heart, lungs and brain.",
+   "cap": "WHEN YOU'RE *COLD,* YOUR BODY | SENDS BLOOD TO YOUR | *HEART, LUNGS AND BRAIN.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Less goes to your fingers, your toes, and yes, your penis.",
+   "cap": "LESS GOES TO YOUR *FINGERS,* | YOUR *TOES,* AND YES, | YOUR *PENIS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And a muscle called the cremaster pulls the testicles up, closer to your body heat.",
+   "cap": "AND A MUSCLE CALLED THE | *CREMASTER* PULLS THE TESTICLES | *UP,* CLOSER TO BODY HEAT.",
+   "pause": 0.45
+  },
+  {
+   "say": "So how much can it shrink in the cold? Guess.",
+   "cap": "SO HOW MUCH CAN IT | SHRINK IN THE COLD? | *GUESS.*",
+   "pause": 2.6
+  },
+  {
+   "say": "Doctors say up to half its usual size.",
+   "cap": "DOCTORS SAY UP TO | *HALF* ITS USUAL SIZE.",
+   "pause": 0.6
+  },
+  {
+   "say": "Half?",
+   "cap": "*HALF?!*",
+   "pause": 0.45
+  },
+  {
+   "say": "Why the drama? Testicles make sperm best about two degrees cooler than your body. Too cold isn't good either.",
+   "cap": "TESTICLES MAKE SPERM BEST | *ABOUT 2°C COOLER* THAN YOUR | BODY. TOO COLD *ISN'T GOOD EITHER.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Stress can do the same thing. Like a cold shower for your nerves.",
+   "cap": "*STRESS* CAN DO THE SAME. | LIKE A COLD SHOWER | FOR YOUR NERVES.",
+   "pause": 0.45
+  },
+  {
+   "say": "Good news: it's temporary. Warm up, and it all comes back in minutes.",
+   "cap": "GOOD NEWS: IT'S *TEMPORARY.* | WARM UP, AND IT ALL COMES | BACK IN *MINUTES.*",
+   "pause": 0.2
+  },
+  {
+   "say": "If it shrinks and stays smaller, see a doctor.",
+   "cap": "IF IT SHRINKS AND *STAYS* | SMALLER, *SEE A DOCTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's not small. It's just cold.",
+   "cap": "IT'S NOT SMALL. | IT'S *JUST COLD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.6,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SHRINKAGE",
+       "IS FAKE?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "thermometer",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "level": 0.2,
+      "color": "blue",
+      "label": "COLD"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "elevator",
+     "x": 820,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_right",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       3,
+       1.6,
+       "up"
+      ]
+     ],
+     "args": {
+      "state": "mid"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 50,
+      "suffix": "%"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ],
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [
+    {
+     "kind": "boy",
+     "x": 820,
+     "s": 2.25,
+     "face": -1,
+     "poses": [
+      [
+       6,
+       0.0,
+       "think"
+      ]
+     ],
+     "at": [
+      6,
+      0.0
+     ],
+     "in": "slide"
+    }
+   ],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 860,
+     "y": 830,
+     "s": 0.85,
+     "slot": "high_right",
+     "at": [
+      6,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "HALF?!"
+      ],
+      "tail": "right"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "thermometer",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "level": 0.62,
+      "color": "blue",
+      "label": "TWINS",
+      "value": "~35°C"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sun",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.0,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "SHRINKAGE",
+       "IS FAKE?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "JUST COLD",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.1,
+     "size": 90,
+     "at": [
+      11,
+      0.5
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHRINKAGE",
+   "*IS REAL*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic (urologist Raevti Bole): when it's cold, muscles contract to tighten the scrotum and pull the testes closer to the body for warmth; the process also affects the penis, which contains similar muscles",
+   "url": "https://health.clevelandclinic.org/can-your-penis-shrink",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "MEL Magazine (urologist Alex Shteynshlyuger): in the cold the body sends more blood to vital organs (heart, lungs, brain) and less to fingers, toes and penis, which can wither to half of its normal flaccid size; optimal sperm production needs a temperature roughly 2 degrees lower",
+   "url": "https://melmagazine.com/?p=10123",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Ro (medically reviewed): when the body is cold, the cremaster muscle pulls the testicles closer to the body to help maintain warmth and protect sperm; cold-related shrinkage is temporary and harmless",
+   "url": "https://ro.co/erectile-dysfunction/what-causes-penis-shrinkage/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Cleveland Clinic: testicles are about two degrees Celsius lower in temperature than the rest of the body; cooler temperatures are better for making sperm",
+   "url": "https://my.clevelandclinic.org/health/body/23964-testicles",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Healthline: testicles can get too cold for good sperm production; cold causes the scrotum and testicles to retreat up toward the body",
+   "url": "https://www.healthline.com/health/cold-testicles-2",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "MEL Magazine (neuroscientist Nicole Prause): psychological stress can have the same effect as a cold shower; once warmed up, everything returns to usual size in minutes",
+   "url": "https://melmagazine.com/?p=100944",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "AOL / Daily Mail (GP Donald Grant): cold can shrink the penis by up to 50%, a passing condition that reverses once the temperature recovers",
+   "url": "https://www.aol.com/winter-penis-could-reduce-sex-155142424.html",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "up to half (two doctors quoted)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "testicles about 2 degrees C cooler"
+  },
+  {
+   "expr": "37-2",
+   "expect": 35,
+   "note": "about 35 C vs 37 C core (not shown)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-04T18:30:00+05:30",
+  "instagram_caption": "Shrinkage is real. Science says so 🥶\n\nWhen you're cold, your body sends blood to your heart, lungs and brain, and less to your fingers, toes and penis. A muscle called the cremaster pulls the testicles up, closer to body heat. Doctors say it can shrink up to half its usual size.\n\nWhy? Testicles make sperm best about 2°C cooler than your body, but too cold isn't good either. Stress can do the same thing. Good news: it's temporary, and comes back in minutes once you warm up. If it shrinks and stays smaller, see a doctor.\n\nIt's not small. It's just cold.\n\nSources: Cleveland Clinic, Ro, Healthline, MEL Magazine.\n\nWho needs to see this before winter?\n\n#docstick #menshealth #bodyfacts #mythbusting #sexeducation",
+  "youtube_title": "Shrinkage Is Real (Here's Why)",
+  "youtube_description": "In the cold, the body sends blood to vital organs and less to the extremities, including the penis, and the cremaster muscle pulls the testicles closer to the body for warmth. Doctors say the penis can temporarily shrink up to half its usual flaccid size. Testicles make sperm best about 2°C below body temperature, but too cold isn't good either. Stress can have the same effect. It's temporary and reverses within minutes of warming up; if shrinkage doesn't reverse, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Penis Shrinkage: Can It Happen? (fetched Dec 22, 2026)\n• Cleveland Clinic, Testicles (fetched Dec 22, 2026)\n• Ro, What causes penis shrinkage? (fetched Dec 22, 2026)\n• Healthline, Cold testicles (fetched Dec 22, 2026)\n• MEL Magazine, A short explanation of shrinkage (fetched Dec 22, 2026)\n• AOL, Winter penis (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #BodyFacts #Shorts"
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "125_shrinkage_is_real",
+ "beats": [
+  {
+   "say": "Shrinkage is real. Science says so.",
+   "cap": "*SHRINKAGE* IS REAL. | SCIENCE SAYS SO.",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SHRINKAGE",
+       "IS FAKE?"
+      ]
+     },
+     "states": {
+      "0+1.6": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "When you're cold, your body sends blood to your heart, lungs and brain.",
+   "cap": "WHEN YOU'RE *COLD,* YOUR BODY | SENDS BLOOD TO YOUR | *HEART, LUNGS AND BRAIN.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "thermometer",
+     "size": 1.0,
+     "args": {
+      "level": 0.2,
+      "color": "blue",
+      "label": "COLD"
+     }
+    }
+   }
+  },
+  {
+   "say": "Less goes to your fingers, your toes, and yes, your penis.",
+   "cap": "LESS GOES TO YOUR *FINGERS,* | YOUR *TOES,* AND YES, | YOUR *PENIS.*"
+  },
+  {
+   "say": "And a muscle called the cremaster pulls the testicles up, closer to your body heat.",
+   "cap": "AND A MUSCLE CALLED THE | *CREMASTER* PULLS THE TESTICLES | *UP,* CLOSER TO BODY HEAT.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "elevator",
+     "slot": "floor_right",
+     "size": 0.9,
+     "states": {
+      "0+1.6": "up"
+     },
+     "args": {
+      "state": "mid"
+     }
+    }
+   }
+  },
+  {
+   "say": "So how much can it shrink in the cold? Guess.",
+   "cap": "SO HOW MUCH CAN IT | SHRINK IN THE COLD? | *GUESS.*",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Doctors say up to half its usual size.",
+   "cap": "DOCTORS SAY UP TO | *HALF* ITS USUAL SIZE.",
+   "pause": 0.6,
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 50,
+     "suffix": "%"
+    }
+   }
+  },
+  {
+   "say": "Half?",
+   "cap": "*HALF?!*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "question": [
+     "HALF?!"
+    ]
+   }
+  },
+  {
+   "say": "Why the drama? Testicles make sperm best about two degrees cooler than your body. Too cold isn't good either.",
+   "cap": "TESTICLES MAKE SPERM BEST | *ABOUT 2°C COOLER* THAN YOUR | BODY. TOO COLD *ISN'T GOOD EITHER.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "thermometer",
+     "size": 1.0,
+     "args": {
+      "level": 0.62,
+      "color": "blue",
+      "label": "TWINS",
+      "value": "~35°C"
+     }
+    }
+   }
+  },
+  {
+   "say": "Stress can do the same thing. Like a cold shower for your nerves.",
+   "cap": "*STRESS* CAN DO THE SAME. | LIKE A COLD SHOWER | FOR YOUR NERVES."
+  },
+  {
+   "say": "Good news: it's temporary. Warm up, and it all comes back in minutes.",
+   "cap": "GOOD NEWS: IT'S *TEMPORARY.* | WARM UP, AND IT ALL COMES | BACK IN *MINUTES.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sun",
+     "size": 1.1
+    }
+   }
+  },
+  {
+   "say": "If it shrinks and stays smaller, see a doctor.",
+   "cap": "IF IT SHRINKS AND *STAYS* | SMALLER, *SEE A DOCTOR.*"
+  },
+  {
+   "say": "It's not small. It's just cold.",
+   "cap": "IT'S NOT SMALL. | IT'S *JUST COLD.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SHRINKAGE",
+       "IS FAKE?"
+      ]
+     },
+     "states": {
+      "0": "crossed"
+     }
+    },
+    "stamp": {
+     "text": "JUST COLD",
+     "slot": "high",
+     "at": "0+0.5",
+     "size": 90,
+     "rot": -0.1
+    },
+    "poses": {
+     "0": "shrug"
+    }
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHRINKAGE",
+   "*IS REAL*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic (urologist Raevti Bole): when it's cold, muscles contract to tighten the scrotum and pull the testes closer to the body for warmth; the process also affects the penis, which contains similar muscles",
+   "url": "https://health.clevelandclinic.org/can-your-penis-shrink",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "MEL Magazine (urologist Alex Shteynshlyuger): in the cold the body sends more blood to vital organs (heart, lungs, brain) and less to fingers, toes and penis, which can wither to half of its normal flaccid size; optimal sperm production needs a temperature roughly 2 degrees lower",
+   "url": "https://melmagazine.com/?p=10123",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Ro (medically reviewed): when the body is cold, the cremaster muscle pulls the testicles closer to the body to help maintain warmth and protect sperm; cold-related shrinkage is temporary and harmless",
+   "url": "https://ro.co/erectile-dysfunction/what-causes-penis-shrinkage/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Cleveland Clinic: testicles are about two degrees Celsius lower in temperature than the rest of the body; cooler temperatures are better for making sperm",
+   "url": "https://my.clevelandclinic.org/health/body/23964-testicles",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Healthline: testicles can get too cold for good sperm production; cold causes the scrotum and testicles to retreat up toward the body",
+   "url": "https://www.healthline.com/health/cold-testicles-2",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "MEL Magazine (neuroscientist Nicole Prause): psychological stress can have the same effect as a cold shower; once warmed up, everything returns to usual size in minutes",
+   "url": "https://melmagazine.com/?p=100944",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "AOL / Daily Mail (GP Donald Grant): cold can shrink the penis by up to 50%, a passing condition that reverses once the temperature recovers",
+   "url": "https://www.aol.com/winter-penis-could-reduce-sex-155142424.html",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "up to half (two doctors quoted)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "testicles about 2 degrees C cooler"
+  },
+  {
+   "expr": "37-2",
+   "expect": 35,
+   "note": "about 35 C vs 37 C core (not shown)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-04T18:30:00+05:30",
+  "instagram_caption": "Shrinkage is real. Science says so 🥶\n\nWhen you're cold, your body sends blood to your heart, lungs and brain, and less to your fingers, toes and penis. A muscle called the cremaster pulls the testicles up, closer to body heat. Doctors say it can shrink up to half its usual size.\n\nWhy? Testicles make sperm best about 2°C cooler than your body, but too cold isn't good either. Stress can do the same thing. Good news: it's temporary, and comes back in minutes once you warm up. If it shrinks and stays smaller, see a doctor.\n\nIt's not small. It's just cold.\n\nSources: Cleveland Clinic, Ro, Healthline, MEL Magazine.\n\nWho needs to see this before winter?\n\n#docstick #menshealth #bodyfacts #mythbusting #sexeducation",
+  "youtube_title": "Shrinkage Is Real (Here's Why)",
+  "youtube_description": "In the cold, the body sends blood to vital organs and less to the extremities, including the penis, and the cremaster muscle pulls the testicles closer to the body for warmth. Doctors say the penis can temporarily shrink up to half its usual flaccid size. Testicles make sperm best about 2°C below body temperature, but too cold isn't good either. Stress can have the same effect. It's temporary and reverses within minutes of warming up; if shrinkage doesn't reverse, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Penis Shrinkage: Can It Happen? (fetched Dec 22, 2026)\n• Cleveland Clinic, Testicles (fetched Dec 22, 2026)\n• Ro, What causes penis shrinkage? (fetched Dec 22, 2026)\n• Healthline, Cold testicles (fetched Dec 22, 2026)\n• MEL Magazine, A short explanation of shrinkage (fetched Dec 22, 2026)\n• AOL, Winter penis (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MensHealth #BodyFacts #Shorts"
+ }
+}

@@ -109,3 +109,5 @@ Everything else about the body
 - 123_dads_pregnancy_symptoms: DONE (idea slot Jan 2).
 
 - 124_pool_pregnancy_myth: DONE (idea slot Jan 3).
+
+- 125_shrinkage_is_real: DONE (idea slot Jan 4).
