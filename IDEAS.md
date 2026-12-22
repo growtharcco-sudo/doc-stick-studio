@@ -105,3 +105,5 @@ Everything else about the body
 - IDEA: diphallia (1 in 5-6 million), couvade syndrome, pool pregnancy myth, shrinkage. Reserved.
 
 - 122_two_penises: DONE (idea slot Jan 1).
+
+- 123_dads_pregnancy_symptoms: DONE (idea slot Jan 2).

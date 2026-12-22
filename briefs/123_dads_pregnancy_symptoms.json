@@ -1,0 +1,213 @@
+{
+ "id": "123_dads_pregnancy_symptoms",
+ "beats": [
+  {
+   "say": "Men can get pregnancy symptoms. Without being pregnant.",
+   "cap": "MEN CAN GET | *PREGNANCY SYMPTOMS.* | WITHOUT BEING PREGNANT.",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "MEN GET",
+       "PREGNANCY",
+       "SYMPTOMS?"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "It's real. It's called couvade syndrome. Or sympathetic pregnancy.",
+   "cap": "IT'S *REAL.* IT'S CALLED | *COUVADE SYNDROME.* | OR SYMPATHETIC PREGNANCY.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "MEN GET",
+       "PREGNANCY",
+       "SYMPTOMS?"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "REAL",
+     "slot": "high",
+     "at": "0+0.2",
+     "size": 110
+    }
+   }
+  },
+  {
+   "say": "While she's pregnant, he gets nausea, weight gain, mood swings, bloating.",
+   "cap": "WHILE SHE'S PREGNANT, HE GETS | *NAUSEA, WEIGHT GAIN,* | MOOD SWINGS, BLOATING."
+  },
+  {
+   "say": "Some even get toothaches.",
+   "cap": "SOME EVEN GET | *TOOTHACHES.*",
+   "show": {
+    "kind": "patient",
+    "person": "boy",
+    "question": [
+     "TOOTH",
+     "ACHES?!"
+    ]
+   }
+  },
+  {
+   "say": "In one study of two hundred sixty seven couples, what share of partners went to a doctor for it? Guess.",
+   "cap": "IN A STUDY OF *267 COUPLES,* | WHAT SHARE OF PARTNERS | WENT TO A DOCTOR? *GUESS.*",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "About twenty percent.",
+   "cap": "ABOUT | *20%.*",
+   "pause": 0.6,
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 20,
+     "suffix": "%"
+    }
+   }
+  },
+  {
+   "say": "And his hormones shift too. In one study, dads with more symptoms had higher prolactin. The milk hormone.",
+   "cap": "HIS *HORMONES* SHIFT TOO. | DADS WITH MORE SYMPTOMS | HAD MORE *PROLACTIN.* | THE *MILK HORMONE.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "PROLACTIN: UP",
+       "TESTOSTERONE:",
+       "DOWN"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "MILK HORMONE",
+     "slot": "high",
+     "at": "0+3.2",
+     "size": 70,
+     "rot": -0.1
+    }
+   }
+  },
+  {
+   "say": "And a bigger drop in testosterone.",
+   "cap": "AND A BIGGER DROP | IN *TESTOSTERONE.*"
+  },
+  {
+   "say": "The good news? It usually stops after the baby is born.",
+   "cap": "THE GOOD NEWS? IT USUALLY | *STOPS* AFTER THE BABY | IS BORN."
+  },
+  {
+   "say": "If it's hitting your mood, talk to a doctor.",
+   "cap": "IF IT'S HITTING YOUR MOOD, | *TALK TO A DOCTOR.*"
+  },
+  {
+   "say": "He's not pregnant. He's just very, very involved.",
+   "cap": "HE'S NOT PREGNANT. | HE'S JUST *VERY, VERY* | *INVOLVED.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "MEN GET",
+       "PREGNANCY",
+       "SYMPTOMS?"
+      ]
+     }
+    },
+    "stamp": {
+     "text": "VERY INVOLVED",
+     "slot": "high",
+     "at": "0+1.0",
+     "size": 70,
+     "rot": -0.1
+    },
+    "poses": {
+     "0": "shrug"
+    }
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "PREGNANT",
+   "*DADS?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: couvade syndrome, or sympathetic pregnancy, is very real and can cause nausea, vomiting, weight gain, fatigue and other symptoms in nonpregnant partners; in an older study of 267 couples in New York City, about 20% of nonpregnant partners sought care for couvade syndrome",
+   "url": "https://health.clevelandclinic.org/couvade-syndrome-sympathetic-pregnancy",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Scientific American: when pregnancy symptoms such as nausea, weight gain, mood swings and bloating occur in men, the condition is called couvade, or sympathetic pregnancy",
+   "url": "https://www.scientificamerican.com/article/why-do-some-men-experienc/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Couvade Syndrome: Origin, Characterization, and Frequency (PMC9565188): somatic symptoms in expecting fathers include weight gain, diarrhea or constipation, toothache and headache",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9565188/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "Storey et al., Evolution and Human Behavior 2000: men with more pregnancy (couvade) symptoms had higher prolactin levels and greater reduction in testosterone",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10785345/",
+   "fetched": "2026-12-22"
+  },
+  {
+   "fact": "City, University of London critical review: symptoms occur particularly in the first and third trimesters, with cessation of symptoms after birth",
+   "url": "https://openaccess.city.ac.uk/id/eprint/2005/6/A_CRITICAL_REVIEW_OF_THE_COUVADE_SYNDROME.pdf",
+   "fetched": "2026-12-22"
+  }
+ ],
+ "math": [
+  {
+   "expr": "267",
+   "expect": 267,
+   "note": "couples in the New York study"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "percent of partners who sought care"
+  },
+  {
+   "expr": "round(267*0.2)",
+   "expect": 53,
+   "note": "about 53 partners"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-02T18:30:00+05:30",
+  "instagram_caption": "Men can get pregnancy symptoms. Without being pregnant 🤢\n\nIt's called couvade syndrome, or sympathetic pregnancy. While she's pregnant, he gets nausea, weight gain, mood swings, bloating, and some even get toothaches. In one study of 267 couples, about 20% of partners went to a doctor for it.\n\nHis hormones shift too: dads with more symptoms had higher prolactin (the milk hormone) and a bigger drop in testosterone. It usually stops after the baby is born. If it's hitting your mood, talk to a doctor.\n\nHe's not pregnant. He's just very, very involved.\n\nSources: Cleveland Clinic, Scientific American, Storey et al. (2000).\n\nDid your dad get cravings too?\n\n#docstick #pregnancy #dadlife #bodyfacts #weirdscience",
+  "youtube_title": "Men Can Get Pregnancy Symptoms (Couvade Syndrome)",
+  "youtube_description": "Couvade syndrome, or sympathetic pregnancy, is when a non-pregnant partner gets pregnancy-like symptoms: nausea, weight gain, mood swings, bloating, even toothaches. In an older study of 267 couples, about 20% of partners sought care for it. Expectant dads' hormones shift too: those with more symptoms had higher prolactin and a bigger drop in testosterone. Symptoms usually stop after the birth. If it affects your mood, talk to a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Couvade Syndrome (fetched Dec 22, 2026)\n• Scientific American, Why do some men experience pregnancy symptoms? (fetched Dec 22, 2026)\n• Couvade Syndrome: Origin, Characterization, and Frequency, PMC9565188 (fetched Dec 22, 2026)\n• Storey et al., Evolution and Human Behavior 2000 (fetched Dec 22, 2026)\n• City, University of London, A critical review of the couvade syndrome (fetched Dec 22, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #DadLife #Shorts"
+ }
+}
