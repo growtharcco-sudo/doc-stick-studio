@@ -1,0 +1,587 @@
+{
+ "id": "128_corpse_keeps_moving",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "A dead body kept moving. For seventeen months.",
+   "cap": "A *DEAD BODY* KEPT MOVING. | FOR *17 MONTHS.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Yes, really.",
+   "cap": "YES, *REALLY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "At a body farm near Sydney, scientist Alyson Wilson set up a time lapse camera,",
+   "cap": "AT A *BODY FARM* NEAR SYDNEY, | SCIENTIST ALYSON WILSON | SET UP A *TIME-LAPSE CAMERA,*",
+   "pause": 0.2
+  },
+  {
+   "say": "pointed at a body donated to science.",
+   "cap": "POINTED AT A BODY | *DONATED TO SCIENCE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "She recorded it for seventeen months.",
+   "cap": "SHE RECORDED IT | FOR *17 MONTHS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The arms started neatly alongside the body.",
+   "cap": "THE ARMS STARTED NEATLY | *ALONGSIDE* THE BODY.",
+   "pause": 0.2
+  },
+  {
+   "say": "Over the months, they moved out to the side.",
+   "cap": "OVER THE MONTHS, | THEY MOVED *OUT TO THE SIDE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Nobody touched it. Scavengers were kept out.",
+   "cap": "*NOBODY* TOUCHED IT. | SCAVENGERS WERE KEPT OUT.",
+   "pause": 0.45
+  },
+  {
+   "say": "The team thinks it's decomposition: as the body mummifies, the ligaments dry out.",
+   "cap": "THE TEAM THINKS IT'S | *DECOMPOSITION:* AS THE BODY | MUMMIFIES, THE *LIGAMENTS* | DRY OUT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Investigators often assume a body is found in the position it died in.",
+   "cap": "INVESTIGATORS OFTEN ASSUME | A BODY IS FOUND IN THE | *POSITION IT DIED IN.*",
+   "pause": 0.2
+  },
+  {
+   "say": "This could stop them making the wrong call.",
+   "cap": "THIS COULD STOP THEM | MAKING *THE WRONG CALL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, dead bodies lie perfectly still? Myth.",
+   "cap": "SO, DEAD BODIES LIE | PERFECTLY STILL? *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Rest in peace? Peace, yes. Rest, not so much.",
+   "cap": "REST IN PEACE? *PEACE, YES.* | REST, *NOT SO MUCH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "DEAD BODIES",
+       "LIE STILL?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "camera",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "flash": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 17,
+      "suffix": " MONTHS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      4,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MONTH",
+      "big": "17"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "skeleton_slab",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       6,
+       0.2,
+       "drift"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "skeleton_slab",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       7,
+       0.0,
+       "out"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOBODY TOUCHED IT",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      7,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bone",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 640,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.5,
+       "look"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "DEAD BODIES",
+       "LIE STILL?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ],
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": [
+      12,
+      2.4
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {
+      "lines": [
+       "REST",
+       "IN PEACE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "DEAD BODIES",
+   "*MOVE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Technology Networks, 'Body Farm Study Shows Corpses Move for Months After Death' (Sep 16, 2019): CQUniversity researcher Alyson Wilson tracked the arm and leg movements of a 'human donor' with a time-lapse camera at AFTER (Australian Facility for Taphonomic Experimental Research) on the outskirts of Sydney; 'The body has been moving for 17 months'; 'We think the movements relate to the process of decomposition, as the body mummifies and the ligaments dry out'; 'This knowledge could be significant in unexplained death investigations.' Reference: Wilson et al., Forensic Science International: Synergy 1 (2019) 204-210.",
+   "url": "https://www.technologynetworks.com/tn/news/body-farm-study-shows-corpses-move-for-months-after-death-323968",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Medical News Today, 'Human bodies can move on their own after death, study finds' (Sep 17, 2019): investigators had a donated body of 'a mature male who died of natural causes'; photos over more than 17 months; the arms were initially placed alongside the body and later shifted to the side; scavengers were kept away; forensic scientists often assume the position in which they find a body is the one the person was in at the time of death; the work could 'help reduce the possibility that forensic investigators will make incorrect deductions about crime scenes'.",
+   "url": "https://www.medicalnewstoday.com/amp/articles/326356",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Lab Manager, 'Time-Lapse Imaging Gives Forensic Scientists a New Perspective on the Movements of Decomposing Bodies': same CQUniversity study at AFTER near Sydney; 17 months of movement; movements thought to relate to decomposition as the body mummifies and ligaments dry out.",
+   "url": "https://www.labmanager.com/time-lapse-imaging-gives-forensic-scientists-a-new-perspective-on-the-movements-of-decomposing-bodies-961",
+   "fetched": "2026-12-23"
+  }
+ ],
+ "math": [
+  {
+   "expr": "17",
+   "expect": 17,
+   "note": "Technology Networks / Lab Manager / MNT: 17 months of recorded movement"
+  },
+  {
+   "expr": "17 > 12",
+   "expect": true,
+   "note": "17 months is more than a year"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-23T07:30:00+05:30",
+  "instagram_caption": "A dead body kept moving. For 17 months. 💀\n\nAt AFTER, a body farm near Sydney, CQUniversity scientist Alyson Wilson pointed a time-lapse camera at a body donated to science and recorded it for 17 months. The arms started alongside the body and ended up out to the side, with nobody touching it and scavengers kept out. The team thinks it's decomposition: as the body mummifies, the ligaments dry out. Investigators often assume a body is found in the position it died in, so this could stop them making the wrong call.\n\nRest in peace? Peace, yes. Rest, not so much.\n\nSources: Technology Networks; Medical News Today; Lab Manager (Wilson et al., Forensic Science International: Synergy, 2019).\n\nWould you donate your body to science after this?\n\n#docstick #bodyfacts #weirdfacts #forensics #creepyfacts",
+  "youtube_title": "Scientists Filmed a Dead Body for 17 Months. It Kept Moving",
+  "youtube_description": "At an Australian body farm, CQUniversity researcher Alyson Wilson recorded a donated body with a time-lapse camera for 17 months and found it kept moving: the arms shifted from alongside the body out to the side, with nobody touching it. The researchers think decomposition is the cause, as the body mummifies and the ligaments dry out, and say it could help investigators avoid wrong conclusions about how a body was found.\n\nEducational only, not medical advice.\n\nSources:\n• Technology Networks, \"Body Farm Study Shows Corpses Move for Months After Death\" (fetched Dec 23, 2026)\n• Medical News Today, \"Human bodies can move on their own after death, study finds\" (fetched Dec 23, 2026)\n• Lab Manager, \"Time-Lapse Imaging Gives Forensic Scientists a New Perspective on the Movements of Decomposing Bodies\" (fetched Dec 23, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #Forensics #Shorts"
+ }
+}

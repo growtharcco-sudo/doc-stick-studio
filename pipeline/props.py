@@ -1698,3 +1698,88 @@ def wallet(c, st):
         c.arc(85, 15, 42, 0, 2 * math.pi); stroke(c, DBROWN, 9)
         c.arc(85, 15, 30, 0, 2 * math.pi); stroke(c, (0.68, 0.48, 0.28), 4)
     c.restore()
+
+
+@prop("skeleton_slab", (-140, -245, 140, 245), "center",
+      "friendly cartoon skeleton lying on its back on a grey stone slab, seen from above (head at the top), arms along "
+      "its sides, a sheet up to the waist (no gore). state 'drift' = both arms slowly swing out away from the body over 2.5 s and stay out")
+def skeleton_slab(c, st):
+    BONE = (0.97, 0.95, 0.88); SHEET = (0.80, 0.88, 0.95)
+    rrect(c, -135, -240, 270, 480, 26); fillstroke(c, (0.72, 0.72, 0.74), INK, 7)
+    rrect(c, -115, -220, 230, 440, 18); stroke(c, (0.62, 0.62, 0.64), 3)
+    k = 0.0
+    if st.state == "drift": k = ease_inout(clamp(st.since / 2.5))
+    elif st.state == "out": k = 1.0
+    # arms (drawn first, under the sheet edge): pivot at the shoulders, swing outward
+    for side in (-1, 1):
+        c.save(); c.translate(side * 52, -105); c.rotate(-side * k * 0.75)
+        c.move_to(0, 0); c.line_to(side * 8, 150); stroke(c, INK, 22); c.move_to(0, 0); c.line_to(side * 8, 150); stroke(c, BONE, 12)
+        c.arc(side * 8, 162, 15, 0, 2 * math.pi); fillstroke(c, BONE, INK, 5)
+        c.restore()
+    # ribcage + spine
+    ellipse(c, 0, -60, 52, 62); fillstroke(c, BONE, INK, 6)
+    for y in (-95, -72, -49, -26):
+        c.move_to(-40, y); c.curve_to(-15, y + 10, 15, y + 10, 40, y); stroke(c, INK, 4)
+    c.move_to(0, -118); c.line_to(0, 10); stroke(c, INK, 5)
+    # skull
+    c.arc(0, -165, 46, 0, 2 * math.pi); fillstroke(c, BONE, INK, 6)
+    for x in (-17, 17): c.arc(x, -170, 11, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    c.move_to(-14, -142); c.line_to(14, -142); stroke(c, INK, 4)
+    for x in (-7, 0, 7): c.move_to(x, -147); c.line_to(x, -137); stroke(c, INK, 3)
+    # sheet from the waist down
+    rrect(c, -100, 15, 200, 200, 20); fillstroke(c, SHEET, INK, 6)
+    for x in (-45, 0, 45): c.move_to(x, 40); c.curve_to(x + 8, 100, x - 8, 150, x, 200); stroke(c, (0.60, 0.70, 0.82), 3)
+    for side in (-1, 1):
+        ellipse(c, side * 35, 222, 20, 14); fillstroke(c, BONE, INK, 5)          # toes peeking out
+
+
+@prop("tampon", (-175, -45, 205, 45), "center",
+      "white tampon lying sideways: a rounded cotton cylinder with a little blue string trailing out to the right (period products). state 'wiggle' = it rocks gently")
+def tampon(c, st):
+    rot = 0.08 * math.sin(st.since * 4) if st.state == "wiggle" else 0
+    c.save(); c.rotate(rot)
+    c.move_to(110, 0); c.curve_to(150, 10, 160, -25, 200, 12); stroke(c, (0.25, 0.45, 0.85), 6)   # string
+    rrect(c, -170, -40, 290, 80, 40); fillstroke(c, WHITE, INK, 7)
+    for x in (-110, -60, -10, 40): c.move_to(x, -30); c.line_to(x + 12, 30); stroke(c, (0.82, 0.82, 0.86), 4)
+    c.restore()
+
+
+@prop("half_brain", (-100, -85, 100, 75), "center",
+      "cartoon brain with only its left half: pink lobes on the left, a dashed grey outline where the right half would be. "
+      "state 'glow' = yellow connection lines pulse across the remaining half (rewiring)")
+def half_brain(c, st):
+    DARK = (0.55, 0.20, 0.30)
+    c.set_dash([12, 10]); c.arc(50, -20, 45, -2.2, 2.2); stroke(c, (0.62, 0.62, 0.64), 5)
+    c.arc(30, 25, 42, -0.6, 2.4); stroke(c, (0.62, 0.62, 0.64), 5); c.set_dash([])
+    c.save(); c.rectangle(-200, -200, 200, 400); c.clip()
+    for (x, y, r) in ((-50, -20, 45), (0, -40, 48), (-30, 25, 42)):
+        c.arc(x, y, r, 0, 2 * math.pi); c.set_source_rgb(*PINK); c.fill()
+    for (x, y, r) in ((-50, -20, 45), (0, -40, 48), (-30, 25, 42)):
+        c.arc(x, y, r, 0, 2 * math.pi); stroke(c, DARK, 5)
+    for (x, y) in ((-50, -25), (-25, 30), (-20, -50)):
+        c.move_to(x - 15, y); c.curve_to(x - 5, y - 12, x + 5, y + 12, x + 15, y); stroke(c, DARK, 4)
+    c.restore()
+    c.move_to(0, -88); c.line_to(0, 66); stroke(c, DARK, 6)
+    if st.state == "glow":
+        a = 0.5 + 0.5 * math.sin(st.since * 6)
+        pts = [(-70, -30), (-35, -60), (-15, -10), (-55, 30), (-20, 40)]
+        c.set_source_rgba(0.99, 0.80, 0.20, 0.4 + 0.6 * a); c.set_line_width(6)
+        for i in range(len(pts)):
+            for j in range(i + 1, len(pts)):
+                c.move_to(*pts[i]); c.line_to(*pts[j])
+        c.stroke()
+        for p in pts: c.arc(p[0], p[1], 7, 0, 2 * math.pi); c.set_source_rgb(0.99, 0.80, 0.20); c.fill()
+
+
+@prop("pill_pack", (-155, -110, 155, 110), "center",
+      "contraceptive pill blister pack, front view: a lilac card with 4 rows of 7 round pills, the first few popped out (empty dimples). Everyday prop, no labels")
+def pill_pack(c, st):
+    rrect(c, -150, -105, 300, 210, 20); fillstroke(c, (0.80, 0.74, 0.92), INK, 7)
+    n = 0
+    for r in range(4):
+        for k in range(7):
+            x = -114 + k * 38; y = -63 + r * 42
+            c.arc(x, y, 14, 0, 2 * math.pi)
+            if n < 5: fillstroke(c, (0.90, 0.88, 0.95), (0.55, 0.50, 0.65), 3)
+            else: fillstroke(c, WHITE, INK, 4)
+            n += 1
