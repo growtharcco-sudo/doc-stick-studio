@@ -1,0 +1,160 @@
+{
+ "id": "130_allergic_to_sperm",
+ "film": "allergy",
+ "beats": [
+  {
+   "say": "Can you be allergic to sperm?",
+   "cap": "CAN YOU BE | *ALLERGIC* TO SPERM?",
+   "pause": 0.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Kind of.",
+   "cap": "KIND OF.",
+   "pause": 0.15
+  },
+  {
+   "say": "But they've got the wrong guy.",
+   "cap": "BUT THEY'VE GOT | THE *WRONG GUY.*",
+   "pause": 0.5
+  },
+  {
+   "say": "It's not the sperm.",
+   "cap": "IT'S *NOT* THE SPERM.",
+   "pause": 0.15,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It's a protein, in the fluid around them.",
+   "cap": "IT'S A *PROTEIN* | IN THE FLUID | AROUND THEM.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your immune system spots it, and panics.",
+   "cap": "YOUR IMMUNE SYSTEM | SPOTS IT, | AND *PANICS.*",
+   "pause": 0.35,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Itching.",
+   "cap": "*ITCHING.*",
+   "pause": 0.25,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Burning.",
+   "cap": "*BURNING.*",
+   "pause": 0.25
+  },
+  {
+   "say": "Hives.",
+   "cap": "*HIVES.*",
+   "pause": 0.35
+  },
+  {
+   "say": "Usually within half an hour.",
+   "cap": "USUALLY WITHIN | *HALF AN HOUR.*",
+   "pause": 0.35
+  },
+  {
+   "say": "Now, the weird part.",
+   "cap": "NOW, THE | *WEIRD PART.*",
+   "pause": 0.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Dogs make a very similar protein.",
+   "cap": "*DOGS* MAKE | A VERY SIMILAR | *PROTEIN.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So if you're allergic to dogs, you might react to both.",
+   "cap": "SO IF YOU'RE | *ALLERGIC TO DOGS,* | YOU MIGHT REACT | TO *BOTH.*",
+   "pause": 0.55,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It often gets mistaken for an infection.",
+   "cap": "IT OFTEN GETS MISTAKEN | FOR AN *INFECTION.*",
+   "pause": 0.25,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "If it keeps happening, get it checked.",
+   "cap": "IF IT KEEPS HAPPENING, | *GET IT CHECKED.*",
+   "pause": 0.35
+  },
+  {
+   "say": "And remember. It's not him.",
+   "cap": "AND REMEMBER. | IT'S *NOT HIM.*",
+   "pause": 0.35,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It's his protein.",
+   "cap": "IT'S HIS *PROTEIN.*",
+   "pause": 0.8
+  }
+ ],
+ "cover": {
+  "big": [
+   "ALLERGIC",
+   "*TO SPERM?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: rare allergic reaction to proteins in semen, typically not the sperm; itching, redness, swelling, burning, hives; typically begins within 30 minutes; often mistaken for infections; anaphylaxis needs immediate medical attention",
+   "url": "https://my.clevelandclinic.org/health/diseases/25024-semen-allergy",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "ScienceAlert: main allergen appears to be PSA; Can f 5 in dog dander is structurally similar, so women allergic to dogs may also react to semen; often misdiagnosed as infections",
+   "url": "https://www.sciencealert.com/semen-allergies-arent-rare-after-all-and-yes-men-have-them-too",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Basagana et al., J Allergy Clin Immunol 2008: IgE cross-reactivity among proteins from dog dander and human PSA demonstrated",
+   "url": "https://docta.ucm.es/entities/publication/bf2ea9e1-58ee-45df-a867-4bf91d5bdee9",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Mt Sinai J Med 2011 review: believed to affect up to 40,000 women in the United States",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21913207/",
+   "fetched": "2026-12-23"
+  }
+ ],
+ "math": [
+  {
+   "expr": "60/2",
+   "expect": 30,
+   "note": "half an hour is 30 minutes, shown on the clock"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-25T18:30:00+05:30",
+  "instagram_caption": "Can you be allergic to sperm? Kind of, but they've got the wrong guy 🕵️\n\nIt's usually not the sperm. It's a protein in the fluid around them. Your immune system spots it and panics: itching, burning, hives, usually within half an hour.\n\nThe weird part: dogs make a very similar protein. So some people who are allergic to dogs react to both.\n\nIt's rare, and it often gets mistaken for an infection. If it keeps happening, see a doctor. Trouble breathing, a swollen throat or fainting is an emergency.\n\nSources: Cleveland Clinic, ScienceAlert, J Allergy Clin Immunol, Mt Sinai J Med.\n\nWho do you know that's allergic to dogs?\n\n#docstick #sexeducation #allergies #bodyfacts #womenshealth",
+  "youtube_title": "Can You Be Allergic to Sperm?",
+  "youtube_description": "Semen allergy is real but rare. The trigger is usually not the sperm but a protein in the fluid around them. Symptoms like itching, burning and hives usually start within 30 minutes. Dogs make a very similar protein, so some people with a dog allergy may react to both. It is often mistaken for an infection, so see a doctor if it keeps happening. Trouble breathing, a swollen throat or fainting is an emergency.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Semen allergy (fetched Dec 23, 2026)\n• ScienceAlert, Semen allergies (fetched Dec 23, 2026)\n• Basagaña et al. 2008, Cross-reactivity with dog dander (fetched Dec 23, 2026)\n• Mt Sinai J Med 2011, Seminal plasma hypersensitivity review (fetched Dec 23, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Allergy #Shorts"
+ }
+}
