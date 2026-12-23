@@ -128,3 +128,5 @@ Everything else about the body
 - [x] (133) Sex before sport myth: Zavorsky 2022, 9 studies, 133 people, 99% men (evening Dec 24)
 
 - 135_dna_of_every_man_myth: DONE (idea slot Jan 2 18:30 IST). PLOS ONE 2012, 37 of 59 women, most likely source is a son.
+
+- 136_200_million_race: DONE (film "race", idea slot Dec 29 18:30 IST; 123 moved to Jan 3). Sperm journey as a survival video game. Reusable in films/race.py: mini, hero, hud, tunnel, boss, 8-bit sounds.

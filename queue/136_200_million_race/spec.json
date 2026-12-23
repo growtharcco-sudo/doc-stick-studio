@@ -1,0 +1,237 @@
+{
+ "id": "136_200_million_race",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Two hundred million entered.",
+   "cap": "*200 MILLION* ENTERED.",
+   "pause": 0.2
+  },
+  {
+   "say": "Only you came out.",
+   "cap": "ONLY *YOU* CAME OUT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Level one: acid.",
+   "cap": "LEVEL ONE: *ACID.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Ninety nine percent get wiped out, or just leak back out.",
+   "cap": "*99%* GET WIPED OUT, | OR JUST *LEAK | BACK OUT.*",
+   "pause": 0.35
+  },
+  {
+   "say": "Level two: a wall of sticky mucus.",
+   "cap": "LEVEL TWO: A WALL | OF *STICKY MUCUS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Half get stuck.",
+   "cap": "*HALF* GET STUCK.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then, the boss. Her immune system thinks you're an invader.",
+   "cap": "THEN, *THE BOSS.* | HER IMMUNE SYSTEM | THINKS YOU'RE | AN *INVADER.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Almost nobody makes it.",
+   "cap": "ALMOST *NOBODY* | MAKES IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Now pick a tube. Left, or right?",
+   "cap": "NOW *PICK A TUBE.* | LEFT, OR RIGHT?",
+   "pause": 0.4
+  },
+  {
+   "say": "One has no egg. Half choose wrong.",
+   "cap": "ONE HAS *NO EGG.* | HALF CHOOSE *WRONG.*",
+   "pause": 0.4
+  },
+  {
+   "say": "About two hundred reach the egg.",
+   "cap": "ABOUT *200* | REACH THE EGG.",
+   "pause": 0.3
+  },
+  {
+   "say": "One gets in.",
+   "cap": "*ONE* GETS IN.",
+   "pause": 0.6
+  },
+  {
+   "say": "And that was you!",
+   "cap": "AND THAT WAS *YOU!*",
+   "pause": 0.35
+  },
+  {
+   "say": "Well, half of you. The other half was the egg.",
+   "cap": "WELL, *HALF* OF YOU. | THE OTHER HALF | WAS *THE EGG.*",
+   "pause": 0.35
+  },
+  {
+   "say": "So you beat two hundred million rivals,",
+   "cap": "SO YOU BEAT | *200 MILLION* RIVALS,",
+   "pause": 0.2
+  },
+  {
+   "say": "and now you can't beat the snooze button.",
+   "cap": "AND NOW YOU CAN'T BEAT | THE *SNOOZE BUTTON.*",
+   "pause": 0.9
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 14,
+   "end": 16,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 16,
+   "end": 18,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      16,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "YOU BEAT",
+   "*200 MILLION*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Gizmodo: about 200 million sperm per ejaculation, about 2 million make it into the cervix, about 1 million into the uterus; about 5,000 enter the uterotubal junction; acid, flowback, mucus and white blood cells take the rest",
+   "url": "https://gizmodo.com/what-happens-to-sperm-once-theyre-inside-a-woman-1716992251",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Gizmodo Australia: only about 200 reach the egg",
+   "url": "https://gizmodo.com.au/?p=888923",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "The Conversation: sperm must escape the acids of the vagina, penetrate thick cervical mucus, and are attacked in the uterus by white blood cells",
+   "url": "https://theconversation.com/how-we-solved-the-mystery-of-the-human-sperm-tail-and-what-it-could-mean-for-the-future-of-ivf-113695",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Columbia University, Go Ask Alice: only one fallopian tube has a fertile egg available at a given time",
+   "url": "https://goaskalice.columbia.edu/answered-questions/why-does-it-take-millions-sperm-fertilize-egg",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Cambridge University Press: a race that only one cell can win out of the ~200 million that started it",
+   "url": "https://cambridge.org/core/product/identifier/9781108935593%23CT-BP-5/type/BOOK_PART",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round((1-2000000/200000000)*100)",
+   "expect": 99,
+   "note": "2 million of 200 million reach the cervix, 99 percent lost"
+  },
+  {
+   "expr": "1000000/2000000",
+   "expect": 0.5,
+   "note": "half make it into the uterus"
+  },
+  {
+   "expr": "5000/10000",
+   "expect": 0.5,
+   "note": "half take the wrong tube"
+  },
+  {
+   "expr": "200",
+   "expect": 200,
+   "note": "about 200 reach the egg"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-29T18:30:00+05:30",
+  "instagram_caption": "200 million entered. Only you came out. 🎮\n\nLevel 1 is acid: about 99% of sperm are wiped out or leak back out. Level 2 is sticky mucus, where about half get stuck. Then white blood cells attack, and there are two tubes, but usually only one has an egg. About 200 reach it, and one gets in. These are rough estimates, and they vary a lot from person to person.\n\nThe winner was half of you. The other half was the egg, and she doesn't just sit there: she sends out chemical signals that attract sperm.\n\nSources: Gizmodo; The Conversation; Columbia University; Cambridge University Press.\n\nWhich level would have got you?\n\n#docstick #sexeducation #biology #bodyfacts #sciencefacts",
+  "youtube_title": "You Beat 200 Million Rivals Before You Were Born",
+  "youtube_description": "The sperm's journey, played as a survival video game. About 200 million start, roughly 2 million make it past the vagina's acid and into the cervix, about 1 million reach the uterus, white blood cells attack, and about 200 reach the egg. One gets in. These are rough estimates and vary from person to person.\n\nEducational only, not medical advice.\n\nSources:\n• Gizmodo, \"What Happens to Sperm Once They're Inside a Woman?\" (fetched Dec 24, 2026)\n• The Conversation, how we solved the mystery of the human sperm tail (fetched Dec 24, 2026)\n• Columbia University, Go Ask Alice, why does it take millions of sperm (fetched Dec 24, 2026)\n• Cambridge University Press, book chapter on the sperm race (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Biology #Shorts"
+ },
+ "film": "race"
+}
