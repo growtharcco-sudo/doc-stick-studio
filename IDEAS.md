@@ -132,3 +132,5 @@ Everything else about the body
 - 136_200_million_race: DONE (film "race", idea slot Dec 29 18:30 IST; 123 moved to Jan 3). Sperm journey as a survival video game. Reusable in films/race.py: mini, hero, hud, tunnel, boss, 8-bit sounds.
 
 - 137_moon_before_clitoris: DONE (film "iceberg", idea slot Dec 30 18:30 IST; 124 moved to Jan 4). Reusable in films/iceberg.py: astronaut, lander, earth, moon_ground, sub, speech, sketch.
+
+- 138_clingiest_boyfriend: DONE (film "angler", idea slot 2026-12-31 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-05). Reusable in films/angler.py: lady, guy, twins, dark, halo, tag, brush.

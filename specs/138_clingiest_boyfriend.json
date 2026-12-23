@@ -1,0 +1,210 @@
+{
+ "id": "138_clingiest_boyfriend",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Her boyfriend turned into a pair of testicles.",
+   "cap": "HER *BOYFRIEND* TURNED | INTO A PAIR | OF *TESTICLES.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Not a joke. She's an anglerfish.",
+   "cap": "NOT A JOKE. | SHE'S AN *ANGLERFISH.*",
+   "pause": 0.35
+  },
+  {
+   "say": "This is him. Tiny.",
+   "cap": "THIS IS HIM. | *TINY.*",
+   "pause": 0.25
+  },
+  {
+   "say": "In some species, she's sixty times longer.",
+   "cap": "IN SOME SPECIES, SHE'S | *60 TIMES* LONGER.",
+   "pause": 0.45
+  },
+  {
+   "say": "In total darkness, he follows her smell.",
+   "cap": "IN TOTAL DARKNESS, | HE FOLLOWS *HER SMELL.*",
+   "pause": 0.25
+  },
+  {
+   "say": "He finds her. He bites her.",
+   "cap": "HE FINDS HER. | HE *BITES* HER.",
+   "pause": 0.35
+  },
+  {
+   "say": "And he never lets go.",
+   "cap": "AND HE *NEVER | LETS GO.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Slowly, their skin fuses.",
+   "cap": "SLOWLY, THEIR | *SKIN FUSES.*",
+   "pause": 0.25
+  },
+  {
+   "say": "Even their blood joins up.",
+   "cap": "EVEN THEIR *BLOOD* | JOINS UP.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then his eyes go. His fins go. Most of his organs go.",
+   "cap": "THEN HIS *EYES* GO. | HIS *FINS* GO. | MOST OF HIS *ORGANS* GO.",
+   "pause": 0.3
+  },
+  {
+   "say": "What's left? Basically, his testicles.",
+   "cap": "WHAT'S LEFT? | BASICALLY, | *HIS TESTICLES.*",
+   "pause": 0.7
+  },
+  {
+   "say": "And she can carry up to eight of these guys.",
+   "cap": "AND SHE CAN CARRY | UP TO *EIGHT* | OF THESE GUYS.",
+   "pause": 0.45
+  },
+  {
+   "say": "Meanwhile, your guy is scared to leave a toothbrush at your place.",
+   "cap": "MEANWHILE, YOUR GUY | IS SCARED TO LEAVE | A *TOOTHBRUSH* | AT YOUR PLACE.",
+   "pause": 1.0
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HER BOYFRIEND",
+   "*IS WHAT?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "University of Washington: females may be more than 60 times the length and about half a million times as heavy as the males in the most extreme cases; the male becomes entirely dependent on the female for nutrients",
+   "url": "https://www.washington.edu/news/2020/07/30/deep-sea-anglerfishes-have-evolved-a-new-type-of-immune-system/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Natural History Museum, London: he sniffs out his future mate in the dark; a female was once caught with eight males attached",
+   "url": "https://www.nhm.ac.uk/discover/bizarre-love-life-of-the-anglerfish.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Live Science: latches on permanently, fuses his circulatory system with hers, eyes, fins and most internal organs degenerate",
+   "url": "https://www.livescience.com/anglerfish-fusion-sex-immune-system.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "University of Texas Marine Science Institute: his eyes and organs deteriorate so all that's left are his sperm-filled testes",
+   "url": "https://utmsi.utexas.edu/?p=4953",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "National Geographic: some females have more than one male attached, the known record is eight",
+   "url": "https://www.nationalgeographic.com/magazine/article/basic-instincts-ceratioid-anglerfish",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "60",
+   "expect": 60,
+   "note": "times longer, most extreme species (UW)"
+  },
+  {
+   "expr": "8",
+   "expect": 8,
+   "note": "record number of males on one female (NHM, NatGeo)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "testes"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-31T18:30:00+05:30",
+  "instagram_caption": "Her boyfriend turned into a pair of testicles 💘\n\nIn some deep-sea anglerfish, the tiny male sniffs out a female in total darkness, bites her and never lets go. Their skin fuses and their blood joins up, so she feeds him for life. His eyes, fins and most of his organs waste away, until he's little more than a pair of testes that supply her with sperm. One female was found carrying eight males. Not every anglerfish species does this, but the ones that do really commit.\n\nMeanwhile, your guy is scared to leave a toothbrush at your place.\n\nSources: University of Washington; Natural History Museum; Live Science; University of Texas; National Geographic.\n\nWho's the clingiest person you know?\n\n#docstick #weirdfacts #anglerfish #relationshipmemes #sciencefacts",
+  "youtube_title": "The Clingiest Boyfriend on Earth",
+  "youtube_description": "In some deep-sea anglerfish species, the tiny male bites a female and never lets go. Their skin and blood vessels fuse, his eyes, fins and most of his organs waste away, and he ends up as little more than a pair of testes attached to her body. One female was found with eight males attached.\n\nEducational only, not medical advice.\n\nSources:\n• University of Washington, deep-sea anglerfishes have evolved a new type of immune system (fetched Dec 24, 2026)\n• Natural History Museum, \"Bizarre love life of the anglerfish\" (fetched Dec 24, 2026)\n• Live Science, anglerfish fusion and the immune system (fetched Dec 24, 2026)\n• University of Texas Marine Science Institute, \"A Never-Ending Love Bite\" (fetched Dec 24, 2026)\n• National Geographic, Ceratioid anglerfish (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Anglerfish #WeirdFacts #Shorts"
+ },
+ "film": "angler"
+}
