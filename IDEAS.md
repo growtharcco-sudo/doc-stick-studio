@@ -87,11 +87,11 @@ Everything else about the body
 - 111_gay_son_wrong_question: DONE (idea slot Dec 25). Meme flip: no gay gene + older brother effect, guess format.
 
 - 112_anal_pregnancy_myth: DONE (idea slot Dec 26).
-- 113_swallow_pregnancy_myth: DONE (idea slot Dec 27).
+- 113_swallow_pregnancy_myth: DONE (idea slot Jan 8).
 - IDEA (Samrit): everyone is a little inbred (ancestor math) - reserved.
 - IDEA (Samrit): Genghis Khan descendants (Y-chromosome 0.5
 - 112_anal_pregnancy_myth: DONE (idea slot Dec 26).
-- 113_swallow_pregnancy_myth: DONE (idea slot Dec 27).
+- 113_swallow_pregnancy_myth: DONE (idea slot Jan 8).
 - 114_everyone_inbred: DONE (idea slot Dec 28).
 - 115_genghis_khan_descendants: DONE (idea slot Dec 29).
 - [x] (116) Mites live on your face: Demodex 0.3 mm, mate at night, 100% of adults 18+ (Thoemmes 2014), Reading 2022 (morning Dec 21)
@@ -114,7 +114,7 @@ Everything else about the body
 
 - 126_stuck_together: DONE (idea slot Dec 23, swapped with 101 which moved to Jan 5). MOTION TEST: hand-animated film (pipeline/films/stuck.py, toon 3D in pipeline/three.py). Compare views and watch time with normal idea-slot Reels before using this style again. Scheduled runs keep using kit.py.
 - 130_allergic_to_sperm: DONE (idea slot Dec 25; 111 moved to Dec 26, 112 to Jan 7). Third motion-style test (pipeline/films/allergy.py).
-- IDEA: can sex kill you. Reserved for the idea slot.
+- DONE: can sex kill you = 131_can_sex_kill_you (film "reaper", idea slot, Dec 27 18:30 IST; 113 moved to Jan 8).
 
 - 127_post_nut_clarity: DONE (idea slot Dec 24, swapped with 102_sex_vs_nasal_spray which moved to Jan 6). Second motion-style test (pipeline/films/clarity.py).
 - [x] (128) Corpses move: CQUniversity time-lapse of a donated body at AFTER, arms moved out to the side over 17 months (morning Dec 23)

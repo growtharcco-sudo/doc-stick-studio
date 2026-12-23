@@ -1,0 +1,227 @@
+{
+ "id": "131_can_sex_kill_you",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Can sex kill you?",
+   "cap": "CAN SEX | *KILL YOU?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Technically, yes.",
+   "cap": "TECHNICALLY, | *YES.*",
+   "pause": 0.35
+  },
+  {
+   "say": "But Death is having a very slow night.",
+   "cap": "BUT DEATH IS HAVING | A VERY *SLOW NIGHT.*",
+   "pause": 0.5
+  },
+  {
+   "say": "British researchers checked almost seven thousand sudden heart deaths.",
+   "cap": "BRITISH RESEARCHERS | CHECKED ALMOST *7,000* | SUDDEN HEART DEATHS.",
+   "pause": 0.15
+  },
+  {
+   "say": "How many happened during sex, or right after?",
+   "cap": "HOW MANY HAPPENED | *DURING SEX,* | OR RIGHT AFTER?",
+   "pause": 0.45
+  },
+  {
+   "say": "Seventeen.",
+   "cap": "*SEVENTEEN.*",
+   "pause": 0.8
+  },
+  {
+   "say": "For your heart, it's like climbing two flights of stairs.",
+   "cap": "FOR YOUR HEART, IT'S | LIKE CLIMBING *TWO | FLIGHTS OF STAIRS.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Now, the juicy part.",
+   "cap": "NOW, THE | *JUICY PART.*",
+   "pause": 0.3
+  },
+  {
+   "say": "In older studies, three out of four people who died during sex",
+   "cap": "IN OLDER STUDIES, | *3 OUT OF 4* WHO | DIED DURING SEX",
+   "pause": 0.1
+  },
+  {
+   "say": "were cheating.",
+   "cap": "WERE *CHEATING.*",
+   "pause": 0.8
+  },
+  {
+   "say": "Chest pain on the stairs?",
+   "cap": "CHEST PAIN | ON THE STAIRS?",
+   "pause": 0.15
+  },
+  {
+   "say": "See a doctor first.",
+   "cap": "*SEE A DOCTOR* FIRST.",
+   "pause": 0.45
+  },
+  {
+   "say": "So, the most dangerous bedroom?",
+   "cap": "SO, THE MOST | *DANGEROUS* BEDROOM?",
+   "pause": 0.3
+  },
+  {
+   "say": "Somebody else's.",
+   "cap": "*SOMEBODY ELSE'S.*",
+   "pause": 0.9
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 14,
+   "end": 16,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      14,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "CAN SEX",
+   "*KILL YOU?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "TCTMD on Finocchiaro et al., JAMA Cardiology 2022 (St George's, University of London): among 6,847 sudden cardiac death cases, 17 (0.2 percent) died during or within 1 hour after sex",
+   "url": "https://www.tctmd.com/news/young-people-cardiac-conditions-rarely-die-sex",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Global News on the American Heart Association 2012 scientific statement: 34 of 5,559 sudden deaths occurred during sex; 82 to 93 percent were men and 75 percent were engaging in extramarital sexual activity, mostly after excessive food and alcohol",
+   "url": "https://globalnews.ca/news/218291/most-men-who-die-during-sex-are-cheating-study/",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "BlackDoctor / AHA spokeswoman Dr. Nieca Goldberg: the aerobic activity associated with sex is equivalent to climbing two flights of stairs",
+   "url": "https://blackdoctor.org/can-sex-really-trigger-cardiac-arrest/2/",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Men's Health Network: for those who get angina while walking or climbing stairs, talk to your doctor about whether sex is safe",
+   "url": "https://tamh.menshealthnetwork.org/?p=4552",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Harvard Health: sex roughly triples heart attack risk, but only from about 1 to 3 in a million per hour for a fit 50 year old",
+   "url": "https://www.health.harvard.edu/blog/oh-please-not-the-sex-causes-heart-attack-story-again-201103242027",
+   "fetched": "2026-12-23"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(17/6847*100, 1)",
+   "expect": 0.2,
+   "note": "17 of 6,847 is 0.2 percent"
+  },
+  {
+   "expr": "6847",
+   "expect": 6847,
+   "note": "sudden cardiac death cases, almost 7,000"
+  },
+  {
+   "expr": "75/100",
+   "expect": 0.75,
+   "note": "75 percent is 3 in 4"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "flights of stairs"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-27T18:30:00+05:30",
+  "instagram_caption": "Can sex kill you? Technically, yes. But Death is having a very slow night 💀\n\nBritish researchers checked 6,847 sudden heart deaths. Only 17 happened during sex or within an hour after. For your heart, it's about the same as climbing two flights of stairs.\n\nThe juicy part: in older studies reviewed by the American Heart Association, 3 out of 4 people who died during sex were cheating. Most were men, often after a lot of food and alcohol, so cheating itself may not be the cause.\n\nChest pain when you climb stairs? See a doctor first. Sudden chest pain is an emergency.\n\nSources: JAMA Cardiology 2022, American Heart Association, Harvard Health.\n\nHow many did you guess before the number came up?\n\n#docstick #sexeducation #hearthealth #bodyfacts #mythbusting",
+  "youtube_title": "Can Sex Kill You?",
+  "youtube_description": "Technically yes, but it is very rare. A 2022 study of 6,847 sudden cardiac deaths found just 17 during sex or within an hour after. For the heart, sex is about as demanding as climbing two flights of stairs. In older autopsy studies reviewed by the American Heart Association, about 75% of people who died during sex were having an affair, often after heavy food and alcohol, so cheating itself may not be the cause. Chest pain on the stairs? See a doctor first. Sudden chest pain is an emergency.\n\nEducational only, not medical advice.\n\nSources:\n• TCTMD on JAMA Cardiology 2022 (fetched Dec 23, 2026)\n• Global News on the American Heart Association statement (fetched Dec 23, 2026)\n• BlackDoctor, AHA spokeswoman on sex and stairs (fetched Dec 23, 2026)\n• Men's Health Network, two flights of stairs (fetched Dec 23, 2026)\n• Harvard Health, sex and heart attack risk (fetched Dec 23, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #HeartHealth #Shorts"
+ },
+ "film": "reaper"
+}
