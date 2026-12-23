@@ -1,0 +1,211 @@
+{
+ "id": "137_moon_before_clitoris",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In nineteen sixty nine, we landed on the moon.",
+   "cap": "IN *1969,* WE LANDED | ON *THE MOON.*",
+   "pause": 0.25
+  },
+  {
+   "say": "But textbooks still had the clitoris wrong.",
+   "cap": "BUT TEXTBOOKS STILL HAD | THE *CLITORIS* WRONG.",
+   "pause": 0.45
+  },
+  {
+   "say": "Many showed just this tiny bit.",
+   "cap": "MANY SHOWED JUST | THIS *TINY BIT.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Turns out, it's an iceberg.",
+   "cap": "TURNS OUT, IT'S | AN *ICEBERG.*",
+   "pause": 0.5
+  },
+  {
+   "say": "About ninety percent of it is hidden inside.",
+   "cap": "ABOUT *90%* OF IT | IS HIDDEN INSIDE.",
+   "pause": 0.3
+  },
+  {
+   "say": "The whole thing is around ten centimeters.",
+   "cap": "THE WHOLE THING IS | AROUND *10 CENTIMETERS.*",
+   "pause": 0.4
+  },
+  {
+   "say": "And here's the crazy part.",
+   "cap": "AND HERE'S THE | *CRAZY PART.*",
+   "pause": 0.2
+  },
+  {
+   "say": "A German scientist drew it properly back in eighteen forty four.",
+   "cap": "A GERMAN SCIENTIST | DREW IT PROPERLY | BACK IN *1844.*",
+   "pause": 0.25
+  },
+  {
+   "say": "Then in the nineteen forties, a famous anatomy book erased it.",
+   "cap": "THEN IN THE *1940s,* | A FAMOUS ANATOMY BOOK | *ERASED IT.*",
+   "pause": 0.55
+  },
+  {
+   "say": "In nineteen ninety eight, surgeon Helen O'Connell put it back on the map.",
+   "cap": "IN *1998,* SURGEON | HELEN O'CONNELL | PUT IT BACK | *ON THE MAP.*",
+   "pause": 0.5
+  },
+  {
+   "say": "The moon is three hundred and eighty four thousand kilometers away.",
+   "cap": "THE MOON IS | *384,000 KILOMETERS* | AWAY.",
+   "pause": 0.25
+  },
+  {
+   "say": "And we found that first.",
+   "cap": "AND WE FOUND | *THAT FIRST.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "MOON: 1969",
+   "*THIS: 1998*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Scientific American: around 90 percent of the clitoris's bulk lies beneath the surface; O'Connell compared it to an iceberg",
+   "url": "https://www.scientificamerican.com/article/the-clitoris-uncovered-an-intimate-history/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Clinical Anatomy 2015 (PubMed): external glans and hood, internal body, root, crura and bulbs; overall size is 9-11 cm",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25727497/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Psychology Today: the 1948 edition of Gray's Anatomy has no clitoris at all; Kobelt gave a comprehensive and accurate description in 1844",
+   "url": "https://www.psychologytoday.com/us/blog/contemporary-psychoanalysis-in-action/201309/female-sexual-pleasure",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "O'Connell et al., Anatomy of the Clitoris, J Urol 2005: Kobelt's work provides a most comprehensive and accurate description; textbooks omit or lack detail",
+   "url": "https://edisciplinas.usp.br/mod/resource/view.php?id=2471509",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NASA Space Place: the Moon is an average of 384,400 km away",
+   "url": "https://spaceplace.nasa.gov/s/moon-distance",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "HuffPost: up until 1998 the world was trusting an inaccurate map; in 1998 O'Connell published her findings",
+   "url": "https://projects.huffingtonpost.com/projects/cliteracy/embed/anatomy",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "The Nation: missing from the 1947 25th edition of Gray's Anatomy",
+   "url": "https://www.thenation.com/article/archive/sexuality-feminism-reproductive-rights-bad-sex/",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1998-1969",
+   "expect": 29,
+   "note": "years between the moon landing and O'Connell's 1998 paper"
+  },
+  {
+   "expr": "90",
+   "expect": 90,
+   "note": "percent internal"
+  },
+  {
+   "expr": "(9+11)/2",
+   "expect": 10,
+   "note": "9 to 11 cm, around 10"
+  },
+  {
+   "expr": "round(384400,-3)",
+   "expect": 384000,
+   "note": "average Earth to moon distance in km, rounded"
+  },
+  {
+   "expr": "1969-1844",
+   "expect": 125,
+   "note": "Kobelt drew it 125 years before the moon landing"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-30T18:30:00+05:30",
+  "instagram_caption": "We landed on the moon before textbooks got the clitoris right. 🌕\n\nMany showed only the small visible part, or skipped it. But about 90% of it is internal, and the whole thing is around 9 to 11 cm. German anatomist Georg Kobelt described it accurately back in 1844. Then the label vanished from a 1940s edition of Gray's Anatomy. In 1998, Australian urologist Helen O'Connell published the detailed anatomy that put it back on the map. She even compared it to an iceberg.\n\nThe moon is about 384,000 km away. And we found that first.\n\nSources: Scientific American; Clinical Anatomy 2015; Journal of Urology 2005; Psychology Today; HuffPost.\n\nDid your school ever teach you this?\n\n#docstick #sexeducation #womenshealth #anatomy #historyfacts",
+  "youtube_title": "We Landed on the Moon Before Textbooks Got This Right",
+  "youtube_description": "Most of the clitoris is hidden: about 90 percent is internal, and the whole structure is around 9 to 11 cm. Georg Kobelt described it accurately in 1844, it disappeared from a 1940s edition of Gray's Anatomy, and urologist Helen O'Connell published its detailed anatomy in 1998, 29 years after the moon landing.\n\nEducational only, not medical advice.\n\nSources:\n• Scientific American, \"The Clitoris, Uncovered: An Intimate History\" (fetched Dec 24, 2026)\n• Clinical Anatomy (2015), anatomy of the clitoris and the female sexual response (fetched Dec 24, 2026)\n• Journal of Urology (2005), \"Anatomy of the Clitoris\" (fetched Dec 24, 2026)\n• Psychology Today, on Gray's Anatomy and Kobelt (fetched Dec 24, 2026)\n• HuffPost, Cliteracy (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ },
+ "film": "iceberg"
+}
