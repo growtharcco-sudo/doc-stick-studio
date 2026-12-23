@@ -121,3 +121,5 @@ Everything else about the body
 - [x] (129) Lost tampon myth: NHS inform, Cleveland Clinic (3 or 4 inches, dead end), healthdirect (cervix tiny opening) (evening Dec 23)
 
 - 134_toilet_seat_std: DONE (film "trial", idea slot Dec 28 18:30 IST; idea-slot Reels from Dec 28 on all moved one day later). Reusable in films/trial.py: toilet, germ, roll, court.
+
+- 4-A-DAY TEST (Samrit, Dec 24): extra 03:30 IST slot Dec 25 to Jan 1 from finished idea Reels; compare views with the other slots, then keep or stop.

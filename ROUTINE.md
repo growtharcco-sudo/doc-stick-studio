@@ -14,6 +14,7 @@ when he sends one in chat; the daily run never fills or touches the `idea` slot:
 | `evening` | today 23:30 | 6 PM London, 1 PM New York |
 | `morning` | tomorrow 07:30 | 9 PM New York the evening before, morning in India |
 | `idea` | 18:30 (made in chat, NOT by the daily run) | Samrit's own topic ideas: India evening, UK lunch |
+| `idea` (test) | 03:30, Dec 25 to Jan 1 only (from finished chat Reels, NOT by the daily run) | 4-a-day test: 5 PM New York, 10 PM London |
 
 ## 1. Pick the topic
 - One surprising, TRUE fact about the body per Reel, with a bizarre hook that makes people stop scrolling
