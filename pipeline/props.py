@@ -1783,3 +1783,37 @@ def pill_pack(c, st):
             if n < 5: fillstroke(c, (0.90, 0.88, 0.95), (0.55, 0.50, 0.65), 3)
             else: fillstroke(c, WHITE, INK, 4)
             n += 1
+
+
+@prop("heart_backpack", (-190, -210, 215, 200), "center",
+      "grey backpack with two tubes, a blinking green light and a beating heart badge (portable driver of an artificial heart)")
+def heart_backpack(c, st):
+    k = 1 + 0.10 * max(0.0, math.sin(st.t * 7)) ** 3
+    for d in (0, 34):
+        c.move_to(120, 40 + d); c.curve_to(200, 40 + d, 170 + d * 0.6, -120, 185 + d * 0.5, -180); stroke(c, INK, 20)
+        c.move_to(120, 40 + d); c.curve_to(200, 40 + d, 170 + d * 0.6, -120, 185 + d * 0.5, -180); stroke(c, (0.75, 0.85, 0.92), 10)
+    c.arc(0, -165, 38, math.pi, 2 * math.pi); stroke(c, INK, 16)
+    rrect(c, -140, -165, 280, 350, 70); fillstroke(c, (0.55, 0.58, 0.64), INK, 8)
+    rrect(c, -108, 30, 216, 125, 24); fillstroke(c, (0.44, 0.47, 0.53), INK, 6)
+    c.move_to(-80, 62); c.line_to(80, 62); stroke(c, INK, 5)
+    c.save(); c.translate(0, -62); c.scale(k, k)
+    c.move_to(0, 55); c.curve_to(-85, -5, -52, -68, 0, -28); c.curve_to(52, -68, 85, -5, 0, 55); c.close_path(); fillstroke(c, RED, INK, 6); c.restore()
+    c.arc(78, 112, 12, 0, 2 * math.pi); fillstroke(c, (0.35, 0.85, 0.40) if st.t % 0.9 < 0.5 else (0.20, 0.42, 0.24), INK, 4)
+
+
+@prop("basketball", (-130, -290, 130, 8), "ground", "orange basketball bouncing on the floor")
+def basketball(c, st):
+    h = abs(math.sin(st.t * 4.2)); q = 1 - 0.12 * max(0.0, 1 - h * 6)
+    c.save(); c.translate(0, -104 * q - 70 * h); c.scale(2 - q, q); c.rotate(0.35 * math.sin(st.t * 1.4))
+    c.arc(0, 0, 100, 0, 2 * math.pi); fillstroke(c, (0.93, 0.52, 0.20), INK, 8)
+    c.move_to(-100, 0); c.line_to(100, 0); c.move_to(0, -100); c.line_to(0, 100); stroke(c, INK, 6)
+    for d in (-1, 1): c.move_to(d * 68, -73); c.curve_to(d * 22, -35, d * 22, 35, d * 68, 73); stroke(c, INK, 6)
+    c.restore()
+
+
+@prop("boxing_glove", (-125, -165, 150, 150), "center", "red boxing glove with a white cuff, jabbing gently")
+def boxing_glove(c, st):
+    c.save(); c.translate(0, -8 * abs(math.sin(st.t * 5))); c.rotate(0.06 * math.sin(st.t * 5))
+    c.move_to(-70, 70); c.curve_to(-125, 0, -115, -140, -10, -145); c.curve_to(80, -148, 105, -80, 88, 0); c.curve_to(82, 40, 70, 55, 66, 70); c.close_path(); fillstroke(c, RED, INK, 8)
+    c.move_to(60, -45); c.curve_to(125, -60, 140, 5, 100, 32); c.curve_to(75, 48, 40, 40, 20, 18); c.close_path(); fillstroke(c, RED, INK, 8)
+    rrect(c, -80, 66, 156, 66, 16); fillstroke(c, (1, 1, 1), INK, 8); c.move_to(-60, 99); c.line_to(56, 99); stroke(c, RED, 9); c.restore()

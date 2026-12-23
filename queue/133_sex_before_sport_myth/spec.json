@@ -1,0 +1,614 @@
+{
+ "id": "133_sex_before_sport_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "No sex for six weeks before a fight?",
+   "cap": "NO SEX FOR *6 WEEKS* | BEFORE A FIGHT?",
+   "pause": 0.3
+  },
+  {
+   "say": "That was reportedly Muhammad Ali's rule.",
+   "cap": "THAT WAS REPORTEDLY | *MUHAMMAD ALI'S* RULE.",
+   "pause": 0.45
+  },
+  {
+   "say": "The ancient Greeks believed it too.",
+   "cap": "THE *ANCIENT GREEKS* | BELIEVED IT TOO.",
+   "pause": 0.45
+  },
+  {
+   "say": "The idea? Sex drains your strength.",
+   "cap": "THE IDEA? SEX | *DRAINS YOUR STRENGTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So scientists pooled nine studies, with a hundred and thirty three people.",
+   "cap": "SO SCIENTISTS POOLED | *9 STUDIES,* WITH | *133 PEOPLE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Sex, thirty minutes to a day before exercise. Then fitness tests.",
+   "cap": "SEX, *30 MINUTES* | TO A *DAY* BEFORE EXERCISE. | THEN *FITNESS TESTS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Strength, endurance, fitness. No clear difference.",
+   "cap": "STRENGTH, ENDURANCE, | FITNESS. *NO CLEAR | DIFFERENCE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "One catch: ninety nine percent of them were men.",
+   "cap": "ONE CATCH: *99%* | OF THEM WERE *MEN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, you have to skip it before the big match? Myth.",
+   "cap": "SO, YOU HAVE TO SKIP IT | BEFORE THE BIG MATCH? *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Still lost? You'll need a better excuse.",
+   "cap": "STILL LOST? YOU'LL NEED | A *BETTER EXCUSE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO SEX FOR",
+       "6 WEEKS?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "boxing_glove",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "greek_bust",
+     "x": 640,
+     "y": 1560,
+     "s": 1.6,
+     "slot": "floor_center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "dumbbell",
+     "x": 640,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       3,
+       0.5,
+       "lift"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 133,
+      "suffix": " PEOPLE"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "dumbbell",
+     "x": 640,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_center",
+     "at": [
+      4,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 660,
+     "y": 1010,
+     "s": 1.6,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": "30 MIN TO 24 HOURS",
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "dumbbell",
+     "x": 820,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_right",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO DIFFERENCE",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      6,
+      2.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 99,
+      "line1": "WERE MEN"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO SEX",
+       "BEFORE THE",
+       "BIG MATCH?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ],
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "trophy",
+     "x": 820,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": [
+      9,
+      2.0
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX BEFORE",
+   "*THE MATCH?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Zavorsky and Brooks, Scientific Reports 2022: sexual activity within 30 min to 24 h before exercise does not appear to affect aerobic fitness, musculoskeletal endurance, or strength/power",
+   "url": "https://www.nature.com/articles/s41598-022-19882-2.pdf",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "UC Davis eScholarship, abstract of the same paper: nine crossover studies (133 subjects, 99% male)",
+   "url": "https://escholarship.org/uc/item/01j338xm",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "National Geographic: Muhammad Ali reportedly wouldn't make love for six weeks before a fight",
+   "url": "https://www.nationalgeographic.com/culture/2006/02/news-sex-sports-abstain-athletes/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Reuters via bdnews24: the ancient Greeks believed athletes should avoid sex before sport",
+   "url": "https://bdnews24.com/sport/no-evidence-that-sex-spoils-sport",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "weeks, Ali's reported rule (National Geographic)"
+  },
+  {
+   "expr": "133",
+   "expect": 133,
+   "note": "subjects in the meta-analysis"
+  },
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "studies pooled"
+  },
+  {
+   "expr": "99",
+   "expect": 99,
+   "note": "percent male"
+  },
+  {
+   "expr": "round(133*0.99)",
+   "expect": 132,
+   "note": "about 132 of the 133 were men"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-24T23:30:00+05:30",
+  "instagram_caption": "No sex for 6 weeks before a fight? 🥊\n\nThat was reportedly Muhammad Ali's rule, and the ancient Greeks had the same idea. But when scientists pooled 9 studies with 133 people, sex 30 minutes to 24 hours before exercise made no clear difference to strength, endurance or fitness. Two catches: 99% of them were men, and these were fitness tests, not real matches.\n\nStill lost? You'll need a better excuse.\n\nSources: Scientific Reports 2022; National Geographic; Reuters.\n\nWould your coach believe this one?\n\n#docstick #sexeducation #mythbusting #sportsscience #fitnessfacts",
+  "youtube_title": "Does Sex Before a Match Make You Weaker?",
+  "youtube_description": "Muhammad Ali reportedly avoided sex for six weeks before a fight, and the ancient Greeks believed athletes should abstain too. A 2022 meta-analysis of 9 studies with 133 people found no clear effect on strength, endurance or aerobic fitness when sex happened 30 minutes to 24 hours before exercise. The catches: 99% of participants were men, and the studies used fitness tests, not real competitions.\n\nEducational only, not medical advice.\n\nSources:\n• Scientific Reports, \"The influence of sexual activity on athletic performance\" (2022) (fetched Dec 24, 2026)\n• National Geographic, \"Sex and Sports: Should Athletes Abstain Before Big Events?\" (fetched Dec 24, 2026)\n• Reuters via bdnews24, \"No evidence that sex spoils sport\" (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #SportsScience #Shorts"
+ }
+}

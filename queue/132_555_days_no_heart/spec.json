@@ -1,0 +1,576 @@
+{
+ "id": "132_555_days_no_heart",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This man lived five hundred and fifty five days without a heart.",
+   "cap": "THIS MAN LIVED *555 DAYS* | WITHOUT A *HEART.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Yes, really.",
+   "cap": "YES, *REALLY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Stan Larkin's heart was failing, so doctors in Michigan took it out.",
+   "cap": "STAN LARKIN'S HEART | WAS FAILING, SO DOCTORS | IN MICHIGAN *TOOK IT OUT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "They put an artificial one in his chest.",
+   "cap": "THEY PUT AN *ARTIFICIAL ONE* | IN HIS CHEST.",
+   "pause": 0.45
+  },
+  {
+   "say": "And the machine that powered it? In a backpack.",
+   "cap": "AND THE MACHINE | THAT POWERED IT? | IN A *BACKPACK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It weighed about six kilos, and he took it everywhere.",
+   "cap": "IT WEIGHED ABOUT *6 KILOS,* | AND HE TOOK IT *EVERYWHERE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Home. The park, with his three toddlers.",
+   "cap": "HOME. THE *PARK,* | WITH HIS THREE TODDLERS.",
+   "pause": 0.45
+  },
+  {
+   "say": "He even played basketball.",
+   "cap": "HE EVEN PLAYED | *BASKETBALL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then, after five hundred and fifty five days, he got a donor heart.",
+   "cap": "THEN, AFTER *555 DAYS,* | HE GOT A *DONOR HEART.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, no heart, instantly dead? Not always.",
+   "cap": "SO, NO HEART, | INSTANTLY DEAD? *NOT ALWAYS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Technically heartless. Still took the kids to the park.",
+   "cap": "TECHNICALLY *HEARTLESS.* | STILL TOOK THE KIDS | TO THE *PARK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.8,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO HEART",
+       "= DEAD?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 660,
+     "y": 1010,
+     "s": 1.4,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart_backpack",
+     "x": 660,
+     "y": 1010,
+     "s": 1.25,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 6,
+      "suffix": " KG"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "heart_backpack",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      5,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sun",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "basketball",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 555,
+      "suffix": " DAYS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      8,
+      1.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO HEART",
+       "= DEAD?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart_backpack",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      3.0
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "555 DAYS",
+   "*NO HEART*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "CBS News: Stan Larkin lived for 555 days without a heart while he waited for a transplant; first patient in Michigan discharged with a SynCardia temporary total artificial heart; donor heart that May, aged 25",
+   "url": "https://www.cbsnews.com/news/man-lived-555-days-without-a-heart-before-transplant",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "HowStuffWorks: artificial heart kept going by a 13.5-pound (6-kilogram) Freedom portable driver in a backpack",
+   "url": "https://health.howstuffworks.com/diseases-conditions/cardiovascular/heart/this-man-carried-his-heart-a-backpack-a-year.htm",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Fox News: father of three; in November 2014 doctors removed Larkin's heart and hooked him up to an artificial heart",
+   "url": "https://www.foxnews.com/health/michigan-man-lives-555-days-without-heart",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Digital Trends: returned home from the hospital and even played basketball with the device",
+   "url": "https://digitaltrends.com/cool-tech/portable-artificial-heart-in-backpack",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "WTVR/CNN: the backpack held the power source for an artificial heart pumping in his chest",
+   "url": "https://www.wtvr.com/2016/06/10/man-lives-555-days-without-a-heart",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Sindonews (CNN report): enjoyed taking his three toddlers to the park; the device replaced the failing heart's chambers and four valves",
+   "url": "https://daerah.sindonews.com/berita/1115949/198/555-days-lives-with-backpack-heart",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "555",
+   "expect": 555,
+   "note": "days with the artificial heart (CBS News)"
+  },
+  {
+   "expr": "round(13.5*0.4536)",
+   "expect": 6,
+   "note": "13.5 lb is about 6 kg"
+  },
+  {
+   "expr": "round(555/30.4)",
+   "expect": 18,
+   "note": "about 18 months"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-24T07:30:00+05:30",
+  "instagram_caption": "He lived 555 days without a heart. 🎒\n\nWhen Stan Larkin's heart failed, doctors at the University of Michigan removed it and put in a temporary artificial heart. The machine powering it weighed about 6 kg and sat in a backpack. He went home with it, took his toddlers to the park and even played basketball. In May 2016, he got a donor heart.\n\nTechnically heartless, and still busy being a dad.\n\nSources: CBS News; CNN via WTVR; Fox News; HowStuffWorks; Digital Trends.\n\nWould you trust a backpack to be your heart?\n\n#docstick #bodyfacts #weirdfacts #medicalfacts #hearthealth",
+  "youtube_title": "He Lived 555 Days Without a Heart",
+  "youtube_description": "Stan Larkin's failing heart was removed and replaced with a temporary artificial heart, powered by a machine of about 6 kg in a backpack. He lived with it for 555 days, going home, visiting the park with his kids and even playing basketball, until he received a donor heart in May 2016.\n\nEducational only, not medical advice.\n\nSources:\n• CBS News, \"Man lived 555 days without a heart before transplant\" (fetched Dec 24, 2026)\n• WTVR/CNN, \"Man lives 555 days without a heart\" (fetched Dec 24, 2026)\n• HowStuffWorks, \"This Man Carried His 'Heart' in a Backpack for Over a Year\" (fetched Dec 24, 2026)\n• Fox News, \"Michigan man lives 555 days without heart\" (fetched Dec 24, 2026)\n• Digital Trends, artificial heart in a backpack (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #MedicalFacts #Shorts"
+ }
+}
