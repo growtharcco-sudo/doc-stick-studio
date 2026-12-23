@@ -1,0 +1,231 @@
+{
+ "id": "134_toilet_seat_std",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "He says he caught an STD from a toilet seat.",
+   "cap": "HE SAYS HE CAUGHT | AN *STD* FROM | A *TOILET SEAT.*",
+   "pause": 0.3
+  },
+  {
+   "say": "So today, the toilet seat is on trial.",
+   "cap": "SO TODAY, THE | TOILET SEAT | IS *ON TRIAL.*",
+   "pause": 0.35
+  },
+  {
+   "say": "These germs need somewhere warm and wet. Like you.",
+   "cap": "THESE GERMS NEED | SOMEWHERE | *WARM AND WET.* | LIKE *YOU.*",
+   "pause": 0.5
+  },
+  {
+   "say": "On a cold, dry seat, they don't last long.",
+   "cap": "ON A COLD, DRY SEAT, | THEY *DON'T | LAST LONG.*",
+   "pause": 0.45
+  },
+  {
+   "say": "One doctor puts the chance at virtually zero.",
+   "cap": "ONE DOCTOR PUTS | THE CHANCE AT | *VIRTUALLY ZERO.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Not guilty.",
+   "cap": "*NOT GUILTY.*",
+   "pause": 0.7
+  },
+  {
+   "say": "But don't dump him yet.",
+   "cap": "BUT DON'T | *DUMP HIM* YET.",
+   "pause": 0.25
+  },
+  {
+   "say": "Most of these infections have no symptoms.",
+   "cap": "MOST OF THESE | INFECTIONS HAVE | *NO SYMPTOMS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "He could've had it before he met you.",
+   "cap": "HE COULD'VE HAD IT | *BEFORE HE MET YOU.*",
+   "pause": 0.35
+  },
+  {
+   "say": "So both of you, get tested.",
+   "cap": "SO BOTH OF YOU, | *GET TESTED.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Still want to find something dirty?",
+   "cap": "STILL WANT TO FIND | SOMETHING *DIRTY?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Check his phone.",
+   "cap": "CHECK *HIS PHONE.*",
+   "pause": 0.4
+  },
+  {
+   "say": "It has about ten times more bacteria than most toilet seats.",
+   "cap": "IT HAS ABOUT | *TEN TIMES* | MORE BACTERIA | THAN MOST | *TOILET SEATS.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 13,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "STD FROM A",
+   "*TOILET SEAT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Hackensack Meridian Health (Dr. Edward W. Liu): virtually zero chance of contracting an STD from a toilet seat; the germs generally can't survive on hard surfaces",
+   "url": "https://www.hackensackmeridianhealth.org/en/healthu/2024/01/29/can-you-get-an-std-from-a-toilet-seat",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "University of Arizona: very unlikely; bacteria and viruses need human cells, moisture and body heat to live",
+   "url": "https://wellcats.arizona.edu/news/can-i-get-sti-toilet-seat",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "WHO fact sheet: more than 1 million curable STIs are acquired every day worldwide in people 15 to 49, the majority of which are asymptomatic",
+   "url": "https://www.who.int/mediacentre/factsheets/fs110/en/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Patient.info: you can be infected with chlamydia for months, even years, without realising it",
+   "url": "https://patient.info/sexual-health/sexually-transmitted-infections-leaflet/chlamydia",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Live Science (Charles Gerba, University of Arizona): cellphones carry 10 times more bacteria than most toilet seats",
+   "url": "https://www.livescience.com/22822-cell-phones-germs.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "University of Alberta: having these bacteria on the phone does not mean we will get sick from them",
+   "url": "https://www.ualberta.ca/en/public-health/news/2017/september/is-your-cell-phone-really-10-times-dirtier-than-a-toilet-seat.html",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "times more bacteria on phones than most toilet seats (Gerba)"
+  },
+  {
+   "expr": "1000000*365/1000000",
+   "expect": 365,
+   "note": "over 1 million curable STIs a day is over 365 million a year, in line with WHO's 374 million"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-28T18:30:00+05:30",
+  "instagram_caption": "He says he caught an STD from a toilet seat. So we put the toilet seat on trial 🚽⚖️\n\nMost of these germs need warmth and moisture, and they don't last long on a cold, dry seat. One doctor at Hackensack Meridian Health calls the chance virtually zero. The rare what-ifs, like fresh blood touching an open wound, are not how people normally catch them.\n\nBut an STD doesn't automatically mean cheating. The WHO says most curable STIs have no symptoms, and chlamydia can go unnoticed for months or even years. If one of you has it, both of you get tested. A clinic can help, no judgment.\n\nAnd phones? Researchers found about 10 times more bacteria on them than on most toilet seats. Most of it won't make you sick.\n\nSources: Hackensack Meridian Health, University of Arizona, WHO, Patient.info, Live Science.\n\nWhat's the worst excuse you've ever heard?\n\n#docstick #sexeducation #mythbusting #sexualhealth #bodyfacts",
+  "youtube_title": "Can You Catch an STD From a Toilet Seat?",
+  "youtube_description": "The toilet seat goes on trial. Most STD germs need warmth and moisture and don't last long on a cold, dry seat, and one doctor puts the chance at virtually zero. But an STD doesn't automatically mean cheating: most curable STIs have no symptoms, and chlamydia can go unnoticed for months or even years. If one of you has it, both of you should get tested. Bonus: phones carry about 10 times more bacteria than most toilet seats, though most of it won't make you sick.\n\nEducational only, not medical advice.\n\nSources:\n• Hackensack Meridian Health, Can you get an STD from a toilet seat (fetched Dec 24, 2026)\n• University of Arizona, Can I get an STI from a toilet seat (fetched Dec 24, 2026)\n• World Health Organization, STI fact sheet (fetched Dec 24, 2026)\n• Patient.info, Chlamydia (fetched Dec 24, 2026)\n• Live Science, cellphones and toilet seats (fetched Dec 24, 2026)\n• University of Alberta, phone bacteria (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ },
+ "film": "trial"
+}
