@@ -134,3 +134,5 @@ Everything else about the body
 - 137_moon_before_clitoris: DONE (film "iceberg", idea slot Dec 30 18:30 IST; 124 moved to Jan 4). Reusable in films/iceberg.py: astronaut, lander, earth, moon_ground, sub, speech, sketch.
 
 - 138_clingiest_boyfriend: DONE (film "angler", idea slot 2026-12-31 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-05). Reusable in films/angler.py: lady, guy, twins, dark, halo, tag, brush.
+
+- 139_tube_man: DONE (film "tubeman", idea slot 2027-01-01 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-06). Reusable in films/tubeman.py: tube, cell, guard, lot. Never draw stalk-plus-two-balls shapes.

@@ -1,0 +1,227 @@
+{
+ "id": "139_tube_man",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Men, you're basically one of these.",
+   "cap": "MEN, YOU'RE BASICALLY | *ONE OF THESE.*",
+   "pause": 0.25
+  },
+  {
+   "say": "Because this is how an erection works.",
+   "cap": "BECAUSE THIS IS HOW | AN *ERECTION* WORKS.",
+   "pause": 0.35
+  },
+  {
+   "say": "No bone. No lifting muscle.",
+   "cap": "NO *BONE.* | NO *LIFTING MUSCLE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Just pressure.",
+   "cap": "JUST *PRESSURE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Your brain sends the order.",
+   "cap": "YOUR BRAIN | *SENDS THE ORDER.*",
+   "pause": 0.35
+  },
+  {
+   "say": "And here's the weird part.",
+   "cap": "AND HERE'S | THE *WEIRD PART.*",
+   "pause": 0.2
+  },
+  {
+   "say": "The muscle inside doesn't flex. It relaxes.",
+   "cap": "THE MUSCLE INSIDE | DOESN'T FLEX. | IT *RELAXES.*",
+   "pause": 0.4
+  },
+  {
+   "say": "The gates open, and blood rushes in.",
+   "cap": "THE GATES OPEN, | AND *BLOOD* | RUSHES IN.",
+   "pause": 0.5
+  },
+  {
+   "say": "The swelling squeezes the exits shut. Now the blood is trapped.",
+   "cap": "THE SWELLING SQUEEZES | THE EXITS SHUT. | NOW THE BLOOD | IS *TRAPPED.*",
+   "pause": 0.35
+  },
+  {
+   "say": "And up he goes.",
+   "cap": "AND *UP HE GOES.*",
+   "pause": 0.7
+  },
+  {
+   "say": "But stress does the opposite.",
+   "cap": "BUT *STRESS* DOES | THE OPPOSITE.",
+   "pause": 0.2
+  },
+  {
+   "say": "Blood vessels tighten, and down he goes.",
+   "cap": "BLOOD VESSELS TIGHTEN, | AND *DOWN HE GOES.*",
+   "pause": 0.5
+  },
+  {
+   "say": "One bad night? Completely normal.",
+   "cap": "ONE BAD NIGHT? | *COMPLETELY NORMAL.*",
+   "pause": 0.25
+  },
+  {
+   "say": "If it keeps happening, see a doctor.",
+   "cap": "IF IT KEEPS HAPPENING, | *SEE A DOCTOR.*",
+   "pause": 0.35
+  },
+  {
+   "say": "Just don't yell at it to hurry up.",
+   "cap": "JUST DON'T YELL AT IT | TO *HURRY UP.*",
+   "pause": 0.9
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 12,
+   "end": 15,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 15,
+   "end": 17,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      15,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "MEN = ONE",
+   "*OF THESE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NCBI StatPearls: during an erection the emissary veins are compressed between the sinusoids and tunica albuginea, limiting venous drainage; nitric oxide starts the smooth muscle pathway",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513278/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Ro (medically reviewed): signals from the brain; smooth muscle inside relaxes, blood rushes in; expanding tissue compresses the veins and traps blood",
+   "url": "https://ro.co/health-guide/how-do-erections-work/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Healthline: anxiety can constrict blood vessels, making it harder for blood to flow",
+   "url": "https://www.healthline.com/health/erectile-dysfunction/performance-anxiety-erectile-dysfunction",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NHS: most men occasionally fail to get or keep an erection",
+   "url": "https://www.nhs.uk/conditions/erectile-dysfunction/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NHS: usually caused by stress, tiredness or too much alcohol; see a GP or sexual health clinic if it keeps happening, it might be a sign of a health condition",
+   "url": "https://www.nhs.uk/conditions/Erectile-dysfunction",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Patient.info: persistent erectile dysfunction can be an early warning sign of cardiovascular disease",
+   "url": "https://patient.info/news-and-features/erectile-dysfunction-heart",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one bad night: most men occasionally have trouble (NHS)"
+  },
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "bones in the human penis"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-01T18:30:00+05:30",
+  "instagram_caption": "Men, you're basically one of these 🎈\n\nAn erection has no bone and no muscle lifting it. It's pressure. The brain sends a signal, the smooth muscle inside relaxes, blood rushes in, and the swelling squeezes the veins shut so the blood stays put. Stress can do the opposite: blood vessels tighten and down he goes.\n\nMost men have trouble now and then, usually from stress, tiredness or alcohol. If it keeps happening, see a doctor, because it can be an early warning sign of heart or blood vessel problems.\n\nJust don't yell at it to hurry up.\n\nSources: NCBI StatPearls; NHS; Healthline; Patient.info; Ro.\n\nDid you think it was a muscle?\n\n#docstick #sexeducation #menshealth #bodyfacts #howitworks",
+  "youtube_title": "Men Are Basically Inflatable Tube Men",
+  "youtube_description": "How an erection works, explained by an inflatable tube man. There's no bone and no lifting muscle: the brain sends a signal, smooth muscle relaxes, blood rushes in, and the swelling squeezes the veins shut. Stress can tighten blood vessels and do the opposite. Occasional trouble is normal, but if it keeps happening, see a doctor, because it can be an early warning sign of heart or blood vessel problems.\n\nEducational only, not medical advice.\n\nSources:\n• NCBI StatPearls, penis anatomy (fetched Dec 24, 2026)\n• NHS, Erectile dysfunction (fetched Dec 24, 2026)\n• Healthline, performance anxiety (fetched Dec 24, 2026)\n• Patient.info, erectile dysfunction and your heart (fetched Dec 24, 2026)\n• Ro, how do erections work (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MensHealth #Shorts"
+ },
+ "film": "tubeman"
+}
