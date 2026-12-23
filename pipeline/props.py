@@ -1817,3 +1817,27 @@ def boxing_glove(c, st):
     c.move_to(-70, 70); c.curve_to(-125, 0, -115, -140, -10, -145); c.curve_to(80, -148, 105, -80, 88, 0); c.curve_to(82, 40, 70, 55, 66, 70); c.close_path(); fillstroke(c, RED, INK, 8)
     c.move_to(60, -45); c.curve_to(125, -60, 140, 5, 100, 32); c.curve_to(75, 48, 40, 40, 20, 18); c.close_path(); fillstroke(c, RED, INK, 8)
     rrect(c, -80, 66, 156, 66, 16); fillstroke(c, (1, 1, 1), INK, 8); c.move_to(-60, 99); c.line_to(56, 99); stroke(c, RED, 9); c.restore()
+
+
+@prop("dna", (-75, -165, 75, 165), "center", "slowly turning cartoon DNA double helix, blue and red strands")
+def dna(c, st):
+    ys = [-150 + 10 * i for i in range(31)]; f = lambda y, d: d * 58 * math.sin(y * 0.026 + st.t * 1.8)
+    for i in range(0, 31, 3):
+        y = ys[i]; c.move_to(f(y, 1), y); c.line_to(f(y, -1), y); stroke(c, INK, 11); c.move_to(f(y, 1), y); c.line_to(f(y, -1), y); stroke(c, YELLOW, 5)
+    for d, col in ((1, BLUE), (-1, RED)):
+        for w, k in ((24, INK), (13, col)):
+            c.move_to(f(ys[0], d), ys[0]); [c.line_to(f(y, d), y) for y in ys[1:]]; stroke(c, k, w)
+
+
+@prop("baby_boy", (-125, -150, 125, 150), "center", "cute swaddled baby with a little blue cap, rocking gently")
+def baby_boy(c, st):
+    c.save(); c.rotate(0.07 * math.sin(st.t * 2.4))
+    c.move_to(-78, -20); c.curve_to(-112, 60, -60, 142, 0, 142); c.curve_to(60, 142, 112, 60, 78, -20); c.close_path(); fillstroke(c, (0.72, 0.86, 0.97), INK, 8)
+    c.move_to(-88, 20); c.curve_to(-30, 60, 30, 60, 70, 105); stroke(c, INK, 5)
+    c.arc(0, -55, 72, 0, 2 * math.pi); fillstroke(c, WHITE, INK, 8)
+    c.arc(0, -66, 76, math.pi, 2 * math.pi); c.close_path(); fillstroke(c, BLUE, INK, 7); c.arc(0, -138, 11, 0, 2 * math.pi); fillstroke(c, WHITE, INK, 5)
+    for d in (-1, 1):
+        if st.t % 2.9 < 0.12: c.move_to(d * 26 - 8, -42); c.line_to(d * 26 + 8, -42); stroke(c, INK, 5)
+        else: c.arc(d * 26, -42, 8, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+        ellipse(c, d * 44, -22, 11, 7); c.set_source_rgba(*PINK, 0.6); c.fill()
+    c.arc(0, -26, 14, 0.15 * math.pi, 0.85 * math.pi); stroke(c, INK, 5); c.restore()

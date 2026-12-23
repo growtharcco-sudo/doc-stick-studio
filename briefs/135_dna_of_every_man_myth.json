@@ -1,0 +1,225 @@
+{
+ "id": "135_dna_of_every_man_myth",
+ "beats": [
+  {
+   "say": "Women keep the DNA of every man they've slept with?",
+   "cap": "WOMEN KEEP THE *DNA* | OF *EVERY MAN* | THEY'VE SLEPT WITH?",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "KEEPS EVERY",
+       "EX'S DNA?"
+      ]
+     },
+     "states": {
+      "0+2.2": "crossed"
+     }
+    },
+    "prop2": {
+     "name": "dna",
+     "size": 1.0,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "The internet says scientists proved it.",
+   "cap": "THE INTERNET SAYS | SCIENTISTS *PROVED IT.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "phone",
+     "size": 1.8,
+     "args": {
+      "text": "PROOF"
+     }
+    },
+    "add_props": [
+     {
+      "name": "bigx",
+      "slot": "center",
+      "at": "1+0.2"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They didn't.",
+   "cap": "*THEY DIDN'T.*",
+   "pause": 0.3
+  },
+  {
+   "say": "In 2012, scientists did find male DNA in women's brains.",
+   "cap": "IN 2012, SCIENTISTS | DID FIND *MALE DNA* | IN WOMEN'S *BRAINS.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "dna",
+     "size": 0.9
+    },
+    "right": {
+     "name": "brain",
+     "size": 1.2
+    },
+    "right_at": "0+1.8"
+   }
+  },
+  {
+   "say": "Thirty seven women, out of fifty nine.",
+   "cap": "*37 WOMEN,* | OUT OF *59.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 63,
+     "line1": "37 OF 59"
+    }
+   }
+  },
+  {
+   "say": "But the most likely source wasn't an ex.",
+   "cap": "BUT THE MOST LIKELY | SOURCE *WASN'T AN EX.*",
+   "pause": 0.4,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "qmark",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "It was a baby boy.",
+   "cap": "IT WAS A *BABY BOY.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "baby_boy",
+     "size": 1.35
+    }
+   }
+  },
+  {
+   "say": "In pregnancy, a few of the baby's cells can cross into mum, and stay for decades.",
+   "cap": "IN PREGNANCY, A FEW OF | THE BABY'S CELLS CAN | CROSS INTO MUM, | AND STAY FOR *DECADES.*"
+  },
+  {
+   "say": "One woman still had male DNA in her brain at ninety four.",
+   "cap": "ONE WOMAN STILL HAD | MALE DNA IN HER BRAIN | AT *94.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 94,
+     "prefix": "AGE "
+    },
+    "right": {
+     "name": "brain",
+     "size": 0.7
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "But storing it from every man she's had sex with? There's no evidence.",
+   "cap": "BUT STORING IT FROM | EVERY MAN SHE'S HAD | SEX WITH? *NO EVIDENCE.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "KEEPS EVERY",
+        "EX'S DNA?"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "So her ex isn't living in her head. Her son might be.",
+   "cap": "SO HER *EX* ISN'T | LIVING IN HER HEAD. | HER *SON* MIGHT BE.",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "sign",
+     "size": 1.1,
+     "args": {
+      "lines": [
+       "HER EX"
+      ]
+     }
+    },
+    "leave_at": "0+1.9",
+    "add_props": [
+     {
+      "name": "baby_boy",
+      "slot": "center",
+      "size": 1.1,
+      "at": "0+2.6"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "EVERY EX'S",
+   "*DNA?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "PolitiFact: there is no scientific evidence that women regularly retain and store the DNA of sexual partners through intercourse; the study says the most likely source is pregnancy with a male fetus",
+   "url": "https://www.politifact.com/factchecks/2024/jan/17/instagram-posts/no-womens-bodies-dont-store-dna-from-all-male-sexu",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Fred Hutch: brain specimens from 59 women aged 32 to 101; male microchimerism in 63 percent; oldest woman with it was 94",
+   "url": "https://www.fredhutch.org/en/news/releases/2012/09/men-on-the-mind--study-finds-male-dna-in-womens-brains.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "PLOS ONE 2012, Chan et al.: 63% of the females (37 of 59) tested harbored male microchimerism in the brain",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3458919/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Snopes: the source in women who were never pregnant is an ongoing question; intercourse is merely one speculated source",
+   "url": "https://www.snopes.com/fact-check/retain-dna-every-man/",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(37/59*100)",
+   "expect": 63,
+   "note": "37 of 59 women"
+  },
+  {
+   "expr": "94",
+   "expect": 94,
+   "note": "age of the oldest woman with male DNA in her brain"
+  },
+  {
+   "expr": "2012",
+   "expect": 2012,
+   "note": "year of the study"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-02T18:30:00+05:30",
+  "instagram_caption": "Women keep the DNA of every man they've slept with? 🧬\n\nThe study behind this viral claim never showed that. In 2012, scientists found male DNA in the brains of 37 out of 59 women, and said the most likely source was pregnancy with a baby boy. A few of the baby's cells can cross over and stay for decades. It can happen after a pregnancy that ended early too. In women who were never pregnant, the source is still an open question, but there's no evidence that bodies store DNA from every partner.\n\nHer ex isn't living in her head. Her son might be.\n\nSources: PLOS ONE 2012; Fred Hutch; PolitiFact; Snopes.\n\nWho told you this one?\n\n#docstick #sexeducation #mythbusting #dna #motherhood",
+  "youtube_title": "Do Women Keep the DNA of Every Man They've Slept With?",
+  "youtube_description": "A viral claim says women store the DNA of every man they've slept with. The 2012 study behind it found male DNA in the brains of 37 of 59 women, and named pregnancy with a male fetus as the most likely source. In women who were never pregnant the source is still an open question, but there is no evidence that women store DNA from every partner.\n\nEducational only, not medical advice.\n\nSources:\n• PLOS ONE, \"Male Microchimerism in the Human Female Brain\" (2012) (fetched Dec 24, 2026)\n• Fred Hutch, male DNA in women's brains (fetched Dec 24, 2026)\n• PolitiFact, \"No, women's bodies don't 'store' DNA from all male sexual partners forever\" (fetched Dec 24, 2026)\n• Snopes, retained DNA claim (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MythBusting #Shorts"
+ }
+}
