@@ -1,0 +1,197 @@
+{
+ "id": "164_kangaroo_moms_have_three",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Kangaroo moms have three vaginas. Yes, three.",
+   "cap": "*KANGAROO MOMS* | HAVE | *THREE VAGINAS.* | *YES, THREE.*",
+   "pause": 0.6
+  },
+  {
+   "say": "The two on the sides are for sperm. The middle one is the exit, for babies.",
+   "cap": "THE TWO | ON THE SIDES | ARE FOR *SPERM.* | THE MIDDLE ONE | IS THE *EXIT,* | FOR *BABIES.*",
+   "pause": 0.5
+  },
+  {
+   "say": "The baby comes out the size of a jellybean. Then it climbs up to the pouch by itself.",
+   "cap": "THE BABY COMES OUT | THE SIZE OF | A *JELLYBEAN.* | THEN IT *CLIMBS UP* | TO THE POUCH | *BY ITSELF.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Meanwhile, the next baby can wait inside. On pause. Literally paused.",
+   "cap": "MEANWHILE, | THE *NEXT BABY* | CAN WAIT INSIDE. | *ON PAUSE.* | LITERALLY *PAUSED.*",
+   "pause": 0.6
+  },
+  {
+   "say": "So one mom can have three kids going at once. One outside, one in the pouch, and one on hold.",
+   "cap": "SO ONE MOM | CAN HAVE | *THREE KIDS* | GOING AT ONCE. | ONE *OUTSIDE,* | ONE IN *THE POUCH,* | AND ONE *ON HOLD.*",
+   "pause": 0.5
+  },
+  {
+   "say": "She even makes two different kinds of milk, at the same time.",
+   "cap": "SHE EVEN MAKES | *TWO DIFFERENT* | KINDS OF *MILK,* | AT THE *SAME TIME.*",
+   "pause": 0.5
+  },
+  {
+   "say": "And some humans are born with two wombs. About one in two thousand women.",
+   "cap": "AND SOME *HUMANS* | ARE BORN WITH | *TWO WOMBS.* | ABOUT *1 IN 2,000* | WOMEN.",
+   "pause": 0.5
+  },
+  {
+   "say": "Sadly, none of them got the pouch.",
+   "cap": "SADLY, | *NONE OF THEM* | GOT *THE POUCH.*",
+   "pause": 1.6
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "KANGAROOS",
+   "*HAVE THREE?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "National Geographic: side vaginas carry sperm to the two uteruses, the middle one sends the joey down; joey the size of a jellybean",
+   "url": "https://www.nationalgeographic.com/science/phenomena/not-exactly-rocket-science/2012/04/17/kangaroos-have-three-vaginas",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Live Science: two vaginas, or three if they have given birth; two uteruses",
+   "url": "https://www.livescience.com/animals/land-mammals/why-do-kangaroos-have-3-vaginas",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Australian Geographic: the third only forms when a kangaroo becomes pregnant",
+   "url": "https://www.australiangeographic.com.au/?p=320245",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "University of Melbourne: embryonic diapause; young supported at three stages at once",
+   "url": "https://pursuit.unimelb.edu.au/articles/the-wallaby-that-s-permanently-pregnant",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "PNAS 2020 via PMC: pouch young and young at foot drink milk of entirely different volume and composition",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7084135",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Scientific American: about one in 2,000 women worldwide have a double uterus",
+   "url": "https://www.scientificamerican.com/article/woman-two-uteruses-twin-babies/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Cleveland Clinic: uterus didelphys, born with two uteruses; may or may not have two vaginas",
+   "url": "https://my.clevelandclinic.org/health/diseases/23301-uterus-didelphys",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2+1",
+   "expect": 3,
+   "note": "two side vaginas plus the middle birth canal"
+  },
+  {
+   "expr": "round(100/2000,2)",
+   "expect": 0.05,
+   "note": "one in 2,000 is 0.05 percent"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-25T18:30:00+05:30",
+  "instagram_caption": "The busiest mom on Earth. 🦘\n\nA kangaroo has two side vaginas that carry sperm to two wombs. The middle one, the birth canal, only forms when she has a baby. The newborn is about the size of a jellybean and crawls to the pouch on its own.\n\nWhile it drinks milk, the next embryo can sit on pause for months. That's called embryonic diapause. So she can have a kid outside, one in the pouch and one waiting, and make two different milks at once.\n\nHumans can have a double womb too. It's called uterus didelphys, and some of these women also have two vaginas. Estimates vary, but about 1 in 2,000 is often quoted. Many only find out on a scan.\n\nSources: National Geographic; Live Science; Australian Geographic; University of Melbourne; PNAS (2020); Scientific American; Cleveland Clinic.\n\nWhat would you keep in your pouch?\n\n#docstick #kangaroo #animalfacts #bodyfacts #weirdfacts",
+  "youtube_title": "Kangaroo Moms Have Three. Yes, Three.",
+  "youtube_description": "Kangaroo moms have two side vaginas for sperm and a middle one that forms for birth. The newborn is the size of a jellybean and climbs to the pouch, while the next embryo can wait on pause. She can also make two kinds of milk at once. Some humans are born with a double womb too, about 1 in 2,000 women by one estimate.\n\nEducational only, not medical advice.\n\nSources:\n• National Geographic, Kangaroos Have Three Vaginas (fetched Dec 25, 2026)\n• Live Science, Why do kangaroos have 3 vaginas? (fetched Dec 25, 2026)\n• Australian Geographic (fetched Dec 25, 2026)\n• University of Melbourne, the permanently pregnant wallaby (fetched Dec 25, 2026)\n• PNAS 2020 via PMC7084135 (fetched Dec 25, 2026)\n• Scientific American, two uteruses (fetched Dec 25, 2026)\n• Cleveland Clinic, Uterus Didelphys (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#AnimalFacts #BodyFacts #Shorts"
+ },
+ "film": "roo"
+}
