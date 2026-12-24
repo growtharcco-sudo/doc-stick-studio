@@ -144,3 +144,5 @@ Everything else about the body
 - [x] (142) Living with half a brain: hemispherectomy, Cleveland Clinic over 2/3 seizure-free; Caltech/Cell Reports 2019, 6 adults, one at 3 months, stronger between-network links in almost all (morning Dec 25)
 
 - [x] (143) Only women fake it? Muehlenhard and Shippee 2010, 281 Kansas students: 67% of women, 28% of men (those who'd had sex) (evening Dec 25)
+
+- 144_sex_in_space: DONE (film "space", idea slot 2027-01-02 18:30 IST; 135_dna_of_every_man_myth moved to 2027-01-07). Reusable in films/space.py: station, gecko, fly, fish, suit2, panels, scoreboard.

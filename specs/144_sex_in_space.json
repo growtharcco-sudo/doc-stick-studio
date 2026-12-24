@@ -1,0 +1,210 @@
+{
+ "id": "144_sex_in_space",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Has anyone ever had sex in space?",
+   "cap": "HAS ANYONE EVER | HAD *SEX IN SPACE?*",
+   "pause": 0.25
+  },
+  {
+   "say": "Officially, nobody has.",
+   "cap": "OFFICIALLY, | *NOBODY* HAS.",
+   "pause": 0.55
+  },
+  {
+   "say": "Up there, one little push, and you both fly apart.",
+   "cap": "UP THERE, | ONE *LITTLE PUSH,* | AND YOU BOTH | *FLY APART.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So someone invented a velcro suit, built for two.",
+   "cap": "SO SOMEONE INVENTED | A *VELCRO SUIT,* | BUILT *FOR TWO.*",
+   "pause": 0.3
+  },
+  {
+   "say": "It took them eight tries, just to hug.",
+   "cap": "IT TOOK THEM | *EIGHT TRIES,* | JUST TO *HUG.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Then Russia sent up five geckos to mate.",
+   "cap": "THEN RUSSIA | SENT UP *FIVE GECKOS* | TO *MATE.*",
+   "pause": 0.3
+  },
+  {
+   "say": "All five came back dead.",
+   "cap": "ALL FIVE | CAME BACK *DEAD.*",
+   "pause": 0.55
+  },
+  {
+   "say": "But the flies on board? They had babies.",
+   "cap": "BUT THE *FLIES* | ON BOARD? | THEY *HAD BABIES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And the first animals with a backbone to do it in space were four tiny fish.",
+   "cap": "AND THE *FIRST ANIMALS* | WITH A BACKBONE | TO DO IT *IN SPACE* | WERE *FOUR TINY FISH.*",
+   "pause": 0.35
+  },
+  {
+   "say": "Eight of their babies hatched in orbit.",
+   "cap": "*EIGHT* OF THEIR BABIES | HATCHED *IN ORBIT.*",
+   "pause": 0.5
+  },
+  {
+   "say": "So that's fish one, humans zero.",
+   "cap": "SO THAT'S | *FISH ONE,* | *HUMANS ZERO.*",
+   "pause": 1.1
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEX IN SPACE?",
+   "*NOBODY YET*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "DW (2021) via Wikipedia, Sex in space: NASA has stated that it knows of no one who has had intercourse in space",
+   "url": "https://en.wikipedia.org/wiki/Sex_in_space",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "BBC Sky at Night Magazine: as far as we know, no one has yet had sex in space",
+   "url": "https://www.skyatnightmagazine.com/space-missions/having-sex-in-space",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Wired: third law of motion, two people pushing off each other drift apart; 2suit tested 13 Sept 2008 on a zero gravity flight",
+   "url": "https://wirednews.pages.dev/story/a-two-seater-suit-for-space-lovers",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Wikipedia, citing Cuhaj, Space Oddities (2022) p. 178: velcro lined 2suit; eight attempts for the two test participants to embrace",
+   "url": "https://en.wikipedia.org/wiki/Sex_in_space",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NPR: five geckos tasked with copulating in orbit did not survive; fruit flies survived and successfully reproduced",
+   "url": "https://www.npr.org/sections/thetwo-way/2014/09/02/345309084/russian-space-experiment-on-gecko-sex-goes-awry",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Phys.org/AFP: preliminary data, the geckos froze after their heating system failed; fruit flies had reproduced",
+   "url": "https://phys.org/news/2014-09-sticky-sex-geckos-space-russia.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Ijiri 1998, Adv Space Res: four medaka mated in space in 1994, first among vertebrates; 43 eggs, 8 fry hatched in space, 30 more within 3 days of landing",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11541366/",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "43-8-30",
+   "expect": 5,
+   "note": "of 43 eggs, 8 hatched in space and 30 soon after landing, 5 did not"
+  },
+  {
+   "expr": "2+2",
+   "expect": 4,
+   "note": "adult fish"
+  },
+  {
+   "expr": "2014-1994",
+   "expect": 20,
+   "note": "years between the fish and the geckos"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-02T18:30:00+05:30",
+  "instagram_caption": "Fish 1, humans 0 🐟🚀\n\nNASA says it knows of nobody who has had sex in space. It would be awkward anyway: with no gravity, every push sends you both drifting apart. An inventor even made a velcro suit for two and tested it on a zero gravity flight. Getting to a hug reportedly took eight attempts.\n\nIn 2014 Russia launched five geckos to study mating in orbit. None survived, and early reports said their heating failed. The fruit flies on the same craft had babies. But the first animals with a backbone to mate in space were four little medaka fish on the space shuttle in 1994. They laid 43 eggs, and eight hatched up there.\n\nSources: Advances in Space Research (Ijiri); NPR; AFP; Wired; BBC Sky at Night Magazine.\n\nWould you go to space with your partner?\n\n#docstick #spacefacts #weirdscience #sexeducation #astronaut",
+  "youtube_title": "Has Anyone Ever Had Sex in Space?",
+  "youtube_description": "NASA says it knows of nobody who has had sex in space. Without gravity, every push moves two people apart, so an inventor made a velcro suit for two. Animals have done better: fruit flies reproduced on a 2014 Russian mission that five geckos did not survive, and four medaka fish mated on the space shuttle in 1994, the first vertebrates to do so.\n\nEducational only, not medical advice.\n\nSources:\n• Ijiri 1998, Advances in Space Research, medaka in space (fetched Dec 24, 2026)\n• NPR, Russian gecko experiment (fetched Dec 24, 2026)\n• AFP via Phys.org, geckos (fetched Dec 24, 2026)\n• Wired, a two seater suit (fetched Dec 24, 2026)\n• BBC Sky at Night Magazine, sex in space (fetched Dec 24, 2026)\n• Wikipedia, Sex in space, citing Cuhaj, Space Oddities (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SpaceFacts #WeirdScience #Shorts"
+ },
+ "film": "space"
+}
