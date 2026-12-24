@@ -1,0 +1,207 @@
+{
+ "id": "151_grandmas_frog_test",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Your grandma's pregnancy test might have been a live frog.",
+   "cap": "YOUR *GRANDMA'S* | *PREGNANCY TEST* | MIGHT HAVE BEEN | A *LIVE FROG.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Doctors mailed her pee to a frog lab.",
+   "cap": "DOCTORS *MAILED* | HER PEE | TO A *FROG LAB.*",
+   "pause": 0.4
+  },
+  {
+   "say": "They injected it into a frog, and waited overnight.",
+   "cap": "THEY *INJECTED IT* | INTO A FROG, | AND *WAITED* | *OVERNIGHT.*",
+   "pause": 0.4
+  },
+  {
+   "say": "Eggs in the morning? Congratulations, you're pregnant!",
+   "cap": "*EGGS* | IN THE MORNING? | CONGRATULATIONS, | YOU'RE *PREGNANT!*",
+   "pause": 0.4
+  },
+  {
+   "say": "No eggs? The frog went back to work.",
+   "cap": "*NO EGGS?* | THE FROG WENT | *BACK TO WORK.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Because pregnant pee carries a hormone that makes frogs lay eggs too.",
+   "cap": "BECAUSE | *PREGNANT PEE* | CARRIES A *HORMONE* | THAT MAKES *FROGS* | LAY EGGS TOO.",
+   "pause": 0.5
+  },
+  {
+   "say": "Before frogs, they used rabbits. The rabbits always died.",
+   "cap": "BEFORE FROGS, | THEY USED *RABBITS.* | THE RABBITS | *ALWAYS DIED.*",
+   "pause": 0.8
+  },
+  {
+   "say": "And in ancient Egypt, women peed on wheat. If it sprouted, they were pregnant.",
+   "cap": "AND IN | *ANCIENT EGYPT,* | WOMEN *PEED ON WHEAT.* | IF IT *SPROUTED,* | THEY WERE PREGNANT.",
+   "pause": 0.4
+  },
+  {
+   "say": "In 1963, scientists tested it. It worked about seventy percent of the time.",
+   "cap": "IN 1963, SCIENTISTS | *TESTED IT.* | IT WORKED ABOUT | *70% OF THE TIME.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Today's stick looks for the same hormone.",
+   "cap": "TODAY'S STICK | LOOKS FOR THE | *SAME HORMONE.*",
+   "pause": 0.4
+  },
+  {
+   "say": "So when you see those two lines, thank a frog.",
+   "cap": "SO WHEN YOU SEE | THOSE *TWO LINES,* | *THANK A FROG.*",
+   "pause": 1.2
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "GRANDMA'S",
+   "*FROG TEST*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Smithsonian Magazine: urine samples shipped to frog labs, injected into the hind leg, checked for eggs in the morning; thousands of frogs exported, 1930s to 1950s",
+   "url": "https://www.smithsonianmag.com/legacy_blog/doctors-used-to-use-live-african-frogs-as-pregnancy-tests/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Science History Institute: frogs could be reused, reacted in as little as five hours; rabbits took two days, mice five",
+   "url": "https://sciencehistory.org/stories/magazine/the-birds-the-bees-and-the-froggies",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Business Insider: Hogben tests commonplace from the 1940s through the early 1960s",
+   "url": "https://www.businessinsider.in/frogs-used-to-tell-women-if-they-were-pregnant-heres-how-the-test-worked-and-why-it-was-popular-for-decades/articleshow/59901467.cms",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Wikipedia, Rabbit test: all rabbits used for the test died, as they had to be dissected",
+   "url": "https://en.wikipedia.org/wiki/Rabbit_test",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NIH, A Timeline of Pregnancy Testing: 1350 BCE wheat and barley; tested in 1963, 70 percent of the time the urine of pregnant women did promote growth",
+   "url": "https://webarchive.library.unt.edu/eot2008/20090116200200/http:/history.nih.gov/exhibits/thinblueline/timeline.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Smithsonian: hCG kicked off ovulation in the frog",
+   "url": "https://www.smithsonianmag.com/smart-news/doctors-used-to-use-live-african-frogs-as-pregnancy-tests-64279275/",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1963+1350",
+   "expect": 3313,
+   "note": "years, roughly, between the papyrus and the lab check"
+  },
+  {
+   "expr": "70",
+   "expect": 70,
+   "note": "percent of pregnant samples that made the grain grow"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-09T18:30:00+05:30",
+  "instagram_caption": "Before the stick, there was a frog. 🐸\n\nFrom the 1940s to the early 1960s, one of the best pregnancy tests in the world was a female African clawed frog. A sample was posted to a lab and injected into the frog, and by morning there were either eggs in the tank or not. The frogs could be used again and again.\n\nIt works because of hCG, the pregnancy hormone. It made frogs release eggs, and it is what today's sticks look for.\n\nBefore frogs, labs used mice and rabbits. People used to say \"the rabbit died\" to mean pregnant, but the rabbit died either way, because doctors had to look inside.\n\nAnd over 3,000 years ago in Egypt, women peed on wheat and barley. When scientists tried it in 1963, pregnant women's pee made the grain grow about 70% of the time. Please use a real test.\n\nSources: Smithsonian Magazine; Science History Institute; NIH.\n\nAsk your grandma: did she get the frog?\n\n#docstick #pregnancytest #weirdhistory #frogs #sciencefacts",
+  "youtube_title": "Your Grandma's Pregnancy Test Was a Live Frog",
+  "youtube_description": "From the 1940s to the early 1960s, doctors sent urine samples to labs where they were injected into a female frog. If she laid eggs by morning, the woman was pregnant. It worked because the pregnancy hormone hCG makes frogs release eggs, and modern tests look for the same hormone. Before that, labs used rabbits, and over 3,000 years ago Egyptian women used wheat and barley, which got it right about 70 percent of the time in a 1963 check.\n\nEducational only, not medical advice.\n\nSources:\n• Smithsonian Magazine, live African frogs as pregnancy tests (fetched Dec 24, 2026)\n• Science History Institute, The Birds, the Bees, and the Froggies (fetched Dec 24, 2026)\n• Business Insider, how the frog test worked (fetched Dec 24, 2026)\n• Wikipedia, Rabbit test (fetched Dec 24, 2026)\n• NIH, A Timeline of Pregnancy Testing (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #Pregnancy #Shorts"
+ },
+ "film": "frogtest"
+}
