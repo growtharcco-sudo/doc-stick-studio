@@ -1,0 +1,192 @@
+{
+ "id": "167_single_for_16_years",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This crocodile hadn't seen a male in sixteen years. Then, she laid eggs.",
+   "cap": "THIS *CROCODILE* | HADN'T SEEN A MALE | IN *16 YEARS.* | THEN, SHE | *LAID EGGS.*",
+   "pause": 0.7
+  },
+  {
+   "say": "Fourteen of them. Alone, in a reptile park in Costa Rica.",
+   "cap": "*14 OF THEM.* | *ALONE,* | IN A REPTILE PARK | IN *COSTA RICA.*",
+   "pause": 0.5
+  },
+  {
+   "say": "One had a fully formed baby inside. Sadly, she never hatched. But her DNA had a secret.",
+   "cap": "ONE HAD | A FULLY FORMED | *BABY* INSIDE. | SADLY, SHE | *NEVER HATCHED.* | BUT HER *DNA* | HAD A *SECRET.*",
+   "pause": 0.5
+  },
+  {
+   "say": "She matched her mom, ninety nine point nine percent. The dad? There wasn't one.",
+   "cap": "SHE MATCHED | HER MOM, *99.9%.* | *THE DAD?* | THERE *WASN'T ONE.*",
+   "pause": 0.7
+  },
+  {
+   "say": "With no sperm around, the egg can fuse with a spare cell, from the mom's own body.",
+   "cap": "WITH *NO SPERM* | AROUND, | THE EGG CAN *FUSE* | WITH A *SPARE CELL,* | FROM THE MOM'S | *OWN BODY.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Sharks have done it. Pythons too. Even Komodo dragons.",
+   "cap": "*SHARKS* | HAVE DONE IT. | *PYTHONS* TOO. | EVEN | *KOMODO DRAGONS.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Humans? Nope. A mammal baby needs DNA stamped by a mom, and by a dad.",
+   "cap": "*HUMANS?* | *NOPE.* | A MAMMAL BABY | NEEDS DNA | STAMPED BY *A MOM,* | AND BY *A DAD.*",
+   "pause": 0.6
+  },
+  {
+   "say": "So if you've been single for years, relax. Just don't lay any eggs.",
+   "cap": "SO IF YOU'VE BEEN | *SINGLE* FOR YEARS, | *RELAX.* | JUST DON'T | *LAY ANY EGGS.*",
+   "pause": 1.9
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SINGLE 16 YEARS",
+   "*THEN THIS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Biology Letters 2023 via PMC10244963: 14 eggs found 17 January 2018; female kept alone since age 2; one egg held a fully formed non-viable female fetus; terminal fusion automixis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10244963",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Irish Times: no contact with males for around 16 years; fetus 99.9 percent genetically identical",
+   "url": "https://www.irishtimes.com/world/americas/2023/06/07/scientists-discover-first-ever-virgin-birth-in-a-crocodile",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "National Geographic: cells produced with the egg behave like sperm and fuse with it",
+   "url": "https://www.nationalgeographic.com/animals/article/american-crocodiles-virgin-birth-parthenogenesis",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "National Geographic: zebra shark, reticulated python, Komodo dragon; over 80 vertebrate species; no mammals, because of genomic imprinting",
+   "url": "https://www.nationalgeographic.com/animals/article/parthenogenesis-how-animals-have-virgin-births",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "The Conversation: genomic imprinting prevents virgin birth in all mammals, including humans",
+   "url": "https://theconversation.com/is-virgin-birth-possible-yes-unless-you-are-a-mammal-52379",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Phys.org 2022: a mouse pup from an unfertilised egg, made in the lab with edited imprinting",
+   "url": "https://phys.org/news/2022-03-mammalian-offspring-derived-unfertilized-egg.html",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2018-2002",
+   "expect": 16,
+   "note": "years alone"
+  },
+  {
+   "expr": "18-2",
+   "expect": 16,
+   "note": "she arrived aged 2 and laid at 18"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-28T18:30:00+05:30",
+  "instagram_caption": "No boyfriend. No problem. 🐊\n\nIn 2018, keepers at a reptile park in Costa Rica found 14 eggs in the enclosure of an 18 year old crocodile who had lived alone since she was 2. One egg held a fully formed baby girl. She never hatched, but her DNA was a 99.9% match with her mom, and there was no father.\n\nIt's called parthenogenesis. A small cell made alongside the egg does the job of a sperm. It's been seen in over 80 kinds of animals with backbones, including sharks, pythons and Komodo dragons, but this was the first proof in a crocodile.\n\nMammals can't do it naturally, because some of our genes only work if they come from mom and others only if they come from dad. Scientists have managed it in mice, but only by editing those marks in a lab.\n\nSources: Biology Letters (2023); National Geographic; Irish Times; The Conversation; Phys.org.\n\nWhich single friend needs to see this?\n\n#docstick #crocodile #singlelife #animalfacts #weirdfacts",
+  "youtube_title": "Single for 16 Years. Then She Laid 14 Eggs.",
+  "youtube_description": "A crocodile in Costa Rica lived alone for 16 years and then laid 14 eggs. One held a fully formed baby that never hatched, and her DNA was a 99.9% match with her mother, with no father. It is called parthenogenesis, and it has been seen in sharks, pythons and Komodo dragons. Mammals, including humans, cannot do it naturally.\n\nEducational only, not medical advice.\n\nSources:\n• Biology Letters 2023 via PMC10244963 (fetched Dec 25, 2026)\n• Irish Times, first virgin birth in a crocodile (fetched Dec 25, 2026)\n• National Geographic, American crocodiles (fetched Dec 25, 2026)\n• National Geographic, parthenogenesis explained (fetched Dec 25, 2026)\n• The Conversation, is virgin birth possible? (fetched Dec 25, 2026)\n• Phys.org, mammalian offspring from an unfertilized egg (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#AnimalFacts #SingleLife #Shorts"
+ },
+ "film": "single"
+}
