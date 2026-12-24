@@ -1,0 +1,210 @@
+{
+ "id": "142_half_a_brain",
+ "beats": [
+  {
+   "say": "Some people live with half a brain.",
+   "cap": "SOME PEOPLE LIVE | WITH *HALF A BRAIN.*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "HALF A BRAIN:",
+       "STILL FINE?"
+      ]
+     }
+    },
+    "prop2": {
+     "name": "half_brain",
+     "size": 1.0,
+     "slot": "high_left",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "Removed, or cut off, on purpose.",
+   "cap": "REMOVED, OR CUT OFF, | *ON PURPOSE.*"
+  },
+  {
+   "say": "It's a rare surgery called a hemispherectomy.",
+   "cap": "IT'S A RARE SURGERY | CALLED A *HEMISPHERECTOMY.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "half_brain",
+     "size": 1.8
+    }
+   }
+  },
+  {
+   "say": "Surgeons remove or disconnect one half,",
+   "cap": "SURGEONS *REMOVE OR DISCONNECT* | ONE HALF,"
+  },
+  {
+   "say": "usually in kids with seizures medicine can't stop.",
+   "cap": "USUALLY IN KIDS WITH | *SEIZURES* MEDICINE | CAN'T STOP.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "Over two thirds end up completely seizure free.",
+   "cap": "*OVER TWO THIRDS* END UP | COMPLETELY *SEIZURE-FREE.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 66,
+     "suffix": "%+",
+     "line1": "SEIZURE-FREE"
+    }
+   }
+  },
+  {
+   "say": "In twenty nineteen, Caltech scanned six adults who had it as kids, one at just three months old.",
+   "cap": "IN *2019,* CALTECH SCANNED | *6 ADULTS* WHO HAD IT AS KIDS, | ONE AT JUST *3 MONTHS OLD.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 6,
+     "suffix": " ADULTS"
+    },
+    "right": {
+     "name": "microscope",
+     "size": 0.8,
+     "slot": "floor_right"
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "The remaining half had rewired itself.",
+   "cap": "THE REMAINING HALF | HAD *REWIRED ITSELF.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "half_brain",
+     "size": 1.8,
+     "states": {
+      "0+0.4": "glow"
+     }
+    }
+   }
+  },
+  {
+   "say": "In almost all, links between brain networks were even stronger than typical.",
+   "cap": "IN ALMOST ALL, LINKS | BETWEEN NETWORKS WERE | *EVEN STRONGER* THAN TYPICAL."
+  },
+  {
+   "say": "With intact language skills.",
+   "cap": "WITH *INTACT LANGUAGE* | SKILLS.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "book",
+     "size": 1.2,
+     "args": {
+      "title": "WORDS"
+     }
+    }
+   }
+  },
+  {
+   "say": "The cost: some vision loss will happen.",
+   "cap": "THE COST: *SOME VISION LOSS* | WILL HAPPEN.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "eye",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "So next time someone says you're only using half your brain,",
+   "cap": "SO NEXT TIME SOMEONE SAYS | YOU'RE ONLY USING | *HALF YOUR BRAIN,*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "sign",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "HALF A BRAIN:",
+       "STILL FINE?"
+      ]
+     }
+    },
+    "leave_at": "1+1.2"
+   }
+  },
+  {
+   "say": "tell them some people manage just fine.",
+   "cap": "TELL THEM SOME PEOPLE | *MANAGE JUST FINE.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "LIVING WITH",
+   "*HALF A BRAIN*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic, 'Hemispherectomy' (last updated 10/05/2023): 'A hemispherectomy is a rare surgery that either removes or disconnects half of the brain from the other half'; children typically have it for epilepsy that doesn't respond to medications; 'between two-thirds of children (over 66%) to more than 80% of children who undergo hemispherectomy are completely seizure-free'; 'Outcomes are good for walking, reading and behavioral issues, but some vision loss will happen.'",
+   "url": "https://my.clevelandclinic.org/health/procedures/17092-hemispherectomy",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Caltech news (Nov 19, 2019), 'Patients Missing One Brain Hemisphere Show Surprisingly Intact Neural Connections': Caltech scanned 'six of these rare patients', all of whom 'received the surgeries as children and now have relatively normal cognitive abilities'; found 'an increased number of connections between the brain networks in the patients compared to healthy individuals'; Dorit Kliemann: cognitive abilities 'remarkably high functioning'.",
+   "url": "https://www.caltech.edu/about/news/patients-missing-one-brain-hemisphere-show-surprisingly-intact-neural-connections",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Kliemann et al., 'Intrinsic Functional Connectivity of the Brain in Adults with a Single Cerebral Hemisphere', Cell Reports 29(8):2398-2407 (2019): six adults with hemispherectomy; age at surgery from 3 months (HS6, cortical dysplasia) to 11 years; age at scan 20 to 31; between-network connectivity markedly increased in almost all participants. Abstract: between-network connectivity 'markedly increased for almost all hemispherectomy participants'; Fig 4B: all but one (HS3).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6914265",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Discover Magazine (Nov 22, 2019), 'How Does the Brain Work With Half of it Removed? Pretty Well, Actually': the six were 'high-functioning adults with intact language skills, Kliemann says'; 'even stronger connections between different brain networks'.",
+   "url": "https://discovermagazine.com/mind/how-does-the-brain-work-with-half-of-it-removed-pretty-well-actually",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(100 * 2 / 3, 1) > 66",
+   "expect": true,
+   "note": "two thirds = 66.7%, Cleveland Clinic: over 66% seizure-free"
+  },
+  {
+   "expr": "6",
+   "expect": 6,
+   "note": "Caltech / Cell Reports 2019: six adults"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "Cell Reports Table 1: HS6 surgery at 3 months"
+  },
+  {
+   "expr": "2019",
+   "expect": 2019,
+   "note": "Cell Reports, published Nov 19, 2019"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-25T07:30:00+05:30",
+  "instagram_caption": "Some people live with half a brain. Removed on purpose. 🧠\n\nA hemispherectomy is a rare surgery that removes or disconnects one half of the brain, usually in children with severe seizures that medicine can't stop, and Cleveland Clinic says over two thirds of them end up completely seizure-free. In 2019, Caltech scanned six adults who had it as kids (one at just 3 months old): the remaining half had rewired itself, and in almost all of them the links between brain networks were even stronger than in typical brains, and they were high-functioning with intact language skills. It's not free: some vision loss will happen.\n\nNext time someone says you're only using half your brain, tell them some people manage just fine.\n\nSources: Cleveland Clinic; Caltech; Kliemann et al., Cell Reports 2019; Discover Magazine.\n\nWould you have believed this without the brain scans?\n\n#docstick #brainfacts #weirdfacts #neuroscience #bodyfacts",
+  "youtube_title": "Some People Live With Half a Brain, Removed on Purpose",
+  "youtube_description": "A hemispherectomy removes or disconnects one half of the brain, usually to stop severe seizures in children when medicine fails, and Cleveland Clinic says over two thirds of those children become completely seizure-free. A 2019 Caltech study of six adults who had the surgery as kids found the remaining half had rewired itself, and in almost all of them the links between brain networks were stronger than in typical brains. Some vision loss is a known cost.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Hemispherectomy\" (fetched Dec 24, 2026)\n• Caltech, \"Patients Missing One Brain Hemisphere Show Surprisingly Intact Neural Connections\" (fetched Dec 24, 2026)\n• Cell Reports, \"Intrinsic Functional Connectivity of the Brain in Adults with a Single Cerebral Hemisphere\" (fetched Dec 24, 2026)\n• Discover Magazine, \"How Does the Brain Work With Half of it Removed? Pretty Well, Actually\" (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BrainFacts #Neuroscience #Shorts"
+ }
+}

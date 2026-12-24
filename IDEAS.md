@@ -140,3 +140,5 @@ Everything else about the body
 - 140_hotel_every_month: DONE (film "hotel", idea slot 2026-12-31 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-05). Reusable in films/hotel.py: hotel, wreck, dust, builder, hardhat, crane, beach_dog.
 
 - 141_worst_hotel_guest: DONE (film "guest", idea slot 2027-01-01 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-06). Sequel to 140 (hotel). Reusable in films/guest.py: baby, stars, bone.
+
+- [x] (142) Living with half a brain: hemispherectomy, Cleveland Clinic over 2/3 seizure-free; Caltech/Cell Reports 2019, 6 adults, one at 3 months, stronger between-network links in almost all (morning Dec 25)
