@@ -1,0 +1,209 @@
+{
+ "id": "158_pregnant_with_nobody",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This queen was pregnant for almost a year. There was no baby.",
+   "cap": "THIS QUEEN WAS | *PREGNANT* FOR | *ALMOST A YEAR.* | THERE WAS | *NO BABY.*",
+   "pause": 0.5
+  },
+  {
+   "say": "England, 1555. Queen Mary's belly grew. She even felt kicks.",
+   "cap": "ENGLAND, 1555. | QUEEN MARY'S | *BELLY GREW.* | SHE EVEN | FELT *KICKS.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Her clerks wrote letters announcing a prince. With the date left blank.",
+   "cap": "HER CLERKS | WROTE LETTERS | ANNOUNCING *A PRINCE.* | WITH THE DATE | LEFT *BLANK.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Then a rumor spread: it's a boy! Church bells rang. London partied.",
+   "cap": "THEN A *RUMOR* SPREAD: | *IT'S A BOY!* | CHURCH BELLS RANG. | LONDON *PARTIED.*",
+   "pause": 0.5
+  },
+  {
+   "say": "But no baby came. Not in May. Not in June. Not in July.",
+   "cap": "BUT *NO BABY* CAME. | NOT IN *MAY.* | NOT IN *JUNE.* | NOT IN *JULY.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Many think it was a phantom pregnancy. The brain believes it, and the body plays along.",
+   "cap": "MANY THINK IT WAS | A *PHANTOM PREGNANCY.* | THE BRAIN *BELIEVES IT,* | AND THE BODY | *PLAYS ALONG.*",
+   "pause": 0.5
+  },
+  {
+   "say": "The belly can be real. The missed periods, real. Even milk, real. The baby? Nope.",
+   "cap": "THE BELLY | CAN BE *REAL.* | THE MISSED PERIODS, | *REAL.* | EVEN *MILK,* REAL. | THE BABY? *NOPE.*",
+   "pause": 0.5
+  },
+  {
+   "say": "It's much rarer now that we have pregnancy tests.",
+   "cap": "IT'S *MUCH RARER* | NOW THAT WE HAVE | *PREGNANCY TESTS.*",
+   "pause": 0.4
+  },
+  {
+   "say": "But dogs still get it. And some of them adopt a shoe.",
+   "cap": "BUT *DOGS* | STILL GET IT. | AND SOME OF THEM | *ADOPT A SHOE.*",
+   "pause": 1.5
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PREGNANT WITH",
+   "*NOBODY*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Hektoen International: by August 1555, eleven months into her supposed pregnancy, there was no baby; news of a boy was mistakenly announced at the end of April",
+   "url": "https://hekint.org/2022/01/11/the-queens-quickening-the-phantom-pregnancies-of-mary-i/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "The National Archives (UK): Tudor State Paper, clerks prepared letters announcing the birth of a prince, date left blank",
+   "url": "https://www.nationalarchives.gov.uk/education/resources/platinum-jubilee/role-of-a-queen-mary-i-and-anne/tudor-state-paper/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Dr Lindsey Fitzharris: 30 April 1555, London celebrated and bells rang for a birth that had not happened",
+   "url": "https://drlindseyfitzharris.com/the-queens-big-belly-the-phantom-pregnancy-of-mary-i/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "History.com: morning sickness, her abdomen expanded, she reportedly felt the baby move",
+   "url": "https://history.com/news/8-things-you-might-not-know-about-mary-i",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Cleveland Clinic: pseudocyesis is rare, 1 to 6 cases per 22,000 births; more common before reliable pregnancy tests; exact cause not certain",
+   "url": "https://my.clevelandclinic.org/health/diseases/24255-pseudocyesis",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "National Geographic: missed periods, distended stomach, breasts may even express milk; Queen Mary in 1555",
+   "url": "https://www.nationalgeographic.com/science/article/phantom-pregnancy-pseudocyesis-mental-disorder",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "PetPlace: during a false pregnancy a dog may mother shoes, toys and other articles",
+   "url": "https://www.petplace.com/article/dogs/diseases-conditions-of-dogs/reproduction/pseudocyesis-false-pregnancy-in-dogs",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(22000/6)",
+   "expect": 3667,
+   "note": "at most about 1 in 3,700 births"
+  },
+  {
+   "expr": "2026-1555",
+   "expect": 471,
+   "note": "years ago"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-19T18:30:00+05:30",
+  "instagram_caption": "The biggest baby shower in history. For nobody. 👑\n\nIn 1555, Queen Mary I of England had the belly, the sickness and even the kicks. Her clerks wrote letters announcing a prince and left the date blank. One still sits in the National Archives. London even rang the bells for a birth that never happened. By August, about eleven months in, everyone knew there was no baby.\n\nMany historians and doctors think it was pseudocyesis, a phantom pregnancy. We can't be sure what she had, 471 years later. But the condition is real. The person isn't faking. The body really does change, and it can be heartbreaking.\n\nToday it's about 1 to 6 cases in every 22,000 births. If you think you might be pregnant, take a test and see a doctor.\n\nSources: The National Archives; Hektoen International; Cleveland Clinic; National Geographic; History.com; PetPlace.\n\nHas your dog ever adopted something weird?\n\n#docstick #historyfacts #tudorhistory #bodyfacts #weirdhistory",
+  "youtube_title": "This Queen Was Pregnant With Nobody",
+  "youtube_description": "In 1555, Queen Mary I of England looked and felt pregnant for months. Letters announcing a prince were written with the date left blank, and London rang its bells for a birth that never happened. Many think it was pseudocyesis, a phantom pregnancy, though nobody can be certain today. The condition is real and rare: about 1 to 6 cases per 22,000 births.\n\nEducational only, not medical advice. If you think you might be pregnant, take a test and see a doctor.\n\nSources:\n• The National Archives (UK), Tudor State Paper (fetched Dec 25, 2026)\n• Hektoen International, The Queen's Quickening (fetched Dec 25, 2026)\n• Dr Lindsey Fitzharris, The Queen's Big Belly (fetched Dec 25, 2026)\n• History.com, 8 Things You Might Not Know About Mary I (fetched Dec 25, 2026)\n• Cleveland Clinic, Pseudocyesis (fetched Dec 25, 2026)\n• National Geographic, The science of phantom pregnancies (fetched Dec 25, 2026)\n• PetPlace, False Pregnancy in Dogs (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#HistoryFacts #BodyFacts #Shorts"
+ },
+ "film": "queen"
+}
