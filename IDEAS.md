@@ -188,3 +188,5 @@ Everything else about the body
 - 164_kangaroo_moms_have_three: DONE (film "roo", idea slot 2027-01-25 18:30 IST, nothing moved). Reusable in films/roo.py: roo (kangaroo mum), joey, bean (newborn), outback, three lane tollbooth, milk machine.
 
 - 165_the_womb_went_for_a_walk: DONE (film "wander", idea slot 2027-01-26 18:30 IST, nothing moved). Reusable in films/wander.py: wanderer (womb with legs), greek (doctor in toga), patient (see-through torso), temple, puffs.
+
+- 166_breathing_out_the_wrong_end: DONE (film "snorkel", idea slot 2027-01-27 18:30 IST, nothing moved). Reusable in films/snorkel.py: pig, turtle2, loach, fishhat, nurse (scientist in white coat), drip, bubbles, lungs.

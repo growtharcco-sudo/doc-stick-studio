@@ -1,0 +1,127 @@
+{
+ "id": "166_breathing_out_the_wrong_end",
+ "film": "snorkel",
+ "beats": [
+  {
+   "say": "Scientists found that mammals can breathe through their butts. Not a joke.",
+   "cap": "SCIENTISTS FOUND | THAT *MAMMALS* | CAN *BREATHE* | THROUGH | *THEIR BUTTS.* | *NOT A JOKE.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Some turtles do it all winter. And a fish called the loach does it too.",
+   "cap": "SOME *TURTLES* | DO IT | *ALL WINTER.* | AND A FISH CALLED | *THE LOACH* | DOES IT TOO.",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So a doctor in Japan asked, what about pigs? He gave them a liquid full of oxygen. Not by mouth.",
+   "cap": "SO A DOCTOR | IN JAPAN ASKED, | *WHAT ABOUT PIGS?* | HE GAVE THEM | A LIQUID | FULL OF *OXYGEN.* | *NOT BY MOUTH.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And their blood oxygen went up, for about nineteen minutes.",
+   "cap": "AND THEIR | *BLOOD OXYGEN* | *WENT UP,* | FOR ABOUT | *19 MINUTES.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It won an Ig Nobel Prize, and the team showed up in fish hats.",
+   "cap": "IT WON | AN *IG NOBEL PRIZE,* | AND THE TEAM | SHOWED UP IN | *FISH HATS.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Then, twenty seven men volunteered. Up to one and a half liters. Held in, for up to an hour.",
+   "cap": "THEN, *27 MEN* | VOLUNTEERED. | UP TO | *1.5 LITERS.* | HELD IN, | FOR UP TO *AN HOUR.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It was safe. But there was no extra oxygen in it yet. That test comes next.",
+   "cap": "IT WAS *SAFE.* | BUT THERE WAS | *NO EXTRA OXYGEN* | IN IT YET. | THAT TEST | COMES *NEXT.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "One day, it could help people whose lungs are failing. Until then, please use your nose.",
+   "cap": "ONE DAY, | IT COULD HELP | PEOPLE WHOSE | *LUNGS* ARE FAILING. | UNTIL THEN, | PLEASE *USE YOUR NOSE.*",
+   "pause": 1.5,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "BREATHE FROM",
+   "*WHERE?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Science News: mammals can get oxygen through their anuses; 400 millilitre doses raised pigs' blood oxygen for about 19 minutes; loach inspiration",
+   "url": "https://www.sciencenews.org/?p=3162369",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Phys.org on Med 2021: rodents and pigs can use their intestines for respiration",
+   "url": "https://phys.org/news/2021-05-mammals-anus-emergencies.pdf",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Science News Explores: 2024 Ig Nobel Prize, accepted wearing hats shaped like loaches",
+   "url": "https://www.snexplores.org/article/butt-breathing-oxygen",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Med 2025: first in human trial, 27 healthy men, safe and well tolerated",
+   "url": "https://www.cell.com/med/abstract/S2666-6340(25)00314-9",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Medical Daily: up to 1.5 liters for as long as an hour; 20 of 27 kept the full dose; no oxygen was delivered; expert doubts",
+   "url": "https://www.medicaldaily.com/butt-breathing-enteral-ventilation-human-trial-479920",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "McGill Office for Science and Society: hibernating turtles get most of their oxygen through the cloaca",
+   "url": "https://www.mcgill.ca/oss/article/did-you-know/turtles-breathe-out-their-butt",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(20/27*100)",
+   "expect": 74,
+   "note": "74 percent lasted the full hour"
+  },
+  {
+   "expr": "27-20",
+   "expect": 7,
+   "note": "seven men stopped early"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-27T18:30:00+05:30",
+  "instagram_caption": "The backup plan nobody expected. 🐢\n\nTurtles soak up oxygen through their rear end while they hibernate, and a fish called the loach uses its gut when water runs low on oxygen. So a team led from Japan tested mice, rats and pigs. An oxygen rich liquid, given as an enema, raised the pigs' blood oxygen for about 19 minutes a dose. It won an Ig Nobel Prize in 2024.\n\nIn 2025 the first human test was published. 27 healthy men took up to 1.5 liters and 20 of them held it for the full hour. It was safe, with some bloating. But that liquid had no added oxygen, so nobody knows yet if it helps people. One lung expert doubts it can deliver enough.\n\nNever try this at home. If someone can't breathe, call emergency services.\n\nSources: Science News; Med (2021, 2025); Science News Explores; Medical Daily; McGill University; Phys.org.\n\nWould you have volunteered?\n\n#docstick #weirdscience #ignobel #bodyfacts #sciencefacts",
+  "youtube_title": "Mammals Can Breathe Through Their Butts",
+  "youtube_description": "An oxygen rich liquid given as an enema raised blood oxygen in pigs for about 19 minutes a dose, work that won an Ig Nobel Prize in 2024. In the first human trial, 27 men took up to 1.5 liters of the liquid without added oxygen, and it was safe. Whether it helps people breathe is still unknown. Never try this at home.\n\nEducational only, not medical advice. If someone cannot breathe, call emergency services.\n\nSources:\n• Science News, on butt breathing (fetched Dec 25, 2026)\n• Phys.org, on the 2021 study in Med (fetched Dec 25, 2026)\n• Science News Explores (fetched Dec 25, 2026)\n• Med 2025, first in human trial (fetched Dec 25, 2026)\n• Medical Daily, on the trial and its limits (fetched Dec 25, 2026)\n• McGill Office for Science and Society, turtles (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdScience #BodyFacts #Shorts"
+ }
+}
