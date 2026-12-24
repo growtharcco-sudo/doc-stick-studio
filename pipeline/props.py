@@ -1841,3 +1841,24 @@ def baby_boy(c, st):
         else: c.arc(d * 26, -42, 8, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
         ellipse(c, d * 44, -22, 11, 7); c.set_source_rgba(*PINK, 0.6); c.fill()
     c.arc(0, -26, 14, 0.15 * math.pi, 0.85 * math.pi); stroke(c, INK, 5); c.restore()
+
+
+@prop("tshirt", (-150, -265, 150, 135), "center",
+      "plain short-sleeve t-shirt, front view, gently swaying (clothes, a smell test). args.color (default blue), "
+      "args.label = short text on the chest; state 'smell' = wavy smell lines rise off it")
+def tshirt(c, st):
+    body = col(st.args.get("color"), BLUE) if st.args.get("color") else BLUE
+    c.save(); c.rotate(0.04 * math.sin(st.t * 2.2))
+    c.move_to(-50, -125); c.curve_to(-25, -100, 25, -100, 50, -125)                     # collar dip
+    c.line_to(145, -85); c.line_to(118, -10); c.line_to(85, -25); c.line_to(85, 130)
+    c.line_to(-85, 130); c.line_to(-85, -25); c.line_to(-118, -10); c.line_to(-145, -85); c.close_path()
+    fillstroke(c, body, INK, 8)
+    c.move_to(-50, -125); c.curve_to(-25, -92, 25, -92, 50, -125); stroke(c, INK, 6)  # collar
+    c.move_to(-85, -25); c.line_to(-85, -60); stroke(c, INK, 4); c.move_to(85, -25); c.line_to(85, -60); stroke(c, INK, 4)
+    if st.args.get("label"):
+        c.select_font_face("Sans", 0, 1); c.set_font_size(34)
+        lab = str(st.args["label"]); e = c.text_extents(lab)
+        c.move_to(-e.width / 2 - e.x_bearing, 30); c.set_source_rgb(*WHITE); c.show_text(lab)
+    c.restore()
+    if st.state == "smell":
+        wavy_up(c, 0, -135, st.t, GREEN, n=3, gap=50, rise=50, w=6)

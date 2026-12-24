@@ -166,3 +166,6 @@ Everything else about the body
 - 153_soy_sauce_science: DONE (film "soy", idea slot 2027-01-11 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-16). Reusable in films/soy.py: ball (Lefty and Righty, gear), bowl, soyb, sushi, mouse, switch.
 
 - 154_men_can_make_milk: DONE (film "dadmilk", idea slot 2027-01-12 18:30 IST; 135_dna_of_every_man_myth moved to 2027-01-17). Reusable in films/dadmilk.py: cow, bottle, factory, phone (rotary), bat, drips.
+
+- [x] (155) She smelled Parkinson's: Joy Milne, about 12 years early; 12 t-shirts, 6 of 6 plus a control diagnosed 8 months later; sebum swab about 95% in the lab (Manchester, Edinburgh, Smithsonian) (morning Dec 26)
+- [ ] Jo Cameron, the woman who feels almost no pain (FAAH-OUT gene, UCL 2019): morning idea

@@ -1,0 +1,142 @@
+{
+ "id": "155_she_smelled_parkinsons",
+ "beats": [
+  {
+   "say": "This woman can smell a disease.",
+   "cap": "THIS WOMAN CAN | *SMELL A DISEASE.*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["SHE SMELLED IT", "12 YEARS EARLY"]}},
+    "prop2": {"name": "nose", "size": 0.9, "slot": "high_left", "in": "none"}
+   }
+  },
+  {
+   "say": "About twelve years before doctors found it.",
+   "cap": "ABOUT *12 YEARS* BEFORE | DOCTORS FOUND IT."
+  },
+  {
+   "say": "Joy Milne noticed her husband Les started to smell different.",
+   "cap": "JOY MILNE NOTICED | HER HUSBAND LES | STARTED TO *SMELL DIFFERENT.*",
+   "show": {"kind": "explain", "prop": {"name": "nose", "size": 1.6}}
+  },
+  {
+   "say": "Musky. Not like him.",
+   "cap": "*MUSKY.* | NOT LIKE HIM."
+  },
+  {
+   "say": "About twelve years later, he was diagnosed with Parkinson's.",
+   "cap": "ABOUT *12 YEARS* LATER, | HE WAS DIAGNOSED | WITH *PARKINSON'S.*",
+   "show": {
+    "kind": "number",
+    "number": {"value": 12, "suffix": " YEARS"},
+    "right": {"name": "calendar", "size": 0.8, "args": {"top": "YEARS", "big": "12"}},
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "So scientists tested her with twelve T-shirts.",
+   "cap": "SO SCIENTISTS TESTED HER | WITH *12 T-SHIRTS.*",
+   "show": {
+    "kind": "pair",
+    "left": {"name": "tshirt", "size": 0.8, "args": {"color": "blue"}},
+    "right": {"name": "tshirt", "size": 0.8, "args": {"color": "teal"}},
+    "right_at": "1"
+   }
+  },
+  {
+   "say": "Six worn by people with Parkinson's, six by people without.",
+   "cap": "*6* WORN BY PEOPLE WITH | PARKINSON'S, *6* WITHOUT."
+  },
+  {
+   "say": "She picked out all six.",
+   "cap": "SHE PICKED OUT | *ALL SIX.*",
+   "show": {
+    "kind": "number",
+    "number": {"value": 6, "suffix": " OF 6"},
+    "right": {"name": "check", "size": 0.8},
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "Plus one more, from the healthy group.",
+   "cap": "PLUS *ONE MORE,* | FROM THE HEALTHY GROUP.",
+   "show": {
+    "kind": "stamp",
+    "prop": {"name": "tshirt", "size": 1.0, "slot": "right", "args": {"color": "teal"}, "states": {"0+0.5": "smell"}},
+    "stamp": {"text": "8 MONTHS LATER", "at": "1+0.3", "slot": "low"},
+    "poses": {"1+0.3": "shocked"}
+   }
+  },
+  {
+   "say": "Eight months later, he was diagnosed too.",
+   "cap": "*8 MONTHS* LATER, | HE WAS DIAGNOSED *TOO.*"
+  },
+  {
+   "say": "Her nose was catching a change in skin oil, called sebum.",
+   "cap": "HER NOSE WAS CATCHING | A CHANGE IN *SKIN OIL,* | CALLED *SEBUM.*",
+   "show": {"kind": "explain", "prop": {"name": "drop", "size": 1.3, "args": {"color": "yellow"}}, "stamp": "SEBUM"}
+  },
+  {
+   "say": "Now scientists are building a skin swab test from it.",
+   "cap": "NOW SCIENTISTS ARE BUILDING | A *SKIN SWAB TEST* FROM IT.",
+   "show": {"kind": "explain", "prop": {"name": "cotton_swab", "size": 1.4}}
+  },
+  {
+   "say": "In the lab, about ninety five percent accurate.",
+   "cap": "IN THE LAB, | ABOUT *95%* ACCURATE.",
+   "show": {"kind": "number", "ring": {"value": 95, "line1": "IN THE LAB"}}
+  },
+  {
+   "say": "Meanwhile, most of us",
+   "cap": "MEANWHILE, | *MOST OF US*",
+   "show": {
+    "kind": "exit",
+    "prop": {"name": "nose", "size": 0.9, "slot": "right"},
+    "leave_at": "1+1.0",
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "can't tell when the milk's gone off.",
+   "cap": "CAN'T TELL WHEN THE | *MILK'S GONE OFF.*"
+  }
+ ],
+ "cover": {"big": ["SHE SMELLED", "*PARKINSON'S*"]},
+ "sources": [
+  {
+   "fact": "Joy Milne noticed a change in her husband Les's smell (a woody, musky odor) some 12 years before he was diagnosed with Parkinson's; in a test with 12 t-shirts she identified all six from Parkinson's patients plus one control who was diagnosed eight months later; scientists found compounds in sebum; Les died in 2015",
+   "url": "https://www.smithsonianmag.com/smart-news/super-smeller-helped-scientists-develop-technique-may-be-able-detect-early-stage-parkinsons-180971766/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Six Parkinson's and six control t-shirts: Joy correctly identified the six from the patient group and one from the control group; that person told the team eight months later he had been diagnosed; the smell comes from a chemical change in skin oil, sebum",
+   "url": "https://impact.ed.ac.uk/research/future-health-and-care/discovering-the-smell-of-parkinsons/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "University of Manchester (2022): Les's smell changed and he was diagnosed about 12 years later; a non-invasive swab test identifies Parkinson's with around 95% accuracy, results in about 3 minutes under lab conditions",
+   "url": "https://www.manchester.ac.uk/about/news/a-nose-to-diagnose-improving-parkinsons-diagnosis/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "University of Manchester: Joy noticed a change from a musky-man smell to something stronger and mustier; the skin swab test is still in development through a spin-out, with a trial planned",
+   "url": "https://www.manchester.ac.uk/about/news/smelling-parkinsons/",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {"expr": "12", "expect": 12, "note": "Smithsonian, Edinburgh, Manchester: about 12 years before diagnosis"},
+  {"expr": "6 + 6", "expect": 12, "note": "12 t-shirts: 6 Parkinson's, 6 controls (Edinburgh)"},
+  {"expr": "6", "expect": 6, "note": "she identified all 6 Parkinson's shirts"},
+  {"expr": "8", "expect": 8, "note": "control diagnosed eight months later (Smithsonian, Edinburgh)"},
+  {"expr": "95", "expect": 95, "note": "Manchester 2022: around 95% accuracy under lab conditions"}
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-26T07:30:00+05:30",
+  "instagram_caption": "This woman smelled Parkinson's about 12 years before doctors found it 👃\n\nJoy Milne noticed her husband Les had started to smell different, a musky smell that wasn't like him. About 12 years later he was diagnosed with Parkinson's. Scientists then tested her with 12 t-shirts, 6 worn by people with Parkinson's and 6 by people without. She picked all 6, plus one from the healthy group, and that person was diagnosed 8 months later.\n\nHer nose was picking up a change in skin oil (sebum), and scientists are now developing a skin swab test from it, about 95% accurate in the lab. A change in someone's smell on its own doesn't mean Parkinson's.\n\nSources: University of Manchester, University of Edinburgh, Smithsonian Magazine.\n\nWhich of your senses would you upgrade if you could?\n\n#docstick #parkinsons #sciencefacts #weirdfacts #bodyfacts",
+  "youtube_title": "This Woman Smelled Parkinson's 12 Years Early",
+  "youtube_description": "Joy Milne noticed her husband's smell changed about 12 years before he was diagnosed with Parkinson's. In a test with 12 t-shirts she picked all 6 from people with Parkinson's, plus one 'healthy' person who was diagnosed 8 months later. Scientists traced the smell to skin oil and are developing a swab test.\n\nEducational only, not medical advice.\n\nSources:\n• Smithsonian Magazine, \"Super-Smeller Helped Scientists Develop Technique That May Be Able to Detect Early-Stage Parkinson's\" (fetched Dec 25, 2026)\n• University of Edinburgh, \"Discovering the smell of Parkinson's\" (fetched Dec 25, 2026)\n• University of Manchester, \"A nose to diagnose: improving Parkinson's diagnosis\" (fetched Dec 25, 2026)\n• University of Manchester, \"Smelling Parkinson's\" (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Parkinsons #Science #Shorts"
+ }
+}
