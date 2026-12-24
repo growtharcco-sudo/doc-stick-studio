@@ -1,0 +1,143 @@
+{
+ "id": "148_550_kids",
+ "film": "donor",
+ "beats": [
+  {
+   "say": "This man has more than five hundred and fifty kids.",
+   "cap": "THIS MAN HAS | MORE THAN | *550 KIDS.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He's a sperm donor. The limit was twenty five.",
+   "cap": "HE'S A | *SPERM DONOR.* | THE LIMIT WAS *25.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "That's about three birthday parties, every two days.",
+   "cap": "THAT'S ABOUT | *3 BIRTHDAY PARTIES,* | *EVERY 2 DAYS.*",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He used clinics, sperm banks, even the internet.",
+   "cap": "HE USED CLINICS, | SPERM BANKS, | EVEN *THE INTERNET.*",
+   "pause": 0.35,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And a court said he lied to the parents.",
+   "cap": "AND A COURT SAID | HE *LIED* | TO THE PARENTS.",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Now there are hundreds of half siblings out there.",
+   "cap": "NOW THERE ARE | *HUNDREDS* OF | *HALF SIBLINGS* | OUT THERE.",
+   "pause": 0.35,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And one day, two of them could match on a dating app.",
+   "cap": "AND ONE DAY, | *TWO OF THEM* | COULD MATCH ON | A *DATING APP.*",
+   "pause": 0.95,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So a judge banned him. Every breach costs a hundred thousand euros.",
+   "cap": "SO A JUDGE | *BANNED HIM.* | EVERY BREACH COSTS | *€100,000.*",
+   "pause": 0.4,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But in 2026, another donor admitted to a hundred and ninety nine.",
+   "cap": "BUT IN 2026, | *ANOTHER DONOR* | ADMITTED TO *199.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So on your first date, maybe bring a DNA test.",
+   "cap": "SO ON YOUR | *FIRST DATE,* | MAYBE BRING | A *DNA TEST.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "THIS MAN HAS",
+   "*550 KIDS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "CBS News: Dutch court bans donor after at least 550 children; misled parents; 100,000 euros per case",
+   "url": "https://www.cbsnews.com/news/sperm-donor-father-550-kids-ban-netherlands",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "RTE/AFP: guidelines say max 25 children in 12 families; court: deliberately misinformed prospective parents; clinics, a Danish sperm bank and private",
+   "url": "https://www.rte.ie/news/europe/2023/0428/1379748-dutch-sperm-donor",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Al Jazeera/AP: court says children are part of a huge kinship network with hundreds of half siblings",
+   "url": "https://www.aljazeera.com/news/2023/4/29/sperm-donor-who-fathered-at-least-550-kids-banned-by-dutch-court",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "MIT Technology Review, July 2026: between 550 and 600 children; calls for international caps",
+   "url": "https://www.technologyreview.com/2026/07/10/1140289/sperm-donors-need-limits-says-a-european-fertility-group/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NL Times, 7 Nov 2026: another donor admitted at least 199 children and signed a contract to stop",
+   "url": "https://nltimes.nl/2026/11/07/mass-sperm-donor-simon-fathered-least-199-children-signs-contract-stop",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NL Times, 28 Aug 2026: many half siblings raises the chance of unknowingly entering a relationship",
+   "url": "https://nltimes.nl/2026/08/28/another-mass-donor-groningen-man-sired-least-121-children-sperm-donation",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(550/365*2,1)",
+   "expect": 3.0,
+   "note": "birthday parties every two days, one per child per year"
+  },
+  {
+   "expr": "550/25",
+   "expect": 22,
+   "note": "times over the guideline"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-06T18:30:00+05:30",
+  "instagram_caption": "550 kids. 22 times the limit. 🎂\n\nIn 2023 a Dutch court banned a sperm donor who had fathered at least 550 children. The guideline there is 25 children in 12 families. The judge said he deliberately misled parents about how many he already had, and set a penalty of €100,000 for each breach.\n\nWhy have a limit at all? So that half siblings don't meet, fall in love, and never know.\n\nAnd it isn't over. In 2026 another Dutch donor admitted to at least 199 children and signed a contract to stop. Experts in Europe are now asking for an international limit.\n\nMost donors follow the rules and help people become parents.\n\nSources: CBS News; AFP; AP; MIT Technology Review; NL Times.\n\nWhat should the limit be?\n\n#docstick #spermdonor #siblings #truestory #weirdfacts",
+  "youtube_title": "This Man Has 550 Kids and a Judge Told Him to Stop",
+  "youtube_description": "In 2023 a Dutch court banned a sperm donor who had fathered at least 550 children, when the guideline was 25. The court said he misled parents about his numbers, and set a €100,000 penalty per breach. Limits exist so half siblings do not unknowingly become couples. In 2026 another donor admitted to at least 199 children. Most donors follow the rules.\n\nEducational only, not medical advice.\n\nSources:\n• CBS News, donor banned after at least 550 children (fetched Dec 24, 2026)\n• RTE and AFP, Dutch court ruling (fetched Dec 24, 2026)\n• Al Jazeera and AP, court statement (fetched Dec 24, 2026)\n• MIT Technology Review, sperm donors need limits (fetched Dec 24, 2026)\n• NL Times, donor with at least 199 children (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#TrueStory #WeirdFacts #Shorts"
+ }
+}

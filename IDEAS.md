@@ -152,3 +152,5 @@ Everything else about the body
 - 146_twins_two_dads: DONE (film "twodads", idea slot 2027-01-04 18:30 IST; 124_pool_pregnancy_myth moved to 2027-01-09). Reusable in films/twodads.py: dad, twin, swimmer, egg, cat, stage, sofa.
 
 - 147_not_the_mom: DONE (film "owntwin", idea slot 2027-01-05 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-10). Pairs with 146. Reusable in films/owntwin.py: twin, both, blob (two-colour), dna_card, fedora.
+
+- 148_550_kids: DONE (film "donor", idea slot 2027-01-06 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-11). Reusable in films/donor.py: head (teal mohawk), fig, tube, phones, judge desk.
