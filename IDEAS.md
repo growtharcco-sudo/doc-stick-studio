@@ -178,3 +178,5 @@ Everything else about the body
 - 159_they_found_his_womb: DONE (film "hiswomb", idea slot 2027-01-20 18:30 IST, nothing moved). Reusable in films/hiswomb.py: womb character, oldman/oldhead, desktop, folder, envelope, sperm_icon, temple.
 
 - 160_losing_his_home: DONE (film "louse", idea slot 2027-01-21 18:30 IST, nothing moved). Reusable in films/louse.py: louse (Larry), curl forest, razor, gorilla, lower third, museum case.
+
+- 161_nobody_asked_the_monkey: DONE (film "monkey", idea slot 2027-01-22 18:30 IST, nothing moved). Reusable in films/monkey.py: monkey, mhead, rich (top hat old man), surgeon, eiffel, moneybag, bar, immune bouncer.
