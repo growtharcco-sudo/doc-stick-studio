@@ -1,0 +1,182 @@
+{
+ "id": "168_drunk_on_zero_drinks",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This man's breath test said very drunk. He hadn't touched a drink.",
+   "cap": "THIS MAN'S | *BREATH TEST* SAID | *VERY DRUNK.* | HE HADN'T | *TOUCHED A DRINK.*",
+   "pause": 0.7
+  },
+  {
+   "say": "It happened out of the blue. Even on Sundays, after church.",
+   "cap": "IT HAPPENED | *OUT OF THE BLUE.* | EVEN ON *SUNDAYS,* | AFTER *CHURCH.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Doctors didn't buy it. So they searched his bags, and shut him in a room for a day. Just him, and snacks.",
+   "cap": "DOCTORS | *DIDN'T BUY IT.* | SO THEY *SEARCHED* | HIS BAGS, | AND SHUT HIM | IN A ROOM | FOR *A DAY.* | JUST HIM, | AND *SNACKS.*",
+   "pause": 0.5
+  },
+  {
+   "say": "And the alcohol in his blood went up anyway.",
+   "cap": "AND THE *ALCOHOL* | IN HIS BLOOD | *WENT UP ANYWAY.*",
+   "pause": 0.8
+  },
+  {
+   "say": "The secret bar was his own gut. It was packed with brewer's yeast, the stuff that makes beer.",
+   "cap": "THE *SECRET BAR* | WAS HIS *OWN GUT.* | IT WAS PACKED WITH | *BREWER'S YEAST,* | THE STUFF THAT | MAKES *BEER.*",
+   "pause": 0.6
+  },
+  {
+   "say": "He ate bread and pasta. The yeast turned them into alcohol.",
+   "cap": "HE ATE *BREAD* | AND *PASTA.* | THE YEAST | TURNED THEM | INTO *ALCOHOL.*",
+   "pause": 0.6
+  },
+  {
+   "say": "In Belgium, this got another man cleared of drunk driving. His job? He worked at a brewery.",
+   "cap": "IN *BELGIUM,* | THIS GOT | ANOTHER MAN | *CLEARED* OF | DRUNK DRIVING. | *HIS JOB?* | HE WORKED AT | A *BREWERY.*",
+   "pause": 0.8
+  },
+  {
+   "say": "It's incredibly rare, though. So no, you can't blame the pasta.",
+   "cap": "IT'S INCREDIBLY | *RARE,* THOUGH. | SO NO, | YOU CAN'T | *BLAME THE PASTA.*",
+   "pause": 1.9
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "DRUNK ON",
+   "*0 DRINKS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NPR: 61 year old Texas man, 0.37 percent, had not drunk that day, drunk out of the blue on a Sunday after church; brewer's yeast; bagel, pasta or soda fermented to ethanol",
+   "url": "https://www.npr.org/blogs/thesalt/2013/09/17/223345977/auto-brewery-syndrome-apparently-you-can-make-beer-in-your-gut",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "WUNC/NPR: belongings searched for liquor, isolated in a hospital room for 24 hours, ate carbohydrate-rich foods, blood alcohol rose 0.12 percent",
+   "url": "https://www.wunc.org/2013-09-17/auto-brewery-syndrome-apparently-you-can-make-beer-in-your-gut",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "BMJ Open Gastroenterology 2019: auto-brewery syndrome is rarely diagnosed; fungi in the gut turn carbohydrates into alcohol",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6688673",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Irish Times 2024: Belgian brewery worker acquitted of drunk driving",
+   "url": "https://www.irishtimes.com/world/europe/2024/04/23/belgian-brewery-worker-acquitted-of-drunk-driving-because-his-body-creates-alcohol/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Global News 2024: Bruges, three doctors confirmed the diagnosis, he is employed in a brewery",
+   "url": "https://globalnews.ca/news/10444140/man-drunk-driving-auto-brewery-syndrome-belgium",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(0.37/0.08,1)",
+   "expect": 4.6,
+   "note": "almost five times the 0.08 Texas limit"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-29T18:30:00+05:30",
+  "instagram_caption": "His gut was running a secret pub. 🍺\n\nA 61 year old man in Texas walked into an emergency room with a blood alcohol level of 0.37%, almost five times the legal driving limit there. He swore he hadn't had a drink. So doctors searched his things, kept him in a hospital room for 24 hours and fed him carbs. His blood alcohol rose to 0.12% anyway.\n\nThe cause was too much brewer's yeast in his gut, turning starch and sugar into alcohol. It's called auto-brewery syndrome, and it's rarely diagnosed.\n\nIn 2024 a court in Bruges, Belgium cleared a man of drunk driving after three doctors confirmed he had it. Yes, he really worked at a brewery.\n\nFeeling drunk without drinking? See a doctor. And never drive if you feel drunk, whatever the reason.\n\nSources: NPR; BMJ Open Gastroenterology (2019); Irish Times; Global News.\n\nWhich friend would try to use this excuse?\n\n#docstick #beer #drunk #weirdfacts #humanbody",
+  "youtube_title": "He Got Drunk Without Drinking. His Gut Was Making Beer.",
+  "youtube_description": "A man in Texas kept getting drunk without drinking. Doctors shut him in a hospital room for 24 hours with no alcohol, and his blood alcohol still went up. The cause was brewer's yeast in his gut, turning carbs into alcohol. It is called auto-brewery syndrome and it is rarely diagnosed. If you feel drunk without drinking, see a doctor, and never drive if you feel drunk, whatever the reason.\n\nEducational only, not medical advice.\n\nSources:\n• NPR, auto-brewery syndrome (2013) (fetched Dec 25, 2026)\n• WUNC / NPR, full story (fetched Dec 25, 2026)\n• BMJ Open Gastroenterology 2019 via PMC6688673 (fetched Dec 25, 2026)\n• Irish Times, Belgian brewery worker acquitted (2024) (fetched Dec 25, 2026)\n• Global News, Belgian man acquitted (2024) (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdFacts #Beer #Shorts"
+ },
+ "film": "brewery"
+}
