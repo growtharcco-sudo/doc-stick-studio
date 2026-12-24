@@ -1,0 +1,152 @@
+{
+ "id": "140_hotel_every_month",
+ "film": "hotel",
+ "beats": [
+  {
+   "say": "Every month, her body builds a five star hotel.",
+   "cap": "EVERY MONTH, HER BODY | BUILDS A *5-STAR HOTEL.*",
+   "pause": 0.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "For one guest.",
+   "cap": "FOR *ONE GUEST.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Soft bed. Full minibar. Its own blood supply.",
+   "cap": "*SOFT BED.* | *FULL MINIBAR.* | ITS OWN | *BLOOD SUPPLY.*",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Then she waits.",
+   "cap": "THEN SHE *WAITS.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And nobody shows up.",
+   "cap": "AND *NOBODY* SHOWS UP.",
+   "pause": 0.6
+  },
+  {
+   "say": "So she demolishes the whole thing.",
+   "cap": "SO SHE *DEMOLISHES* | THE WHOLE THING.",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "That's a period.",
+   "cap": "THAT'S *A PERIOD.*",
+   "pause": 0.5
+  },
+  {
+   "say": "And cramps?",
+   "cap": "AND *CRAMPS?*",
+   "pause": 0.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "That's her womb squeezing the rubble out.",
+   "cap": "THAT'S HER WOMB | *SQUEEZING* | THE RUBBLE OUT.",
+   "pause": 0.4
+  },
+  {
+   "say": "About ninety eight percent of mammals never do this.",
+   "cap": "ABOUT *98% OF MAMMALS* | NEVER DO THIS.",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "She does it around four hundred and fifty times.",
+   "cap": "SHE DOES IT AROUND | *450 TIMES.*",
+   "pause": 0.35,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And every time, she rebuilds it.",
+   "cap": "AND EVERY TIME, | SHE *REBUILDS IT.*",
+   "pause": 0.4
+  },
+  {
+   "say": "So if she says she's tired, she just knocked down a hotel.",
+   "cap": "SO IF SHE SAYS | SHE'S *TIRED,* | SHE JUST KNOCKED DOWN | *A HOTEL.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHE BUILDS",
+   "*A HOTEL?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: the lining of the uterus breaks down and sheds, this is your period; the cramping you feel is your uterus contracting to release its lining",
+   "url": "https://my.clevelandclinic.org/health/diseases/10132-menstrual-cycle",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Brook: the lining of the uterus thickens with blood and body tissue to prepare for a pregnancy, as they would provide nutrients",
+   "url": "https://brook.org.uk/?p=114",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "PMC6541669: approximately 98% of all mammalian species do not menstruate",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6541669",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Berkeley Scientific Journal: the average Western woman will have around 451 periods in her lifetime",
+   "url": "https://bsj.studentorg.berkeley.edu/the-menstrual-conundrum",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NHS: see a GP if heavy periods are affecting your life or you have severe pain during your periods",
+   "url": "https://www.nhs.uk/conditions/heavy-periods/diagnosis/",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "98",
+   "expect": 98,
+   "note": "percent of mammal species that do not menstruate"
+  },
+  {
+   "expr": "round(451,-1)",
+   "expect": 450,
+   "note": "periods in a lifetime, average Western woman"
+  },
+  {
+   "expr": "100-98",
+   "expect": 2,
+   "note": "percent of mammals that do"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-31T18:30:00+05:30",
+  "instagram_caption": "Every month, her body builds a 5-star hotel for one guest 🏨\n\nThe lining of the womb thickens with blood and tissue, ready for a pregnancy. If there isn't one, it breaks down and leaves. That's a period. Cramps are the womb squeezing to push it out.\n\nAbout 98% of mammals don't do this. The average woman in Western countries does it around 450 times, and that number depends on things like pregnancies and contraception.\n\nHeavy periods or pain that affects your life aren't something to just put up with. See a doctor.\n\nSources: Cleveland Clinic; Brook; NHS; Berkeley Scientific Journal; PubMed Central.\n\nWho deserves chocolate right now?\n\n#docstick #sexeducation #periodtalk #womenshealth #bodyfacts",
+  "youtube_title": "She Builds a Hotel Every Month, Then Demolishes It",
+  "youtube_description": "A period, explained as a demolition movie. The lining of the womb thickens every cycle to prepare for a pregnancy. If there isn't one, it breaks down and leaves the body, and cramps are the womb contracting to push it out. About 98 percent of mammal species don't menstruate, while the average Western woman has around 450 periods. If periods are very heavy or the pain affects daily life, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Menstrual Cycle (fetched Dec 24, 2026)\n• Brook, periods (fetched Dec 24, 2026)\n• PMC6541669, menstruation in the spiny mouse (fetched Dec 24, 2026)\n• Berkeley Scientific Journal, \"The Menstrual Conundrum\" (fetched Dec 24, 2026)\n• NHS, Heavy periods (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Periods #Shorts"
+ }
+}
