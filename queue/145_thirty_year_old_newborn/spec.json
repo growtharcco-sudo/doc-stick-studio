@@ -1,0 +1,207 @@
+{
+ "id": "145_thirty_year_old_newborn",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This newborn baby is thirty years old.",
+   "cap": "THIS *NEWBORN BABY* | IS *30 YEARS OLD.*",
+   "pause": 0.55
+  },
+  {
+   "say": "He was made in a lab, back in 1994.",
+   "cap": "HE WAS MADE | IN A LAB, | BACK IN *1994.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then he went in the freezer, at minus 196 degrees.",
+   "cap": "THEN HE WENT | IN THE *FREEZER,* | AT *MINUS 196°C.*",
+   "pause": 0.3
+  },
+  {
+   "say": "That cold, life just pauses.",
+   "cap": "THAT COLD, | LIFE JUST *PAUSES.*",
+   "pause": 0.6
+  },
+  {
+   "say": "And while he slept, the whole world changed.",
+   "cap": "AND WHILE HE SLEPT, | THE *WHOLE WORLD* | *CHANGED.*",
+   "pause": 0.5
+  },
+  {
+   "say": "The woman who'd give birth to him? She was still a toddler.",
+   "cap": "THE WOMAN WHO'D | GIVE *BIRTH* TO HIM? | SHE WAS STILL | A *TODDLER.*",
+   "pause": 0.5
+  },
+  {
+   "say": "His sister, from the same batch, grew up and had a kid.",
+   "cap": "HIS *SISTER,* | FROM THE *SAME BATCH,* | GREW UP | AND *HAD A KID.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then, in 2025, someone pressed play.",
+   "cap": "THEN, IN 2025, | SOMEONE | *PRESSED PLAY.*",
+   "pause": 0.6
+  },
+  {
+   "say": "So he was born an uncle, to a ten year old.",
+   "cap": "SO HE WAS | *BORN AN UNCLE,* | TO A *10 YEAR OLD.*",
+   "pause": 0.4
+  },
+  {
+   "say": "Happy birthday, old man.",
+   "cap": "HAPPY BIRTHDAY, | *OLD MAN.*",
+   "pause": 1.1
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 12,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "THIS NEWBORN",
+   "*IS 30 YEARS OLD*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Guinness World Records: the 30 year old infant, born 26 July 2025 from an embryo frozen in 1994; oldest human embryo used in a successful pregnancy",
+   "url": "https://www.guinnessworldrecords.com/news/2025/8/the-30-year-old-infant-worlds-oldest-baby-born-from-embryo-frozen-in-1994",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "AP via ABC7: embryo in storage for 11,148 days",
+   "url": "https://abc7.com/post/worlds-oldest-baby-ohio-couple-welcomes-boy-born-embryo-frozen-1994/17397568/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Washington Times, citing MIT Technology Review: conceived three decades ago when his parents were just toddlers",
+   "url": "https://m.washingtontimes.com/news/2025/aug/1/newborn-embryo-frozen-1994-sets-record-oldest-baby/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "iHeart, citing MIT Technology Review: embryos from May 1994; one became a now 30 year old woman with her own 10 year old daughter",
+   "url": "https://www.iheart.com/content/2025-08-03-worlds-oldest-baby-born-report/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Live Science: embryos stored at minus 196 C, a temperature that stops all biological activity",
+   "url": "https://www.livescience.com/how-long-can-embryos-stay-frozen.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Newsweek, Sept 2026: July 2025 birth still listed as the reported record",
+   "url": "https://www.newsweek.com/woman-54-gives-birth-from-embryo-frozen-for-22-years-after-sons-death-12424473",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(11148/365.25,1)",
+   "expect": 30.5,
+   "note": "days in storage as years"
+  },
+  {
+   "expr": "35-31",
+   "expect": 4,
+   "note": "mother's age when the embryo was made, at most"
+  },
+  {
+   "expr": "2025-1994",
+   "expect": 31,
+   "note": "calendar years"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-03T18:30:00+05:30",
+  "instagram_caption": "Zero years old. Or thirty. 🧊👶\n\nIn 1994 a couple had IVF and four embryos were made. One was born and grew up. The others stayed in liquid nitrogen at minus 196°C, a cold that stops all biological activity. After 11,148 days in storage, one was adopted by another couple and transferred, and a healthy boy was born in Ohio in July 2025. It is the longest an embryo is known to have been frozen before a birth.\n\nThe woman who gave birth to him was a toddler when he was made. And his genetic sister already had a 10 year old, so he arrived as an uncle.\n\nHis birth certificate says 2025, of course. It is the embryo that was 30.\n\nSources: Guinness World Records; AP; MIT Technology Review; Live Science.\n\nSo how old is he really, 0 or 30?\n\n#docstick #ivf #sciencefacts #pregnancyfacts #weirdfacts",
+  "youtube_title": "This Newborn Baby Is 30 Years Old",
+  "youtube_description": "A baby boy born in Ohio in July 2025 came from an embryo made by IVF in 1994 and kept in liquid nitrogen for 11,148 days, the longest known storage before a birth. The woman who gave birth to him was a toddler when he was made, and his genetic sister already had a 10 year old. The birth was in 2025: it is the embryo that was 30.\n\nEducational only, not medical advice.\n\nSources:\n• Guinness World Records, the 30 year old infant (fetched Dec 24, 2026)\n• AP via ABC7, embryo frozen in 1994 (fetched Dec 24, 2026)\n• Washington Times and iHeart, citing MIT Technology Review (fetched Dec 24, 2026)\n• Live Science, how long can embryos stay frozen (fetched Dec 24, 2026)\n• Newsweek, oldest embryos ever born (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#IVF #WeirdFacts #Shorts"
+ },
+ "film": "frozen"
+}
