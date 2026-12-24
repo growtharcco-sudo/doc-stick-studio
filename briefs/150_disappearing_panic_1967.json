@@ -1,0 +1,148 @@
+{
+ "id": "150_disappearing_panic_1967",
+ "film": "koro",
+ "beats": [
+  {
+   "say": "In 1967, hundreds of men ran to hospital, sure their penis was disappearing.",
+   "cap": "IN 1967, | *HUNDREDS OF MEN* | RAN TO HOSPITAL, | SURE THEIR *PENIS* | WAS *DISAPPEARING.*",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It was Singapore, and it all started with a rumor.",
+   "cap": "IT WAS SINGAPORE, | AND IT ALL STARTED | WITH A *RUMOR.*",
+   "pause": 0.4,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Eat the wrong pork, it said, and yours pulls back inside. Then you die.",
+   "cap": "EAT THE *WRONG PORK,* | IT SAID, AND YOURS | *PULLS BACK INSIDE.* | THEN *YOU DIE.*",
+   "pause": 0.85,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So men held on tight. Some even used clamps.",
+   "cap": "SO MEN | *HELD ON TIGHT.* | SOME EVEN USED | *CLAMPS.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "One hospital saw ninety seven men in a single day.",
+   "cap": "ONE HOSPITAL SAW | *97 MEN* | IN A *SINGLE DAY.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "How many were really disappearing? Zero.",
+   "cap": "HOW MANY WERE | *REALLY* DISAPPEARING? | *ZERO.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But here's the trap. Fear can shrink it a little.",
+   "cap": "BUT HERE'S THE TRAP. | *FEAR* CAN *SHRINK IT* | A LITTLE.",
+   "pause": 0.3,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So the more they checked, the scarier it got.",
+   "cap": "SO THE MORE | THEY *CHECKED,* | THE *SCARIER* IT GOT.",
+   "pause": 0.5
+  },
+  {
+   "say": "Then doctors went on TV and said, it's only fear.",
+   "cap": "THEN DOCTORS | WENT ON *TV* AND SAID, | IT'S *ONLY FEAR.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The next day, cases dropped by more than half.",
+   "cap": "THE NEXT DAY, | CASES DROPPED BY | *MORE THAN HALF.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So if the internet says yours is vanishing, relax.",
+   "cap": "SO IF THE INTERNET | SAYS YOURS IS | *VANISHING,* | *RELAX.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "VANISHING",
+   "*PANIC, 1967*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Singapore Medical Journal, December 1969, Koro Study Team: report on 29 Oct 1967; 97 male cases in one day on 3 Nov; TV and press statements; next day 38 male cases, less than half of the day before",
+   "url": "http://smj.sma.org.sg/1004/1004smj5.pdf",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Yale-NUS Diacritic: total 469 cases, 97 percent male; case numbers dropping by half a day after the announcement",
+   "url": "https://thediacritic.commons.yale-nus.edu.sg/2021/08/16",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Atlas Obscura: hundreds of people rushed to hospitals; rumour about pork from pigs vaccinated against swine fever",
+   "url": "https://assets.atlasobscura.com/articles/in-the-late-1960s-singapore-was-gripped-with-a-genital-panic",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "History of Science 2015 (Wu): some appeared with their genitals clamped with restraint devices",
+   "url": "https://warwick.ac.uk/fac/arts/history/students/modules/archive/sexuality_and_the_body/bibliography/28_translating_culture_and_psychiatry_across_the_pacific_040815.pdf",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Mattelaer and Jilek 2007, J Sex Med: reduction of volume occurs physiologically in cold and intense anxiety; believed to lead to death",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17727356/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Coltheart and Davies 2024: public announcements that it was fear, not a physical illness; 469 cases; gone within a month",
+   "url": "https://mkdavies.net/Martin_Davies/CogSci_files/Coltheart%20Davies%20'Koro%20-%20a%20socially-transmitted%20delusional%20belief'%20(2024).pdf",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(469*0.97)",
+   "expect": 455,
+   "note": "male cases, so hundreds of men"
+  },
+  {
+   "expr": "38*2",
+   "expect": 76,
+   "note": "the day before had more than this many cases"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-08T18:30:00+05:30",
+  "instagram_caption": "The panic that emptied the pork stalls. 🐢\n\nSingapore, 1967. A false rumor said that pork from vaccinated pigs would make your penis pull back inside your body until you died. In about a month, 469 people went to hospital, almost all of them men. One hospital saw 97 in a single day.\n\nNobody was vanishing. The pork was safe. Doctors call it koro, and it is a real wave of panic, not a joke to the people in it. Fear and cold can both make a penis shrink for a while, so checking only fed the fear.\n\nThen doctors went on TV and in the papers to say it was fear, not illness. The next day, that hospital's cases fell by more than half.\n\nClear information worked fast.\n\nSources: Singapore Medical Journal (1969); Journal of Sexual Medicine (2007); History of Science (2015); Atlas Obscura.\n\nWhat's the wildest health rumor you ever believed?\n\n#docstick #weirdhistory #psychology #singapore #truestory",
+  "youtube_title": "The 1967 Panic That Sent Hundreds of Men to Hospital",
+  "youtube_description": "In 1967 a false rumor about pork swept Singapore, and hundreds of men went to hospital convinced their penis was disappearing. One hospital saw 97 in a day. Nobody was vanishing and the pork was safe. It was koro, a wave of panic. After doctors explained on TV and in newspapers that it was fear, cases at that hospital fell by more than half the next day.\n\nEducational only, not medical advice.\n\nSources:\n• Koro Study Team 1969, Singapore Medical Journal (fetched Dec 24, 2026)\n• Mattelaer and Jilek 2007, Journal of Sexual Medicine (fetched Dec 24, 2026)\n• History of Science 2015, koro in Singapore (fetched Dec 24, 2026)\n• Yale-NUS Diacritic, the koro epidemic (fetched Dec 24, 2026)\n• Atlas Obscura, Singapore 1967 (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #Psychology #Shorts"
+ }
+}

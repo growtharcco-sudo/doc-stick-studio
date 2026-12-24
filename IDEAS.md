@@ -156,3 +156,5 @@ Everything else about the body
 - 148_550_kids: DONE (film "donor", idea slot 2027-01-06 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-11). Reusable in films/donor.py: head (teal mohawk), fig, tube, phones, judge desk.
 
 - 149_heartbreak_octopus: DONE (film "octoheart", idea slot 2027-01-07 18:30 IST; 135_dna_of_every_man_myth moved to 2027-01-12). Reusable in films/octoheart.py: hearty (morphs), pot, octopus, granny, ecg, confetti.
+
+- 150_disappearing_panic_1967: DONE (film "koro", idea slot 2027-01-08 18:30 IST; 123_dads_pregnancy_symptoms moved to 2027-01-13). Reusable in films/koro.py: turtle (hides), man (cap colours), hospital, old TV, pig.
