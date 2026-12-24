@@ -150,3 +150,5 @@ Everything else about the body
 - 145_thirty_year_old_newborn: DONE (film "frozen", idea slot 2027-01-03 18:30 IST; 123_dads_pregnancy_symptoms moved to 2027-01-08). Reusable in films/frozen.py: embryo, tank, zzz, cake, device (floppy to robot), fog.
 
 - 146_twins_two_dads: DONE (film "twodads", idea slot 2027-01-04 18:30 IST; 124_pool_pregnancy_myth moved to 2027-01-09). Reusable in films/twodads.py: dad, twin, swimmer, egg, cat, stage, sofa.
+
+- 147_not_the_mom: DONE (film "owntwin", idea slot 2027-01-05 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-10). Pairs with 146. Reusable in films/owntwin.py: twin, both, blob (two-colour), dna_card, fedora.

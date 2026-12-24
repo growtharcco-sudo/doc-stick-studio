@@ -1,0 +1,144 @@
+{
+ "id": "147_not_the_mom",
+ "film": "owntwin",
+ "beats": [
+  {
+   "say": "She gave birth to these kids.",
+   "cap": "SHE *GAVE BIRTH* | TO THESE KIDS.",
+   "pause": 0.3,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But the DNA test says, she's not their mom.",
+   "cap": "BUT THE *DNA TEST* | SAYS SHE'S | *NOT THEIR MOM.*",
+   "pause": 0.6
+  },
+  {
+   "say": "The state accused her of fraud.",
+   "cap": "THE STATE | ACCUSED HER | OF *FRAUD.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "She was pregnant again, so the judge sent someone to watch the birth.",
+   "cap": "SHE WAS | *PREGNANT AGAIN,* | SO THE JUDGE | *SENT SOMEONE* | TO *WATCH THE BIRTH.*",
+   "pause": 0.4,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "They tested that baby too. Not hers.",
+   "cap": "THEY TESTED | THAT BABY TOO. | *NOT HERS.*",
+   "pause": 0.6
+  },
+  {
+   "say": "So who was the mother?",
+   "cap": "SO *WHO* | WAS THE MOTHER?",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Her own twin. Who was never born.",
+   "cap": "*HER OWN TWIN.* | WHO WAS | *NEVER BORN.*",
+   "pause": 0.8
+  },
+  {
+   "say": "Before birth, two embryos had merged into one.",
+   "cap": "BEFORE BIRTH, | *TWO EMBRYOS* | HAD *MERGED* | INTO *ONE.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So part of her body was her, and part was her twin.",
+   "cap": "SO PART OF HER BODY | WAS *HER,* | AND PART WAS | *HER TWIN.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Only about a hundred cases like this are known.",
+   "cap": "ONLY ABOUT | *100 CASES* LIKE THIS | ARE KNOWN.",
+   "pause": 0.4,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So you could be one too, and never find out.",
+   "cap": "SO *YOU* COULD | BE ONE TOO, | AND *NEVER FIND OUT.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "DNA SAYS",
+   "*NOT HER KIDS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Arizona State University, Embryo Project: Washington State 2002; accused of fraud; judge ordered a court officer to be present at the birth; cervical swab revealed a second cell line",
+   "url": "https://embryo.asu.edu/pages/case-lydia-fairchild-and-her-chimerism-2002",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "ABC News: She's Her Own Twin; repeat DNA tests from different labs said the children weren't hers; a court officer stood in the delivery room",
+   "url": "https://abcnews.go.com/print?id=2315693",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Yu et al. 2002, NEJM 346:1545: tetragametic chimerism, fusion of two zygotes into one organism; disputed maternity",
+   "url": "https://www.jci.org/references/scholar/26394/B1",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Ask A Biologist, ASU: only about 100 cases recorded; that might be because no one knew to look for it",
+   "url": "https://askabiologist.asu.edu/embryo-tales/chimeras-human",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "The Tech Interactive: only 100 natural cases documented so far; experts aren't sure how common",
+   "url": "https://thetech.org/ask-a-geneticist/how-common-are-chimeras",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Inquirer medical mystery: her twin is genetically the biological mother",
+   "url": "https://www.inquirer.com/philly/health/science/Medical_mystery_Woman_gives_birth_to_children_discovers_her_twin_is_actually_the_biological_mother.html",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100",
+   "expect": 100,
+   "note": "documented cases, approximately"
+  },
+  {
+   "expr": "2+1",
+   "expect": 3,
+   "note": "her children tested"
+  },
+  {
+   "expr": "1+1-1",
+   "expect": 1,
+   "note": "two embryos became one person"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-05T18:30:00+05:30",
+  "instagram_caption": "She was her own twin. 🧬\n\nWashington State, 2002. A pregnant mother of two took a routine DNA test. It said the father was the father, but she was not the mother. She was accused of fraud. When her third baby came, a court officer stood in the delivery room, and that baby did not match her either.\n\nThe answer was chimerism. Very early on, two embryos had fused into one, so she carried two sets of DNA. Her skin and hair had one. Her cervical cells had the other, and that one matched her kids.\n\nShe was their mom the whole time. The test had just met the wrong half.\n\nAbout 100 cases are documented, and there may be many more, because most people never get tested.\n\nSources: Arizona State University Embryo Project; ABC News; New England Journal of Medicine (2002); The Tech Interactive.\n\nWould you want to know if you were your own twin?\n\n#docstick #dna #chimera #truestory #weirdfacts",
+  "youtube_title": "DNA Said She Wasn't the Mom. She Gave Birth to Them.",
+  "youtube_description": "In 2002 a mother in Washington State was accused of fraud after DNA tests said she was not the mother of the children she gave birth to. A court officer even watched her next birth. The answer was chimerism: two embryos had fused into one before she was born, so different parts of her body carried different DNA. About 100 cases are documented.\n\nEducational only, not medical advice.\n\nSources:\n• Arizona State University, Embryo Project Encyclopedia (fetched Dec 24, 2026)\n• ABC News, She's Her Own Twin (fetched Dec 24, 2026)\n• Yu et al. 2002, New England Journal of Medicine (fetched Dec 24, 2026)\n• Ask A Biologist, Arizona State University (fetched Dec 24, 2026)\n• The Tech Interactive, how common are chimeras (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#DNA #TrueStory #Shorts"
+ }
+}
