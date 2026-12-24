@@ -1,0 +1,683 @@
+{
+ "id": "143_men_fake_it_too",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Only women fake it in bed?",
+   "cap": "ONLY *WOMEN* | FAKE IT IN BED?",
+   "pause": 0.3
+  },
+  {
+   "say": "Men do it too.",
+   "cap": "*MEN* DO IT TOO.",
+   "pause": 0.45
+  },
+  {
+   "say": "A University of Kansas study asked two hundred and eighty one college students, anonymously:",
+   "cap": "A UNIVERSITY OF KANSAS STUDY | ASKED *281* COLLEGE STUDENTS, | *ANONYMOUSLY:*",
+   "pause": 0.45
+  },
+  {
+   "say": "ever faked an orgasm?",
+   "cap": "EVER *FAKED* AN ORGASM?",
+   "pause": 0.45
+  },
+  {
+   "say": "Among those who'd had sex, sixty seven percent of women said yes.",
+   "cap": "AMONG THOSE WHO'D HAD SEX: | *67%* OF WOMEN SAID YES.",
+   "pause": 0.45
+  },
+  {
+   "say": "And twenty eight percent of men.",
+   "cap": "AND *28%* OF *MEN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "More than one in four.",
+   "cap": "MORE THAN *1 IN 4.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Why? It wasn't going to happen,",
+   "cap": "WHY? IT *WASN'T GOING* | TO HAPPEN,",
+   "pause": 0.2
+  },
+  {
+   "say": "they wanted it over,",
+   "cap": "THEY WANTED IT *OVER,*",
+   "pause": 0.45
+  },
+  {
+   "say": "or they didn't want to hurt their partner's feelings.",
+   "cap": "OR THEY DIDN'T WANT TO HURT | THEIR PARTNER'S *FEELINGS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "One college, and it's what people reported, so it's not the whole world.",
+   "cap": "ONE COLLEGE, SELF-REPORTED, | SO *NOT THE WHOLE WORLD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "But only women fake it? Myth.",
+   "cap": "BUT ONLY WOMEN FAKE IT? | *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And the award for best actor goes to,",
+   "cap": "AND THE AWARD FOR | *BEST ACTOR* GOES TO,",
+   "pause": 0.2
+  },
+  {
+   "say": "more than one in four men.",
+   "cap": "MORE THAN *1 IN 4 MEN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "ONLY WOMEN",
+       "FAKE IT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 281,
+      "suffix": " STUDENTS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clicker",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      2,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "count": 281
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bubble",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "EVER",
+       "FAKED IT?"
+      ],
+      "tail": "left"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 67,
+      "line1": "OF WOMEN"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 28,
+      "line1": "OF MEN"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "MEN",
+       "FAKE IT TOO"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "TRUE",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      6,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 660,
+     "y": 1010,
+     "s": 1.5,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "ONLY WOMEN",
+       "FAKE IT?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ],
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "trophy",
+     "x": 820,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_right",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": [
+      13,
+      1.2
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {
+      "label": "BEST ACTOR"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 14,
+   "end": 16,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      14,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "ONLY WOMEN",
+   "*FAKE IT?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Muehlenhard and Shippee, 'Men's and women's reports of pretending orgasm', J Sex Res 2010;47(6):552-67 (PubMed 19707929): 180 male and 101 female college students; both men (25%) and women (50%) reported pretending orgasm (28% and 67% for participants who had had penile-vaginal intercourse); frequent reasons: orgasm was unlikely, wanted sex to end, avoid negative consequences such as hurting the partner's feelings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19707929/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Live Science, 'Study: Men Fake Orgasm, Too': University of Kansas survey; about 25 percent of men and half of the women had pretended; men's common reasons: orgasm unlikely or taking too long, wanted sex to end.",
+   "url": "https://www.livescience.com/8919-study-men-fake-orgasm.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NBC News, 'Was it (not) good for you? Men say they fake it, too': same University of Kansas study, same figures.",
+   "url": "https://www.nbcnews.com/health/health-news/was-it-not-good-you-men-say-they-fake-it-flna1C9472133",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "180 + 101",
+   "expect": 281,
+   "note": "PubMed abstract: 180 men + 101 women college students"
+  },
+  {
+   "expr": "67",
+   "expect": 67,
+   "note": "% of women with intercourse experience who reported pretending (PubMed abstract)"
+  },
+  {
+   "expr": "28",
+   "expect": 28,
+   "note": "% of men with intercourse experience who reported pretending (PubMed abstract)"
+  },
+  {
+   "expr": "28 / 100 > 1 / 4",
+   "expect": true,
+   "note": "28% is more than 1 in 4"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "1 in 4"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "1 in 4"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-25T23:30:00+05:30",
+  "instagram_caption": "Only women fake it in bed? Men do it too. 🎭\n\nA University of Kansas study (Journal of Sex Research, 2010) asked 281 college students anonymously whether they had ever pretended to have an orgasm. Among those who'd had sex, 67% of women and 28% of men said yes. The most common reasons: it wasn't going to happen, they wanted it over, or they didn't want to hurt their partner's feelings.\n\nIt's one college and self-reported, but the myth that only women fake it doesn't survive the data.\n\nSources: Muehlenhard and Shippee, Journal of Sex Research 2010 (PubMed); Live Science; NBC News.\n\nWhy do you think people fake it instead of just saying something?\n\n#docstick #sexed #relationships #mythbusting #sexeducation",
+  "youtube_title": "Only Women Fake It? 28% of Men in One Study Did Too",
+  "youtube_description": "A 2010 University of Kansas study in the Journal of Sex Research asked 281 college students anonymously about pretending orgasm. Among those who'd had sex, 67% of women and 28% of men said they had, mostly because it wasn't going to happen, they wanted sex to end, or to spare a partner's feelings. One college and self-reported, but men clearly fake it too.\n\nEducational only, not medical advice.\n\nSources:\n• PubMed, \"Men's and women's reports of pretending orgasm\" (fetched Dec 24, 2026)\n• Live Science, \"Study: Men Fake Orgasm, Too\" (fetched Dec 24, 2026)\n• NBC News, \"Was it (not) good for you? Men say they fake it, too\" (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEd #Relationships #Shorts"
+ }
+}

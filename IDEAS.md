@@ -142,3 +142,5 @@ Everything else about the body
 - 141_worst_hotel_guest: DONE (film "guest", idea slot 2027-01-01 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-06). Sequel to 140 (hotel). Reusable in films/guest.py: baby, stars, bone.
 
 - [x] (142) Living with half a brain: hemispherectomy, Cleveland Clinic over 2/3 seizure-free; Caltech/Cell Reports 2019, 6 adults, one at 3 months, stronger between-network links in almost all (morning Dec 25)
+
+- [x] (143) Only women fake it? Muehlenhard and Shippee 2010, 281 Kansas students: 67% of women, 28% of men (those who'd had sex) (evening Dec 25)
