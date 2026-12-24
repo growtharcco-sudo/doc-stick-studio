@@ -169,3 +169,4 @@ Everything else about the body
 
 - [x] (155) She smelled Parkinson's: Joy Milne, about 12 years early; 12 t-shirts, 6 of 6 plus a control diagnosed 8 months later; sebum swab about 95% in the lab (Manchester, Edinburgh, Smithsonian) (morning Dec 26)
 - [ ] Jo Cameron, the woman who feels almost no pain (FAAH-OUT gene, UCL 2019): morning idea
+- [x] (156) Semen is all sperm? Myth: Cleveland Clinic 1 to 5% sperm, 65 to 75% seminal vesicles, 25 to 30% prostate; vasectomy looks the same, up to 20 to clear (healthdirect) (evening Dec 26)

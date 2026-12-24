@@ -1,0 +1,245 @@
+{
+ "id": "156_semen_not_sperm_myth",
+ "beats": [
+  {
+   "say": "Semen is all sperm?",
+   "cap": "SEMEN IS | *ALL SPERM?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SEMEN =",
+       "100% SPERM?"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "Not even close.",
+   "cap": "NOT EVEN *CLOSE.*"
+  },
+  {
+   "say": "Sperm make up only about one to five percent of it.",
+   "cap": "SPERM ARE ONLY ABOUT | *1 TO 5%* OF IT.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 5,
+     "line1": "AT MOST",
+     "line2": "IS SPERM"
+    },
+    "left": {
+     "name": "sperm",
+     "size": 1.4
+    }
+   }
+  },
+  {
+   "say": "Even with millions of them in every milliliter.",
+   "cap": "EVEN WITH *MILLIONS* OF THEM | IN EVERY MILLILITER."
+  },
+  {
+   "say": "The rest is fluid from two glands.",
+   "cap": "THE REST IS FLUID | FROM *TWO GLANDS.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "sign",
+     "size": 1.0,
+     "args": {
+      "lines": [
+       "SEMINAL",
+       "VESICLES",
+       "65 TO 75%"
+      ]
+     },
+     "slot": "floor_mid"
+    },
+    "right": {
+     "name": "sign",
+     "size": 1.0,
+     "args": {
+      "lines": [
+       "PROSTATE",
+       "25 TO 30%"
+      ]
+     },
+     "slot": "floor_right"
+    },
+    "right_at": "2"
+   }
+  },
+  {
+   "say": "Sixty five to seventy five percent from the seminal vesicles,",
+   "cap": "*65 TO 75%* FROM THE | SEMINAL VESICLES,"
+  },
+  {
+   "say": "and twenty five to thirty percent from the prostate.",
+   "cap": "AND *25 TO 30%* | FROM THE PROSTATE."
+  },
+  {
+   "say": "The sperm are basically passengers.",
+   "cap": "THE SPERM ARE | BASICALLY *PASSENGERS.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sperm",
+     "size": 2.2,
+     "slot": "right",
+     "args": {
+      "count": 3
+     }
+    },
+    "stamp": {
+     "text": "PASSENGERS",
+     "at": "0+0.6",
+     "slot": "low"
+    },
+    "poses": {
+     "0+0.6": "shrug"
+    }
+   }
+  },
+  {
+   "say": "Which is why, after a vasectomy, it still looks the same.",
+   "cap": "WHICH IS WHY, | AFTER A *VASECTOMY,* | IT STILL *LOOKS THE SAME.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "eye",
+     "size": 1.2
+    },
+    "stamp": "LOOKS THE SAME"
+   }
+  },
+  {
+   "say": "Same amount, same colour, just no sperm.",
+   "cap": "SAME AMOUNT, SAME COLOUR, | JUST *NO SPERM.*"
+  },
+  {
+   "say": "It can take up to twenty ejaculations to clear the last ones out,",
+   "cap": "IT CAN TAKE UP TO *20* | EJACULATIONS TO CLEAR | THE LAST ONES OUT,",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 20,
+     "suffix": " TIMES"
+    },
+    "right": {
+     "name": "microscope",
+     "size": 0.8,
+     "slot": "floor_right"
+    },
+    "right_at": "1"
+   }
+  },
+  {
+   "say": "so a lab test confirms it.",
+   "cap": "SO A *LAB TEST* | CONFIRMS IT."
+  },
+  {
+   "say": "Semen is all sperm? Myth.",
+   "cap": "SEMEN IS ALL SPERM? | *MYTH.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "SEMEN =",
+        "100% SPERM?"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sperm get all the credit,",
+   "cap": "SPERM GET | *ALL THE CREDIT,*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "trophy",
+     "size": 1.1,
+     "args": {
+      "label": "SPERM"
+     }
+    },
+    "leave_at": "1+1.2"
+   }
+  },
+  {
+   "say": "for five percent of the job, at most.",
+   "cap": "FOR *5%* OF THE JOB, | AT MOST."
+  }
+ ],
+ "cover": {
+  "big": [
+   "SEMEN IS",
+   "*ALL SPERM?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Semen contains approximately 1% to 5% sperm, 65% to 75% fluid from the seminal vesicles and 25% to 30% fluid from the prostate; a typical sperm count ranges from 15 million to more than 200 million per milliliter",
+   "url": "https://my.clevelandclinic.org/health/body/semen",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Seminal vesicle secretions make up about 60 percent of semen volume, most of the rest from the prostate; one ejaculation is 1.5 to 6.0 ml with usually 50 to 150 million sperm per milliliter",
+   "url": "https://www.training.seer.cancer.gov/anatomy/reproductive/male/glands.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "After a vasectomy, the semen still looks and feels the same; the amount and colour should look the same; it can take several months and up to 20 ejaculations to clear the sperm, and a sperm test is done 3 months after; use contraception until the test confirms no sperm",
+   "url": "https://www.healthdirect.gov.au/procedures/surgery/vasectomy",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "After a vasectomy, you can still ejaculate but your semen will not have any sperm in it",
+   "url": "https://www.nhs.uk/contraception/methods-of-contraception/vasectomy-male-sterilisation/what-happens",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "Cleveland Clinic: semen is about 1% to 5% sperm (ring shows the 5% upper end, 'at most')"
+  },
+  {
+   "expr": "65 + 25 + 1 <= 100 <= 75 + 30 + 5",
+   "expect": true,
+   "note": "Cleveland Clinic ranges (65 to 75, 25 to 30, 1 to 5) are consistent with 100%"
+  },
+  {
+   "expr": "15 >= 1",
+   "expect": true,
+   "note": "Cleveland Clinic: at least about 15 million sperm per mL, so 'millions in every milliliter'"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "healthdirect: up to 20 ejaculations to clear sperm after a vasectomy"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-26T23:30:00+05:30",
+  "instagram_caption": "Semen is all sperm? Not even close 🧪\n\nSperm make up only about 1 to 5% of semen (Cleveland Clinic), even with millions in every milliliter. The rest is fluid: about 65 to 75% from the seminal vesicles and 25 to 30% from the prostate.\n\nThat's why after a vasectomy semen looks and feels the same, just without sperm. It can take up to 20 ejaculations to clear the last ones, so a lab test confirms it.\n\nSources: Cleveland Clinic, NCI SEER Training, healthdirect, NHS.\n\nWhat's a body myth you believed way too long?\n\n#docstick #sexed #mythbusting #sexeducation #menshealth",
+  "youtube_title": "Semen Is All Sperm? Not Even Close",
+  "youtube_description": "Sperm are only about 1 to 5% of semen. Most of it is fluid from the seminal vesicles (about 65 to 75%) and the prostate (about 25 to 30%). That's why semen looks the same after a vasectomy, and why a lab test confirms the sperm are gone.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, \"Semen\" (fetched Dec 25, 2026)\n• NCI SEER Training, \"Accessory Glands\" (fetched Dec 25, 2026)\n• healthdirect, \"Vasectomy\" (fetched Dec 25, 2026)\n• NHS, \"Vasectomy: what happens\" (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MensHealth #Shorts"
+ }
+}
