@@ -1,0 +1,122 @@
+{
+ "id": "165_the_womb_went_for_a_walk",
+ "film": "wander",
+ "beats": [
+  {
+   "say": "Doctors once believed the womb could get up, and wander around your body.",
+   "cap": "DOCTORS ONCE | BELIEVED | *THE WOMB* | COULD GET UP, | AND *WANDER AROUND* | YOUR BODY.",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Like an animal, inside an animal. That's how one ancient doctor described it.",
+   "cap": "LIKE *AN ANIMAL,* | INSIDE *AN ANIMAL.* | THAT'S HOW ONE | *ANCIENT DOCTOR* | DESCRIBED IT.",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Can't breathe? It's your womb. Lost your voice? That's your womb. Anything else? Also the womb.",
+   "cap": "CAN'T BREATHE? | IT'S *YOUR WOMB.* | LOST YOUR VOICE? | THAT'S *YOUR WOMB.* | ANYTHING ELSE? | *ALSO THE WOMB.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The cure? Something stinky under your nose, to scare it down. And perfume below, to lure it home.",
+   "cap": "THE CURE? | SOMETHING *STINKY* | UNDER YOUR NOSE, | TO *SCARE IT* DOWN. | AND *PERFUME* BELOW, | TO *LURE IT HOME.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Sneezing was supposed to help. And so was getting married.",
+   "cap": "*SNEEZING* | WAS SUPPOSED | TO HELP. | AND SO WAS | *GETTING MARRIED.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It's why we say hysterical. It comes from hystera, the Greek word for womb.",
+   "cap": "IT'S WHY WE SAY | *HYSTERICAL.* | IT COMES FROM | *HYSTERA,* | THE GREEK WORD | FOR *WOMB.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And hysteria was still an official diagnosis, until 1980.",
+   "cap": "AND *HYSTERIA* | WAS STILL | AN *OFFICIAL* | *DIAGNOSIS,* | UNTIL *1980.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In real life, it's the size of a lemon, and ligaments hold it in place. It's not going anywhere.",
+   "cap": "IN REAL LIFE, | IT'S THE SIZE OF | *A LEMON,* | AND *LIGAMENTS* | HOLD IT IN PLACE. | IT'S *NOT GOING* | *ANYWHERE.*",
+   "pause": 1.4,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "THE WOMB",
+   "*THAT WALKED*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Wikipedia, Wandering womb: Aretaeus, 2nd century: advances towards fragrant smells, flees fetid ones, like an animal within an animal",
+   "url": "https://en.wikipedia.org/wiki/Wandering_womb",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Perseus, Aretaeus translated: loss of breathing and of speech; remedied by fetid smells, and fragrant things below",
+   "url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0719.tlg001.perseus-eng2:2.11/text",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "McGill Office for Science and Society: treatments included smells and sneezing; marriage; hysteria in the DSM until 1980",
+   "url": "https://mcgill.ca/oss/article/history-quackery/history-hysteria",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Mental Floss: hystera means womb; aromatic therapies, induced sneezing, or marriage prescribed",
+   "url": "https://www.mentalfloss.com/history/dark-history-of-hysteria",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Cleveland Clinic: uterus about the size of your fist or a lemon; tissues keep it in place",
+   "url": "https://my.clevelandclinic.org/health/body/22467-uterus",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Pregnancy, Birth and Baby (Australian government): ligaments hold your uterus in place",
+   "url": "https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-uterus",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1980+400",
+   "expect": 2380,
+   "note": "years from about 400 BC to 1980, roughly"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-26T18:30:00+05:30",
+  "instagram_caption": "Lost: one womb. Last seen near the lungs. 🧳\n\nIn ancient Greece, many doctors believed the womb could move around the body and make women ill. A physician called Aretaeus wrote that it was like an animal within an animal. It loved nice smells and ran from bad ones, so the cure was a stink at the nose and perfume below. Sneezing and marriage were prescribed too.\n\nNot everyone agreed. Galen, another famous doctor of that time, rejected the roaming idea.\n\nHystera is Greek for womb, and that's where hysteria comes from. A diagnosis by that name stayed in the American psychiatric manual until 1980. For centuries it was used to wave away women's real symptoms.\n\nYour uterus is about the size of a lemon and held by ligaments. It can tilt, but it doesn't travel. If something feels wrong, see a doctor who listens.\n\nSources: McGill University; Perseus (Aretaeus); Cleveland Clinic; Mental Floss; Pregnancy, Birth and Baby; Wikipedia.\n\nHas anyone ever called you hysterical?\n\n#docstick #womenshealth #medicalhistory #weirdhistory #bodyfacts",
+  "youtube_title": "Doctors Thought the Womb Could Walk Around",
+  "youtube_description": "In ancient Greece, many doctors believed the womb could wander around the body, like an animal within an animal. They tried to move it back with bad smells at the nose, perfume below, sneezing and marriage. The word hysteria comes from hystera, Greek for womb, and a diagnosis by that name stayed in the American psychiatric manual until 1980. In reality the uterus is about the size of a lemon and is held by ligaments.\n\nEducational only, not medical advice. If something feels wrong, see a doctor.\n\nSources:\n• McGill Office for Science and Society, The History of Hysteria (fetched Dec 25, 2026)\n• Perseus, Aretaeus in translation (fetched Dec 25, 2026)\n• Mental Floss, The Dark History of Hysteria (fetched Dec 25, 2026)\n• Cleveland Clinic, Uterus (fetched Dec 25, 2026)\n• Pregnancy, Birth and Baby, uterus (fetched Dec 25, 2026)\n• Wikipedia, Wandering womb (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WomensHealth #WeirdHistory #Shorts"
+ }
+}
