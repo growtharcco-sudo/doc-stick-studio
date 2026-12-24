@@ -1,0 +1,122 @@
+{
+ "id": "162_smoke_up_your_butt",
+ "film": "smoke",
+ "beats": [
+  {
+   "say": "If you drowned in the seventeen hundreds, someone might blow smoke up your butt. To save you.",
+   "cap": "IF YOU DROWNED | IN THE *1700s,* | SOMEONE MIGHT | *BLOW SMOKE* | *UP YOUR BUTT.* | TO *SAVE YOU.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "London, 1774. Doctors thought warm tobacco smoke could wake the body up.",
+   "cap": "*LONDON, 1774.* | DOCTORS THOUGHT | WARM *TOBACCO SMOKE* | COULD *WAKE* | THE BODY UP.",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So they put rescue kits along the River Thames, with a tube, and bellows.",
+   "cap": "SO THEY PUT | *RESCUE KITS* | ALONG THE | *RIVER THAMES,* | WITH A TUBE, | AND *BELLOWS.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Like a defibrillator. But for your butt.",
+   "cap": "LIKE A | *DEFIBRILLATOR.* | BUT FOR | *YOUR BUTT.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Bring someone back, and you got four guineas. So of course, some people started cheating.",
+   "cap": "BRING SOMEONE BACK, | AND YOU GOT | *4 GUINEAS.* | SO OF COURSE, | SOME PEOPLE | STARTED *CHEATING.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Before the bellows, they just used a pipe, and their mouth. The trick was, never inhale.",
+   "cap": "BEFORE THE BELLOWS, | THEY JUST USED | A *PIPE,* AND | *THEIR MOUTH.* | THE TRICK WAS, | *NEVER INHALE.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Then in 1811, a scientist showed that nicotine can poison the heart. Party over.",
+   "cap": "THEN IN *1811,* | A SCIENTIST SHOWED | THAT *NICOTINE* | CAN *POISON* | THE HEART. | *PARTY OVER.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Today? Call for help, and start CPR. No pipe needed.",
+   "cap": "TODAY? | *CALL FOR HELP,* | AND *START CPR.* | *NO PIPE* NEEDED.",
+   "pause": 1.4,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "FIRST AID, 1774",
+   "*UP THE BUTT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Science Museum: kits along the Thames in the late 18th and early 19th centuries; bellows could deliver a tobacco smoke enema",
+   "url": "https://blog.sciencemuseum.org.uk/saving-lives-with-a-puff-of-smoke/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Discover Magazine: Royal Humane Society; tobacco pipe, tubes, and eventually bellows; survival had nothing to do with the smoke",
+   "url": "https://www.discovermagazine.com/health/before-modern-cpr-there-were-tobacco-smoke-enemas",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Science Museum Group: four guineas to the rescuer; unscrupulous individuals exploited this, so money was replaced with certificates and medals",
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co136912/apparatus-for-resuscitating-the-drowned-england-1774-1800-resuscitator",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "BC Medical Journal: before bellows, results could be disastrous for the person blowing",
+   "url": "https://bcmj.org/node/4901",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Gizmodo: in 1811 Ben Brodie found by animal testing that nicotine was toxic to the cardiac system",
+   "url": "https://gizmodo.com/blowing-smoke-up-your-ass-used-to-be-literal-1578620709",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2026-1774",
+   "expect": 252,
+   "note": "years ago"
+  },
+  {
+   "expr": "1811-1774",
+   "expect": 37,
+   "note": "years from the society to Brodie"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-23T18:30:00+05:30",
+  "instagram_caption": "Worst thing to wake up to. Ever. 💨\n\nIn 1774 two doctors in London started a society to save people who had nearly drowned. One of the treatments was a tobacco smoke enema. They believed the warmth and the smoke would stimulate the body. Rescue kits with tubes and bellows were placed along the River Thames.\n\nRescuers who brought someone back could earn 4 guineas. People abused it, so the cash was later swapped for medals.\n\nThe smoke never saved anyone. But the society also pushed rescue breathing and quick action, and it still exists today as the Royal Humane Society.\n\nIf someone is unresponsive and not breathing, call emergency services and start CPR. A free local first aid class will teach you how.\n\nSources: Science Museum; Discover Magazine; BC Medical Journal; Gizmodo.\n\nHave you ever taken a first aid class?\n\n#docstick #weirdhistory #medicalhistory #firstaid #weirdfacts",
+  "youtube_title": "They Blew Smoke Up Your Butt to Save You",
+  "youtube_description": "In the late 1700s, people who had nearly drowned in London could be given a tobacco smoke enema. Rescue kits with tubes and bellows stood along the River Thames, and rescuers could earn 4 guineas. In 1811 a scientist showed nicotine can poison the heart, and the practice faded. The smoke did not save anyone. Today, call emergency services and start CPR.\n\nEducational only, not medical advice.\n\nSources:\n• Science Museum, Saving Lives with a Puff of Smoke (fetched Dec 25, 2026)\n• Science Museum Group, resuscitation apparatus 1774 to 1800 (fetched Dec 25, 2026)\n• Discover Magazine, Before Modern CPR (fetched Dec 25, 2026)\n• BC Medical Journal, Tobacco Smoke Enemas (fetched Dec 25, 2026)\n• Gizmodo, on Ben Brodie and nicotine (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #FirstAid #Shorts"
+ }
+}
