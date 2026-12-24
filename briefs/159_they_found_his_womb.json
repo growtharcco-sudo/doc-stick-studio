@@ -1,0 +1,122 @@
+{
+ "id": "159_they_found_his_womb",
+ "film": "hiswomb",
+ "beats": [
+  {
+   "say": "This man went in for a hernia. Surgeons found his womb.",
+   "cap": "THIS MAN WENT IN | FOR A *HERNIA.* | SURGEONS FOUND | *HIS WOMB.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He was seventy. A father of four. And he had a womb, tubes and all.",
+   "cap": "HE WAS *70.* | A FATHER OF *FOUR.* | AND HE HAD | A *WOMB,* | *TUBES AND ALL.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "See, every embryo starts with both kits. One for a womb, one for sperm.",
+   "cap": "SEE, EVERY EMBRYO | STARTS WITH | *BOTH KITS.* | ONE FOR A *WOMB,* | ONE FOR *SPERM.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In boys, around week eight, the testicles send a message: delete the womb.",
+   "cap": "IN BOYS, | AROUND *WEEK 8,* | THE TESTICLES | SEND A MESSAGE: | *DELETE THE WOMB.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But very rarely, the message fails. And the womb just grows.",
+   "cap": "BUT VERY RARELY, | THE MESSAGE *FAILS.* | AND THE WOMB | *JUST GROWS.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Even when it works, men still have a tiny leftover. About one centimeter, in the prostate.",
+   "cap": "EVEN WHEN IT WORKS, | MEN STILL HAVE | A *TINY LEFTOVER.* | ABOUT *1 CENTIMETER,* | IN THE *PROSTATE.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Its old Latin name? Uterus masculinus. The male womb.",
+   "cap": "ITS OLD | LATIN NAME? | *UTERUS MASCULINUS.* | THE *MALE WOMB.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So, happy Mother's Day, guys. Kind of.",
+   "cap": "SO, HAPPY | *MOTHER'S DAY,* GUYS. | *KIND OF.*",
+   "pause": 1.4,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "THEY FOUND",
+   "*HIS WOMB*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "International Journal of Surgery Case Reports 2014: Hysterectomy in a male? 70 year old man, father of 4, hernia containing uterus and fallopian tube; about 150 cases reported",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4276263",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "PMC6791057: before sexual differentiation an embryo has both female (Mullerian) and male (Wolffian) tract progenitors",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6791057",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "NCBI Bookshelf, Endotext: days 50 to 60, beginning of secretion of AMH, Mullerian ducts begin to regress; gone by about 10 weeks in males",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK279001/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "NCBI Bookshelf, Developmental Biology: testes secrete anti-Mullerian duct hormone, which destroys the Mullerian duct",
+   "url": "https://ncbi.nlm.nih.gov/books/NBK9967",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Wikipedia, Prostatic utricle: also called uterus masculinus; about 1 cm; usually described as homologous to uterus and vagina, occasionally disputed",
+   "url": "https://en.wikipedia.org/wiki/Prostatic_utricle",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(55/7)",
+   "expect": 8,
+   "note": "days 50 to 60 is about week 8"
+  },
+  {
+   "expr": "round(10*1.0)",
+   "expect": 10,
+   "note": "1 cm is 10 mm"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-20T18:30:00+05:30",
+  "instagram_caption": "The email never arrived. 📩\n\nIn 2014, surgeons reported a 70 year old father of four whose hernia had a womb and a fallopian tube inside. It's called persistent Müllerian duct syndrome, and it's extremely rare: about 150 cases had been reported by then.\n\nEarly embryos have the starter tubes for both systems. In boys, the testicles make a hormone (AMH) that tells the womb tubes to disappear. If that signal fails, they can keep growing.\n\nThe leftover all men have is the prostatic utricle, a tiny pouch about 1 cm long. Old anatomy books called it uterus masculinus. Most sources call it the male version of a womb and vagina, though some researchers argue it forms from a different tissue. It can't carry a baby.\n\nA new lump in the groin? See a doctor.\n\nSources: Int. Journal of Surgery Case Reports (2014); NCBI Bookshelf; PMC6791057; Wikipedia (Prostatic utricle).\n\nWhich guy needs a Mother's Day card this year?\n\n#docstick #anatomyfacts #bodyfacts #weirdfacts #medicalfacts",
+  "youtube_title": "Surgeons Found a Womb Inside This Man",
+  "youtube_description": "A 70 year old father of four had hernia surgery, and doctors found a womb. Every embryo starts with the tubes for both systems, and in boys a hormone from the testicles tells the womb tubes to disappear. Very rarely that signal fails. Men are also left with the prostatic utricle, a pouch about 1 cm long once called uterus masculinus. Its exact origin is still debated, and it can't carry a baby.\n\nEducational only, not medical advice. See a doctor about a new lump in the groin.\n\nSources:\n• International Journal of Surgery Case Reports 2014, Hysterectomy in a male? (fetched Dec 25, 2026)\n• NCBI Bookshelf, Endotext: Sexual Differentiation (fetched Dec 25, 2026)\n• NCBI Bookshelf, Developmental Biology (fetched Dec 25, 2026)\n• PMC6791057, reproductive tract differentiation (fetched Dec 25, 2026)\n• Wikipedia, Prostatic utricle (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #Anatomy #Shorts"
+ }
+}
