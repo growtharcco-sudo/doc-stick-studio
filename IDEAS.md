@@ -160,3 +160,5 @@ Everything else about the body
 - 150_disappearing_panic_1967: DONE (film "koro", idea slot 2027-01-08 18:30 IST; 123_dads_pregnancy_symptoms moved to 2027-01-13). Reusable in films/koro.py: turtle (hides), man (cap colours), hospital, old TV, pig.
 
 - 151_grandmas_frog_test: DONE (film "frogtest", idea slot 2027-01-09 18:30 IST; 124_pool_pregnancy_myth moved to 2027-01-14). Reusable in films/frogtest.py: frog (gear, arms), rabbit, aquarium, eggs, jar, stick.
+
+- 152_malaria_for_an_std: DONE (film "fever", idea slot 2027-01-10 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-15). Reusable in films/fever.py: germ (Sir Corkscrew), mosquito, thermo, flames.

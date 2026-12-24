@@ -1,0 +1,158 @@
+{
+ "id": "152_malaria_for_an_std",
+ "film": "fever",
+ "beats": [
+  {
+   "say": "Doctors once treated an STD by giving people malaria.",
+   "cap": "DOCTORS ONCE | TREATED AN *STD* | BY GIVING PEOPLE | *MALARIA.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The STD was syphilis, and it could reach the brain.",
+   "cap": "THE STD WAS | *SYPHILIS,* | AND IT COULD REACH | *THE BRAIN.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Nobody wanted the blame. Italians called it the French disease.",
+   "cap": "*NOBODY* | WANTED THE BLAME. | ITALIANS CALLED IT | THE *FRENCH DISEASE.*",
+   "pause": 0.25,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The French called it the Neapolitan disease.",
+   "cap": "THE FRENCH | CALLED IT THE | *NEAPOLITAN DISEASE.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Then, in 1917, one doctor had a wild idea. Fever.",
+   "cap": "THEN, IN 1917, | ONE DOCTOR HAD | A *WILD IDEA.* | *FEVER.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He gave his patients malaria, on purpose.",
+   "cap": "HE GAVE | HIS PATIENTS | *MALARIA,* | *ON PURPOSE.*",
+   "pause": 0.4,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Their bodies got so hot, the syphilis germs couldn't cope.",
+   "cap": "THEIR BODIES | GOT *SO HOT,* | THE SYPHILIS GERMS | *COULDN'T COPE.*",
+   "pause": 0.55
+  },
+  {
+   "say": "Then he stopped the malaria with another drug.",
+   "cap": "THEN HE | *STOPPED* THE MALARIA | WITH *ANOTHER DRUG.*",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "About one in four fully recovered. But some died.",
+   "cap": "ABOUT *1 IN 4* | FULLY RECOVERED. | BUT *SOME DIED.*",
+   "pause": 0.55,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And in 1927, it won the Nobel Prize.",
+   "cap": "AND IN 1927, | IT WON THE | *NOBEL PRIZE.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Today, the cure is just antibiotics.",
+   "cap": "TODAY, | THE CURE IS JUST | *ANTIBIOTICS.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Still, eight million adults caught it in one year.",
+   "cap": "STILL, | *8 MILLION ADULTS* | CAUGHT IT | IN *ONE YEAR.*",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Most never notice. So get tested. It beats malaria.",
+   "cap": "MOST | *NEVER NOTICE.* | SO *GET TESTED.* | IT BEATS *MALARIA.*",
+   "pause": 1.2
+  }
+ ],
+ "cover": {
+  "big": [
+   "MALARIA",
+   "*FOR AN STD?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Nobel Prize: 1927 prize for the therapeutic value of malaria inoculation; in 1917 he exposed patients to malaria infected blood",
+   "url": "https://www.nobelprize.org/prizes/medicine/1927/wagner-jauregg/facts/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "PMC3670443: of the first nine patients one died; review of 35 studies found 27.5 percent full remission; quinine given after 7 to 12 days of fever",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3670443",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "McGill OSS: malaria fever about 41 C; the bacterium is badly affected above 37 C; about a quarter fully remitted; replaced by antibiotics",
+   "url": "https://www.mcgill.ca/oss/node/9651",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "PMC8501445: the French named it the Neapolitan disease, the Italians the French disease",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8501445",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "WHO, 29 May 2025: 8 million adults 15 to 49 acquired syphilis in 2022; most infections asymptomatic or unrecognized; preventable and curable",
+   "url": "https://www.who.int/en/news-room/fact-sheets/detail/syphilis",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "27.5>25",
+   "expect": true,
+   "note": "percent full remission, so about one in four"
+  },
+  {
+   "expr": "1927-1917",
+   "expect": 10,
+   "note": "years from first patients to the prize"
+  },
+  {
+   "expr": "49-15",
+   "expect": 34,
+   "note": "age span in the WHO estimate, years"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-10T18:30:00+05:30",
+  "instagram_caption": "They fought one disease with another. 🦟\n\nBefore antibiotics, syphilis that reached the brain was close to a death sentence. In 1917 an Austrian doctor, Julius Wagner-Jauregg, infected patients with malaria on purpose. The fever, up to about 41°C, was too hot for the syphilis bacteria. Then the malaria was treated with quinine.\n\nAbout one in four fully recovered. Others got no better, and some died, including one of the first nine. It still won the 1927 Nobel Prize, because nothing else worked.\n\nThen antibiotics arrived and made it history. Please don't try fever as a cure.\n\nToday syphilis is curable, but WHO estimates 8 million adults caught it in 2022, and most people don't notice it. If you're having sex, a simple test tells you.\n\nSources: Nobel Prize; McGill University; PMC (National Library of Medicine); WHO.\n\nWould you have said yes to the malaria?\n\n#docstick #medicalhistory #sexeducation #nobelprize #weirdhistory",
+  "youtube_title": "Doctors Used Malaria to Treat an STD and Won a Nobel Prize",
+  "youtube_description": "In 1917 a doctor infected syphilis patients with malaria on purpose, because the high fever harmed the syphilis bacteria. The malaria was then treated with quinine. About one in four fully recovered, and some died. It won the 1927 Nobel Prize, and antibiotics later replaced it. Syphilis is curable today, but an estimated 8 million adults caught it in 2022 and most people do not notice it, so testing matters.\n\nEducational only, not medical advice.\n\nSources:\n• The Nobel Prize, Julius Wagner-Jauregg (fetched Dec 24, 2026)\n• PMC, Julius Wagner-Jauregg and malaria therapy (fetched Dec 24, 2026)\n• McGill University Office for Science and Society (fetched Dec 24, 2026)\n• PMC, history of syphilis (fetched Dec 24, 2026)\n• WHO, Syphilis fact sheet (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MedicalHistory #SexEducation #Shorts"
+ }
+}
