@@ -182,3 +182,5 @@ Everything else about the body
 - 161_nobody_asked_the_monkey: DONE (film "monkey", idea slot 2027-01-22 18:30 IST, nothing moved). Reusable in films/monkey.py: monkey, mhead, rich (top hat old man), surgeon, eiffel, moneybag, bar, immune bouncer.
 
 - 162_smoke_up_your_butt: DONE (film "smoke", idea slot 2027-01-23 18:30 IST, nothing moved). Reusable in films/smoke.py: smoke, geo (Georgian gentleman), drowned, bellows, censor, skyline, river, kitbox, coin.
+
+- 163_napoleon_in_new_jersey: DONE (film "general", idea slot 2027-01-24 18:30 IST, nothing moved). Reusable in films/general.py: napoleon (ghost too), bicorn, general (box with legs), suitcase, map trip, auction, bed. Owner and town are not named on purpose.

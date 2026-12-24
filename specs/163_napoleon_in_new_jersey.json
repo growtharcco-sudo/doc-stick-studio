@@ -1,0 +1,192 @@
+{
+ "id": "163_napoleon_in_new_jersey",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Napoleon's penis is in New Jersey. Supposedly.",
+   "cap": "*NAPOLEON'S PENIS* | IS IN | *NEW JERSEY.* | SUPPOSEDLY.",
+   "pause": 0.7
+  },
+  {
+   "say": "He died in 1821, on a tiny island. The story goes, somebody took a souvenir at the autopsy.",
+   "cap": "HE DIED IN *1821,* | ON A TINY ISLAND. | THE STORY GOES, | SOMEBODY TOOK | A *SOUVENIR* | AT THE *AUTOPSY.*",
+   "pause": 0.6
+  },
+  {
+   "say": "His priest carried it home, and the family kept it for almost a hundred years.",
+   "cap": "HIS *PRIEST* | CARRIED IT HOME, | AND THE FAMILY | KEPT IT FOR | *ALMOST 100 YEARS.*",
+   "pause": 0.5
+  },
+  {
+   "say": "In 1927, a New York museum put it on show. People compared it to a shoelace.",
+   "cap": "IN *1927,* | A NEW YORK MUSEUM | PUT IT *ON SHOW.* | PEOPLE COMPARED IT | TO A *SHOELACE.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Then in 1977, a urologist bought it, for three thousand dollars.",
+   "cap": "THEN IN *1977,* | A *UROLOGIST* | BOUGHT IT, FOR | *$3,000.*",
+   "pause": 0.6
+  },
+  {
+   "say": "He kept it in a briefcase, under his bed. When people asked to see it, he said no.",
+   "cap": "HE KEPT IT IN | A *BRIEFCASE,* | *UNDER HIS BED.* | WHEN PEOPLE | ASKED TO SEE IT, | HE SAID *NO.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Tests say it really is a penis. But nobody has ever proved it's Napoleon's.",
+   "cap": "TESTS SAY | IT REALLY IS | *A PENIS.* | BUT NOBODY HAS | *EVER PROVED* | IT'S *NAPOLEON'S.*",
+   "pause": 0.5
+  },
+  {
+   "say": "So the emperor rests in Paris. And his little general retired to New Jersey.",
+   "cap": "SO THE EMPEROR | RESTS IN *PARIS.* | AND HIS | *LITTLE GENERAL* | RETIRED TO | *NEW JERSEY.*",
+   "pause": 1.5
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "NAPOLEON'S",
+   "*WHAT?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NPR: from St. Helena in 1821 to a briefcase under the bed of a New Jersey urologist, who refused people who asked to see it",
+   "url": "https://www.npr.org/2008/07/02/92126411/the-twisted-journey-of-napoleons-privates",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "The Rosenbach museum: bought in 1924 in the Vignali collection, catalogued as a mummified tendon; Vignali was the chaplain",
+   "url": "https://rosenbach.org/?p=1143",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Wikipedia: allegedly amputated at autopsy; priest's family until 1916; shown in New York in 1927; bought 1977 for 3,000 dollars",
+   "url": "https://en.wikipedia.org/wiki/Napoleon%27s_penis",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "History of Information: compared to a maltreated strip of shoelace; authenticity rested mainly on a valet's memoir",
+   "url": "https://historyofinformation.com/detail.php?id=2290",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "IOL, from The Washington Post: analysis confirms it is a penis, not certain it was Bonaparte's",
+   "url": "https://www.iol.co.za/news/eish/the-strange-journey-of-napoleons-penis-1874804",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "TIME: bought in 1977 by a New Jersey urologist for 3,000 dollars and stored under his bed",
+   "url": "https://content.time.com/time/specials/packages/article/0,28804,1988719_1988728_1988695,00.html",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1916-1821",
+   "expect": 95,
+   "note": "almost one hundred years with the priest's family"
+  },
+  {
+   "expr": "1977-1821",
+   "expect": 156,
+   "note": "years from the island to the urologist"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-24T18:30:00+05:30",
+  "instagram_caption": "The strangest retirement in history. 🎩\n\nNapoleon died on the island of St Helena in 1821. The story goes that a piece of him was removed around the autopsy and went home with his chaplain. That family kept it until 1916. In 1927 it was shown in a New York museum, where it was compared to a shoelace.\n\nIn 1977 a urologist from New Jersey bought it for about $3,000. He thought people had made fun of it long enough, so he kept it in a briefcase under his bed and turned visitors away.\n\nIs it real? Tests say it is a penis. Nobody has proved it was Napoleon's, and the claim rests mostly on one valet's memoir.\n\nSources: NPR; The Rosenbach; TIME; IOL and The Washington Post; History of Information; Wikipedia.\n\nWould you have opened the briefcase?\n\n#docstick #weirdhistory #napoleon #historyfacts #weirdfacts",
+  "youtube_title": "Napoleon's Penis Is in New Jersey. Supposedly.",
+  "youtube_description": "The story goes that a piece of Napoleon was taken around his autopsy in 1821 and carried home by his chaplain. It was shown in New York in 1927 and bought in 1977 by a New Jersey urologist, who kept it in a briefcase under his bed. Tests say it is a penis, but nobody has proved it was Napoleon's.\n\nEducational only, not medical advice.\n\nSources:\n• NPR, The Twisted Journey of Napoleon's Privates (fetched Dec 25, 2026)\n• The Rosenbach, on the Vignali collection (fetched Dec 25, 2026)\n• TIME, famous stolen body parts (fetched Dec 25, 2026)\n• IOL and The Washington Post, the strange journey (fetched Dec 25, 2026)\n• History of Information, Napoleon memorabilia (fetched Dec 25, 2026)\n• Wikipedia, Napoleon's penis (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #Napoleon #Shorts"
+ },
+ "film": "general"
+}
