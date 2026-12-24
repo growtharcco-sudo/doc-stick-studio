@@ -162,3 +162,5 @@ Everything else about the body
 - 151_grandmas_frog_test: DONE (film "frogtest", idea slot 2027-01-09 18:30 IST; 124_pool_pregnancy_myth moved to 2027-01-14). Reusable in films/frogtest.py: frog (gear, arms), rabbit, aquarium, eggs, jar, stick.
 
 - 152_malaria_for_an_std: DONE (film "fever", idea slot 2027-01-10 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-15). Reusable in films/fever.py: germ (Sir Corkscrew), mosquito, thermo, flames.
+
+- 153_soy_sauce_science: DONE (film "soy", idea slot 2027-01-11 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-16). Reusable in films/soy.py: ball (Lefty and Righty, gear), bowl, soyb, sushi, mouse, switch.

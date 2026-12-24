@@ -1,0 +1,200 @@
+{
+ "id": "153_soy_sauce_science",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In 2020, men online started dipping their balls in soy sauce. For science.",
+   "cap": "IN 2020, MEN ONLINE | STARTED DIPPING | THEIR *BALLS* | IN *SOY SAUCE.* | *FOR SCIENCE.*",
+   "pause": 0.55
+  },
+  {
+   "say": "They'd heard that testicles have taste receptors.",
+   "cap": "THEY'D HEARD THAT | *TESTICLES* HAVE | *TASTE RECEPTORS.*",
+   "pause": 0.25
+  },
+  {
+   "say": "And that's true. Same type as your tongue.",
+   "cap": "AND THAT'S *TRUE.* | *SAME TYPE* | AS YOUR *TONGUE.*",
+   "pause": 0.5
+  },
+  {
+   "say": "But they're not wired to the taste part of your brain.",
+   "cap": "BUT THEY'RE | *NOT WIRED* | TO THE TASTE PART | OF YOUR *BRAIN.*",
+   "pause": 0.3
+  },
+  {
+   "say": "And the sauce can't really get through the skin.",
+   "cap": "AND THE SAUCE | *CAN'T REALLY* | GET THROUGH | THE *SKIN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So they taste nothing. You just smell like sushi.",
+   "cap": "SO THEY TASTE | *NOTHING.* | YOU JUST *SMELL* | *LIKE SUSHI.*",
+   "pause": 0.7
+  },
+  {
+   "say": "But here's the crazy part. In male mice, scientists switched them off.",
+   "cap": "BUT HERE'S | THE *CRAZY PART.* | IN MALE MICE, | SCIENTISTS *SWITCHED* | *THEM OFF.*",
+   "pause": 0.3
+  },
+  {
+   "say": "The mice went sterile.",
+   "cap": "THE MICE WENT | *STERILE.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Switched back on? Fertile again.",
+   "cap": "SWITCHED BACK ON? | *FERTILE AGAIN.*",
+   "pause": 0.6
+  },
+  {
+   "say": "So they're not for tasting dinner. They help make sperm.",
+   "cap": "SO THEY'RE NOT FOR | TASTING *DINNER.* | THEY HELP | *MAKE SPERM.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Keep the soy sauce for the sushi.",
+   "cap": "KEEP THE SOY SAUCE | FOR THE *SUSHI.*",
+   "pause": 1.2
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SOY SAUCE,",
+   "*FOR SCIENCE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ScienceAlert, Jan 2020: the trend; testes do have taste receptors but no taste buds, and can't taste soy sauce",
+   "url": "https://www.sciencealert.com/people-are-dipping-their-testicles-in-soy-sauce-so-here-s-some-science",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Vice, quoting Dr Kieran Kennedy: sauce would have to diffuse through the scrotum, which is largely not possible",
+   "url": "https://www.vice.com/en/article/guys-please-stop-dipping-your-ballsacks-in-soy-sauce",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "PubMed 23423265: taste receptors found in digestive system, respiratory system, brain, testis and spermatozoa",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23423265/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Live Science: the mouth is the only place with taste buds, which need nerves to the taste centre of the brain",
+   "url": "https://www.livescience.com/health/do-we-have-taste-receptors-in-other-parts-of-our-body",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Mosinger et al. 2013, PNAS: loss or blockade of TAS1R3 with GNAT3 causes male sterility in mice, malformed and immotile sperm",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725061",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NBC News 2013: mice quickly became fertile again once the blocking drug was removed",
+   "url": "https://www.nbcnews.com/id/wbna52367482",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2020-2013",
+   "expect": 7,
+   "note": "years between the study and the trend"
+  },
+  {
+   "expr": "1+1",
+   "expect": 2,
+   "note": "taste proteins that had to be missing or blocked for sterility"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-11T18:30:00+05:30",
+  "instagram_caption": "The internet's stickiest experiment. 🍣\n\nIn January 2020, men on TikTok began dipping their testicles in soy sauce because they'd heard they could taste it. Half of that story is real. Testicles do have taste receptors, the same family your tongue uses for sweet and savory. But they have no taste buds and no line to the taste part of the brain, and the sauce can't really get through the skin.\n\nSo what are they doing there? In a 2013 study, male mice became sterile when two of these taste proteins were missing or blocked. When the blocking drug was stopped, they became fertile again. That was in mice, and scientists are still working out what it means for men.\n\nPlease leave the soy sauce in the kitchen.\n\nSources: PNAS (2013); PubMed; ScienceAlert; Live Science; NBC News.\n\nWho do you know that would have tried this?\n\n#docstick #sexeducation #sciencefacts #sushi #weirdfacts",
+  "youtube_title": "Men Dipped Them in Soy Sauce for Science. Here's the Truth.",
+  "youtube_description": "In 2020 men online dipped their testicles in soy sauce to see if they could taste it. Testicles really do have taste receptors, but no taste buds and no connection to the taste part of the brain, and the sauce cannot really get through the skin. In a 2013 study, male mice became sterile when two of these taste proteins were missing or blocked, and fertile again when the blocking drug was stopped. That was in mice, so what it means for men is still being studied.\n\nEducational only, not medical advice.\n\nSources:\n• Mosinger et al. 2013, PNAS (fetched Dec 24, 2026)\n• PubMed, Taste perception: from the tongue to the testis (fetched Dec 24, 2026)\n• ScienceAlert, the soy sauce trend (fetched Dec 24, 2026)\n• Vice, quoting Dr Kieran Kennedy (fetched Dec 24, 2026)\n• Live Science, taste receptors outside the mouth (fetched Dec 24, 2026)\n• NBC News, infertility may be linked to taste genes (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#ScienceFacts #SexEducation #Shorts"
+ },
+ "film": "soy"
+}
