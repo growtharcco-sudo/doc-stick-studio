@@ -1,0 +1,147 @@
+{
+ "id": "146_twins_two_dads",
+ "film": "twodads",
+ "beats": [
+  {
+   "say": "These twins have two different dads.",
+   "cap": "THESE *TWINS* | HAVE *TWO* | *DIFFERENT DADS.*",
+   "pause": 0.55,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Same mom, same womb, same birthday.",
+   "cap": "SAME MOM, | SAME WOMB, | *SAME BIRTHDAY.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Most months, the body drops one egg.",
+   "cap": "MOST MONTHS, | THE BODY DROPS | *ONE EGG.*",
+   "pause": 0.35,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But sometimes, it drops two.",
+   "cap": "BUT SOMETIMES, | IT DROPS *TWO.*",
+   "pause": 0.6
+  },
+  {
+   "say": "And sperm can wait inside for up to five days.",
+   "cap": "AND *SPERM* | CAN WAIT INSIDE | FOR UP TO *5 DAYS.*",
+   "pause": 0.4,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So two eggs can meet sperm from two different men.",
+   "cap": "SO *TWO EGGS* | CAN MEET SPERM | FROM *TWO* | *DIFFERENT MEN.*",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Then the test says, you are the father!",
+   "cap": "THEN THE TEST SAYS, | *YOU ARE* | *THE FATHER!*",
+   "pause": 0.35,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Of one of them.",
+   "cap": "OF *ONE* OF THEM.",
+   "pause": 0.7
+  },
+  {
+   "say": "Only about twenty cases have been reported.",
+   "cap": "ONLY ABOUT | *20 CASES* | HAVE BEEN REPORTED.",
+   "pause": 0.45,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But for city cats? In one study, most litters had more than one dad.",
+   "cap": "BUT FOR *CITY CATS?* | IN ONE STUDY, | MOST LITTERS HAD | *MORE THAN ONE DAD.*",
+   "pause": 0.4,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Happy Father's Day, to all of them.",
+   "cap": "HAPPY FATHER'S DAY, | TO *ALL OF THEM.*",
+   "pause": 1.1
+  }
+ ],
+ "cover": {
+  "big": [
+   "TWINS WITH",
+   "*TWO DADS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Mogollon et al. 2020, Biomedica: case report of twins with different fathers; about 19 cases reported worldwide",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808779",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "IBTimes 2022: Brazilian twins, paternity test positive for only one; doctor counted about 20 cases known",
+   "url": "https://ibtimes.com/woman-gives-birth-twins-different-fathers-due-rare-phenomenon-3610743",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Wenk et al. 1992: 3 cases in 39,000 parentage records; 2.4 percent of fraternal twins in paternity suits",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1488855/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "McGill Office for Science and Society: two eggs released in one cycle, fertilised in separate acts",
+   "url": "https://mcgill.ca/x/UNM",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Wikipedia, Superfecundation: sperm can live inside a female's body for up to five days",
+   "url": "https://en.wikipedia.org/wiki/Superfecundation",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Say, Pontier, Natoli 1999, Proc R Soc B: 70 to 83 percent of urban cat litters had more than one father, 0 to 22 percent rural",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1690320",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "19+1",
+   "expect": 20,
+   "note": "cases reported by 2020 plus the 2022 Brazilian one"
+  },
+  {
+   "expr": "39000/3",
+   "expect": 13000,
+   "note": "records per case found in the 1992 database"
+  },
+  {
+   "expr": "70>50",
+   "expect": true,
+   "note": "most urban litters, even at the low end"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-04T18:30:00+05:30",
+  "instagram_caption": "You ARE the father. Of one of them. 👶👶\n\nIt is called heteropaternal superfecundation. Sometimes two eggs are released in the same cycle, and sperm can survive inside for up to five days. If sperm from two different men each reach an egg, you get twins who are half siblings.\n\nOnly about 20 cases have been written up. The real number is probably higher, because most twins never take a paternity test.\n\nCats are another story. In a study of street cats in a crowded city, 70 to 83% of litters had more than one father. In the countryside it was 0 to 22%.\n\nSources: Biomedica (2020); Wenk et al. (1992); Say et al., Proceedings of the Royal Society B (1999); McGill University.\n\nDo you know any twins who look nothing alike?\n\n#docstick #twins #sciencefacts #catfacts #weirdfacts",
+  "youtube_title": "Twins Can Have Two Different Dads",
+  "youtube_description": "Twins with two different fathers are real. Sometimes two eggs are released in one cycle, and sperm can survive for up to five days, so sperm from two men can each fertilise an egg. About 20 cases have been reported, though most twins are never tested. In a study of city cats, 70 to 83% of litters had more than one father.\n\nEducational only, not medical advice.\n\nSources:\n• Mogollon et al. 2020, Biomedica, twins from different fathers (fetched Dec 24, 2026)\n• Wenk et al. 1992, how frequent is heteropaternal superfecundation (fetched Dec 24, 2026)\n• IBTimes, Brazilian twins case (fetched Dec 24, 2026)\n• McGill University Office for Science and Society (fetched Dec 24, 2026)\n• Wikipedia, Superfecundation (fetched Dec 24, 2026)\n• Say, Pontier and Natoli 1999, multiple paternity in domestic cats (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Twins #WeirdFacts #Shorts"
+ }
+}
