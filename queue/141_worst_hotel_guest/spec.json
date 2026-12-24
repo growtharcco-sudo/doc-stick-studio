@@ -1,0 +1,220 @@
+{
+ "id": "141_worst_hotel_guest",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This is the worst hotel guest of all time.",
+   "cap": "THIS IS THE | *WORST HOTEL GUEST* | OF ALL TIME.",
+   "pause": 0.25
+  },
+  {
+   "say": "You.",
+   "cap": "*YOU.*",
+   "pause": 0.8
+  },
+  {
+   "say": "You stayed nine months, and never paid.",
+   "cap": "YOU STAYED | *9 MONTHS,* | AND *NEVER PAID.*",
+   "pause": 0.4
+  },
+  {
+   "say": "You peed in the pool.",
+   "cap": "YOU *PEED* | IN THE POOL.",
+   "pause": 0.35
+  },
+  {
+   "say": "And then you drank it. Every day.",
+   "cap": "AND THEN | YOU *DRANK IT.* | *EVERY DAY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "You grew a mustache, then hair all over your body.",
+   "cap": "YOU GREW | A *MUSTACHE,* | THEN *HAIR ALL OVER* | YOUR BODY.",
+   "pause": 0.3
+  },
+  {
+   "say": "It fell off, and you ate that too.",
+   "cap": "IT FELL OFF, | AND YOU *ATE THAT* TOO.",
+   "pause": 0.4
+  },
+  {
+   "say": "You kicked the walls.",
+   "cap": "YOU *KICKED* | THE WALLS.",
+   "pause": 0.4
+  },
+  {
+   "say": "And when calcium ran low, you took it from her bones.",
+   "cap": "AND WHEN CALCIUM | RAN LOW, YOU TOOK IT | FROM *HER BONES.*",
+   "pause": 0.4
+  },
+  {
+   "say": "Then you checked out.",
+   "cap": "THEN YOU | *CHECKED OUT.*",
+   "pause": 0.35
+  },
+  {
+   "say": "And your first poop had all that hair in it.",
+   "cap": "AND YOUR *FIRST POOP* | HAD ALL THAT | *HAIR IN IT.*",
+   "pause": 0.5
+  },
+  {
+   "say": "And your mom still gave you five stars.",
+   "cap": "AND YOUR MOM | STILL GAVE YOU | *FIVE STARS.*",
+   "pause": 0.4
+  },
+  {
+   "say": "Call her.",
+   "cap": "*CALL HER.*",
+   "pause": 1.1
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "THE WORST",
+   "*HOTEL GUEST*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic: the fetus's pee makes up most of the amniotic fluid after about 20 weeks; the fetus swallows it and pees it out; healthy for the fetus",
+   "url": "https://my.clevelandclinic.org/health/body/23310-amniotic-fluid",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "PubMed 8885751: modelled daily swallowed volume in human fetuses rises through late pregnancy",
+   "url": "https://www.ncbi.nlm.nih.gov/pubmed/8885751",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Cleveland Clinic: lanugo is soft, fine hair covering a fetus inside the uterus, typically shed before birth",
+   "url": "https://my.clevelandclinic.org/health/body/22487-lanugo",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "The Register (anatomy column): at about four months fine hair forms on the upper lip, then spreads to cover the body; shed hairs are swallowed",
+   "url": "https://www.theregister.com/offbeat/2006/05/07/why-we-are-not-naked-even-in-the-womb/922123",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "StatPearls: shed at about 33 to 36 weeks into the amniotic fluid, eventually contributing to the composition of the meconium",
+   "url": "https://www.statpearls.com/point-of-care/36586",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "NIAMS (NIH): some calcium needs are met by the movement of calcium out of the mother's bones, especially in the third trimester",
+   "url": "https://www.niams.nih.gov/health-topics/pregnancy-breastfeeding-and-bone-health",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Mayo Clinic: if you don't get enough calcium when pregnant, your body pulls calcium from your bones",
+   "url": "https://www.mayoclinic.org/calcium-required-for-pregnancy-or-nursing/art-20563374",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(40/4.345)",
+   "expect": 9,
+   "note": "40 weeks is about nine months"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "weeks, after which fetal urine is most of the fluid"
+  },
+  {
+   "expr": "36-33",
+   "expect": 3,
+   "note": "weeks over which lanugo is usually shed"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-01T18:30:00+05:30",
+  "instagram_caption": "The worst hotel guest of all time is you 🏨⭐\n\nBefore you were born, you floated in fluid that was mostly your own pee after about 20 weeks, and you swallowed it daily. It sounds gross, but it helps your lungs and gut develop. You also grew a coat of soft hair called lanugo, starting around the face. Most of it fell off before birth, you swallowed it, and it came out in your first poop.\n\nAnd if your mom was short on calcium, her body pulled some from her bones for you. For most women it recovers afterwards.\n\nFive stars anyway.\n\nSources: Cleveland Clinic; StatPearls; NIH (NIAMS); Mayo Clinic; The Register.\n\nHave you called your mom today?\n\n#docstick #pregnancyfacts #bodyfacts #momlove #weirdfacts",
+  "youtube_title": "You Were the Worst Hotel Guest of All Time",
+  "youtube_description": "What you did before you were born. After about 20 weeks, most of the fluid around a baby in the womb is its own urine, and it swallows it daily, which helps the lungs and gut develop. Babies also grow soft hair called lanugo, shed most of it before birth, swallow it, and pass it in their first poop. If the mother is short on calcium, her body draws it from her bones.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Amniotic Fluid (fetched Dec 24, 2026)\n• Cleveland Clinic, Lanugo (fetched Dec 24, 2026)\n• StatPearls, Embryology, Lanugo (fetched Dec 24, 2026)\n• NIAMS (NIH), Pregnancy, Breastfeeding and Bone Health (fetched Dec 24, 2026)\n• Mayo Clinic, calcium in pregnancy (fetched Dec 24, 2026)\n• The Register, why we are not naked even in the womb (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#PregnancyFacts #WeirdFacts #Shorts"
+ },
+ "film": "guest"
+}

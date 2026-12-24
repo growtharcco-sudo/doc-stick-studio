@@ -138,3 +138,5 @@ Everything else about the body
 - 139_tube_man: DONE (film "tubeman", idea slot 2027-01-01 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-06). Reusable in films/tubeman.py: tube, cell, guard, lot. Never draw stalk-plus-two-balls shapes.
 
 - 140_hotel_every_month: DONE (film "hotel", idea slot 2026-12-31 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-05). Reusable in films/hotel.py: hotel, wreck, dust, builder, hardhat, crane, beach_dog.
+
+- 141_worst_hotel_guest: DONE (film "guest", idea slot 2027-01-01 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-06). Sequel to 140 (hotel). Reusable in films/guest.py: baby, stars, bone.
