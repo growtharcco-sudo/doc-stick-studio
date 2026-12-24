@@ -1,0 +1,122 @@
+{
+ "id": "154_men_can_make_milk",
+ "film": "dadmilk",
+ "beats": [
+  {
+   "say": "Men can make breast milk. Yes, really.",
+   "cap": "MEN CAN MAKE | *BREAST MILK.* | *YES, REALLY.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "They've got the nipples. They've got the milk ducts.",
+   "cap": "THEY'VE GOT | THE *NIPPLES.* | THEY'VE GOT | THE *MILK DUCTS.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "They're just missing the signal. A hormone called prolactin.",
+   "cap": "THEY'RE JUST | *MISSING THE SIGNAL.* | A HORMONE CALLED | *PROLACTIN.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But sometimes, it spikes. Men recovering from starvation have leaked milk.",
+   "cap": "BUT SOMETIMES, | IT *SPIKES.* | MEN RECOVERING | FROM *STARVATION* | HAVE *LEAKED MILK.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Around one in twenty newborn babies does it too. Even the boys.",
+   "cap": "AROUND *1 IN 20* | *NEWBORN BABIES* | DOES IT TOO. | EVEN *THE BOYS.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And in Malaysia, scientists found male fruit bats, making milk.",
+   "cap": "AND IN MALAYSIA, | SCIENTISTS FOUND | *MALE FRUIT BATS,* | *MAKING MILK.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But if a grown man leaks milk, he should see a doctor.",
+   "cap": "BUT IF | A *GROWN MAN* | LEAKS MILK, | HE SHOULD | *SEE A DOCTOR.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So for now, dad, you're on diaper duty.",
+   "cap": "SO FOR NOW, DAD, | YOU'RE ON | *DIAPER DUTY.*",
+   "pause": 1.4,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "MEN CAN MAKE",
+   "*MILK?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Scientific American, Strange but True: Males Can Lactate; starvation can cause spontaneous lactation; only the Dayak fruit bat does so spontaneously",
+   "url": "https://www.scientificamerican.com/article/strange-but-true-males-can-lactate/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Live Science: men can lactate under certain circumstances; both sexes have alveoli lined with milk secreting cells; prolactin",
+   "url": "https://www.livescience.com/45732-can-men-lactate.html",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Francis et al. 1994, Nature 367:691: lactation in male Dayak fruit bats, Krau Game Reserve, Malaysia; milk expressed from each adult male",
+   "url": "https://zenodo.org/records/13482023/files/Francis%20et%20al.%20-%201994%20-%20Lactation%20in%20male%20fruit%20bats.pdf",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Wikipedia, Witch's milk: newborns of either sex, about 5 percent, considered normal",
+   "url": "https://www.wikipedia.com/wiki/Neonatal_milk",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Mayo Clinic: milky discharge can happen in men and babies; often from raised prolactin; see a professional if it is persistent",
+   "url": "https://www.mayoclinic.org/health/galactorrhea/DS00761/DSECTION=causes",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100/5",
+   "expect": 20.0,
+   "note": "five percent is one in twenty newborns"
+  },
+  {
+   "expr": "2026-1994",
+   "expect": 32,
+   "note": "years since the bat paper"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-12T18:30:00+05:30",
+  "instagram_caption": "Sorry, dads. The factory exists. It's just closed. 🥛\n\nMen have nipples, milk ducts and milk making cells. What they normally don't have is enough prolactin, the hormone that switches it all on.\n\nIt can happen when hormones go out of balance. Doctors have recorded it in men recovering from severe starvation. Around 5% of newborns, boys included, make a few drops too, which is normal. And in 1994, scientists in Malaysia reported wild male fruit bats with milk. Nobody knows if they feed their babies.\n\nIn a grown man it is rare, and it can be a side effect of a medicine or a sign of a hormone problem, so it's worth getting checked. It is not a way to feed a baby.\n\nSources: Scientific American; Live Science; Nature (1994); Mayo Clinic; Wikipedia (Witch's milk).\n\nWhich dad needs to see this?\n\n#docstick #dadlife #newborn #bodyfacts #weirdfacts",
+  "youtube_title": "Men Can Make Breast Milk. Yes, Really.",
+  "youtube_description": "Men have nipples, milk ducts and milk making cells, but normally not enough prolactin, the hormone that switches milk on. It has been recorded in men recovering from severe starvation, in about 5% of newborns of both sexes, and in wild male fruit bats in Malaysia. In a grown man it is rare and can point to a medicine side effect or a hormone problem, so it is worth seeing a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Scientific American, Strange but True: Males Can Lactate (fetched Dec 24, 2026)\n• Live Science, Can Men Lactate? (fetched Dec 24, 2026)\n• Francis et al. 1994, Nature, Lactation in male fruit bats (fetched Dec 24, 2026)\n• Wikipedia, Witch's milk (fetched Dec 24, 2026)\n• Mayo Clinic, Galactorrhea (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BodyFacts #DadLife #Shorts"
+ }
+}
