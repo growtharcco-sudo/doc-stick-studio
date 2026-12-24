@@ -1,0 +1,132 @@
+{
+ "id": "160_losing_his_home",
+ "film": "louse",
+ "beats": [
+  {
+   "say": "Right now, an animal is losing its home. Because of your razor.",
+   "cap": "RIGHT NOW, | AN ANIMAL IS | *LOSING ITS HOME.* | BECAUSE OF | YOUR *RAZOR.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Meet the pubic louse. His favorite forest? Your pubic hair.",
+   "cap": "MEET THE | *PUBIC LOUSE.* | HIS FAVORITE | *FOREST?* | YOUR *PUBIC HAIR.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "We caught him from gorillas, over three million years ago. Probably by sleeping in their beds.",
+   "cap": "WE CAUGHT HIM | FROM *GORILLAS,* | OVER *3 MILLION* | YEARS AGO. | PROBABLY BY SLEEPING | IN *THEIR BEDS.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Then came waxing. At one British hospital, cases fell from almost two percent, to nearly zero.",
+   "cap": "THEN CAME *WAXING.* | AT ONE | *BRITISH HOSPITAL,* | CASES FELL FROM | *ALMOST 2 PERCENT,* | TO *NEARLY ZERO.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "A Dutch museum got so worried, it asked the public to donate one.",
+   "cap": "A *DUTCH MUSEUM* | GOT SO WORRIED, | IT ASKED THE PUBLIC | TO *DONATE ONE.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And people did. Anonymously, of course.",
+   "cap": "AND PEOPLE *DID.* | *ANONYMOUSLY,* | OF COURSE.",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Is he really dying out? Not proven. So if you're itchy, see a doctor.",
+   "cap": "IS HE REALLY | *DYING OUT?* | *NOT PROVEN.* | SO IF YOU'RE *ITCHY,* | *SEE A DOCTOR.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But somewhere out there, one tiny guy is packing his bags.",
+   "cap": "BUT SOMEWHERE | OUT THERE, | ONE *TINY GUY* | IS *PACKING HIS BAGS.*",
+   "pause": 1.5,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "YOUR RAZOR",
+   "*TOOK HIS HOME*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Improbable Research: Milton Keynes follow-up study, 3850 questionnaires over ten years, decreasing pubic lice linked to pubic hair removal",
+   "url": "https://improbable.com/2014/09/30/decline-of-pubic-lice-linked-to-removal-of-pubic-hair-again/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "VICE: 2003 to 2013, cases fell from 1.82 to 0.07 percent while hair removal rose from 33.2 to 87.1 percent; effect may be overstated",
+   "url": "https://www.vice.com/en/article/pubic-lice-or-crabs-and-sexual-health",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Armstrong and Wilson 2006, Sexually Transmitted Infections: Did the Brazilian kill the pubic louse?",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2564756",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Florida Museum: humans acquired pubic lice from gorillas about 3.3 million years ago",
+   "url": "https://www.floridamuseum.ufl.edu/science/human-pubic-lice-acquired-from-gorillas-gives-evolutionary-clues/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Phys.org, University of Florida: most likely from sleeping in their nests or eating the apes",
+   "url": "https://phys.org/news/2007-03-human-pubic-lice-gorillas-evolutionary.pdf",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "NBC News: Rotterdam Natural History Museum asked for a crab louse for its collection; anonymity guaranteed",
+   "url": "https://www.nbcnews.com/id/wbna22478560",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "DutchNews: he was offered several, anonymously",
+   "url": "https://www.dutchnews.nl/?p=101244",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(1.82/0.07)",
+   "expect": 26,
+   "note": "26 times fewer"
+  },
+  {
+   "expr": "round(0.07*10,1)",
+   "expect": 0.7,
+   "note": "less than one patient in a thousand"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-21T18:30:00+05:30",
+  "instagram_caption": "A nature documentary nobody asked for. 🎬\n\nDoctors at a hospital in Milton Keynes, England, found that pubic lice cases fell from 1.82% of patients in 2003 to 0.07% in 2013. Over the same years, hair removal went from 33% of patients to 87%.\n\nThat's a link, not proof. Other scientists think the effect is overstated, and nobody has shown the species is dying out.\n\nThe gorilla part is real too. DNA says the louse jumped to us about 3.3 million years ago, most likely from sleeping in gorilla nests or eating gorillas.\n\nYou don't need to shave, and you don't need to save him. If you're itchy down there, see a doctor. It's common and treatable.\n\nSources: Sexually Transmitted Infections (2006); Improbable Research; VICE; Florida Museum; NBC News; DutchNews.\n\nWhat should we name the last louse on Earth?\n\n#docstick #weirdfacts #bodyfacts #sexeducation #naturefacts",
+  "youtube_title": "Your Razor Is Destroying an Animal's Home",
+  "youtube_description": "Pubic lice cases at a hospital in Milton Keynes, England, fell from 1.82% of patients in 2003 to 0.07% in 2013, while hair removal rose from 33% to 87%. That is a link, not proof, and some scientists think the effect is overstated. Humans caught the louse from gorillas about 3.3 million years ago, and a Rotterdam museum once asked the public to donate one.\n\nEducational only, not medical advice. If you are itchy, see a doctor.\n\nSources:\n• Armstrong and Wilson 2006, Sexually Transmitted Infections (fetched Dec 25, 2026)\n• Improbable Research, on the Milton Keynes study (fetched Dec 25, 2026)\n• VICE, on pubic lice and grooming (fetched Dec 25, 2026)\n• Florida Museum, pubic lice acquired from gorillas (fetched Dec 25, 2026)\n• University of Florida via Phys.org (fetched Dec 25, 2026)\n• NBC News, Dutch museum wants you (fetched Dec 25, 2026)\n• DutchNews, dead animals with a story (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdFacts #BodyFacts #Shorts"
+ }
+}

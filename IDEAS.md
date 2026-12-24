@@ -176,3 +176,5 @@ Everything else about the body
 - 158_pregnant_with_nobody: DONE (film "queen", idea slot 2027-01-19 18:30 IST, nothing moved). Reusable in films/queen.py: queen (belly, window), crown, cradle, church, courtiers with ruffs, mumdog, shoe.
 
 - 159_they_found_his_womb: DONE (film "hiswomb", idea slot 2027-01-20 18:30 IST, nothing moved). Reusable in films/hiswomb.py: womb character, oldman/oldhead, desktop, folder, envelope, sperm_icon, temple.
+
+- 160_losing_his_home: DONE (film "louse", idea slot 2027-01-21 18:30 IST, nothing moved). Reusable in films/louse.py: louse (Larry), curl forest, razor, gorilla, lower third, museum case.
