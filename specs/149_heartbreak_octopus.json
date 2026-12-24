@@ -1,0 +1,214 @@
+{
+ "id": "149_heartbreak_octopus",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Heartbreak can really change the shape of your heart.",
+   "cap": "*HEARTBREAK* | CAN REALLY *CHANGE* | THE *SHAPE* | OF YOUR HEART.",
+   "pause": 0.6
+  },
+  {
+   "say": "A big shock hits, and stress hormones flood in.",
+   "cap": "A BIG SHOCK HITS, | AND *STRESS HORMONES* | FLOOD IN.",
+   "pause": 0.35
+  },
+  {
+   "say": "Part of the heart stops squeezing, and balloons out.",
+   "cap": "PART OF THE HEART | *STOPS SQUEEZING,* | AND *BALLOONS OUT.*",
+   "pause": 0.6
+  },
+  {
+   "say": "It feels just like a heart attack. But the arteries aren't blocked.",
+   "cap": "IT FEELS JUST LIKE | A *HEART ATTACK.* | BUT THE ARTERIES | *AREN'T BLOCKED.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Doctors in Japan thought it looked like an octopus trap.",
+   "cap": "DOCTORS IN JAPAN | THOUGHT IT LOOKED | LIKE AN | *OCTOPUS TRAP.*",
+   "pause": 0.35
+  },
+  {
+   "say": "So they named it octopus pot.",
+   "cap": "SO THEY NAMED IT | *OCTOPUS POT.*",
+   "pause": 0.75
+  },
+  {
+   "say": "And the crazy part? Happiness can do it too.",
+   "cap": "AND THE CRAZY PART? | *HAPPINESS* | CAN DO IT TOO.",
+   "pause": 0.7
+  },
+  {
+   "say": "It has happened after a wedding, a birthday party, even a rugby win.",
+   "cap": "IT HAS HAPPENED | AFTER A *WEDDING,* | A *BIRTHDAY PARTY,* | EVEN A *RUGBY WIN.*",
+   "pause": 0.5
+  },
+  {
+   "say": "Most people recover within weeks.",
+   "cap": "MOST PEOPLE | *RECOVER* | WITHIN *WEEKS.*",
+   "pause": 0.5
+  },
+  {
+   "say": "But chest pain? Never guess. Call an ambulance.",
+   "cap": "BUT *CHEST PAIN?* | NEVER GUESS. | *CALL AN AMBULANCE.*",
+   "pause": 0.5
+  },
+  {
+   "say": "And maybe warn grandma, before the surprise party.",
+   "cap": "AND MAYBE | *WARN GRANDMA* | BEFORE THE | *SURPRISE PARTY.*",
+   "pause": 1.2
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HEARTBREAK",
+   "*IS REAL*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic (reviewed April 2026): sudden weakness in heart muscle after a physically or emotionally stressful event; symptoms like a heart attack; days or weeks; most recover completely",
+   "url": "https://my.clevelandclinic.org/health/diseases/22022-takotsubo-cardiomyopathy",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "British Heart Foundation: heart muscle changes shape; named after a pot used in Japan to catch octopuses; exact cause unknown, rush of stress hormones suggested",
+   "url": "https://www.bhf.org.uk/heart-health/conditions/cardiomyopathy/takotsubo-cardiomyopathy",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Harvard Health: more than 90 percent of reported cases are in women ages 58 to 75; symptoms indistinguishable from a heart attack",
+   "url": "https://www.health.harvard.edu/heart-health/takotsubo-cardiomyopathy-broken-heart-syndrome",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "StatPearls: transient; no obstructive coronary artery disease; complications can be serious",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430798/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Ghadri et al. 2016, European Heart Journal: 485 with an emotional trigger, 20 happy (4.1 percent)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5841222",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "EurekAlert: happy triggers included a birthday party, a wedding, a surprise farewell celebration, a favourite rugby team winning",
+   "url": "https://www.eurekalert.org/news-releases/591070",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(20/485*100,1)",
+   "expect": 4.1,
+   "note": "percent of emotional triggers that were happy events"
+  },
+  {
+   "expr": "465+20",
+   "expect": 485,
+   "note": "patients with a clear emotional trigger"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-07T18:30:00+05:30",
+  "instagram_caption": "Your heart has an octopus setting. 🐙💔\n\nIt is called takotsubo syndrome, or broken heart syndrome. After a big shock, like grief, fear or a fight, part of the heart's main pump can suddenly weaken and balloon out. Doctors think a rush of stress hormones is behind it, but the exact cause isn't known. In Japan it was named after a takotsubo, a pot for catching octopuses, because that is what the heart looked like.\n\nIn a study of 485 people with an emotional trigger, 20 had a happy one: a wedding, a birthday party, even a favourite rugby team winning.\n\nIt is uncommon, and over 90% of reported cases are in women aged 58 to 75. Most people recover, but it can be serious, and you cannot tell it from a heart attack at home. Chest pain means emergency help, right away.\n\nSources: Cleveland Clinic; British Heart Foundation; Harvard Health; European Heart Journal (2016).\n\nWho would you warn before a surprise party?\n\n#docstick #heartbreak #hearthealth #octopus #weirdfacts",
+  "youtube_title": "Heartbreak Can Change the Shape of Your Heart",
+  "youtube_description": "Broken heart syndrome is real. After a big emotional or physical shock, part of the heart can weaken and balloon out into the shape of a takotsubo, a Japanese octopus pot. In a study of 485 people with an emotional trigger, 20 had a happy one, such as a wedding or a birthday party. Most people recover, but it can be serious and it feels like a heart attack, so chest pain always needs emergency help.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Broken Heart Syndrome (fetched Dec 24, 2026)\n• British Heart Foundation, Takotsubo syndrome (fetched Dec 24, 2026)\n• Harvard Health, Broken heart syndrome (fetched Dec 24, 2026)\n• StatPearls, Takotsubo Cardiomyopathy (fetched Dec 24, 2026)\n• Ghadri et al. 2016, European Heart Journal, Happy heart syndrome (fetched Dec 24, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#HeartHealth #WeirdFacts #Shorts"
+ },
+ "film": "octoheart"
+}

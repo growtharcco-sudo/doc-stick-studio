@@ -154,3 +154,5 @@ Everything else about the body
 - 147_not_the_mom: DONE (film "owntwin", idea slot 2027-01-05 18:30 IST; 102_sex_vs_nasal_spray moved to 2027-01-10). Pairs with 146. Reusable in films/owntwin.py: twin, both, blob (two-colour), dna_card, fedora.
 
 - 148_550_kids: DONE (film "donor", idea slot 2027-01-06 18:30 IST; 113_swallow_pregnancy_myth moved to 2027-01-11). Reusable in films/donor.py: head (teal mohawk), fig, tube, phones, judge desk.
+
+- 149_heartbreak_octopus: DONE (film "octoheart", idea slot 2027-01-07 18:30 IST; 135_dna_of_every_man_myth moved to 2027-01-12). Reusable in films/octoheart.py: hearty (morphs), pot, octopus, granny, ecg, confetti.
