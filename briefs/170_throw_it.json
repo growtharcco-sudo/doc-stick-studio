@@ -1,0 +1,122 @@
+{
+ "id": "170_throw_it",
+ "film": "jumper",
+ "beats": [
+  {
+   "say": "Shout throw it at this lumberjack, and he'd throw it. Even a knife.",
+   "cap": "SHOUT *\"THROW IT!\"* | AT THIS | *LUMBERJACK,* | AND HE'D | *THROW IT.* | EVEN A *KNIFE.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He couldn't stop himself. Any sudden shout, or a slap on the back, could set him off.",
+   "cap": "HE COULDN'T | *STOP HIMSELF.* | ANY SUDDEN | *SHOUT,* | OR A *SLAP* | ON THE BACK, | COULD *SET HIM OFF.*",
+   "pause": 0.5,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In eighteen eighty, a brain doctor tested it. He slapped a man filling his pipe, and said, throw it. Bye, pipe.",
+   "cap": "IN *1880,* | A *BRAIN DOCTOR* | *TESTED IT.* | HE *SLAPPED* A MAN | FILLING HIS PIPE, | AND SAID, | *\"THROW IT.\"* | *BYE, PIPE.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Two of these men were told to strike. So they hit each other.",
+   "cap": "*TWO* OF THESE MEN | WERE TOLD | TO *STRIKE.* | SO THEY | *HIT EACH OTHER.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He even shouted ancient Greek. And one man shouted bits of it back.",
+   "cap": "HE EVEN SHOUTED | *ANCIENT GREEK.* | AND ONE MAN | SHOUTED BITS OF IT | *BACK.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Nobody knows exactly why. One theory? Bored men in lumber camps kept scaring each other, until jumping became a habit.",
+   "cap": "*NOBODY KNOWS* | EXACTLY WHY. | *ONE THEORY?* | *BORED MEN* | IN LUMBER CAMPS | KEPT | *SCARING* EACH OTHER, | UNTIL JUMPING | BECAME A *HABIT.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "When the old camps disappeared, the jumping faded too.",
+   "cap": "WHEN THE | *OLD CAMPS* | DISAPPEARED, | THE JUMPING | *FADED* TOO.",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So send this to the jumpiest person you know. But do it quietly.",
+   "cap": "SO *SEND THIS* | TO THE *JUMPIEST* | PERSON YOU KNOW. | BUT DO IT | *QUIETLY.*",
+   "pause": 1.9,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "HE HAD TO",
+   "*OBEY*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Amusing Planet 2025, quoting Beard: startled jumpers instantly obeyed shouted commands; knife thrown into a beam; pipe and tobacco thrown on the grass after a slap and throw it; behaviour faded when the logging camps disappeared",
+   "url": "https://www.amusingplanet.com/2025/06/the-jumping-frenchmen-of-maine.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "New England Historical Society: Dr. George Miller Beard travelled to Moosehead Lake, Maine in 1880; when told to throw it, he throws it",
+   "url": "https://newenglandhistoricalsociety.com/jumping-frenchmen-of-maine-lumber-camps/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Now I Know, quoting Beard: two jumpers standing near each other were told to strike and struck each other",
+   "url": "https://nowiknow.com/?p=7562",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Public Domain Review 2026: Beard recited the opening of the Iliad and the Aeneid; the jumper repeated a word or two",
+   "url": "https://publicdomainreview.org/essay/the-jumping-frenchmen-of-maine",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Neurology 1986: eight jumpers from Beauce, Quebec; explained as operant conditioned behaviour tied to lumber camps, not a neurologic disease",
+   "url": "https://www.ovid.com/journals/neur/pdf/00006114-198609000-00028~jumping-frenchmen-of-maine",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "NORD: extremely rare; exact cause unknown",
+   "url": "https://rarediseases.org/rare-diseases/jumping-frenchmen-of-maine/",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1986-1880",
+   "expect": 106,
+   "note": "years between Beard's trip and the Quebec study"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-31T18:30:00+05:30",
+  "instagram_caption": "The original jump scare. 🪓\n\nIn the 1800s, some lumberjacks in Maine had a startle reflex so strong that a sudden shout could make them leap, yell, copy your words or obey an order before they could stop themselves.\n\nIn 1880 the neurologist George Beard went to see it. He slapped one man on the shoulder and said \"throw it.\" The knife in his hand flew into a beam. Later, so did his pipe, out onto the grass. When Beard recited ancient Greek and Latin, a jumper repeated a word or two.\n\nThe condition got the name \"Jumping Frenchmen of Maine\", because many of the men were French Canadian. It's extremely rare and the cause is still unknown. A 1986 study of eight people in Quebec said it was learned behavior from life in the lumber camps, not a brain disease. Others think genes may play a part.\n\nSources: New England Historical Society; Public Domain Review; Neurology (1986); NORD; Amusing Planet; Now I Know.\n\nWho's the jumpiest person you know?\n\n#docstick #jumpscare #weirdhistory #brainfacts #weirdfacts",
+  "youtube_title": "Shout \"Throw It!\" and He Had to Obey",
+  "youtube_description": "In the 1800s, some lumberjacks in Maine startled so strongly that they obeyed sudden orders before they could stop themselves. In 1880 the neurologist George Beard went to test it. It became known as the Jumping Frenchmen of Maine. It is extremely rare and the exact cause is still unknown, but one theory says it was a habit learned in isolated lumber camps.\n\nEducational only, not medical advice.\n\nSources:\n• New England Historical Society (fetched Dec 25, 2026)\n• Public Domain Review (fetched Dec 25, 2026)\n• Neurology 1986, Saint-Hilaire et al. (fetched Dec 25, 2026)\n• NORD, Jumping Frenchmen of Maine (fetched Dec 25, 2026)\n• Amusing Planet (fetched Dec 25, 2026)\n• Now I Know (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #BrainFacts #Shorts"
+ }
+}
