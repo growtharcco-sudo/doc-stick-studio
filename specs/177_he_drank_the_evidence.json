@@ -1,0 +1,192 @@
+{
+ "id": "177_he_drank_the_evidence",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This doctor drank a cup of bacteria. Just to win an argument.",
+   "cap": "THIS DOCTOR | DRANK A CUP OF | *BACTERIA.* | JUST TO *WIN* | AN *ARGUMENT.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Back then, most people blamed stomach ulcers on stress, and spicy food.",
+   "cap": "BACK THEN, | MOST PEOPLE | BLAMED STOMACH | *ULCERS* | ON *STRESS,* | AND *SPICY FOOD.*",
+   "pause": 0.8
+  },
+  {
+   "say": "He blamed a germ, shaped like a corkscrew. Other doctors laughed at the idea.",
+   "cap": "HE BLAMED | A *GERM,* | SHAPED LIKE | A *CORKSCREW.* | OTHER DOCTORS | *LAUGHED* | AT THE IDEA.",
+   "pause": 0.9
+  },
+  {
+   "say": "So he had some mixed into beef broth, and swallowed it like a shot. He didn't tell his wife.",
+   "cap": "SO HE HAD SOME | MIXED INTO | *BEEF BROTH,* | AND *SWALLOWED IT* | LIKE A SHOT. | HE DIDN'T | *TELL HIS WIFE.*",
+   "pause": 0.9
+  },
+  {
+   "say": "Days later, his breath smelled putrid. And he was throwing up, every single morning.",
+   "cap": "DAYS LATER, | HIS *BREATH* | SMELLED *PUTRID.* | AND HE WAS | *THROWING UP,* | EVERY SINGLE | MORNING.",
+   "pause": 0.7
+  },
+  {
+   "say": "A camera checked his stomach. It was red, angry, and full of the germ. He was right.",
+   "cap": "A *CAMERA* CHECKED | HIS STOMACH. | IT WAS *RED,* | *ANGRY,* | AND FULL OF | THE *GERM.* | HE WAS *RIGHT.*",
+   "pause": 0.9
+  },
+  {
+   "say": "Now, most ulcers from this germ can be cured with antibiotics. And he won a Nobel Prize.",
+   "cap": "NOW, MOST ULCERS | FROM THIS GERM | CAN BE *CURED* | WITH *ANTIBIOTICS.* | AND HE WON | A *NOBEL PRIZE.*",
+   "pause": 1.0
+  },
+  {
+   "say": "So if you're losing an argument, please, do not drink the evidence.",
+   "cap": "SO IF YOU'RE | *LOSING* | AN ARGUMENT, | PLEASE, | *DO NOT DRINK* | THE EVIDENCE.",
+   "pause": 2.3
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HE DRANK",
+   "*BACTERIA*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Lasker Foundation: July 1984, two petri dishes scraped into beef broth, swallowed quickly like a shot, not cleared with the hospital or his wife",
+   "url": "https://laskerfoundation.org/gut-feeling/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Lasker Foundation: a couple of days later his breath was putrid; vomiting every morning",
+   "url": "https://laskerfoundation.org/?p=8839",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Barry Marshall's own account via PMC2661189: bad breath, vomiting each morning around 06:00, endoscopy showed severe active gastritis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2661189",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Discover Magazine: he developed gastritis, the precursor to an ulcer, and cultured the germ from his own gut; corkscrew shaped; 2005 Nobel Prize with Robin Warren",
+   "url": "https://www.discovermagazine.com/the-doctor-who-drank-infectious-broth-gave-himself-an-ulcer-and-solved-a-medical-mystery-16746",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "CDC history of ulcers: once blamed on stress and diet; medical community slow to accept the findings",
+   "url": "https://stacks.cdc.gov/view/cdc/40603/cdc_40603_DS4.pdf",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Live Science: ridiculed for the idea; H. pylori and anti-inflammatory medicines are the two most common causes",
+   "url": "https://www.livescience.com/34799-stomach-peptic-gastric-ulcers.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "NIH Record: about half the world carries H. pylori and most never get an ulcer",
+   "url": "https://nihrecord.nih.gov/2022/04/15/scientists-reveal-good-bad-and-ugly-h-pylori",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2005-1984",
+   "expect": 21,
+   "note": "years from the drink to the Nobel Prize"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-07T18:30:00+05:30",
+  "instagram_caption": "The most committed argument in medical history. 🧫\n\nIn 1984, Australian doctor Barry Marshall was sure a corkscrew shaped germ called H. pylori was behind most stomach ulcers. Many experts blamed stress, food and acid, and didn't take the idea seriously. He couldn't ethically infect anyone else, so he drank it himself, in beef broth.\n\nWithin days his breath was awful and he was vomiting every morning. A camera test showed his stomach was badly inflamed, the stage that can come before an ulcer. He and Robin Warren shared the Nobel Prize in 2005.\n\nAbout half the world carries this germ, and most people never get an ulcer. Some painkillers can cause ulcers too. If you have stomach pain that won't go away, see a doctor. And please don't experiment on yourself.\n\nSources: Lasker Foundation; Marshall's own account (PMC); Discover; CDC; Live Science; NIH Record.\n\nWhat's the furthest you've gone to win an argument?\n\n#docstick #weirdhistory #medicalhistory #guthealth #weirdfacts",
+  "youtube_title": "This Doctor Drank Bacteria to Win an Argument",
+  "youtube_description": "In 1984, Barry Marshall drank a cup of broth full of H. pylori to prove that a germ was behind most stomach ulcers. His breath turned putrid, he vomited every morning, and a camera test showed his stomach was badly inflamed. He and Robin Warren won the Nobel Prize in 2005. Please do not experiment on yourself, and see a doctor about stomach pain that won't go away.\n\nEducational only, not medical advice.\n\nSources:\n• Lasker Foundation (fetched Dec 25, 2026)\n• Barry Marshall's account via PMC2661189 (fetched Dec 25, 2026)\n• Discover Magazine (fetched Dec 25, 2026)\n• CDC, history of ulcers (fetched Dec 25, 2026)\n• Live Science (fetched Dec 25, 2026)\n• NIH Record (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MedicalHistory #WeirdFacts #Shorts"
+ },
+ "film": "germ"
+}
