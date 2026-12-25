@@ -197,3 +197,4 @@ Everything else about the body
 - 171_the_laugh_that_closed_schools: DONE (film "laugh", idea slot 2027-02-01 18:30 IST, nothing moved). Reusable in films/laugh.py: kid, teacher, face, ha, has, school, classroom, desk, Africa map, giggle sounds.
 - 172_a_bomb_inside_your_head: DONE (film "boom", idea slot 2027-02-02 18:30 IST, nothing moved). Reusable in films/boom.py: bang (comic explosion), flash, room, head (nightcap), bed, cat, sheep, ufo.
 - 173_five_kidneys_one_job: DONE (film "five", idea slot 2027-02-03 18:30 IST, nothing moved). Reusable in films/five.py: kidney (moods, hats, arms), man, torso, gift, sofa, dialysis machine, wheat field.
+- 174_the_last_place_hed_look: DONE (film "cone", idea slot 2027-02-04 18:30 IST, nothing moved). Reusable in films/cone.py: tcone, handyman, lungs, tunnel (airway camera), aircar, X-ray panel, birthday table.

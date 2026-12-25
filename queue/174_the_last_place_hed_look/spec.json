@@ -1,0 +1,182 @@
+{
+ "id": "174_the_last_place_hed_look",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Doctors feared this man had lung cancer. It was a toy traffic cone.",
+   "cap": "DOCTORS FEARED | THIS MAN HAD | *LUNG CANCER.* | IT WAS A | *TOY TRAFFIC CONE.*",
+   "pause": 0.9
+  },
+  {
+   "say": "He was forty seven, and he'd been coughing for a year. A scan showed something in his lung.",
+   "cap": "HE WAS *47,* | AND HE'D BEEN | *COUGHING* | FOR *A YEAR.* | A SCAN SHOWED | *SOMETHING* | IN HIS *LUNG.*",
+   "pause": 0.6
+  },
+  {
+   "say": "So they sent a tiny camera down. And they saw something orange.",
+   "cap": "SO THEY SENT | A *TINY CAMERA* | DOWN. | AND THEY SAW | *SOMETHING ORANGE.*",
+   "pause": 0.8
+  },
+  {
+   "say": "They pulled it out. A little plastic cone, from a toy set.",
+   "cap": "THEY *PULLED* | IT OUT. | A LITTLE | *PLASTIC CONE,* | FROM A *TOY SET.*",
+   "pause": 0.8
+  },
+  {
+   "say": "Then he remembered. He got that set for his seventh birthday. He must have breathed it in, forty years earlier.",
+   "cap": "THEN HE | *REMEMBERED.* | HE GOT THAT SET | FOR HIS | *7TH BIRTHDAY.* | HE MUST HAVE | *BREATHED IT IN,* | *40 YEARS* EARLIER.",
+   "pause": 0.9
+  },
+  {
+   "say": "So why no cough back then? He was so young, his airway may have adapted around it.",
+   "cap": "SO WHY | *NO COUGH* | BACK THEN? | HE WAS SO YOUNG, | HIS *AIRWAY* | MAY HAVE *ADAPTED* | AROUND IT.",
+   "pause": 0.8
+  },
+  {
+   "say": "With the cone out, his cough nearly vanished. And he'd found his toy, in the last place he'd look.",
+   "cap": "WITH THE CONE OUT, | HIS COUGH | *NEARLY VANISHED.* | AND HE'D | *FOUND HIS TOY,* | IN THE *LAST PLACE* | HE'D LOOK.",
+   "pause": 0.9
+  },
+  {
+   "say": "So if a small toy goes missing, and your kid starts coughing, get it checked.",
+   "cap": "SO IF A | *SMALL TOY* | GOES MISSING, | AND YOUR KID | STARTS *COUGHING,* | *GET IT CHECKED.*",
+   "pause": 2.0
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "NOT CANCER.",
+   "*A TOY CONE.*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "BMJ Case Reports 2017 via PMC5747653: 47 year old, yearlong cough, suspected bronchogenic carcinoma, toy traffic cone, seventh birthday, undetected 40 years, cough almost entirely settled after four months, airway may have remodelled and adapted",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5747653",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "BMJ Case Reports full text: removed with biopsy forceps during flexible bronchoscopy",
+   "url": "https://casereports.bmj.com/content/2017/bcr-2017-220514.full",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Vice: doctors could see through the bronchoscope that it was orange; the cone is about one centimetre",
+   "url": "https://www.vice.com/en/article/man-inhaled-playmobil-toy-cone-as-child-thought-he-had-cancer",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "ScienceAlert: the doctors wrote that he found the cone in the very last place he would look",
+   "url": "https://www.sciencealert.com/a-suspected-case-of-lung-cancer-turned-out-to-be-a-toy-traffic-cone",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Live Science 2017: inhaled toy, traffic jam in the airways",
+   "url": "https://www.livescience.com/60529-inhaled-toy-recovered-years-later.html",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "47-7",
+   "expect": 40,
+   "note": "years between the birthday and the discovery"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-04T18:30:00+05:30",
+  "instagram_caption": "The best bad news a man ever got. 🚧\n\nA 47 year old handyman in England had been coughing for a year. A scan showed a mass in his lung, and doctors feared cancer. Then they put a thin camera down his airway, saw something orange, and pulled out a toy traffic cone about a centimeter tall.\n\nIt came from a toy set he got for his seventh birthday. He believes he breathed it in soon after. Doctors think that because he was so young, his airway may have grown and adapted around it, so it stayed quiet for 40 years. They called it the longest such case they knew of. Four months later his cough was almost gone.\n\nIf a child chokes, or suddenly starts coughing or wheezing after playing with small things, get medical help right away. And a cough that hangs on for weeks is worth a doctor's visit at any age.\n\nSources: BMJ Case Reports (2017); Live Science; ScienceAlert; Vice.\n\nWhat's the strangest place you ever found something you lost?\n\n#docstick #weirdmedicine #trafficcone #medicalmystery #weirdfacts",
+  "youtube_title": "Doctors Feared Cancer. It Was a Toy Traffic Cone.",
+  "youtube_description": "A 47 year old man had been coughing for a year and doctors feared lung cancer. Instead they found a tiny toy traffic cone that he had breathed in as a child, 40 years earlier. If a child chokes, or suddenly starts coughing or wheezing after playing with small things, get medical help right away.\n\nEducational only, not medical advice.\n\nSources:\n• BMJ Case Reports 2017 via PMC5747653 (fetched Dec 25, 2026)\n• BMJ Case Reports, full text (fetched Dec 25, 2026)\n• Live Science (fetched Dec 25, 2026)\n• ScienceAlert (fetched Dec 25, 2026)\n• Vice (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MedicalMystery #WeirdFacts #Shorts"
+ },
+ "film": "cone"
+}
