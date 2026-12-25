@@ -1,0 +1,192 @@
+{
+ "id": "179_seventeen_rabbits",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This woman convinced doctors that she was giving birth to rabbits. Seventeen rabbits.",
+   "cap": "THIS WOMAN | *CONVINCED DOCTORS* | THAT SHE WAS | GIVING BIRTH | TO *RABBITS.* | *17* RABBITS.",
+   "pause": 1.0
+  },
+  {
+   "say": "Even the King's own surgeon believed her. He decided the rabbits were growing in her tubes.",
+   "cap": "EVEN THE *KING'S* | OWN SURGEON | *BELIEVED HER.* | HE DECIDED | THE RABBITS | WERE GROWING | IN HER *TUBES.*",
+   "pause": 0.9
+  },
+  {
+   "say": "Back then, people thought whatever a pregnant woman stared at could change how her baby looked.",
+   "cap": "BACK THEN, | PEOPLE THOUGHT | WHATEVER A | PREGNANT WOMAN | *STARED AT* | COULD CHANGE | HOW HER *BABY* LOOKED.",
+   "pause": 0.9
+  },
+  {
+   "say": "And she said a rabbit had startled her in a field. So, obviously, rabbits.",
+   "cap": "AND SHE SAID | A RABBIT HAD | *STARTLED HER* | IN A FIELD. | SO, OBVIOUSLY, | *RABBITS.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Then another doctor checked one rabbit's poop. It had hay and corn in it. There is no salad bar in a womb.",
+   "cap": "THEN ANOTHER DOCTOR | CHECKED ONE RABBIT'S | *POOP.* | IT HAD *HAY* | AND *CORN* IN IT. | THERE IS NO | *SALAD BAR* | IN A WOMB.",
+   "pause": 1.0
+  },
+  {
+   "say": "Soon, a porter got caught, sneaking a rabbit to her room. She confessed. It was all a hoax.",
+   "cap": "SOON, A PORTER | GOT *CAUGHT,* | SNEAKING A RABBIT | TO HER ROOM. | SHE *CONFESSED.* | IT WAS ALL | A *HOAX.*",
+   "pause": 1.0
+  },
+  {
+   "say": "The King's surgeon was ruined. And they say he refused to eat rabbit for fifty years.",
+   "cap": "THE KING'S SURGEON | WAS *RUINED.* | AND THEY SAY | HE *REFUSED* | TO EAT *RABBIT* | FOR *50 YEARS.*",
+   "pause": 1.0
+  },
+  {
+   "say": "So, for the record. Humans only give birth to humans. Even if some of them act like animals.",
+   "cap": "SO, FOR THE RECORD. | HUMANS ONLY | GIVE BIRTH | TO *HUMANS.* | EVEN IF | SOME OF THEM | ACT LIKE *ANIMALS.*",
+   "pause": 2.3
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHE GAVE BIRTH",
+   "*TO RABBITS?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Public Domain Review (University of Glasgow Library): startled by a rabbit in a field in April 1726; the King's surgeon Nathaniel St. Andre believed the births were real; Ahlers found corn, hay and straw in one rabbit's dung pellets; a porter was caught sneaking in a rabbit; she confessed on 7 December 1726; she had miscarried that August and fell badly ill",
+   "url": "https://publicdomainreview.org/essay/mary-toft-and-her-extraordinary-delivery-of-rabbits/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "John Howard's letter of 22 November 1726 reported the delivery of the seventeenth rabbit",
+   "url": "https://www.taylorfrancis.com/books/e/9780203134474/chapters/10.4324/9780203134474-106",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Mental Floss: St. Andre concluded that the rabbits were forming in her right fallopian tube",
+   "url": "https://www.mentalfloss.com/article/54643/woman-who-gave-birth-rabbits",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "UCL Museums: theory of maternal impressions; St. Andre lost his credibility and refused to eat rabbit for the next fifty years",
+   "url": "https://blogs.ucl.ac.uk/museums/2017/10/18/the-woman-who-gave-birth-to-rabbits",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "History Today: an old medical theory held that what a pregnant woman saw or felt could be imprinted on her foetus",
+   "url": "https://www.historytoday.com/archive/feature/great-rabbit-birthing-hoax",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Linda Hall Library: many deliveries were witnessed by reputable doctors; St. Andre's career as the King's surgeon was finished; a caricature called him Rabbit Doctor",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/mary-toft/",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2026-1726",
+   "expect": 300,
+   "note": "years since the hoax, as of the day the facts were checked"
+  },
+  {
+   "expr": "15+2",
+   "expect": 17,
+   "note": "rabbits: about the fifteenth when the King's surgeon arrived, seventeen reported a week later"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-09T18:30:00+05:30",
+  "instagram_caption": "The King's surgeon really fell for this. 🐇\n\nIn 1726, Mary Toft of Surrey, England, convinced several doctors that she was giving birth to rabbits. Her local doctor reported seventeen. The King's surgeon even published a booklet about it. Then a second royal doctor found hay and corn in one rabbit's droppings, a porter was caught bringing a rabbit to her room, and she confessed.\n\nIt was never possible. The rabbits were already dead and had been hidden on her. And behind the joke was a poor woman who had just lost a pregnancy, and who became seriously ill during the hoax.\n\nAnd no, what you look at while pregnant doesn't change what your baby looks like.\n\nSources: Public Domain Review; Howard's 1726 letter (Taylor & Francis); Mental Floss; UCL Museums; History Today; Linda Hall Library.\n\nWhat's the wildest lie you ever believed?\n\n#docstick #weirdhistory #medicalhistory #hoax #weirdfacts",
+  "youtube_title": "She Convinced the King's Surgeon She Gave Birth to Rabbits",
+  "youtube_description": "In 1726, Mary Toft convinced several doctors, including the King's own surgeon, that she was giving birth to rabbits. Hay and corn in one rabbit's droppings, and a porter caught with a rabbit, gave the hoax away. Humans can only give birth to humans, and what you look at while pregnant doesn't change your baby's looks.\n\nEducational only, not medical advice.\n\nSources:\n• Public Domain Review / University of Glasgow Library (fetched Dec 25, 2026)\n• John Howard's letter, 1726, via Taylor & Francis (fetched Dec 25, 2026)\n• Mental Floss (fetched Dec 25, 2026)\n• UCL Museums (fetched Dec 25, 2026)\n• History Today (fetched Dec 25, 2026)\n• Linda Hall Library (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #MedicalHistory #Shorts"
+ },
+ "film": "bunny"
+}
