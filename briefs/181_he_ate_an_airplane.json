@@ -1,0 +1,122 @@
+{
+ "id": "181_he_ate_an_airplane",
+ "film": "plane",
+ "beats": [
+  {
+   "say": "According to Guinness World Records, this man ate an airplane. Piece by piece. In two years.",
+   "cap": "ACCORDING TO | GUINNESS WORLD | RECORDS, | THIS MAN ATE | AN *AIRPLANE.* | PIECE BY PIECE. | IN *TWO YEARS.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He also ate eighteen bicycles, seven TVs, and fifteen shopping carts. His stage name meant, Mister Eats Everything.",
+   "cap": "HE ALSO ATE | *18* BICYCLES, | *7* TVs, | AND *15* | SHOPPING CARTS. | HIS STAGE NAME MEANT, | *MR. EATS* | *EVERYTHING.*",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "People said he had a super thick stomach. But his own doctor tested him. His body looked normal.",
+   "cap": "PEOPLE SAID | HE HAD A SUPER | *THICK STOMACH.* | BUT HIS OWN DOCTOR | *TESTED HIM.* | HIS BODY LOOKED | *NORMAL.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And here's the weirdest part. Metal? Fine. Bananas? They made him feel sick.",
+   "cap": "AND HERE'S | THE *WEIRDEST* PART. | METAL? *FINE.* | *BANANAS?* | THEY MADE HIM | FEEL *SICK.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Guinness even gave him a brass plaque, for the world's strangest diet. So he ate the plaque.",
+   "cap": "GUINNESS EVEN | GAVE HIM | A *BRASS PLAQUE,* | FOR THE WORLD'S | *STRANGEST DIET.* | SO HE *ATE* | THE PLAQUE.",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Now, fact checkers couldn't prove that he really ate the whole plane. Honestly, how would you check?",
+   "cap": "NOW, | *FACT CHECKERS* | COULDN'T PROVE | THAT HE REALLY ATE | THE *WHOLE PLANE.* | HONESTLY, | HOW WOULD | YOU *CHECK?*",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He had pica, a condition where people crave things that aren't food. And metal can cut you inside, or get stuck.",
+   "cap": "HE HAD *PICA,* | A CONDITION WHERE | PEOPLE *CRAVE* | THINGS THAT | AREN'T FOOD. | AND METAL CAN | *CUT YOU* INSIDE, | OR GET *STUCK.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So please, never try this. Your stomach is not a recycling bin.",
+   "cap": "SO PLEASE, | *NEVER* TRY THIS. | YOUR *STOMACH* | IS NOT A | *RECYCLING BIN.*",
+   "pause": 2.3,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "THIS MAN ATE",
+   "*AN AIRPLANE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Guinness World Records, 2022: Michel Lotito ate a Cessna 150 piece by piece between 1978 and 1980; 18 bicycles, 15 supermarket trolleys and seven TV sets; ate the brass plaque; bananas and hard-boiled eggs made him feel sick; pica; biopsies and blood tests showed his organism was just like anybody else's; would prove fatal to most people",
+   "url": "https://www.guinnessworldrecords.com/news/2022/10/the-man-who-ate-metal-monsieur-mangetouts-strange-diet-722640.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Guinness World Records: strangest diet, a record that is no longer accepted",
+   "url": "https://www.guinnessworldrecords.com/world-records/67621-strangest-diet",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Snopes, 2022: could not confirm that he ate an entire airplane; metal can cause cuts, internal bleeding, tears and heavy metal poisoning",
+   "url": "https://www.snopes.com/news/2022/03/07/michel-lotito-ate-entire-airplane/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Cleveland Clinic: pica is a mental health condition where a person compulsively swallows non-food items; it can lead to eating dangerous or toxic items",
+   "url": "https://my.clevelandclinic.org/health/diseases/22944-pica",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Merck Manual: pica complications include blockages in the digestive tract and lead poisoning",
+   "url": "https://www.merckmanuals.com/home/mental-health-disorders/eating-disorders/pica",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1980-1978",
+   "expect": 2,
+   "note": "years for the airplane, per Guinness"
+  },
+  {
+   "expr": "18+7+15",
+   "expect": 40,
+   "note": "bicycles, TVs and shopping carts together"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-11T18:30:00+05:30",
+  "instagram_caption": "Please do not try this. Ever. ✈️🍴\n\nMichel Lotito was a French performer known as Monsieur Mangetout, Mr. Eat All. Guinness World Records says he ate a small Cessna plane piece by piece from 1978 to 1980, plus 18 bicycles, 15 shopping carts, 7 TVs, and the brass plaque they gave him.\n\nTwo honest notes. Snopes looked into it and couldn't confirm he ate the whole plane. And the famous story about his extra thick stomach is doubtful, because Guinness reports that his own doctor's tests looked just like anybody else's.\n\nHe had pica, a real condition where people feel driven to eat things that aren't food. Swallowing metal can tear or block your insides, and Guinness says it would kill most people.\n\nIf someone swallows something sharp, get emergency help. If you or your child keeps craving things that aren't food, see a doctor. It's treatable, and nothing to be ashamed of.\n\nSources: Guinness World Records; Snopes; Cleveland Clinic; Merck Manual.\n\nWhat's the strangest thing you've swallowed by accident?\n\n#docstick #weirdfacts #guinnessworldrecords #humanbody #pica",
+  "youtube_title": "This Man Ate an Airplane, According to Guinness",
+  "youtube_description": "Guinness World Records says Michel Lotito, known as Monsieur Mangetout, ate a small plane piece by piece between 1978 and 1980. Snopes couldn't confirm the whole plane, and his own doctor's tests looked normal. He had pica, a condition where people feel driven to eat things that aren't food. Never try this: swallowed metal can tear or block your insides. If someone swallows something sharp, get emergency help.\n\nEducational only, not medical advice.\n\nSources:\n• Guinness World Records (fetched Dec 25, 2026)\n• Snopes (fetched Dec 25, 2026)\n• Cleveland Clinic, pica (fetched Dec 25, 2026)\n• Merck Manual, pica (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdFacts #HumanBody #Shorts"
+ }
+}
