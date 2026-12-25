@@ -1,0 +1,122 @@
+{
+ "id": "176_fishing_in_his_stomach",
+ "film": "fishing",
+ "beats": [
+  {
+   "say": "This man had a hole in his stomach. So his doctor went fishing in it.",
+   "cap": "THIS MAN HAD | A *HOLE* IN | HIS *STOMACH.* | SO HIS DOCTOR | WENT *FISHING* IN IT.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In eighteen twenty two, he was shot by accident. He lived. But the hole never closed.",
+   "cap": "IN *1822,* | HE WAS SHOT | *BY ACCIDENT.* | *HE LIVED.* | BUT THE HOLE | *NEVER CLOSED.*",
+   "pause": 0.8,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The doctor saw a window. So he tied food to a string, and lowered it in.",
+   "cap": "THE DOCTOR | SAW A *WINDOW.* | SO HE TIED *FOOD* | TO A *STRING,* | AND *LOWERED IT IN.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Beef. Bread. Cabbage. An hour later, he pulled it up, to see what was left.",
+   "cap": "*BEEF.* | *BREAD.* | *CABBAGE.* | AN HOUR LATER, | HE *PULLED IT UP,* | TO SEE | *WHAT WAS LEFT.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He even tasted some. Half digested chicken, he wrote, was bland and sweet.",
+   "cap": "HE EVEN | *TASTED* SOME. | *HALF DIGESTED* | CHICKEN, HE WROTE, | WAS *BLAND AND SWEET.*",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Gross? Yes. But it proved your stomach doesn't just mash food. It dissolves it, with acid.",
+   "cap": "*GROSS?* YES. | BUT IT PROVED | YOUR STOMACH | DOESN'T JUST | *MASH* FOOD. | IT *DISSOLVES* IT, | WITH *ACID.*",
+   "pause": 0.8,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "After more than two hundred experiments, the man went home to Canada. And he refused to come back.",
+   "cap": "AFTER MORE THAN | *200 EXPERIMENTS,* | THE MAN | WENT *HOME* | TO *CANADA.* | AND HE *REFUSED* | TO COME BACK.",
+   "pause": 0.8,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And the man with the hole? He outlived his doctor, by twenty seven years.",
+   "cap": "AND THE MAN | WITH THE HOLE? | HE *OUTLIVED* | HIS DOCTOR, | BY *27 YEARS.*",
+   "pause": 2.5,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "GONE FISHING",
+   "*IN A STOMACH*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Science History Institute, Distillations: hole refused to close; food suspended by a silk string on August 1, 1825; family refused an autopsy",
+   "url": "https://www.sciencehistory.org/stories/magazine/probing-the-mysteries-of-human-digestion",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Mental Floss: beef, bread and cabbage on a string; at one hour bread and cabbage half digested, meat untouched; roughly 238 experiments; outlived the doctor by 27 years",
+   "url": "https://www.mentalfloss.com/science/medicine/man-window-his-stomach",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Today I Found Out: Beaumont wrote that partially digested chicken tasted bland and sweet",
+   "url": "https://www.todayifoundout.com/?p=54835",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Open University: food fished out after a few hours; digestion is not purely mechanical, acid and enzymes help",
+   "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=72177&section=2",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Bernard Becker Medical Library, Washington University: over 250 experiments; doubts about how free his consent was",
+   "url": "https://becker.wustl.edu/news/william-beaumonts-momentous-and-unethical-experiments/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "MyNorth: the two never saw each other again after 1834 although the doctor kept trying for two decades",
+   "url": "https://www.mynorth.com/2017/05/the-gruesome-medical-breakthrough-of-dr-william-beaumont-on-mackinac-island/",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1880-1853",
+   "expect": 27,
+   "note": "years he outlived the doctor"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-06T18:30:00+05:30",
+  "instagram_caption": "The strangest fishing trip in medical history. 🎣\n\nIn 1822 a young fur trade worker, Alexis St. Martin, was shot by accident on Mackinac Island, in Michigan. Army surgeon William Beaumont treated him and didn't expect him to live. He did, but the wound healed into a permanent opening into his stomach.\n\nBeaumont used it as a window. He tied beef, bread and cabbage to a silk string, lowered them in and pulled them out to see what had happened. He also drew out stomach juice and watched it break down food in a glass. It helped show that digestion isn't only mashing. Acid does a lot of the work.\n\nIt wasn't a fair deal, though. St. Martin relied on Beaumont for food, housing and pay, and the tests often made him feel ill. After 1834 the two never met again, though Beaumont kept asking for about 20 years.\n\nSources: Science History Institute; Becker Medical Library; Open University; Mental Floss; Today I Found Out; MyNorth.\n\nWould you let your doctor do this for science?\n\n#docstick #weirdhistory #medicalhistory #digestion #weirdfacts",
+  "youtube_title": "His Doctor Went Fishing in His Stomach",
+  "youtube_description": "In 1822 a man named Alexis St. Martin was shot by accident and survived, but the hole into his stomach never closed. His doctor, William Beaumont, lowered food into it on a string to see how digestion works, and showed that stomach acid helps dissolve food. St. Martin later went home to Canada, refused to come back, and outlived the doctor by 27 years.\n\nEducational only, not medical advice.\n\nSources:\n• Science History Institute, Distillations (fetched Dec 25, 2026)\n• Becker Medical Library, Washington University (fetched Dec 25, 2026)\n• Open University, OpenLearn (fetched Dec 25, 2026)\n• Mental Floss (fetched Dec 25, 2026)\n• Today I Found Out (fetched Dec 25, 2026)\n• MyNorth (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MedicalHistory #WeirdFacts #Shorts"
+ }
+}

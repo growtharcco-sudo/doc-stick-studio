@@ -199,3 +199,4 @@ Everything else about the body
 - 173_five_kidneys_one_job: DONE (film "five", idea slot 2027-02-03 18:30 IST, nothing moved). Reusable in films/five.py: kidney (moods, hats, arms), man, torso, gift, sofa, dialysis machine, wheat field.
 - 174_the_last_place_hed_look: DONE (film "cone", idea slot 2027-02-04 18:30 IST, nothing moved). Reusable in films/cone.py: tcone, handyman, lungs, tunnel (airway camera), aircar, X-ray panel, birthday table.
 - 175_the_blue_family: DONE (film "bluefam", idea slot 2027-02-05 18:30 IST, nothing moved). Reusable in films/bluefam.py: folk (any skin colour, man/woman/boy/girl, old), hills, cabin, syringe, cell (red to brown).
+- 176_fishing_in_his_stomach: DONE (film "fishing", idea slot 2027-02-06 18:30 IST, nothing moved). Reusable in films/fishing.py: voya (man with a window), armydoc, food (melting), rod, pond (inside stomach), pines, canoe, rocking chair.
