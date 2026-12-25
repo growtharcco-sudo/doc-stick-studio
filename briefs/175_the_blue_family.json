@@ -1,0 +1,117 @@
+{
+ "id": "175_the_blue_family",
+ "film": "bluefam",
+ "beats": [
+  {
+   "say": "This family had blue skin. And the cure? Blue dye.",
+   "cap": "THIS FAMILY HAD | *BLUE SKIN.* | AND THE *CURE?* | *BLUE DYE.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "For generations, some people in the hills of Kentucky were born blue. And nobody knew why.",
+   "cap": "FOR *GENERATIONS,* | SOME PEOPLE | IN THE HILLS | OF *KENTUCKY* | WERE *BORN BLUE.* | AND NOBODY | KNEW *WHY.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The odd part? Most of them weren't sick. Many lived into their eighties.",
+   "cap": "THE *ODD PART?* | MOST OF THEM | *WEREN'T SICK.* | MANY LIVED | INTO THEIR *80S.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The secret was in their blood. A rare gene turned some of it chocolate brown, and that makes skin look blue.",
+   "cap": "THE SECRET WAS | IN THEIR *BLOOD.* | A *RARE GENE* | TURNED SOME OF IT | *CHOCOLATE BROWN,* | AND THAT MAKES | SKIN LOOK *BLUE.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But both parents had to pass that gene on.",
+   "cap": "BUT *BOTH PARENTS* | HAD TO PASS | *THAT GENE* ON.",
+   "pause": 0.8,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In the sixties, a doctor had a wild idea. Inject them with blue dye. Many thought he was crazy.",
+   "cap": "IN THE *60S,* | A DOCTOR HAD | A *WILD IDEA.* | *INJECT* THEM | WITH *BLUE DYE.* | MANY THOUGHT | HE WAS *CRAZY.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Within minutes, the blue began to fade. For the first time in their lives, they weren't blue.",
+   "cap": "*WITHIN MINUTES,* | THE BLUE | BEGAN TO *FADE.* | FOR THE | *FIRST TIME* | IN THEIR LIVES, | THEY *WEREN'T BLUE.*",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The dye helped turn their blood back to normal. And no, do not try this at home.",
+   "cap": "THE DYE HELPED | TURN *THEIR BLOOD* | BACK TO *NORMAL.* | AND NO, | *DO NOT* TRY THIS | AT HOME.",
+   "pause": 2.1,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "BLUE SKIN?",
+   "*BLUE DYE!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "The Collector: siblings injected with methylene blue, skin began to change within minutes, fair-skinned for the first time in their lives; daily tablets; many thought the doctor was crazy; often lived 80 to 90 years; no heart disease; embarrassed by their colour",
+   "url": "https://www.thecollector.com/blue-fugates-kentucky-methemoglobinemia-history/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "ABC News: methemoglobinemia, chocolate coloured blood, only surfaces if both parents carry the gene",
+   "url": "https://abcnews.com/m/story?id=15759819",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "IFLScience: too much methemoglobin turns skin blue and blood chocolate brown",
+   "url": "https://www.iflscience.com/health-and-medicine/the-science-behind-the-mysterious-blue-people-of-kentucky/all/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Human Genetics, Grand Valley State University: most had no health effects and lived into their 80s and 90s; high levels can be dangerous",
+   "url": "https://pressbooks.gvsu.edu/humangenetics/chapter/chapter-9-pedigree-analysis/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "NCBI Bookshelf, Methemoglobinemia: methylene blue helps reverse methemoglobin",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537317/",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1975-1820",
+   "expect": 155,
+   "note": "years from the settlers to the last known blue baby"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-05T18:30:00+05:30",
+  "instagram_caption": "The real blue people. 💙\n\nFor generations, some families near Troublesome Creek in Kentucky had children with blue skin. The cause was a rare inherited condition called methemoglobinemia. Part of their blood couldn't carry oxygen properly and turned a chocolate brown, which looks blue through the skin.\n\nMost were healthy, and many lived into their 80s and 90s. What hurt was how people treated them. Neighbors stared and gossiped, and many felt ashamed of their color.\n\nIn the 1960s a blood doctor, Madison Cawein, gave a brother and sister a medicine called methylene blue. It really is a blue dye, and it helped their blood turn back to normal. Their skin began to change within minutes. They needed to keep taking it for the color to stay away.\n\nDye is not a home remedy, and it can be dangerous. If anyone suddenly turns blue or gray, that's an emergency, so call for help right away.\n\nSources: The Collector; ABC News; IFLScience; Grand Valley State University; NCBI Bookshelf.\n\nHad you ever heard of them?\n\n#docstick #blueskin #genetics #weirdhistory #weirdfacts",
+  "youtube_title": "This Family Was Blue. The Cure Was Blue Dye.",
+  "youtube_description": "For generations, some families in the hills of Kentucky were born with blue skin. A rare inherited condition called methemoglobinemia turned part of their blood chocolate brown, which looks blue through skin. In the 1960s a doctor treated a brother and sister with a blue dye, methylene blue, and their color began to change within minutes. Dye is not a home remedy. If anyone suddenly turns blue or gray, call for emergency help.\n\nEducational only, not medical advice.\n\nSources:\n• The Collector (fetched Dec 25, 2026)\n• ABC News (fetched Dec 25, 2026)\n• IFLScience (fetched Dec 25, 2026)\n• Grand Valley State University, Human Genetics (fetched Dec 25, 2026)\n• NCBI Bookshelf, Methemoglobinemia (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #Genetics #Shorts"
+ }
+}
