@@ -1,0 +1,187 @@
+{
+ "id": "180_they_could_not_stop",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In 1518, a woman started dancing in the street. She couldn't stop. For days.",
+   "cap": "IN 1518, | A WOMAN STARTED | *DANCING* | IN THE STREET. | SHE *COULDN'T STOP.* | FOR *DAYS.*",
+   "pause": 1.3
+  },
+  {
+   "say": "There was no music. Within a week, thirty more people had joined in. Within a month, up to four hundred.",
+   "cap": "THERE WAS | *NO MUSIC.* | WITHIN A WEEK, | *30* MORE PEOPLE | HAD JOINED IN. | WITHIN A MONTH, | UP TO *400.*",
+   "pause": 0.9
+  },
+  {
+   "say": "So the city asked the doctors. They blamed hot blood. The cure? More dancing.",
+   "cap": "SO THE CITY | ASKED THE *DOCTORS.* | THEY BLAMED | *HOT BLOOD.* | THE CURE? | *MORE DANCING.*",
+   "pause": 1.0
+  },
+  {
+   "say": "So they built a stage. They hired a band. They even brought in extra dancers.",
+   "cap": "SO THEY BUILT | A *STAGE.* | THEY HIRED | A *BAND.* | THEY EVEN BROUGHT IN | *EXTRA DANCERS.*",
+   "pause": 1.0
+  },
+  {
+   "say": "It got worse. Even more people joined. Many collapsed, and some reportedly died.",
+   "cap": "IT GOT *WORSE.* | EVEN MORE PEOPLE | JOINED. | MANY *COLLAPSED,* | AND SOME | REPORTEDLY DIED.",
+   "pause": 0.9
+  },
+  {
+   "say": "So they banned the music, and took the dancers to a shrine, in red shoes. And finally, it stopped.",
+   "cap": "SO THEY *BANNED* | THE MUSIC, | AND TOOK THE DANCERS | TO A *SHRINE,* | IN *RED SHOES.* | AND FINALLY, | IT *STOPPED.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Nobody knows for sure why. The best guess? After years of famine and disease, extreme stress spread from person to person.",
+   "cap": "NOBODY KNOWS | FOR SURE WHY. | THE *BEST GUESS?* | AFTER YEARS OF | *FAMINE* AND *DISEASE,* | EXTREME *STRESS* | SPREAD FROM | PERSON TO PERSON.",
+   "pause": 0.9
+  },
+  {
+   "say": "So yes, stress can take over your body. Just please, don't hire a band.",
+   "cap": "SO YES, | *STRESS* | CAN TAKE OVER | YOUR *BODY.* | JUST PLEASE, | DON'T HIRE | A *BAND.*",
+   "pause": 2.4
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "THEY COULDN'T",
+   "*STOP DANCING*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "National Geographic: began July 14, 1518, in Strasbourg; over 30 joined within a week; about 400 within a month; some died of heart attack, stroke or exhaustion according to accounts; no theory is definitive; famine, floods and plague came before",
+   "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Public Domain Review: she danced for four to six days; physicians blamed overheated blood and recommended that people dance themselves free; stages were built, musicians paid, healthy dancers brought in; then stages pulled down and music banned; shrine of Saint Vitus, red shoes; final toll unknown",
+   "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Mental Floss: there was no music playing when she began; the stage and musicians backfired and encouraged more people to dance",
+   "url": "https://www.mentalfloss.com/science/disease/16th-century-dance-plague",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "History.com: as many as 400; many collapsed from exhaustion; ended in September after the trip to the shrine; Waller's explanation",
+   "url": "https://www.history.com/news/what-was-the-dancing-plague-of-1518",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Wikipedia, Dancing plague of 1518: stress-induced mass hysteria is the most popular theory; the number of deaths is disputed",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2026-1518",
+   "expect": 508,
+   "note": "years ago, about 500"
+  },
+  {
+   "expr": "1+33",
+   "expect": 34,
+   "note": "woman plus roughly thirty-odd joiners in the first week (counter on screen)"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-10T18:30:00+05:30",
+  "instagram_caption": "The worst prescription in history. 💃\n\nIn July 1518, a woman in Strasbourg began dancing in the street and kept going for days. Within a week more than 30 people had joined her, and within a month as many as 400. Local doctors blamed \"overheated blood\" and advised more dancing, so the city built stages and paid musicians. It only got worse.\n\nThe city then banned the music and took the worst affected to a shrine, where they were given red shoes. The dancing faded out by about September. Some accounts say people died, but the real number is unknown and historians still argue about it.\n\nWhy did it happen? Nobody knows for certain. The most popular theory is that extreme stress after famine and disease spread through the crowd as real physical symptoms. They weren't faking it.\n\nIf stress is showing up in your body, it's real, and a doctor can help.\n\nSources: National Geographic; Public Domain Review; Mental Floss; History.com; Wikipedia.\n\nWhich song would you be stuck dancing to?\n\n#docstick #dancingplague #weirdhistory #psychologyfacts #weirdfacts",
+  "youtube_title": "In 1518, Hundreds of People Couldn't Stop Dancing",
+  "youtube_description": "In 1518 a woman in Strasbourg started dancing in the street and couldn't stop. Within a month up to 400 people were doing it, and doctors prescribed more dancing. The leading theory is extreme stress spreading through a crowd, but nobody knows for certain, and the number of deaths is unknown.\n\nEducational only, not medical advice.\n\nSources:\n• National Geographic (fetched Dec 25, 2026)\n• Public Domain Review (fetched Dec 25, 2026)\n• Mental Floss (fetched Dec 25, 2026)\n• History.com (fetched Dec 25, 2026)\n• Wikipedia (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#DancingPlague #WeirdHistory #Shorts"
+ },
+ "film": "dance"
+}
