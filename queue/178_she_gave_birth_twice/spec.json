@@ -1,0 +1,197 @@
+{
+ "id": "178_she_gave_birth_twice",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "She gave birth to a baby. Twenty six days later, she gave birth again. To twins.",
+   "cap": "SHE GAVE BIRTH | TO A *BABY.* | *26 DAYS* LATER, | SHE GAVE BIRTH | *AGAIN.* | TO *TWINS.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Normally, that doesn't happen. Unless, without knowing it, you have two wombs.",
+   "cap": "NORMALLY, | THAT *DOESN'T* HAPPEN. | UNLESS, | WITHOUT KNOWING IT, | YOU HAVE | *TWO WOMBS.*",
+   "pause": 0.9
+  },
+  {
+   "say": "Every womb starts as two tiny tubes. They usually join into one. Hers never did.",
+   "cap": "EVERY WOMB STARTS | AS *TWO TINY TUBES.* | THEY USUALLY | JOIN INTO *ONE.* | HERS *NEVER DID.*",
+   "pause": 0.9
+  },
+  {
+   "say": "So one womb had one baby. The other had two. And at the first birth, nobody noticed.",
+   "cap": "SO ONE WOMB | HAD *ONE BABY.* | THE OTHER HAD *TWO.* | AND AT THE | FIRST BIRTH, | *NOBODY NOTICED.*",
+   "pause": 0.9
+  },
+  {
+   "say": "She went home with her baby. Then her belly started hurting. And a scan found two more.",
+   "cap": "SHE WENT HOME | WITH HER BABY. | THEN HER BELLY | STARTED *HURTING.* | AND A *SCAN* | FOUND *TWO MORE.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Another mom, in Alabama, had one baby in each womb. Sisters, born on two different days.",
+   "cap": "ANOTHER MOM, | IN ALABAMA, | HAD ONE BABY | IN *EACH WOMB.* | *SISTERS,* BORN ON | *TWO DIFFERENT DAYS.*",
+   "pause": 0.9
+  },
+  {
+   "say": "The odds of being pregnant in both at once? About one in a million.",
+   "cap": "THE ODDS OF BEING | PREGNANT IN *BOTH* | AT ONCE? | ABOUT | *ONE IN A MILLION.*",
+   "pause": 0.9
+  },
+  {
+   "say": "So after a birth, it's only polite to ask. Is there anyone else in there?",
+   "cap": "SO AFTER A BIRTH, | IT'S ONLY *POLITE* | TO ASK. | IS THERE | *ANYONE ELSE* | IN THERE?",
+   "pause": 2.3
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "26 DAYS LATER",
+   "*TWINS?!*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "CBS News, March 2019: a 20-year-old woman in Bangladesh had a premature baby in February; 26 days later she went to another hospital with stomach pain; an ultrasound showed twins in a second uterus; emergency C-section, both healthy; she had never had an ultrasound",
+   "url": "https://www.cbsnews.com/news/bangladesh-woman-with-two-wombs-gives-birth-twice-less-than-a-month-apart/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "UPI, March 2019: gave birth to twins 26 days after a single baby; all three children and the mother were fine",
+   "url": "https://www.upi.com/Odd_News/2019/03/28/Woman-with-two-wombs-gives-birth-weeks-apart/6181553795210/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Global News/AFP: the first hospital did not notice the second uterus; she didn't realize she was still pregnant",
+   "url": "https://globalnews.ca/news/5107288/mom-double-uterus-birth-twins-month-after-baby-boy",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Mayo Clinic: the uterus starts as two small tubes that typically join; sometimes they don't, and each becomes a separate uterus; often no symptoms; higher risk of miscarriage or premature birth",
+   "url": "https://www.mayoclinic.org/diseases-conditions/double-uterus/symptoms-causes/syc-20352261",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "UAB News, December 2023: a baby in each uterus, one girl born Dec. 19 and one Dec. 20; an estimated one in a million; double uterus in 0.3 percent of women",
+   "url": "https://bb.uab.edu/news/health-medicine/double-the-uterus-double-the-babies-double-the-birthdays-alabama-mom-delivers-rare-twins-at-uab",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "NPR, December 2023: two babies from two uteruses in two days",
+   "url": "https://www.npr.org/2023/12/24/1221478536/alabama-mom-is-1-in-a-million-delivering-two-babies-from-two-uteruses-in-two-day",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1+2",
+   "expect": 3,
+   "note": "babies in the Bangladesh case"
+  },
+  {
+   "expr": "20-19",
+   "expect": 1,
+   "note": "day between the Alabama sisters' birthdays"
+  },
+  {
+   "expr": "round(1000*0.003)",
+   "expect": 3,
+   "note": "0.3 percent is about 3 women in every 1,000"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-08T18:30:00+05:30",
+  "instagram_caption": "She went home with a newborn. She was still pregnant with two more. 👶👶👶\n\nIn 2019, a young mom in Bangladesh had a premature baby boy. 26 days later she was back in hospital with stomach pain, and an ultrasound found twins in a second womb nobody knew about. She had never had a scan before. The twins arrived by emergency C-section, and all three babies and mom were reported to be doing well.\n\nIt's called uterus didelphys, or a double uterus, and about 3 in 1,000 women have one. Many have no symptoms and never know. It can raise the risk of miscarriage and early birth, so it's worth good prenatal care. Being pregnant in both at once is about one in a million.\n\nIf you're pregnant or just gave birth and have belly pain, see a doctor right away.\n\nSources: CBS News; UPI; Global News/AFP; Mayo Clinic; UAB News; NPR.\n\nWhat would you do if the doctor said, wait, there are two more?\n\n#docstick #twins #pregnancyfacts #womenshealth #weirdfacts",
+  "youtube_title": "She Gave Birth. 26 Days Later, She Gave Birth Again.",
+  "youtube_description": "A mom in Bangladesh had a baby boy, went home, and 26 days later gave birth to twins from a second womb nobody knew about. Here is how a person ends up with two wombs, and why being pregnant in both at once is about one in a million. If you are pregnant or just gave birth and have belly pain, see a doctor right away.\n\nEducational only, not medical advice.\n\nSources:\n• CBS News (fetched Dec 25, 2026)\n• UPI (fetched Dec 25, 2026)\n• Global News / AFP (fetched Dec 25, 2026)\n• Mayo Clinic, double uterus (fetched Dec 25, 2026)\n• UAB News (fetched Dec 25, 2026)\n• NPR (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #WeirdFacts #Shorts"
+ },
+ "film": "twowombs"
+}
