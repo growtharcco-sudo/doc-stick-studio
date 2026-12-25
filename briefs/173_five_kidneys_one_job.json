@@ -1,0 +1,127 @@
+{
+ "id": "173_five_kidneys_one_job",
+ "film": "five",
+ "beats": [
+  {
+   "say": "This man has five kidneys. And only one of them works.",
+   "cap": "THIS MAN HAS | *FIVE KIDNEYS.* | AND ONLY | *ONE OF THEM* | WORKS.",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "He was born with two, like most people. But they both failed.",
+   "cap": "HE WAS *BORN* | WITH *TWO,* | LIKE MOST PEOPLE. | BUT THEY | *BOTH FAILED.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So his mom gave him one of hers. It lasted a year. The next one lasted ten.",
+   "cap": "SO HIS *MOM* | GAVE HIM | *ONE OF HERS.* | IT LASTED | *A YEAR.* | THE NEXT ONE | LASTED *TEN.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So where did all the old ones go? Nowhere. Surgeons usually leave them in.",
+   "cap": "SO WHERE DID | ALL THE | *OLD ONES* GO? | *NOWHERE.* | SURGEONS USUALLY | *LEAVE THEM IN.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Taking them out is extra surgery, with extra risk. So the new one just goes in the front, low in your belly.",
+   "cap": "TAKING THEM OUT | IS *EXTRA SURGERY,* | WITH *EXTRA RISK.* | SO THE *NEW ONE* | JUST GOES | IN THE *FRONT,* | LOW IN | *YOUR BELLY.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In twenty twenty five, a farmer's family lost him, and donated his kidneys. One became number five.",
+   "cap": "IN *2025,* | A *FARMER'S* FAMILY | LOST HIM, | AND *DONATED* | HIS KIDNEYS. | ONE BECAME | *NUMBER FIVE.*",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It worked. And he could finally stop dialysis.",
+   "cap": "*IT WORKED.* | AND HE COULD | FINALLY | *STOP DIALYSIS.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So four of them do nothing, and one does all the work. Basically, every group project ever.",
+   "cap": "SO *FOUR* OF THEM | DO *NOTHING,* | AND *ONE* DOES | *ALL THE WORK.* | BASICALLY, EVERY | *GROUP PROJECT* | EVER.",
+   "pause": 2.1,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "HE HAS",
+   "*5 KIDNEYS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Free Press Journal 2025: third transplant at Amrita Hospital, Faridabad; now lives with five kidneys; two previous transplants failed",
+   "url": "https://www.freepressjournal.in/amp/india/haryana-47-year-old-drdo-scientist-gets-rare-third-kidney-transplant-now-lives-with-five-kidneys",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Medical Dialogues: only one is functional; first from his mother in 2010 lasted a year; second in 2012 lasted until 2022; third from a brain-dead farmer",
+   "url": "https://health.medicaldialogues.in/webstories/indian-scientist-now-living-with-five-kidneys-rare-kidney-transplant-at-amrita-hospital-1095",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Latestly/ANI: four-hour surgery on January 8, 2025; family of a 50 year old brain-dead farmer donated his kidneys",
+   "url": "https://www.latestly.com/agency-news/india-news-haryana-47-year-old-drdo-scientist-gets-rare-third-kidney-transplant-now-lives-with-five-kidneys-6670526.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Siasat/PTI: creatinine normal within two weeks, dialysis-free",
+   "url": "https://www.siasat.com/delhi-47-yr-old-man-undergoes-rare-kidney-transplant-now-lives-with-five-kidneys-3186217/amp/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "National Kidney Foundation: new kidney placed in the lower abdomen; your own kidneys generally aren't taken out",
+   "url": "https://www.kidney.org/kidney-topics/kidney-transplant-surgery?page=23",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Mayo Clinic: unless they are causing complications, your own kidneys are left in place",
+   "url": "https://www.mayoclinic.org/tests-procedures/kidney-transplant/multimedia/kidney-transplant-surgery/img-20204209",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2+1+1+1",
+   "expect": 5,
+   "note": "kidneys in total"
+  },
+  {
+   "expr": "2022-2012",
+   "expect": 10,
+   "note": "years the second transplant lasted"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-03T18:30:00+05:30",
+  "instagram_caption": "Five kidneys. One employee. 🫘\n\nWhen you get a kidney transplant, surgeons usually don't take your old kidneys out. Removing them means extra surgery and extra risk, so unless they're causing trouble, they stay. The new one goes low in the front of your belly, close to the blood vessels and bladder it needs.\n\nSo a man in India who has had three transplants now has five kidneys. His own two failed. One from his mom lasted a year. The next lasted ten. Then in January 2025, the family of a farmer who had died agreed to donate his kidneys, and one of them gave this man a life without dialysis.\n\nOne yes from a family can change someone's life. If you'd want to be a donor, tell yours.\n\nSources: Free Press Journal; Medical Dialogues; ANI; PTI; National Kidney Foundation; Mayo Clinic.\n\nWho is the one kidney doing all the work in your friend group?\n\n#docstick #kidney #organdonation #groupproject #weirdfacts",
+  "youtube_title": "This Man Has 5 Kidneys. Only 1 Works.",
+  "youtube_description": "When someone gets a kidney transplant, surgeons usually leave the old kidneys inside. That is how a man in India who has had three transplants now has five kidneys, with only one doing the work. The latest came from a farmer whose family agreed to donate his kidneys in January 2025.\n\nEducational only, not medical advice.\n\nSources:\n• Free Press Journal (fetched Dec 25, 2026)\n• Medical Dialogues (fetched Dec 25, 2026)\n• ANI via Latestly (fetched Dec 25, 2026)\n• PTI via Siasat (fetched Dec 25, 2026)\n• National Kidney Foundation (fetched Dec 25, 2026)\n• Mayo Clinic (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Kidney #WeirdFacts #Shorts"
+ }
+}
