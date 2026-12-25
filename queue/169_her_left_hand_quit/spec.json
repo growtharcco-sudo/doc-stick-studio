@@ -1,0 +1,177 @@
+{
+ "id": "169_her_left_hand_quit",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This woman buttoned up her shirt. Then her left hand unbuttoned it.",
+   "cap": "THIS WOMAN | *BUTTONED* UP | HER SHIRT. | THEN HER | *LEFT HAND* | *UNBUTTONED* IT.",
+   "pause": 0.7
+  },
+  {
+   "say": "She didn't tell it to. The hand was doing things on its own.",
+   "cap": "SHE DIDN'T | *TELL IT TO.* | THE HAND WAS | DOING THINGS | *ON ITS OWN.*",
+   "pause": 0.5
+  },
+  {
+   "say": "It put out her cigarettes. It took things out of her handbag. It even smacked her in the face.",
+   "cap": "IT *PUT OUT* | HER CIGARETTES. | IT *TOOK THINGS* | OUT OF HER | HANDBAG. | IT EVEN | *SMACKED HER* | IN THE FACE.",
+   "pause": 0.8
+  },
+  {
+   "say": "She'd had surgery for severe epilepsy. To stop the seizures, doctors cut the bridge between the two halves of her brain.",
+   "cap": "SHE'D HAD SURGERY | FOR SEVERE | *EPILEPSY.* | TO STOP | THE *SEIZURES,* | DOCTORS | *CUT THE BRIDGE* | BETWEEN THE | *TWO HALVES* | OF HER BRAIN.",
+   "pause": 0.6
+  },
+  {
+   "say": "The right half mostly runs the left hand. Now, it wasn't sharing its plans.",
+   "cap": "THE *RIGHT HALF* | MOSTLY RUNS | THE *LEFT HAND.* | NOW, IT WASN'T | *SHARING ITS PLANS.*",
+   "pause": 0.6
+  },
+  {
+   "say": "It's called alien hand syndrome. It's real, and it's very rare.",
+   "cap": "IT'S CALLED | *ALIEN HAND* | *SYNDROME.* | IT'S *REAL,* | AND IT'S | *VERY RARE.*",
+   "pause": 0.6
+  },
+  {
+   "say": "Her own theory? The hand wants her to be a better person. No smoking, and no swearing.",
+   "cap": "HER OWN *THEORY?* | THE HAND | WANTS HER TO BE | A *BETTER PERSON.* | *NO SMOKING,* | AND *NO SWEARING.*",
+   "pause": 0.6
+  },
+  {
+   "say": "But if your hand texts your ex tonight, that one is on you.",
+   "cap": "BUT IF | *YOUR HAND* | TEXTS *YOUR EX* | TONIGHT, | THAT ONE IS | *ON YOU.*",
+   "pause": 1.9
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HER OWN HAND",
+   "*QUIT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NPR Invisibilia transcript: left hand undid her shirt buttons, slapped her face, put out cigarettes; surgery cut the corpus callosum for severe epilepsy; left hand took directions mainly from the right hemisphere; her own view that the hand wants her to be more moral (not science)",
+   "url": "https://www.npr.org/transcripts/532920899",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Boing Boing quoting BBC: unbuttoned her shirt, stubbed out cigarettes, took things out of her handbag",
+   "url": "https://boingboing.net/2011/01/25/alien-hand-syndrome-3.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Biomedical Reports 2024 review: rare neurological disorder, purposeful looking movement against the person's will, first described in 1908",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963944",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Tremor and Other Hyperkinetic Movements review: common causes include strokes, midline tumours and neurodegenerative illness",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4261226",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2026-1908",
+   "expect": 118,
+   "note": "years since it was first described"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-30T18:30:00+05:30",
+  "instagram_caption": "Imagine arguing with your own hand. And losing. ✋\n\nAfter surgery for severe epilepsy, one woman's left hand started acting without her. It undid her buttons as fast as she did them up, put out her cigarettes and took things out of her handbag. Sometimes it slapped her.\n\nHer surgeons had cut the corpus callosum, the thick bundle of nerves that lets the two halves of the brain talk to each other. The operation was done to stop her constant seizures.\n\nIt's called alien hand syndrome. Doctors first described it in 1908, and it's very rare. It can also follow a stroke, a tumor or some brain diseases. If a hand ever starts moving on its own, see a doctor right away.\n\nShe believes the hand is trying to make her a better person. That's her view, not science, but we love it.\n\nSources: NPR Invisibilia; BBC via Boing Boing; Biomedical Reports (2024); Tremor and Other Hyperkinetic Movements.\n\nWhat would your left hand do if it quit?\n\n#docstick #alienhandsyndrome #brainfacts #weirdfacts #psychologyfacts",
+  "youtube_title": "Her Left Hand Had a Mind of Its Own",
+  "youtube_description": "After surgery for severe epilepsy, one woman's left hand began to act on its own. It unbuttoned her shirt, put out her cigarettes, took things out of her handbag and even slapped her. It is called alien hand syndrome, it was first described in 1908, and it is very rare. If a hand ever starts moving on its own, see a doctor right away.\n\nEducational only, not medical advice.\n\nSources:\n• NPR Invisibilia transcript (fetched Dec 25, 2026)\n• BBC via Boing Boing (fetched Dec 25, 2026)\n• Biomedical Reports 2024 via PMC10963944 (fetched Dec 25, 2026)\n• Alien hand syndrome review via PMC4261226 (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BrainFacts #WeirdFacts #Shorts"
+ },
+ "film": "alien"
+}

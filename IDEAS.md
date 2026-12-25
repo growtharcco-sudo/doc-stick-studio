@@ -192,3 +192,4 @@ Everything else about the body
 - 166_breathing_out_the_wrong_end: DONE (film "snorkel", idea slot 2027-01-27 18:30 IST, nothing moved). Reusable in films/snorkel.py: pig, turtle2, loach, fishhat, nurse (scientist in white coat), drip, bubbles, lungs.
 - DONE 167_single_for_16_years: crocodile alone 16 years laid 14 eggs, virgin birth (film: single), Jan 28 18:30 IST
 - 168_drunk_on_zero_drinks: DONE (film "brewery", idea slot 2027-01-29 18:30 IST, nothing moved). Reusable in films/brewery.py: cowboy, meter, mug, yeast, pretzel, loaf, spaghetti, barrel, hic.
+- 169_her_left_hand_quit: DONE (film "alien", idea slot 2027-01-30 18:30 IST, nothing moved). Reusable in films/alien.py: hand (poses, moods), arm, lady, reach, halfbrain, bag, loot. Never draw a lone middle finger up.
