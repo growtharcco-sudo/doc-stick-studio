@@ -1,0 +1,122 @@
+{
+ "id": "171_the_laugh_that_closed_schools",
+ "film": "laugh",
+ "beats": [
+  {
+   "say": "Three girls started laughing at school. It ended up closing fourteen schools.",
+   "cap": "*THREE GIRLS* | STARTED *LAUGHING* | AT SCHOOL. | IT ENDED UP | CLOSING | *14 SCHOOLS.*",
+   "pause": 0.8,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "This was nineteen sixty two, in what's now Tanzania. The laughing came in fits, and it was catching.",
+   "cap": "THIS WAS *1962,* | IN WHAT'S NOW | *TANZANIA.* | THE LAUGHING | CAME IN *FITS,* | AND IT WAS | *CATCHING.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Soon, ninety five girls had it. The teachers? Not one.",
+   "cap": "SOON, | *95 GIRLS* | HAD IT. | *THE TEACHERS?* | *NOT ONE.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So the school closed, and sent everyone home. Bad idea. The laughing went home with them.",
+   "cap": "SO THE SCHOOL | *CLOSED,* | AND SENT EVERYONE | *HOME.* | *BAD IDEA.* | THE *LAUGHING* | WENT HOME | *WITH THEM.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "About a thousand people caught it. For some, it lasted up to sixteen days.",
+   "cap": "ABOUT *1,000 PEOPLE* | CAUGHT IT. | FOR SOME, | IT LASTED | UP TO *16 DAYS.*",
+   "pause": 0.8,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But nothing was funny. Experts think it was stress, spreading from person to person.",
+   "cap": "BUT NOTHING | WAS *FUNNY.* | EXPERTS THINK | IT WAS *STRESS,* | SPREADING FROM | *PERSON TO PERSON.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Normal laughs spread too. When you hear one, your brain gets your face ready to join in.",
+   "cap": "*NORMAL LAUGHS* | SPREAD TOO. | WHEN YOU HEAR ONE, | *YOUR BRAIN* | GETS *YOUR FACE* | READY TO | *JOIN IN.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And you're thirty times more likely to laugh with other people. So don't watch this alone.",
+   "cap": "AND YOU'RE | *30 TIMES* | MORE LIKELY | TO LAUGH WITH | *OTHER PEOPLE.* | SO *DON'T WATCH* | THIS *ALONE.*",
+   "pause": 2.3,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "ONE LAUGH",
+   "*14 SCHOOLS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Wikipedia citing Rankin and Philip 1963 and Hempelmann 2007: began January 30, 1962 with three girls at Kashasha; 95 of 159 pupils; teachers unaffected; a few hours to 16 days; closed March 18; 14 schools and 1,000 people",
+   "url": "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "All That's Interesting: 95 of 159 students, about 1,000 people, 14 schools closed for a time",
+   "url": "https://allthatsinteresting.com/mass-hysteria/9",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "IFLScience 2026: over 1,000 people, laughing with crying, restlessness and panic, mass psychogenic illness",
+   "url": "https://www.iflscience.com/the-tanganyika-laughing-epidemic-of-1962-a-case-of-mass-hysteria-at-the-end-of-colonial-psychiatry-83540",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Medical Independent 2021: teachers unaffected, a few hours to 16 days, Hempelmann blames shared stress",
+   "url": "https://www.medicalindependent.ie/life/the-dorsal-view/mass-psychogenic-illness-was-no-laughing-matter-for-the-kids-of-tanganyika/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Nature News 2006: the sound of laughter primes the listener's facial muscles through the premotor cortex",
+   "url": "https://www.nature.com/news/2006/061211/full/news061211-7.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "UCL 2026, Sophie Scott: 30 times more likely to laugh with someone else than alone",
+   "url": "https://www.ucl.ac.uk/news/2026/oct/analysis-what-happens-your-brain-when-you-cant-stop-laughing",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(95/159*100)",
+   "expect": 60,
+   "note": "percent of the pupils"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-01T18:30:00+05:30",
+  "instagram_caption": "The most contagious laugh in history. 😂\n\nOn January 30, 1962, three girls at a boarding school in Tanganyika, now part of Tanzania, began laughing and couldn't stop. Soon 95 of the 159 pupils were having fits of laughing and crying. The teachers were never affected.\n\nThe school closed and sent the girls home, and the laughing reached their villages. In the end around 1,000 people were affected and 14 schools shut for a while. Attacks lasted from a few hours to 16 days, on and off.\n\nIt wasn't a joke, and it wasn't fun. Researchers call it mass psychogenic illness: real symptoms that spread through a group under stress, with no germ behind them.\n\nEveryday laughter is catching too. Hearing it gets your face muscles ready to join in, and you're about 30 times more likely to laugh with someone else than alone.\n\nSources: Rankin and Philip (1963) and Hempelmann (2007) via Wikipedia; Medical Independent; IFLScience; Nature News; UCL.\n\nWho makes you laugh at the worst possible time?\n\n#docstick #laughing #weirdhistory #brainfacts #weirdfacts",
+  "youtube_title": "The Laugh That Closed 14 Schools",
+  "youtube_description": "In 1962, three girls at a boarding school in what is now Tanzania started laughing and could not stop. It spread to 95 pupils, then to around 1,000 people, and 14 schools closed for a while. Researchers think it was mass psychogenic illness, driven by stress. Everyday laughter is catching too: hearing it gets your face ready to join in.\n\nEducational only, not medical advice.\n\nSources:\n• Tanganyika laughter epidemic, citing Rankin and Philip 1963 and Hempelmann 2007 (fetched Dec 25, 2026)\n• Medical Independent (fetched Dec 25, 2026)\n• IFLScience (fetched Dec 25, 2026)\n• All That's Interesting (fetched Dec 25, 2026)\n• Nature News 2006, contagious laughter (fetched Dec 25, 2026)\n• UCL, Sophie Scott 2026 (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #BrainFacts #Shorts"
+ }
+}
