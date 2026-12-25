@@ -1,0 +1,122 @@
+{
+ "id": "172_a_bomb_inside_your_head",
+ "film": "boom",
+ "beats": [
+  {
+   "say": "You're almost asleep. Then a bomb goes off inside your head.",
+   "cap": "YOU'RE | *ALMOST ASLEEP.* | THEN | A *BOMB* GOES OFF | *INSIDE YOUR HEAD.*",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "You sit up in a panic. There's nothing there. And nobody else heard it.",
+   "cap": "YOU SIT UP | IN A *PANIC.* | THERE'S | *NOTHING THERE.* | AND *NOBODY ELSE* | HEARD IT.",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It's called exploding head syndrome. And no, your head doesn't really explode.",
+   "cap": "IT'S CALLED | *EXPLODING HEAD* | *SYNDROME.* | AND NO, | YOUR HEAD DOESN'T | *REALLY EXPLODE.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It can sound like a gunshot, thunder, or a slammed door. Some people even see a flash of light.",
+   "cap": "IT CAN SOUND LIKE | A *GUNSHOT,* | *THUNDER,* | OR A *SLAMMED DOOR.* | SOME PEOPLE | EVEN SEE A | *FLASH OF LIGHT.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "One theory? Your brain shuts down in stages, like a computer. But the hearing part goes out with a bang.",
+   "cap": "*ONE THEORY?* | YOUR BRAIN | SHUTS DOWN | *IN STAGES,* | LIKE A *COMPUTER.* | BUT THE | *HEARING* PART | GOES OUT | WITH A *BANG.*",
+   "pause": 0.8,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In one study, nearly one in five college students had been through it.",
+   "cap": "IN ONE STUDY, | *NEARLY 1 IN 5* | COLLEGE STUDENTS | HAD *BEEN THROUGH IT.*",
+   "pause": 0.6,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "It doesn't hurt, and doctors say it's harmless. Still, people have blamed aliens, and the government.",
+   "cap": "IT *DOESN'T HURT,* | AND DOCTORS SAY | IT'S *HARMLESS.* | STILL, PEOPLE | HAVE BLAMED *ALIENS,* | AND | *THE GOVERNMENT.*",
+   "pause": 0.7,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So sleep well tonight. If you hear a bang, it's probably just your brain.",
+   "cap": "SO *SLEEP WELL* | TONIGHT. | IF YOU HEAR | A *BANG,* | IT'S PROBABLY | JUST *YOUR BRAIN.*",
+   "pause": 2.4,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "A BOMB IN",
+   "*YOUR HEAD*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Journal of Sleep Research 2015: 211 undergraduates interviewed, 18 percent lifetime, relatively harmless, sleep-wake transitions",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25773787/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Washington State University: brain shuts down like a computer in stages, auditory neurons thought to fire all at once; people blaming aliens or the government",
+   "url": "https://archive.news.wsu.edu/?p=136974",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Time 2017: sounds from fireworks and gunfire to thunder, painless, a few seconds, a bright flash",
+   "url": "https://time.com/4839530/exploding-head-syndrome/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "University of Utah Health: thunderclap or slammed door; isn't dangerous",
+   "url": "https://healthcare.utah.edu/healthfeed/2015/04/mind-blown-more-people-experience-exploding-head-syndrome-thought",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "HowStuffWorks: first described by Silas Weir Mitchell in 1876; conflicting explanations",
+   "url": "https://science.howstuffworks.com/life/inside-the-mind/human-brain/exploding-head-syndrome.htm",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(211*0.18)",
+   "expect": 38,
+   "note": "students out of 211"
+  },
+  {
+   "expr": "round(100/18,1)",
+   "expect": 5.6,
+   "note": "nearly one in five"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-02T18:30:00+05:30",
+  "instagram_caption": "The scariest harmless thing your brain can do at night. 💥\n\nYou're drifting off, and suddenly there's a huge bang inside your head. No pain, no smoke, and nobody else heard it. It's called exploding head syndrome, and doctors have been describing it since 1876.\n\nIn a 2015 study, 18% of 211 college students had been through it at least once. Nobody has proved the cause. One idea is that as the brain powers down for sleep, the hearing cells fire all at once instead of going quiet.\n\nIt's painless and considered harmless, and just knowing what it is can make it less scary. If it keeps ruining your sleep, talk to a doctor. If a bang comes with a sudden, terrible headache, that's different: get medical help right away.\n\nSources: Journal of Sleep Research (2015); Washington State University; University of Utah Health; Time; HowStuffWorks.\n\nHas your brain ever done this to you?\n\n#docstick #sleepfacts #explodingheadsyndrome #brainfacts #weirdfacts",
+  "youtube_title": "A Bomb Goes Off Inside Your Head at Night",
+  "youtube_description": "You're almost asleep, then there is a huge bang inside your head that nobody else heard. It is called exploding head syndrome. It is painless and considered harmless, and in one study 18 percent of college students had been through it. The cause is still not proven. If a bang ever comes with a sudden, terrible headache, get medical help right away.\n\nEducational only, not medical advice.\n\nSources:\n• Journal of Sleep Research 2015 (fetched Dec 25, 2026)\n• Washington State University (fetched Dec 25, 2026)\n• University of Utah Health (fetched Dec 25, 2026)\n• Time (fetched Dec 25, 2026)\n• HowStuffWorks (fetched Dec 25, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SleepFacts #BrainFacts #Shorts"
+ }
+}

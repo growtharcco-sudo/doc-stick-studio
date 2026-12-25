@@ -195,3 +195,4 @@ Everything else about the body
 - 169_her_left_hand_quit: DONE (film "alien", idea slot 2027-01-30 18:30 IST, nothing moved). Reusable in films/alien.py: hand (poses, moods), arm, lady, reach, halfbrain, bag, loot. Never draw a lone middle finger up.
 - 170_throw_it: DONE (film "jumper", idea slot 2027-01-31 18:30 IST, nothing moved). Reusable in films/jumper.py: jack (lumberjack), pine, forest, cabin, knife, pipe, shout, beard (Doc in top hat).
 - 171_the_laugh_that_closed_schools: DONE (film "laugh", idea slot 2027-02-01 18:30 IST, nothing moved). Reusable in films/laugh.py: kid, teacher, face, ha, has, school, classroom, desk, Africa map, giggle sounds.
+- 172_a_bomb_inside_your_head: DONE (film "boom", idea slot 2027-02-02 18:30 IST, nothing moved). Reusable in films/boom.py: bang (comic explosion), flash, room, head (nightcap), bed, cat, sheep, ufo.
