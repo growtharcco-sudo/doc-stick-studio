@@ -1,0 +1,192 @@
+{
+ "id": "182_it_was_a_pea",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This man was afraid he had lung cancer. Then doctors looked inside, and found a pea plant.",
+   "cap": "THIS MAN | WAS *AFRAID* HE HAD | *LUNG CANCER.* | THEN DOCTORS | LOOKED INSIDE, | AND FOUND | A *PEA PLANT.*",
+   "pause": 1.2
+  },
+  {
+   "say": "He was seventy five. He'd been sick and coughing for months. Then one of his lungs collapsed.",
+   "cap": "HE WAS *75.* | HE'D BEEN SICK | AND *COUGHING* | FOR *MONTHS.* | THEN ONE | OF HIS LUNGS | *COLLAPSED.*",
+   "pause": 1.0
+  },
+  {
+   "say": "The scan showed a strange spot. But every cancer test came back negative. So a surgeon went in to look.",
+   "cap": "THE SCAN SHOWED | A *STRANGE SPOT.* | BUT EVERY | CANCER TEST | CAME BACK | *NEGATIVE.* | SO A SURGEON | WENT IN TO *LOOK.*",
+   "pause": 0.9
+  },
+  {
+   "say": "And there it was. A pea. It had sprouted, and it was half an inch long.",
+   "cap": "AND THERE IT WAS. | A *PEA.* | IT HAD *SPROUTED,* | AND IT WAS | *HALF AN INCH* LONG.",
+   "pause": 1.2
+  },
+  {
+   "say": "He'd probably eaten a pea, and it went down the wrong pipe. Lungs are warm and wet. Perfect for a seed.",
+   "cap": "HE'D PROBABLY | EATEN A PEA, | AND IT WENT DOWN | THE *WRONG PIPE.* | LUNGS ARE | *WARM* AND *WET.* | PERFECT | FOR A *SEED.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Could it become a whole plant in there? No. Plants need light to keep growing. And lungs are dark.",
+   "cap": "COULD IT BECOME | A *WHOLE PLANT* | IN THERE? | *NO.* | PLANTS NEED *LIGHT* | TO KEEP GROWING. | AND LUNGS | ARE *DARK.*",
+   "pause": 1.1
+  },
+  {
+   "say": "They took it out, and he recovered. Then the hospital brought him a meal. With peas.",
+   "cap": "THEY TOOK IT OUT, | AND HE *RECOVERED.* | THEN THE HOSPITAL | BROUGHT HIM | A *MEAL.* | WITH *PEAS.*",
+   "pause": 1.4
+  },
+  {
+   "say": "He laughed, and ate them. So if a cough won't go away, get it checked. It might even be lunch.",
+   "cap": "HE *LAUGHED,* | AND ATE THEM. | SO IF A COUGH | WON'T GO AWAY, | GET IT *CHECKED.* | IT MIGHT EVEN | BE *LUNCH.*",
+   "pause": 2.4
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "NOT A TUMOR.",
+   "*A PEA PLANT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Medical News Today, August 2010: a 75-year-old man in Massachusetts feared a lung tumor; left lung collapsed; tests negative for cancer; a pea had gone down the wrong way and sprouted to about half an inch in the warm, moist lung; his hospital meal after surgery had peas",
+   "url": "https://www.medicalnewstoday.com/amp/articles/197623",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Associated Press via CBS News, August 2010: X-rays showed a small dark spot; biopsies negative; the doctor used a scope and found a sprout; his health returned",
+   "url": "https://www.cbsnews.com/detroit/news/doctor-finds-sprouting-pea-in-mans-lung",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "NPR, August 2010: a pea plant growing in his lung, half an inch long",
+   "url": "https://www.npr.org/transcripts/129148204",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Newser / WHDH, August 2010: he laughed to himself and ate the peas",
+   "url": "https://img1-azrcdn.newser.com/story/97807/pea-plant-grows-in-mans-lung.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "TIME, August 2010: it was a mere sprout; afterward a plant gets almost all of its energy to grow from the sun",
+   "url": "https://healthland.time.com/2010/08/13/how-can-a-pea-plant-grow-in-the-lung",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "UCSF Health, reviewed June 2026: inhaled food can cause minor symptoms at first, then inflammation or infection",
+   "url": "https://www.ucsfhealth.org/childrens/care/medical-tests/foreign-object-inhaled",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(0.5*2.54,2)",
+   "expect": 1.27,
+   "note": "half an inch in centimetres"
+  },
+  {
+   "expr": "2026-2010",
+   "expect": 16,
+   "note": "years ago"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-12T18:30:00+05:30",
+  "instagram_caption": "Best bad news ever. 🌱🫁\n\nIn 2010, a 75-year-old retired teacher in Massachusetts was rushed to hospital with a collapsed lung after months of being sick. An X-ray showed a spot, and he prepared himself for cancer. The tests kept coming back negative. Then a surgeon looked inside and found a pea that had sprouted to about half an inch (1.25 cm).\n\nIt had most likely gone down the wrong way while he was eating. It was a tiny sprout, not a full plant, and it couldn't have kept growing for long without light. He already had lung disease (emphysema), and he did recover.\n\nThis is very rare, so please don't assume a long cough is a pea. If a cough lasts more than a few weeks, see a doctor. If someone is choking or can't breathe, get emergency help right away.\n\nSources: Medical News Today; AP via CBS News; NPR; Newser; TIME; UCSF Health.\n\nWhat food would you never look at the same way again?\n\n#docstick #weirdfacts #medicalmystery #humanbody #lungs",
+  "youtube_title": "Doctors Feared Cancer. It Was a Pea Plant in His Lung.",
+  "youtube_description": "In 2010, a 75-year-old man in Massachusetts was afraid he had lung cancer. A surgeon found a pea that had gone down the wrong way and sprouted to about half an inch in his lung. He recovered, and one of his hospital meals after surgery came with peas. This is very rare: if a cough lasts more than a few weeks, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Medical News Today (fetched Dec 26, 2026)\n• Associated Press via CBS News (fetched Dec 26, 2026)\n• NPR (fetched Dec 26, 2026)\n• Newser (fetched Dec 26, 2026)\n• TIME (fetched Dec 26, 2026)\n• UCSF Health (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MedicalMystery #WeirdFacts #Shorts"
+ },
+ "film": "pea"
+}
