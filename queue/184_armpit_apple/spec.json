@@ -1,0 +1,192 @@
+{
+ "id": "184_armpit_apple",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This woman is about to give her crush an apple slice. It's been in her armpit all night.",
+   "cap": "THIS WOMAN | IS ABOUT TO GIVE | HER *CRUSH* | AN APPLE SLICE. | IT'S BEEN | IN HER *ARMPIT* | ALL NIGHT.",
+   "pause": 1.1
+  },
+  {
+   "say": "It's said to be an old custom in rural Austria. She danced with it there. If he liked her, he ate it.",
+   "cap": "IT'S SAID TO BE | AN OLD CUSTOM | IN RURAL *AUSTRIA.* | SHE *DANCED* | WITH IT *THERE.* | IF HE LIKED HER, | HE *ATE IT.*",
+   "pause": 1.2
+  },
+  {
+   "say": "Gross? Well, in 1995, scientists asked forty four men to wear one T-shirt, for two nights.",
+   "cap": "*GROSS?* | WELL, IN 1995, | SCIENTISTS ASKED | *44 MEN* | TO WEAR | ONE *T-SHIRT,* | FOR *TWO NIGHTS.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Then forty nine women sniffed the shirts, and said which ones smelled sexy.",
+   "cap": "THEN *49 WOMEN* | *SNIFFED* | THE SHIRTS, | AND SAID | WHICH ONES | SMELLED *SEXY.*",
+   "pause": 1.1
+  },
+  {
+   "say": "On average, they liked men whose immune genes were different from their own.",
+   "cap": "ON AVERAGE, | THEY LIKED MEN | WHOSE | *IMMUNE GENES* | WERE *DIFFERENT* | FROM THEIR OWN.",
+   "pause": 1.1
+  },
+  {
+   "say": "So can you sniff out a soulmate? Probably not. In 2020, scientists combined the studies. No clear effect.",
+   "cap": "SO CAN YOU | SNIFF OUT | A *SOULMATE?* | *PROBABLY NOT.* | IN 2020, | SCIENTISTS COMBINED | THE STUDIES. | *NO CLEAR EFFECT.*",
+   "pause": 1.0
+  },
+  {
+   "say": "And in over three thousand married couples, those genes looked pretty much random.",
+   "cap": "AND IN OVER | *3,000* | MARRIED COUPLES, | THOSE GENES | LOOKED PRETTY MUCH | *RANDOM.*",
+   "pause": 1.0
+  },
+  {
+   "say": "So this Valentine's Day, maybe go with chocolate. And please, take a shower.",
+   "cap": "SO THIS | *VALENTINE'S DAY,* | MAYBE GO WITH | *CHOCOLATE.* | AND PLEASE, | TAKE A *SHOWER.*",
+   "pause": 2.5
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "THE ARMPIT",
+   "*LOVE APPLE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Mental Floss: in 19th-century rural Austria, women kept an apple slice in their armpits during dances, then gave it to the man they fancied",
+   "url": "https://www.mentalfloss.com/culture/9-strange-courtship-rituals-around-world",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Live Science: after the dance, each gives her slice to the man of her choice, and he eats it",
+   "url": "https://www.livescience.com/33020-strange-courting-rituals-from-around-world.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Wedekind and others, Proceedings B, 1995: men wore a T-shirt for two nights; women rated the odours; preference for MHC-dissimilar men, reversed in women on the pill",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7630893/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Discover Magazine: 49 women and 44 men took part",
+   "url": "https://www.discovermagazine.com/scent-of-a-man-14139",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Havlicek, Winternitz and Roberts, Philosophical Transactions B, 2020: no significant association between MHC-dissimilarity and odour preferences, and no overall significant effect on mate selection",
+   "url": "https://pub.uni-bielefeld.de/record/2943110",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Genetic analysis of 3,691 married couples: MHC similarity did not differ from chance",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7657850",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "44+49",
+   "expect": 93,
+   "note": "people in the 1995 study"
+  },
+  {
+   "expr": "2020-1995",
+   "expect": 25,
+   "note": "years between the T-shirt study and the combined review"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-14T18:30:00+05:30",
+  "instagram_caption": "Happy Valentine's Day. Please don't try the apple. 🍎💘\n\nAn old courtship custom said to come from 19th-century rural Austria: women danced with an apple slice under their arm, then gave it to the man they liked. If he felt the same, he ate it.\n\nCan sweat really help us choose a partner? In a famous 1995 study, 49 women smelled T-shirts that 44 men had worn for two nights. On average they preferred men with different immune (MHC) genes, but women on the pill leaned the other way.\n\nIt's a great story, but the evidence is weak. A 2020 review that combined many studies found no clear overall effect, and in 3,691 married couples those genes matched about as often as chance.\n\nSo your nose has opinions, but it isn't a soulmate detector.\n\nSources: Mental Floss; Live Science; Wedekind et al. 1995; Discover Magazine; Havlicek et al. 2020; study of 3,691 couples (PMC7657850).\n\nWould you eat the apple for your crush?\n\n#docstick #valentinesday #weirdfacts #attraction #scienceoflove",
+  "youtube_title": "The Armpit Apple: Can You Smell Your Soulmate?",
+  "youtube_description": "Women in old rural Austria are said to have danced with an apple slice under their arm and given it to their crush. In 1995, scientists had women smell men's worn T-shirts and found a preference for different immune genes. But a 2020 review found no clear overall effect, and in 3,691 married couples the genes looked random.\n\nEducational only, not medical advice.\n\nSources:\n• Mental Floss (fetched Dec 26, 2026)\n• Live Science (fetched Dec 26, 2026)\n• Wedekind et al., Proceedings B, 1995 (fetched Dec 26, 2026)\n• Discover Magazine (fetched Dec 26, 2026)\n• Havlicek et al., Philosophical Transactions B, 2020 (fetched Dec 26, 2026)\n• Study of 3,691 married couples, PMC7657850 (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#ValentinesDay #WeirdFacts #Shorts"
+ },
+ "film": "sniff"
+}
