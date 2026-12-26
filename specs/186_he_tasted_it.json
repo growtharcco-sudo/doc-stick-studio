@@ -1,0 +1,197 @@
+{
+ "id": "186_he_tasted_it",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This doctor just tasted his patient's pee. And he said it was wonderfully sweet.",
+   "cap": "THIS DOCTOR | JUST *TASTED* | HIS PATIENT'S | *PEE.* | AND HE SAID | IT WAS WONDERFULLY | *SWEET.*",
+   "pause": 1.1
+  },
+  {
+   "say": "It was sixteen seventy four. And he wasn't being weird. That sweet taste was a clue. It meant diabetes.",
+   "cap": "IT WAS *1674.* | AND HE WASN'T | BEING WEIRD. | THAT *SWEET* TASTE | WAS A *CLUE.* | IT MEANT | *DIABETES.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Doctors in ancient India had spotted it long before. They called it honey urine. Because ants loved it.",
+   "cap": "DOCTORS IN | *ANCIENT INDIA* | HAD SPOTTED IT | LONG BEFORE. | THEY CALLED IT | *HONEY URINE.* | BECAUSE *ANTS* | LOVED IT.",
+   "pause": 1.2
+  },
+  {
+   "say": "Why sweet? Your kidneys normally save almost all your sugar. But when blood has too much, it spills into your pee.",
+   "cap": "WHY SWEET? | YOUR *KIDNEYS* | NORMALLY SAVE | ALMOST ALL | YOUR *SUGAR.* | BUT WHEN BLOOD | HAS *TOO MUCH,* | IT SPILLS | INTO YOUR *PEE.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Medieval doctors even used a pee wheel. It had about twenty colors. And a lot of it was guessing.",
+   "cap": "MEDIEVAL DOCTORS | EVEN USED | A *PEE WHEEL.* | IT HAD ABOUT | *20 COLORS.* | AND A LOT OF IT | WAS *GUESSING.*",
+   "pause": 1.1
+  },
+  {
+   "say": "Then in seventeen seventy six, a doctor boiled the pee dry. What was left behind? Sugar.",
+   "cap": "THEN IN *1776,* | A DOCTOR | *BOILED* | THE PEE DRY. | WHAT WAS | LEFT BEHIND? | *SUGAR.*",
+   "pause": 1.1
+  },
+  {
+   "say": "Today, a little test strip can do the job. And doctors everywhere are very grateful.",
+   "cap": "TODAY, | A LITTLE | *TEST STRIP* | CAN DO THE JOB. | AND DOCTORS | EVERYWHERE ARE | VERY *GRATEFUL.*",
+   "pause": 1.1
+  },
+  {
+   "say": "So if you're always thirsty, and always peeing, get your blood sugar checked. By a doctor. Not by ants.",
+   "cap": "SO IF YOU'RE | ALWAYS *THIRSTY,* | AND ALWAYS *PEEING,* | GET YOUR | *BLOOD SUGAR* | CHECKED. | BY A *DOCTOR.* | NOT BY *ANTS.*",
+   "pause": 2.4
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "DOCTORS USED",
+   "TO *TASTE PEE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Science History Institute: in 1674 Thomas Willis tasted urine and found it wonderfully sweet, linking it to diabetes; the Sushruta and Charaka Samhitas called it madhumeha, honey urine; in 1776 Matthew Dobson evaporated a patient's urine and found a powder that smelled and tasted like brown sugar",
+   "url": "https://www.sciencehistory.org/stories/magazine/sickening-sweet/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Historical review, PMC3749019: Indian physicians called it madhumeha because it attracted ants",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3749019",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Hektoen International: ants and flies were drawn to the urine of affected people",
+   "url": "https://hekint.org/?p=49217",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Wikipedia, Uroscopy: the uroscopy wheel gave doctors a quick guide to twenty different types of urine",
+   "url": "https://www.wikipedia.org/wiki/Uroscopy",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Clinical Methods, NCBI NBK245: glucose appears in urine when more is filtered than the kidney can absorb; early methods included evaporating urine to reveal sugar crystals",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK245/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "NHS, type 2 diabetes symptoms: feeling thirsty all the time, needing to pee more than usual, feeling very tired, losing weight without trying",
+   "url": "https://www.nhs.uk/conditions/type-2-diabetes/symptoms/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "nidirect (UK government): vomiting, rapid breathing and confusion are warning signs of diabetic ketoacidosis, an emergency",
+   "url": "https://www.nidirect.gov.uk/articles/diabetic-ketoacidosis",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1776-1674",
+   "expect": 102,
+   "note": "years between the taste test and the boiled proof"
+  },
+  {
+   "expr": "2026-1674",
+   "expect": 352,
+   "note": "years ago"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-16T18:30:00+05:30",
+  "instagram_caption": "Being a doctor used to be a very different job. 🍯🧪\n\nIn 1674, Oxford doctor Thomas Willis tasted urine from a person with diabetes and wrote that it was wonderfully sweet. But ancient Indian physicians had noticed it long before him. They called the condition madhumeha, honey urine, and saw that ants were drawn to it.\n\nThe reason is sugar. Your kidneys normally put nearly all of it back into your blood. When blood sugar is too high, some spills into your urine. In 1776, Matthew Dobson evaporated a patient's urine and found a powder that smelled and tasted like brown sugar.\n\nPlease don't try the taste test, or the ant test. Common signs of diabetes include feeling very thirsty, peeing more than usual, feeling very tired and losing weight without trying. Some people have no signs at all. If that sounds like you or your child, see a doctor soon, and get urgent help if there is also vomiting, fast breathing or confusion.\n\nSources: Science History Institute; PMC3749019; Hektoen International; Wikipedia (uroscopy); NCBI Clinical Methods; NHS; nidirect.\n\nWould you still become a doctor if this was the test?\n\n#docstick #weirdhistory #medicalhistory #diabetesawareness #weirdfacts",
+  "youtube_title": "Doctors Used to Taste Pee, and It Actually Worked",
+  "youtube_description": "In 1674 an Oxford doctor tasted urine from a person with diabetes and called it wonderfully sweet. Physicians in ancient India had already named it honey urine because it attracted ants. Here is why sugar ends up in urine, and how a boiled sample proved it in 1776. If you are always thirsty and peeing more than usual, see a doctor and get your blood sugar checked.\n\nEducational only, not medical advice.\n\nSources:\n• Science History Institute (fetched Dec 26, 2026)\n• Historical review, PMC3749019 (fetched Dec 26, 2026)\n• Hektoen International (fetched Dec 26, 2026)\n• Wikipedia, Uroscopy (fetched Dec 26, 2026)\n• Clinical Methods, NCBI NBK245 (fetched Dec 26, 2026)\n• NHS, type 2 diabetes symptoms (fetched Dec 26, 2026)\n• nidirect, diabetic ketoacidosis (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #MedicalHistory #Shorts"
+ },
+ "film": "sweet"
+}
