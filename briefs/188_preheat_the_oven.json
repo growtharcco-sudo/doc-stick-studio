@@ -1,0 +1,132 @@
+{
+ "id": "188_preheat_the_oven",
+ "film": "preheat",
+ "beats": [
+  {
+   "say": "Skipping foreplay is like putting a frozen pizza in a cold oven. The body needs time to get ready.",
+   "cap": "SKIPPING *FOREPLAY* | IS LIKE PUTTING | A *FROZEN PIZZA* | IN A *COLD OVEN.* | THE BODY NEEDS | *TIME* TO GET READY.",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Foreplay is kissing, touching, even talking. And while it happens, extra blood rushes in, like a delivery crew.",
+   "cap": "FOREPLAY IS | *KISSING,* | *TOUCHING,* | EVEN *TALKING.* | AND WHILE IT HAPPENS, | EXTRA *BLOOD* RUSHES IN, | LIKE A *DELIVERY CREW.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The vagina makes its own lubrication, and gets roomier. In men, that same rush builds an erection.",
+   "cap": "THE VAGINA MAKES | ITS OWN *LUBRICATION,* | AND GETS *ROOMIER.* | IN MEN, | THAT *SAME RUSH* | BUILDS AN *ERECTION.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Rush it, and there may not be enough lubrication. That means friction. And sex that can hurt.",
+   "cap": "*RUSH IT,* | AND THERE MAY NOT BE | ENOUGH *LUBRICATION.* | THAT MEANS *FRICTION.* | AND SEX | THAT CAN *HURT.*",
+   "pause": 2.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But don't women take way longer to get turned on? One lab checked, with heat cameras.",
+   "cap": "BUT DON'T *WOMEN* | TAKE WAY *LONGER* | TO GET TURNED ON? | ONE *LAB* CHECKED, | WITH *HEAT CAMERAS.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Men took about eleven minutes to reach peak arousal. Women took about twelve. Basically, a tie.",
+   "cap": "*MEN* TOOK ABOUT | *ELEVEN MINUTES* | TO REACH PEAK AROUSAL. | *WOMEN* TOOK ABOUT | *TWELVE.* | BASICALLY, A *TIE.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And when researchers asked 152 couples, both the men and the women wanted more foreplay than they were getting.",
+   "cap": "AND WHEN RESEARCHERS | ASKED *152 COUPLES,* | BOTH THE *MEN* | AND THE *WOMEN* | WANTED *MORE FOREPLAY* | THAN THEY | WERE GETTING.",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So forget the clock. Ask what feels good, and wait until you're both ready. Always preheat the oven.",
+   "cap": "SO FORGET | THE *CLOCK.* | ASK WHAT *FEELS GOOD,* | AND WAIT UNTIL | YOU'RE *BOTH READY.* | ALWAYS *PREHEAT* | THE OVEN.",
+   "pause": 4.2,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "DON'T SKIP",
+   "*FOREPLAY*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Levin, Archives of Sexual Behavior, 2002: arousal increases genital blood flow, which leads to the fluid that lubricates the vagina",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12238607/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "LibreTexts Medicine, Female Sexual Response: increased blood flow, enlargement and lubrication of the vagina",
+   "url": "https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/28%3A_The_Reproductive_System/28.06%3A_Physiology_of_the_Female_Reproductive_System/28.6F%3A_Female_Sexual_Response",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Mayo Clinic Care Network, painful intercourse: do not rush, longer foreplay can help stimulate natural lubrication",
+   "url": "https://www.mymlc.com/health-information/diseases-and-conditions/p/painful-intercourse-dyspareunia2/?section=Diagnosis",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Mayo Clinic, 2026: see a healthcare professional if painful sex happens often, lasts, or is moderate to serious",
+   "url": "https://www.mayoclinic.org/health/painful-intercourse/ds01044",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Kukkonen and others, Journal of Sexual Medicine, 2007: time to peak genital temperature 664.6 seconds in men and 743 seconds in women, not significantly different",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17233778/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Miller and Byers, Journal of Sex Research, 2004: 152 couples; ideal foreplay did not differ between men and women, and was longer than actual for both",
+   "url": "https://www.proquest.com/docview/215280014",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(664.6/60)",
+   "expect": 11,
+   "note": "minutes for men to reach peak"
+  },
+  {
+   "expr": "round(743/60)",
+   "expect": 12,
+   "note": "minutes for women to reach peak"
+  },
+  {
+   "expr": "28+30",
+   "expect": 58,
+   "note": "people in the heat camera study"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-18T18:30:00+05:30",
+  "instagram_caption": "Nobody Explained This, Episode 1: Foreplay. 🍕🔥\n\nKissing, touching and talking all count. While they happen, more blood flows to the genitals. The vagina makes its own lubrication and gets roomier. That same rush of blood builds an erection.\n\nRushing can mean less lubrication and more friction, and that can hurt.\n\nThe surprise: in one lab study of 58 people using heat cameras, men took about 11 minutes to reach peak arousal and women about 12. That was people watching videos in a lab, so it isn't a timer for real life. Everyone is different.\n\nBeing wet or having an erection is a body reflex. It is not consent. Only a clear yes is.\n\nIf sex hurts often, or the pain is strong or keeps coming back, see a doctor. Dryness can also come from hormones, medicines or menopause.\n\nEpisode 2: which position gets you pregnant fastest?\n\nSources: Levin 2002; LibreTexts Medicine; Mayo Clinic; Kukkonen et al. 2007; Miller and Byers 2004.\n\nWhat should Episode 3 explain?\n\n#docstick #sexeducation #relationships #womenshealth #couples",
+  "youtube_title": "Why Foreplay Matters | Nobody Explained This, Ep 1",
+  "youtube_description": "Nobody Explained This, Episode 1: foreplay. What happens in the body, why rushing can hurt, and what heat cameras found when they compared men and women. The lab study had 58 people watching videos, so its times are not a target for real life. If sex hurts often, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Levin, Archives of Sexual Behavior, 2002 (fetched Dec 26, 2026)\n• LibreTexts Medicine, Female Sexual Response (fetched Dec 26, 2026)\n• Mayo Clinic, painful intercourse (fetched Dec 26, 2026)\n• Kukkonen et al., Journal of Sexual Medicine, 2007 (fetched Dec 26, 2026)\n• Miller and Byers, Journal of Sex Research, 2004 (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Relationships #Shorts"
+ }
+}
