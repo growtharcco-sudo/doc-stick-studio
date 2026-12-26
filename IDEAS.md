@@ -218,3 +218,4 @@ Everything else about the body
 - 189_fastest_position: DONE (film "podium", series ep 2, 2026-12-28 18:30 IST; 134 moved to 2027-02-19 18:30 IST). Reusable in films/podium.py: stage, booth, swimmer, cal (calendar person), bat, escalator. Ep 2 teases ep 3: why stress can switch off an erection.
 - [x] (191) The pill makes you gain weight? Cochrane 2014: 49 trials, 4 placebo/no-treatment trials found no evidence of a causal link, no large effect (evening Dec 27)
 - [x] (192) 11 days awake: Randy Gardner, 17, 264 hours for a 1963 San Diego science fair; day 11 lost count at 65; Guinness stopped tracking (NPR, Wikipedia), guess format (morning Dec 28)
+- [x] (193) More sex = happier? Muise 2016, 30,645 people: rises until about once a week, then flat; CMU 2015 couples asked to double it got slightly less happy (evening Dec 28)

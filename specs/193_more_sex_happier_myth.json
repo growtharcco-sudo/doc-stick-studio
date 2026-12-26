@@ -1,0 +1,582 @@
+{
+ "id": "193_more_sex_happier_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "More sex, more happiness?",
+   "cap": "MORE SEX, | *MORE HAPPINESS?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Only up to a point.",
+   "cap": "ONLY UP TO | *A POINT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Researchers looked at more than thirty thousand people.",
+   "cap": "RESEARCHERS LOOKED AT | MORE THAN *30,000* PEOPLE.",
+   "pause": 0.45
+  },
+  {
+   "say": "For people in relationships, happiness rose with sex,",
+   "cap": "FOR PEOPLE IN RELATIONSHIPS, | HAPPINESS *ROSE* WITH SEX,",
+   "pause": 0.2
+  },
+  {
+   "say": "until about once a week.",
+   "cap": "UNTIL ABOUT | *ONCE A WEEK.*",
+   "pause": 0.2
+  },
+  {
+   "say": "After that, the line goes flat.",
+   "cap": "AFTER THAT, | THE LINE GOES *FLAT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then another team tried an experiment.",
+   "cap": "THEN ANOTHER TEAM | TRIED AN *EXPERIMENT.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Married couples. One group was asked to double how often they had sex, for three months.",
+   "cap": "MARRIED COUPLES. ONE GROUP | WAS ASKED TO *DOUBLE IT,* | FOR *3 MONTHS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "They did have more sex.",
+   "cap": "THEY DID HAVE | *MORE SEX.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And got slightly less happy.",
+   "cap": "AND GOT SLIGHTLY | *LESS HAPPY.*",
+   "pause": 0.2
+  },
+  {
+   "say": "They wanted it less, and enjoyed it less.",
+   "cap": "THEY *WANTED IT LESS,* | AND *ENJOYED IT LESS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "More sex, more happiness? Not past once a week.",
+   "cap": "MORE SEX, MORE HAPPINESS? | NOT PAST *ONCE A WEEK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Turns out the least sexy thing in the world",
+   "cap": "TURNS OUT THE | *LEAST SEXY THING* | IN THE WORLD",
+   "pause": 0.2
+  },
+  {
+   "say": "is being told to do it.",
+   "cap": "IS BEING *TOLD* | TO DO IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MORE SEX =",
+       "MORE",
+       "HAPPY?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 30,
+      "suffix": ",000+"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 820,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_right",
+     "at": [
+      2,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "plateau_graph",
+     "x": 660,
+     "y": 1010,
+     "s": 1.5,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "xlabel": "HOW OFTEN",
+      "ylabel": "HAPPY",
+      "mark": "1x A WEEK"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MONTHS",
+      "big": "3"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bed",
+     "x": 820,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_right",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "HOMEWORK",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "ink",
+     "rot": -0.12,
+     "size": 70,
+     "at": [
+      8,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ],
+     [
+      9,
+      0.6,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "heart",
+     "x": 840,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "right",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "LESS HAPPY",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      9,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       11,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MORE SEX =",
+       "MORE",
+       "HAPPY?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ],
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 840,
+     "y": 1010,
+     "s": 1.6,
+     "slot": "right",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": [
+      13,
+      1.0
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {
+      "title": "TO DO"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 14,
+   "end": 16,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      14,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "MORE SEX =",
+   "*HAPPIER?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Muise, Schimmack and Impett, Social Psychological and Personality Science (2016): across three studies (N = 30,645), sexual frequency was associated with well-being, but was no longer associated with well-being at a frequency of more than once a week; the association was only significant for people in relationships",
+   "url": "https://journals.sagepub.com/doi/abs/10.1177/1948550615616462",
+   "fetched": "2026-12-27"
+  },
+  {
+   "fact": "SPSP press release: surveys of more than 30,000 Americans; the link was no longer significant at a frequency of more than once a week; findings specific to people in romantic relationships, no association for single people; study 1 used more than 25,000 GSS respondents, study 2 335 people, study 3 more than 2,400 married couples",
+   "url": "https://www.eurekalert.org/news-releases/654391",
+   "fetched": "2026-12-27"
+  },
+  {
+   "fact": "Scientific American: three survey samples of more than 30,000 Americans; at frequencies greater than once a week, the happiness graph flattened out",
+   "url": "https://www.scientificamerican.com/article/keeping-up-with-the-joneses-in-bed/",
+   "fetched": "2026-12-27"
+  },
+  {
+   "fact": "Carnegie Mellon (2015, Journal of Economic Behavior & Organization): 128 healthy individuals aged 35 to 65 in married male-female couples; one group was asked to double their weekly sexual frequency; over three months they did have more sex, but it led to a small decrease in happiness, lower sexual desire and less enjoyment",
+   "url": "https://www.cmu.edu/news/stories/archives/2015/may/more-sex-does-not-lead-to-happiness.html",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "math": [
+  {
+   "expr": "25510 + 335 + 2400 * 2",
+   "expect": 30645,
+   "note": "Muise 2016: N = 30,645 (GSS 11,285 + 14,225 = 25,510; online 335; 2,400 couples = 4,800 people)"
+  },
+  {
+   "expr": "30645 > 30000",
+   "expect": true,
+   "note": "'more than 30,000 people' (SPSP, Scientific American)"
+  },
+  {
+   "expr": "11285 + 14225",
+   "expect": 25510,
+   "note": "SPSP: study 1 had 11,285 men and 14,225 women"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "well-being stops rising past once a week (Muise 2016)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "CMU: three month period"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "CMU: asked to double their weekly frequency"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-28T23:30:00+05:30",
+  "instagram_caption": "More sex, more happiness? Only up to a point 📉\n\nA 2016 study of more than 30,000 people found that for people in relationships, happiness rose with how often they had sex, until about once a week. After that, the line went flat. Separately, Carnegie Mellon asked married couples to double how often they had sex for three months: they did, and got slightly less happy, wanting it less and enjoying it less.\n\nThe least sexy thing in the world? Being told to do it.\n\nSources: Muise et al., Social Psychological and Personality Science (2016); SPSP; Scientific American; Carnegie Mellon University (2015).\n\nIs once a week a lot or a little?\n\n#docstick #sexed #mythbusting #relationships #sexeducation",
+  "youtube_title": "Does More Sex Make You Happier? Not Past Once a Week",
+  "youtube_description": "In a 2016 study of more than 30,000 people, happiness for people in relationships rose with sexual frequency until about once a week, then levelled off. In a Carnegie Mellon experiment, married couples asked to double how often they had sex for three months ended up slightly less happy, with lower desire and enjoyment.\n\nEducational only, not medical advice.\n\nSources:\n• Muise, Schimmack and Impett, \"Sexual Frequency Predicts Greater Well-Being, But More is Not Always Better\" (fetched Dec 27, 2026)\n• SPSP via EurekAlert, \"Sex once a week\" press release (fetched Dec 27, 2026)\n• Scientific American, \"Keeping Up with the Joneses in Bed\" (fetched Dec 27, 2026)\n• Carnegie Mellon University, \"More Sex Doesn't Lead to Greater Happiness\" (fetched Dec 27, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Relationships #SexEducation #Shorts"
+ }
+}
