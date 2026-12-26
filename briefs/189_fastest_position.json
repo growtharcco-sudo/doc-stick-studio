@@ -1,0 +1,127 @@
+{
+ "id": "189_fastest_position",
+ "film": "podium",
+ "beats": [
+  {
+   "say": "Which sex position gets you pregnant fastest? On top? From behind? Standing up? Here are the results.",
+   "cap": "WHICH SEX *POSITION* | GETS YOU PREGNANT | *FASTEST?* | *ON TOP?* | *FROM BEHIND?* | *STANDING UP?* | HERE ARE | THE *RESULTS.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Everybody ties. Fertility experts say there's no evidence that position changes your chances.",
+   "cap": "*EVERYBODY TIES.* | FERTILITY EXPERTS SAY | THERE'S *NO EVIDENCE* | THAT *POSITION* | CHANGES YOUR CHANCES.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Because sperm don't need gravity. The womb makes tiny waves that help carry them up, within minutes.",
+   "cap": "BECAUSE SPERM | DON'T NEED *GRAVITY.* | THE WOMB MAKES | *TINY WAVES* | THAT HELP | CARRY THEM *UP,* | WITHIN *MINUTES.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "What about legs in the air afterwards? In fertility treatment, a trial of about 480 women found no benefit.",
+   "cap": "WHAT ABOUT | *LEGS IN THE AIR* | AFTERWARDS? | IN FERTILITY TREATMENT, | A TRIAL OF ABOUT | *480 WOMEN* | FOUND *NO BENEFIT.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And it works the other way too. No position prevents pregnancy. Standing up is not birth control.",
+   "cap": "AND IT WORKS | THE *OTHER WAY* TOO. | *NO POSITION* | PREVENTS PREGNANCY. | STANDING UP | IS *NOT* | BIRTH CONTROL.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So what does matter? Timing. In each cycle, there are only about six days when sex can lead to pregnancy.",
+   "cap": "SO WHAT | DOES MATTER? | *TIMING.* | IN EACH CYCLE, | THERE ARE ONLY | ABOUT *SIX DAYS* | WHEN SEX CAN LEAD | TO *PREGNANCY.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Egg day, plus the five days before it. But egg day moves around, so don't use guessing as protection.",
+   "cap": "*EGG DAY,* | PLUS THE | *FIVE DAYS* BEFORE IT. | BUT EGG DAY | *MOVES AROUND,* | SO DON'T USE | *GUESSING* | AS PROTECTION.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So the winning position isn't in the bedroom. It's on the calendar.",
+   "cap": "SO THE WINNING | *POSITION* | ISN'T IN | THE BEDROOM. | IT'S ON THE | *CALENDAR.*",
+   "pause": 4.2,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "WHICH POSITION",
+   "WINS *FASTEST?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "ASRM committee opinion, Optimizing natural fertility: no evidence that coital position affects the chance of conception; six day fertile window",
+   "url": "https://asrm.org/practice-guidance/practice-committee-documents/optimizing-natural-fertility-a-committee-opinion-2021",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Kunz and others: contractions of the uterus carry sperm sized particles into the uterus within minutes",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10027619/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "van Rijswijk and others, Human Reproduction, 2017: 15 minutes lying down after insemination treatment did not improve pregnancy rates (76 of 236 against 98 of 245)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29040538/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Custers and others, BMJ, 2009: an earlier trial of 391 couples did find a benefit",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2771078",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "MyHealth Alberta: position has nothing to do with getting pregnant; standing up does not prevent it",
+   "url": "https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=hw6961",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Wilcox and others, BMJ, 2000: the fertile window is the five days before ovulation and the day itself, and its timing varies",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC27529",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "236+245",
+   "expect": 481,
+   "note": "women compared in the lying down trial"
+  },
+  {
+   "expr": "5+1",
+   "expect": 6,
+   "note": "fertile days in a cycle"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-28T18:30:00+05:30",
+  "instagram_caption": "Nobody Explained This, Episode 2: positions and pregnancy. 🏆📅\n\nNo position has been shown to get you pregnant faster. The womb makes small waves that help carry sperm up, so gravity isn't the boss.\n\nLegs in the air? In fertility treatment, a 2017 trial of about 480 women found that lying down for 15 minutes didn't raise pregnancy rates. An earlier, smaller trial did find a benefit, so experts have disagreed on this one.\n\nWhat matters is timing: the day the egg is released and the five days before it. That day can move from cycle to cycle, even with regular periods.\n\nNot trying for a baby? No position protects you, and guessing your safe days isn't reliable. Use proper contraception. Condoms also help protect against STIs.\n\nTrying for a year with no luck, or six months if you're 35 or older? See a doctor. Both partners can get checked.\n\nEpisode 3: why stress can switch off an erection.\n\nSources: ASRM; Kunz et al.; van Rijswijk et al. 2017; Custers et al. 2009; MyHealth Alberta; Wilcox et al. 2000.\n\nWhat's the wildest pregnancy myth you've ever heard?\n\n#docstick #sexeducation #fertility #ttc #womenshealth",
+  "youtube_title": "Which Position Gets You Pregnant Fastest? (Episode 2)",
+  "youtube_description": "Nobody Explained This, Episode 2: does position change your chances of pregnancy? Experts say there is no evidence that it does. What matters is timing, and no position works as birth control. A 2017 trial in fertility treatment found no benefit from lying down afterwards, though an earlier trial did. If you have been trying for a year, or six months at 35 or older, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• ASRM, Optimizing natural fertility (fetched Dec 26, 2026)\n• Kunz et al., Human Reproduction Update, 1998 (fetched Dec 26, 2026)\n• van Rijswijk et al., Human Reproduction, 2017 (fetched Dec 26, 2026)\n• Custers et al., BMJ, 2009 (fetched Dec 26, 2026)\n• MyHealth Alberta, myths about pregnancy (fetched Dec 26, 2026)\n• Wilcox et al., BMJ, 2000 (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Fertility #Shorts"
+ }
+}
