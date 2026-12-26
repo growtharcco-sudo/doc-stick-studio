@@ -1,0 +1,182 @@
+{
+ "id": "183_his_tooth_exploded",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "In 1817, a preacher's tooth reportedly exploded in his mouth. With a bang like a pistol shot.",
+   "cap": "IN *1817,* | A PREACHER'S TOOTH | REPORTEDLY | *EXPLODED* | IN HIS *MOUTH.* | WITH A BANG | LIKE A *PISTOL SHOT.*",
+   "pause": 0.9
+  },
+  {
+   "say": "The toothache had made him so wild, he ran around the yard, and shoved his head under a fence.",
+   "cap": "THE TOOTHACHE | HAD MADE HIM | *SO WILD,* | HE *RAN* AROUND | THE YARD, | AND SHOVED | HIS HEAD | UNDER A *FENCE.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Then, at nine in the morning, bang. The tooth burst. His pain was gone. And he slept for a day.",
+   "cap": "THEN, AT NINE | IN THE MORNING, | *BANG.* | THE TOOTH *BURST.* | HIS PAIN | WAS *GONE.* | AND HE *SLEPT* | FOR A DAY.",
+   "pause": 0.9
+  },
+  {
+   "say": "His dentist reported three cases like it. Another said one blast almost knocked a woman over.",
+   "cap": "HIS DENTIST | REPORTED | *THREE* CASES | LIKE IT. | ANOTHER SAID | ONE *BLAST* ALMOST | KNOCKED A WOMAN | *OVER.*",
+   "pause": 1.2
+  },
+  {
+   "say": "So, how? One theory was gas, trapped in a rotting tooth. But teeth are probably too strong for that.",
+   "cap": "SO, *HOW?* | ONE THEORY | WAS *GAS,* | TRAPPED IN | A ROTTING TOOTH. | BUT TEETH ARE | PROBABLY | *TOO STRONG* | FOR THAT.",
+   "pause": 0.9
+  },
+  {
+   "say": "Another theory? Old fillings made of different metals. In a wet mouth, that's a tiny battery. And it can make hydrogen.",
+   "cap": "ANOTHER THEORY? | OLD *FILLINGS* | MADE OF | DIFFERENT METALS. | IN A WET MOUTH, | THAT'S A TINY | *BATTERY.* | AND IT CAN MAKE | *HYDROGEN.*",
+   "pause": 0.9
+  },
+  {
+   "say": "But there's no proof that any of them had fillings. So, two hundred years later, nobody knows.",
+   "cap": "BUT THERE'S | *NO PROOF* | THAT ANY OF THEM | HAD FILLINGS. | SO, | *200 YEARS* LATER, | *NOBODY KNOWS.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Yours almost certainly won't explode. But if a tooth hurts for more than two days, see a dentist.",
+   "cap": "YOURS ALMOST | CERTAINLY | *WON'T EXPLODE.* | BUT IF A TOOTH | HURTS FOR MORE | THAN *TWO DAYS,* | SEE A *DENTIST.*",
+   "pause": 2.6
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HIS TOOTH",
+   "*EXPLODED*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "The Dental Cosmos, January 1861, W. H. Atkinson, Explosion of Teeth With Audible Report: the original report, case 1, Rev. D. A., Springfield, Mercer County, Pennsylvania, 1817",
+   "url": "https://quod.lib.umich.edu/d/dencos/acf8385.0002.001/333:78",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Amusing Planet, February 2023: he ran around, pushed his head under a fence corner; tooth burst at nine the next morning like a pistol shot; slept most of the next day and night; further cases in 1830 and 1855; Hibler's patient was nearly knocked over; gas highly unlikely because teeth are very strong (Hugh Devlin, Manchester); metal mixtures can act like a low-voltage battery and hydrogen could build up (Andrea Sella, UCL); no evidence the patients had fillings; unsolved",
+   "url": "https://www.amusingplanet.com/2023/02/the-case-of-exploding-teeth.html?hl=en_US",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "IFLScience, March 2023: two other cases, 1830 and 1855; gas from decay would not cause enough pressure",
+   "url": "https://www.iflscience.com/the-strange-exploding-teeth-epidemic-of-19th-century-america-68012",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "NHS: see a dentist if you have toothache that lasts more than 2 days",
+   "url": "https://www.nhs.uk/symptoms/toothache/",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2026-1817",
+   "expect": 209,
+   "note": "years ago, about 200"
+  },
+  {
+   "expr": "1830-1817",
+   "expect": 13,
+   "note": "years between the first and second case"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-13T18:30:00+05:30",
+  "instagram_caption": "Worst toothache in history? 🦷💥\n\nIn 1817, a preacher in Pennsylvania had a toothache so bad that he ran around his yard and pushed his head under a fence. The next morning his tooth reportedly burst with a crack like a pistol shot, and the pain stopped at once. A dentist published his story in 1861, along with two more cases from 1830 and 1855. Another dentist wrote about a woman who was nearly knocked over.\n\nNobody has ever worked out why. Gas from decay is probably not strong enough to break a tooth. Different metals in old fillings could act like a small battery and make hydrogen, but there's no evidence these patients had fillings. These are also very old reports that nobody can check today.\n\nWhat we do know: a toothache is a real warning. See a dentist if it lasts more than 2 days, or sooner with a fever or swelling. If swelling makes it hard to breathe or swallow, get emergency help.\n\nSources: The Dental Cosmos (1861); Amusing Planet; IFLScience; NHS.\n\nWhat's the worst toothache you've ever had?\n\n#docstick #weirdhistory #teeth #medicalmystery #weirdfacts",
+  "youtube_title": "In 1817, a Preacher's Tooth Exploded in His Mouth",
+  "youtube_description": "A dentist in Pennsylvania reported that a preacher's tooth burst with a crack like a pistol shot in 1817, and that he knew of two more cases like it. Gas and battery-like metal fillings have both been suggested, but there's no proof, and the mystery is still unsolved. If a toothache lasts more than 2 days, see a dentist.\n\nEducational only, not medical advice.\n\nSources:\n• The Dental Cosmos, January 1861 (fetched Dec 26, 2026)\n• Amusing Planet (fetched Dec 26, 2026)\n• IFLScience (fetched Dec 26, 2026)\n• NHS, toothache (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdHistory #MedicalMystery #Shorts"
+ },
+ "film": "kaboom"
+}
