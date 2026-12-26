@@ -1,0 +1,568 @@
+{
+ "id": "191_pill_weight_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "The pill makes you gain weight?",
+   "cap": "THE PILL MAKES YOU | *GAIN WEIGHT?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Let's check the actual studies.",
+   "cap": "LET'S CHECK THE | *ACTUAL STUDIES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's a real fear. Some women never start the pill because of it.",
+   "cap": "IT'S A REAL FEAR. | SOME WOMEN *NEVER START* | THE PILL BECAUSE OF IT.",
+   "pause": 0.45
+  },
+  {
+   "say": "So a Cochrane review pooled forty nine trials.",
+   "cap": "SO A *COCHRANE REVIEW* | POOLED *49 TRIALS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Four compared the pill with a placebo, or nothing.",
+   "cap": "*4* COMPARED THE PILL | WITH A *PLACEBO,* OR NOTHING.",
+   "pause": 0.2
+  },
+  {
+   "say": "None found evidence the pill caused weight change.",
+   "cap": "NONE FOUND EVIDENCE | THE PILL *CAUSED* | WEIGHT CHANGE.",
+   "pause": 0.45
+  },
+  {
+   "say": "And most comparisons between pills? No big difference.",
+   "cap": "AND MOST COMPARISONS | BETWEEN PILLS? | *NO BIG DIFFERENCE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Honest version: the evidence can't rule out a small effect.",
+   "cap": "HONEST VERSION: | THE EVIDENCE CAN'T RULE OUT | A *SMALL* EFFECT.",
+   "pause": 0.2
+  },
+  {
+   "say": "But no large effect showed up.",
+   "cap": "BUT *NO LARGE EFFECT* | SHOWED UP.",
+   "pause": 0.45
+  },
+  {
+   "say": "The pill makes you gain weight? No evidence.",
+   "cap": "THE PILL MAKES YOU | GAIN WEIGHT? *NO EVIDENCE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Which method suits you? That's a chat with a doctor or nurse.",
+   "cap": "WHICH METHOD SUITS YOU? | THAT'S A CHAT WITH A | *DOCTOR OR NURSE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So the pill has an alibi.",
+   "cap": "SO THE PILL | HAS AN *ALIBI.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It's called December.",
+   "cap": "IT'S CALLED *DECEMBER.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.25,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "THE PILL =",
+       "WEIGHT",
+       "GAIN?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "bathroom_scale",
+     "x": 470,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pill_pack",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 49,
+      "suffix": " TRIALS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 820,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_right",
+     "at": [
+      3,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pill_pack",
+     "x": 520,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_left",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "bathroom_scale",
+     "x": 820,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_right",
+     "at": [
+      4,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       4,
+       0.4,
+       "wobble"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bathroom_scale",
+     "x": 640,
+     "y": 1560,
+     "s": 1.6,
+     "slot": "floor_center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO LARGE EFFECT",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      6,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "THE PILL =",
+       "WEIGHT",
+       "GAIN?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pill_pack",
+     "x": 660,
+     "y": 1010,
+     "s": 0.9,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ],
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bathroom_scale",
+     "x": 820,
+     "y": 1560,
+     "s": 1.5,
+     "slot": "floor_right",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": [
+      12,
+      1.0
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [
+      [
+       11,
+       0.3,
+       "wobble"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "THE PILL =",
+   "*WEIGHT GAIN?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cochrane review (Gallo et al., 2014, CD003987): 49 trials; the four trials with a placebo or no intervention group did not find evidence supporting a causal association between combination oral contraceptives or a combination skin patch and weight change; most comparisons of different combination contraceptives showed no substantial difference in weight; available evidence was insufficient to determine the effect, but no large effect was evident; fear of weight gain keeps some women from starting the pill or patch",
+   "url": "https://www.cochrane.org/CD003987/FERTILREG_combination-contraceptives-effects-on-weight",
+   "fetched": "2026-12-27"
+  },
+  {
+   "fact": "American Family Physician (2012) summary of the Cochrane review: 49 randomized controlled trials; only four had a placebo or no-intervention group and none found a statistically significant difference in weight change; compared with placebo or no intervention, combination contraceptives were not associated with weight gain; concerns about weight gain can deter women from starting or lead to stopping",
+   "url": "https://www.aafp.org/pubs/afp/issues/2012/1201/p1009.html",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "math": [
+  {
+   "expr": "49",
+   "expect": 49,
+   "note": "Cochrane 2014 and AFP 2012: 49 trials"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "Cochrane, AFP: four trials had a placebo or no-intervention group"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-27T23:30:00+05:30",
+  "instagram_caption": "The pill makes you gain weight? Scientists checked 49 trials 💊\n\nA Cochrane review pooled 49 trials of combination contraceptives (the pill and the patch). The four that compared them with a placebo or nothing found no evidence they caused weight change, and most comparisons between different pills showed no big difference. Honest version: the evidence can't rule out a small effect, but no large effect showed up.\n\nWhich method suits you is a chat with a doctor or nurse, not a scale.\n\nSources: Cochrane Database of Systematic Reviews (2014); American Family Physician (2012).\n\nWhat's a contraception myth you heard growing up?\n\n#docstick #sexed #mythbusting #contraception #birthcontrol",
+  "youtube_title": "Does the Pill Make You Gain Weight? 49 Trials Checked",
+  "youtube_description": "A Cochrane review pooled 49 trials of combination contraceptives. The four trials with a placebo or no-treatment group found no evidence that the pill or patch caused weight change, and most comparisons between pills showed no big difference. The evidence can't rule out a small effect, but no large effect showed up. Which method suits you is a conversation with a doctor or nurse.\n\nEducational only, not medical advice.\n\nSources:\n• Cochrane, \"Combination contraceptives: effects on weight\" (fetched Dec 27, 2026)\n• American Family Physician, \"The Effects of Combination Contraceptives on Weight\" (fetched Dec 27, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Contraception #SexEducation #Shorts"
+ }
+}
