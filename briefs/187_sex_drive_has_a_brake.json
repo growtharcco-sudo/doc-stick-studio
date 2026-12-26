@@ -1,0 +1,127 @@
+{
+ "id": "187_sex_drive_has_a_brake",
+ "film": "brakes",
+ "beats": [
+  {
+   "say": "Your sex drive has a gas pedal. But it also has a brake. And dirty dishes can press it.",
+   "cap": "YOUR *SEX DRIVE* | HAS A *GAS PEDAL.* | BUT IT ALSO | HAS A *BRAKE.* | AND *DIRTY DISHES* | CAN *PRESS* IT.",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Scientists call it the dual control model. One part of you says, yes please. Another says, not now.",
+   "cap": "SCIENTISTS CALL IT | THE *DUAL CONTROL* | MODEL. | ONE PART OF YOU SAYS, | *YES PLEASE.* | ANOTHER SAYS, | *NOT NOW.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The gas is anything you find sexy. The brake is stress. Worry. Feeling judged. Or a knock at the door.",
+   "cap": "THE *GAS* | IS ANYTHING | YOU FIND *SEXY.* | THE *BRAKE* IS | *STRESS.* | *WORRY.* | FEELING *JUDGED.* | OR A *KNOCK* | AT THE DOOR.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So if you're not in the mood, you may not need more gas. Something might be on the brake.",
+   "cap": "SO IF YOU'RE | *NOT IN THE MOOD,* | YOU MAY NOT NEED | *MORE GAS.* | SOMETHING MIGHT BE | ON THE *BRAKE.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In two studies of moms with male partners, those doing most of the housework wanted their partner less.",
+   "cap": "IN *TWO STUDIES* | OF MOMS WITH | MALE PARTNERS, | THOSE DOING MOST | OF THE *HOUSEWORK* | WANTED THEIR | PARTNER *LESS.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And desire doesn't have to strike like lightning. For many people, it builds slowly, once they feel safe and close.",
+   "cap": "AND DESIRE | DOESN'T HAVE TO | STRIKE LIKE | *LIGHTNING.* | FOR MANY PEOPLE, | IT BUILDS *SLOWLY,* | ONCE THEY FEEL | *SAFE* AND CLOSE.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But someone's brake is never a challenge. If they say no, or not now, that's the answer.",
+   "cap": "BUT SOMEONE'S BRAKE | IS NEVER | A *CHALLENGE.* | IF THEY SAY *NO,* | OR *NOT NOW,* | THAT'S THE *ANSWER.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So if you want more romance tonight, maybe skip the candles. And do the dishes.",
+   "cap": "SO IF YOU WANT | MORE *ROMANCE* TONIGHT, | MAYBE SKIP | THE *CANDLES.* | AND DO | THE *DISHES.*",
+   "pause": 2.8,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "YOUR SEX DRIVE",
+   "HAS A *BRAKE*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Kinsey Institute: the Dual Control Model, developed by John Bancroft and Erick Janssen in the late 1990s; sexual response is a balance between excitatory and inhibitory processes",
+   "url": "https://kinseyinstitute.org/research/dual-control-model.php",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Bancroft and others, Journal of Sex Research, 2009: people vary in how sensitive both systems are",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19308839/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Harris, Gormezano and van Anders, Archives of Sexual Behavior, 2022: in two studies of women partnered with men who had children (677 and 396 women), doing a large share of household labor was associated with significantly lower desire for the partner",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9483460",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Basson, CMAJ, 2005: responsive desire can appear during the experience, triggered by arousal",
+   "url": "https://www.cmaj.ca/content/172/10/1327",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Better Health Channel, Victoria State Government: some people's libido is spontaneous, others are more responsive and only want sex when the situation feels right; stress can lower desire",
+   "url": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/libido",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "NHS: causes of low sex drive include relationship problems, stress, anxiety or depression, and some conditions; see a GP if you are worried",
+   "url": "https://www.nhs.uk/conditions/loss-of-libido/",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "677+396",
+   "expect": 1073,
+   "note": "women in the two housework studies"
+  },
+  {
+   "expr": "2022-2009",
+   "expect": 13,
+   "note": "years between the model review and the housework studies"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-17T18:30:00+05:30",
+  "instagram_caption": "Tag someone who needs to do the dishes. 🍽️❤️\n\nResearchers at the Kinsey Institute describe sexual response as two systems: one like a gas pedal, one like a brake. Everyone's pedals are different. Stress, worry, feeling judged or having no privacy can all press the brake, even with someone you really like.\n\nIn two studies of over 1,000 moms with male partners, women who did a large share of the housework reported lower desire for their partner. That's a link, not proof that chores alone cause it.\n\nDesire can also be spontaneous (it just shows up) or responsive (it builds once things feel right). Both are normal. Wanting little or no sex can be normal too.\n\nAnd a brake is never something to push through. No, not now and maybe later all mean stop.\n\nIf a change in your sex drive worries you, talk to a doctor. Stress, medicines, hormones and health conditions can all play a part.\n\nSources: Kinsey Institute; Bancroft et al. 2009; Harris et al. 2022; Basson, CMAJ 2005; Better Health Channel; NHS.\n\nWhat's the one chore that kills the mood in your house?\n\n#docstick #sexeducation #relationships #libido #couples",
+  "youtube_title": "Your Sex Drive Has a Brake (and Dishes Can Press It)",
+  "youtube_description": "The dual control model from the Kinsey Institute says sexual response has a gas pedal and a brake. Stress, worry and feeling judged can press the brake. In two studies, moms who did a large share of the housework reported lower desire for their male partners. That is a link, not proof of cause. Desire can be spontaneous or responsive, and no always means no. If a change in your sex drive worries you, talk to a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Kinsey Institute, Dual Control Model (fetched Dec 26, 2026)\n• Bancroft et al., Journal of Sex Research, 2009 (fetched Dec 26, 2026)\n• Harris et al., Archives of Sexual Behavior, 2022 (fetched Dec 26, 2026)\n• Basson, CMAJ, 2005 (fetched Dec 26, 2026)\n• Better Health Channel (fetched Dec 26, 2026)\n• NHS, loss of libido (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Relationships #Shorts"
+ }
+}
