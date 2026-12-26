@@ -1,0 +1,225 @@
+{
+ "id": "192_eleven_days_awake",
+ "beats": [
+  {
+   "say": "How long can a human stay awake?",
+   "cap": "HOW LONG CAN A HUMAN | *STAY AWAKE?*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "LONGEST",
+       "TIME AWAKE:",
+       "HOW LONG?"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Two hundred and sixty four hours. Eleven days.",
+   "cap": "*264 HOURS.* | ELEVEN DAYS.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 264,
+     "suffix": " HOURS"
+    },
+    "right": {
+     "name": "clock",
+     "size": 0.8,
+     "args": {
+      "fast": true
+     }
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "In nineteen sixty three, a seventeen year old called Randy Gardner tried it,",
+   "cap": "IN *1963,* A 17 YEAR OLD | CALLED *RANDY GARDNER* | TRIED IT,",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "DAY",
+      "big": "11"
+     }
+    }
+   }
+  },
+  {
+   "say": "for a school science fair in San Diego.",
+   "cap": "FOR A SCHOOL *SCIENCE FAIR* | IN SAN DIEGO."
+  },
+  {
+   "say": "Three days in, nausea, and trouble remembering things.",
+   "cap": "THREE DAYS IN, *NAUSEA,* | AND TROUBLE | *REMEMBERING* THINGS.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "brain",
+     "size": 1.2
+    },
+    "poses": {
+     "0+0.4": "shocked"
+    }
+   }
+  },
+  {
+   "say": "Then moodiness, paranoia, and hallucinations.",
+   "cap": "THEN *MOODINESS,* | *PARANOIA,* AND | *HALLUCINATIONS.*"
+  },
+  {
+   "say": "On day eleven, counting down from a hundred by sevens,",
+   "cap": "ON *DAY 11,* COUNTING DOWN | FROM 100 BY SEVENS,",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "sign",
+     "size": 1.1,
+     "args": {
+      "lines": [
+       "100, 93, 86,",
+       "79, 72, 65..."
+      ]
+     }
+    },
+    "stamp": {
+     "text": "FORGOT",
+     "at": "1+0.4",
+     "slot": "high"
+    },
+    "poses": {
+     "1+0.4": "shrug"
+    }
+   }
+  },
+  {
+   "say": "he stopped at sixty five, and forgot what he was doing.",
+   "cap": "HE STOPPED AT *65,* AND | *FORGOT* WHAT HE WAS DOING."
+  },
+  {
+   "say": "Then he slept for almost fifteen hours.",
+   "cap": "THEN HE SLEPT FOR | ALMOST *15 HOURS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "bed",
+     "size": 1.2,
+     "slot": "floor_center",
+     "states": {
+      "0": "zzz"
+     }
+    }
+   }
+  },
+  {
+   "say": "Guinness stopped tracking this record. Staying awake that long is harmful.",
+   "cap": "GUINNESS *STOPPED TRACKING* | THIS RECORD. STAYING AWAKE | THAT LONG IS *HARMFUL.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "Eleven days awake.",
+   "cap": "*ELEVEN DAYS* AWAKE.",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "tv",
+     "size": 0.9
+    },
+    "leave_at": "1+1.0",
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Meanwhile, I fall asleep twenty minutes into a movie.",
+   "cap": "MEANWHILE, I FALL ASLEEP | *20 MINUTES* INTO A MOVIE."
+  }
+ ],
+ "cover": {
+  "big": [
+   "11 DAYS",
+   "*NO SLEEP*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Randy Gardner, then 17, from San Diego, stayed awake for 11 days and 25 minutes (264.4 hours) between December 1963 and January 1964, attended by Stanford sleep researcher William C. Dement; reported moodiness, problems with concentration and short-term memory, paranoia and hallucinations; on day 11, subtracting seven from 100, he stopped at 65 and said he had forgotten what he was doing; he then slept 14 hours and 46 minutes",
+   "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+   "fetched": "2026-12-27"
+  },
+  {
+   "fact": "NPR (2024): 17-year-old Randy Gardner stayed awake 11 days straight, 264 hours, for the 10th Annual Greater San Diego Science Fair, starting Dec. 28, 1963 and ending Jan. 8, 1964; three days in he had nausea and trouble remembering things; he slept for 14 hours afterward; Guinness stopped tracking sleep deprivation, citing its harmful effects",
+   "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "math": [
+  {
+   "expr": "11 * 24",
+   "expect": 264,
+   "note": "11 days = 264 hours (NPR: 264 hours; Wikipedia: 264.4 hours = 11 days 25 minutes)"
+  },
+  {
+   "expr": "round(11 * 24 + 25 / 60, 1)",
+   "expect": 264.4,
+   "note": "Wikipedia: 11 days and 25 minutes"
+  },
+  {
+   "expr": "100 - 5 * 7",
+   "expect": 65,
+   "note": "counting down by sevens: 100, 93, 86, 79, 72, 65 (Wikipedia: stopped at 65)"
+  },
+  {
+   "expr": "round(14 + 46 / 60)",
+   "expect": 15,
+   "note": "Wikipedia: slept 14 hours 46 minutes, 'almost 15 hours'"
+  },
+  {
+   "expr": "17",
+   "expect": 17,
+   "note": "NPR, Wikipedia: he was 17"
+  },
+  {
+   "expr": "1963",
+   "expect": 1963,
+   "note": "NPR: began Dec. 28, 1963"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-28T07:30:00+05:30",
+  "instagram_caption": "How long can a human stay awake? 😵\n\n264 hours: 11 days. In 1963, 17-year-old Randy Gardner tried it for a school science fair in San Diego, with Stanford sleep scientist William Dement watching. Three days in he had nausea and trouble remembering things, then moodiness, paranoia and hallucinations. On day 11, counting down from 100 by sevens, he stopped at 65 and forgot what he was doing. Then he slept for almost 15 hours.\n\nGuinness stopped tracking this record because staying awake that long is harmful. Please just go to bed.\n\nSources: NPR (2024); Wikipedia, Randy Gardner sleep deprivation experiment.\n\nWhat's the longest you've ever stayed awake?\n\n#docstick #bodyfacts #weirdfacts #sleep #worldrecord",
+  "youtube_title": "He Stayed Awake for 11 Days Straight",
+  "youtube_description": "In 1963, 17-year-old Randy Gardner stayed awake for 264 hours (about 11 days) for a San Diego school science fair, watched by Stanford sleep researcher William Dement. He had nausea, memory trouble, moodiness, paranoia and hallucinations, and on day 11 he lost track while counting down from 100 by sevens. Guinness no longer tracks sleep deprivation records because they are harmful.\n\nEducational only, not medical advice.\n\nSources:\n• NPR, \"Lessons from sleeplessness: The 60th anniversary of Randy Gardner's world record\" (fetched Dec 27, 2026)\n• Wikipedia, \"Randy Gardner sleep deprivation experiment\" (fetched Dec 27, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Sleep #BodyFacts #Shorts"
+ }
+}
