@@ -1,0 +1,122 @@
+{
+ "id": "185_she_cant_feel_fear",
+ "film": "nofear",
+ "beats": [
+  {
+   "say": "Scientists tried everything to scare this woman. Ghosts. Spiders. Monsters. Nothing worked.",
+   "cap": "SCIENTISTS TRIED | *EVERYTHING* | TO *SCARE* THIS WOMAN. | *GHOSTS.* | *SPIDERS.* | *MONSTERS.* | NOTHING *WORKED.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "They took her to a pet store with dangerous snakes. She asked to touch them. Fifteen times.",
+   "cap": "THEY TOOK HER | TO A PET STORE | WITH DANGEROUS | *SNAKES.* | SHE ASKED | TO *TOUCH* THEM. | *15 TIMES.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "They took her to a haunted house. She laughed. She poked a monster in the head. And she scared the monster.",
+   "cap": "THEY TOOK HER | TO A *HAUNTED HOUSE.* | SHE *LAUGHED.* | SHE *POKED* | A MONSTER | IN THE HEAD. | AND SHE SCARED | THE *MONSTER.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Why? Deep in your brain are two little almonds, called the amygdala. They help sound the alarm.",
+   "cap": "*WHY?* | DEEP IN YOUR BRAIN | ARE TWO LITTLE | *ALMONDS,* | CALLED THE | *AMYGDALA.* | THEY HELP | SOUND THE *ALARM.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "A rare disease destroyed both of hers. She still feels happy, sad, and angry. Just not afraid.",
+   "cap": "A RARE DISEASE | DESTROYED | *BOTH* OF HERS. | SHE STILL FEELS | *HAPPY,* | *SAD,* AND *ANGRY.* | JUST NOT | *AFRAID.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Sounds like a superpower? It isn't. Without fear, she has a hard time spotting real danger.",
+   "cap": "SOUNDS LIKE | A *SUPERPOWER?* | IT *ISN'T.* | WITHOUT FEAR, | SHE HAS A HARD TIME | SPOTTING | *REAL DANGER.*",
+   "pause": 0.9,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Then, in a lab, she breathed air loaded with carbon dioxide. And she panicked. Her first fear since childhood.",
+   "cap": "THEN, IN A LAB, | SHE BREATHED AIR | LOADED WITH | *CARBON DIOXIDE.* | AND SHE *PANICKED.* | HER FIRST *FEAR* | SINCE *CHILDHOOD.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So fear isn't your enemy. It's the friend who says, maybe don't touch the snake.",
+   "cap": "SO FEAR | ISN'T YOUR *ENEMY.* | IT'S THE *FRIEND* | WHO SAYS, | MAYBE | *DON'T TOUCH* | THE SNAKE.",
+   "pause": 2.4,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHE CAN'T",
+   "*FEEL FEAR*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Feinstein and others, Current Biology, 2011: patient SM asked 15 times to touch the larger snakes; in the haunted house she laughed, poked a monster in the head and scared it; she still feels anger, sadness, happiness, disgust and surprise; great difficulty detecting looming threats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030206",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Feinstein and others, Nature Neuroscience, 2013: inhaling carbon dioxide caused panic in SM, her first fear in any setting since childhood; the amygdala is not required for this kind of fear",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3739474",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "National Geographic, 2010: two almond-shaped amygdalae destroyed; one expert urged caution because SM is a single patient",
+   "url": "https://www.nationalgeographic.com/science/article/meet-the-woman-without-fear",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Science News, 2010: a rare genetic condition, Urbach-Wiethe disease, destroyed both sides of her amygdala",
+   "url": "https://www.sciencenews.org/article/no-fear",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "University of Iowa, 2013: within seconds of breathing the mixture she cried for help; she had not felt terror since adolescence",
+   "url": "https://now.uiowa.edu/node/25166",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3+12",
+   "expect": 15,
+   "note": "people in the 2013 carbon dioxide test: 3 patients and 12 comparison volunteers"
+  },
+  {
+   "expr": "2013-2011",
+   "expect": 2,
+   "note": "years between the two studies"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-15T18:30:00+05:30",
+  "instagram_caption": "The woman who scared the monster. 👻\n\nScientists know her only as SM. A very rare genetic condition (Urbach-Wiethe disease) destroyed both of her amygdalae, two small almond-shaped parts of the brain that help us react to danger. In a 2011 study she asked 15 times to touch the bigger, dangerous snakes, and she laughed her way through a haunted house.\n\nShe isn't emotionless. She feels happiness, sadness, anger and more. But living without fear isn't a gift. It makes it hard to notice danger, and she has been through some truly dangerous situations that were not her fault.\n\nIn 2013, breathing air high in carbon dioxide in a supervised lab made her panic, so the brain has more than one way to make fear. Never try that yourself. It's dangerous.\n\nShe is one person, so scientists are careful about what her story proves. And if fear or panic is running your life, a doctor can really help.\n\nSources: Current Biology 2011; Nature Neuroscience 2013; National Geographic; Science News; University of Iowa.\n\nWhat's the one thing that would still scare you?\n\n#docstick #brainfacts #psychology #neuroscience #weirdfacts",
+  "youtube_title": "This Woman Can't Feel Fear. She Scared the Monster.",
+  "youtube_description": "A woman known as SM lost both of her amygdalae to a rare disease. Scientists tried snakes, spiders and a haunted house, and she wasn't afraid. Then a supervised lab test with air high in carbon dioxide made her panic, her first fear since childhood. Never try that yourself. She is a single patient, so scientists are careful about what her case proves.\n\nEducational only, not medical advice.\n\nSources:\n• Feinstein et al., Current Biology, 2011 (fetched Dec 26, 2026)\n• Feinstein et al., Nature Neuroscience, 2013 (fetched Dec 26, 2026)\n• National Geographic (fetched Dec 26, 2026)\n• Science News (fetched Dec 26, 2026)\n• University of Iowa (fetched Dec 26, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BrainFacts #Psychology #Shorts"
+ }
+}
