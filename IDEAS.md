@@ -168,7 +168,7 @@ Everything else about the body
 - 154_men_can_make_milk: DONE (film "dadmilk", idea slot 2027-01-12 18:30 IST; 135_dna_of_every_man_myth moved to 2027-01-17). Reusable in films/dadmilk.py: cow, bottle, factory, phone (rotary), bat, drips.
 
 - [x] (155) She smelled Parkinson's: Joy Milne, about 12 years early; 12 t-shirts, 6 of 6 plus a control diagnosed 8 months later; sebum swab about 95% in the lab (Manchester, Edinburgh, Smithsonian) (morning Dec 26)
-- [ ] Jo Cameron, the woman who feels almost no pain (FAAH-OUT gene, UCL 2019): morning idea
+- [x] (190) Jo Cameron feels almost no pain: hip and hand surgery in her 60s, smelled burning flesh, FAAH-OUT found after 6 years (UCL 2019, 2023) (morning Dec 27)
 - [x] (156) Semen is all sperm? Myth: Cleveland Clinic 1 to 5% sperm, 65 to 75% seminal vesicles, 25 to 30% prostate; vasectomy looks the same, up to 20 to clear (healthdirect) (evening Dec 26)
 
 - 157_inside_your_grandma: DONE (film "grandma", idea slot 2027-01-18 18:30 IST, nothing moved). Reusable in films/grandma.py: nesting doll, you (egg in cap), xray window, claw machine.

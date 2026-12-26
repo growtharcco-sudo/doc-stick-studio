@@ -1,0 +1,186 @@
+{
+ "id": "190_she_feels_no_pain",
+ "beats": [
+  {
+   "say": "This woman barely feels pain.",
+   "cap": "THIS WOMAN BARELY | *FEELS PAIN.*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "SHE FEELS",
+       "ALMOST",
+       "NO PAIN"
+      ]
+     }
+    },
+    "prop2": {
+     "name": "flame",
+     "size": 0.9,
+     "slot": "floor_mid",
+     "in": "none"
+    }
+   }
+  },
+  {
+   "say": "And she didn't find out until her sixties.",
+   "cap": "AND SHE DIDN'T FIND OUT | UNTIL HER *SIXTIES.*"
+  },
+  {
+   "say": "Jo Cameron, from Scotland, had major surgery on her hip, then her hand.",
+   "cap": "*JO CAMERON,* FROM SCOTLAND, | HAD MAJOR SURGERY | ON HER *HIP,* THEN HER *HAND.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "hand",
+     "size": 1.3
+    }
+   }
+  },
+  {
+   "say": "Hand surgery is normally very painful. She reported no pain.",
+   "cap": "HAND SURGERY IS NORMALLY | *VERY PAINFUL.* | SHE REPORTED *NO PAIN.*"
+  },
+  {
+   "say": "Her whole life, she'd been cut and burned,",
+   "cap": "HER WHOLE LIFE, | SHE'D BEEN *CUT* AND *BURNED,*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "flame",
+     "size": 1.4,
+     "slot": "floor_right"
+    },
+    "stamp": {
+     "text": "UNNOTICED",
+     "at": "1+0.3",
+     "slot": "low"
+    },
+    "poses": {
+     "1+0.3": "shocked"
+    }
+   }
+  },
+  {
+   "say": "sometimes not noticing until she smelled burning flesh.",
+   "cap": "SOMETIMES NOT NOTICING | UNTIL SHE *SMELLED* | BURNING FLESH."
+  },
+  {
+   "say": "She's never needed painkillers after surgery. Not even at the dentist.",
+   "cap": "SHE'S *NEVER NEEDED* PAINKILLERS | AFTER SURGERY. | NOT EVEN AT THE *DENTIST.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.1
+    },
+    "poses": {
+     "0+0.5": "shrug"
+    }
+   }
+  },
+  {
+   "say": "It took scientists six years to work out why.",
+   "cap": "IT TOOK SCIENTISTS | *6 YEARS* TO WORK OUT WHY.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 6,
+     "suffix": " YEARS"
+    },
+    "right": {
+     "name": "microscope",
+     "size": 0.8,
+     "slot": "floor_right"
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "A tiny missing piece of DNA, in a gene they called, fah out.",
+   "cap": "A TINY *MISSING PIECE* OF DNA, | IN A GENE THEY CALLED | *FAAH-OUT.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "dna",
+     "size": 1.3
+    },
+    "stamp": "FAAH-OUT"
+   }
+  },
+  {
+   "say": "She also got the lowest score on a common anxiety test.",
+   "cap": "SHE ALSO GOT THE | *LOWEST SCORE* ON A | COMMON ANXIETY TEST.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "brain",
+     "size": 1.2
+    }
+   }
+  },
+  {
+   "say": "And says she forgets words and keys.",
+   "cap": "AND SAYS SHE FORGETS | *WORDS* AND *KEYS.*"
+  },
+  {
+   "say": "Meanwhile, I stubbed my toe this morning.",
+   "cap": "MEANWHILE, I *STUBBED MY TOE* | THIS MORNING.",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "flame",
+     "size": 0.9,
+     "slot": "floor_right"
+    },
+    "leave_at": "1+0.8",
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Still not over it.",
+   "cap": "STILL *NOT OVER IT.*"
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHE FEELS",
+   "*ALMOST NO PAIN*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "UCL 2019: a woman in Scotland was unaware of her condition until her 60s; at 65 she sought treatment for her hip, at 66 had hand surgery, normally very painful, and reported no pain; cuts and burns sometimes unnoticed until she can smell burning flesh, and they heal very quickly; never needed painkillers after surgery such as dental procedures; lowest score on a common anxiety scale; memory lapses such as forgetting words or keys; microdeletion in a pseudogene dubbed FAAH-OUT (British Journal of Anaesthesia); FAAH is involved in endocannabinoid signalling central to pain sensation, mood and memory; at 65 her hip had severe joint degeneration despite no pain",
+   "url": "https://www.ucl.ac.uk/news/2019/mar/woman-novel-gene-mutation-lives-almost-pain-free",
+   "fetched": "2026-12-27"
+  },
+  {
+   "fact": "UCL 2023 (Brain): Jo Cameron, who lives in Scotland, was referred to UCL pain geneticists in 2013 after her doctor noticed she experienced no pain after major surgeries on her hip and hand; after six years of searching the team found FAAH-OUT, which turns down FAAH expression; the work could lead to new treatments for pain",
+   "url": "https://www.ucl.ac.uk/news/2023/may/study-reveals-unique-molecular-machinery-woman-who-cant-feel-pain",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "math": [
+  {
+   "expr": "65 >= 60 and 66 < 70",
+   "expect": true,
+   "note": "UCL 2019: hip at 65, hand surgery at 66, so she found out in her sixties"
+  },
+  {
+   "expr": "2019 - 2013",
+   "expect": 6,
+   "note": "UCL 2023: referred in 2013, 'after six years of searching' the gene was found (2019 paper)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-27T07:30:00+05:30",
+  "instagram_caption": "This woman barely feels pain, and she didn't find out until her sixties 🔥\n\nJo Cameron, from Scotland, had major surgery on her hip and then her hand, and reported no pain. Her whole life she'd been cut and burned, sometimes not noticing until she smelled burning flesh, and she says she's never needed painkillers after surgery. After six years of searching, UCL scientists found a tiny missing piece of DNA in a gene they named FAAH-OUT, which turns down an enzyme linked to pain, mood and memory.\n\nShe also scored the lowest on a common anxiety test, and scientists hope her genes lead to new pain treatments one day.\n\nSources: UCL (2019, British Journal of Anaesthesia); UCL (2023, Brain).\n\nWould you want to feel no pain, or is that terrifying?\n\n#docstick #bodyfacts #weirdfacts #genetics #pain",
+  "youtube_title": "The Woman Who Feels Almost No Pain",
+  "youtube_description": "Jo Cameron, from Scotland, didn't know she was different until her sixties, when she reported no pain after major surgery on her hip and hand. Cuts and burns sometimes went unnoticed until she smelled burning flesh. UCL scientists spent six years finding why: a tiny deletion in a gene they named FAAH-OUT, which turns down an enzyme linked to pain, mood and memory.\n\nEducational only, not medical advice.\n\nSources:\n• UCL News, \"Woman with novel gene mutation lives almost pain-free\" (fetched Dec 27, 2026)\n• UCL News, \"Study reveals unique molecular machinery of woman who can't feel pain\" (fetched Dec 27, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Genetics #BodyFacts #Shorts"
+ }
+}

@@ -1862,3 +1862,49 @@ def tshirt(c, st):
     c.restore()
     if st.state == "smell":
         wavy_up(c, 0, -135, st.t, GREEN, n=3, gap=50, rise=50, w=6)
+
+
+# ------------------------------------------------------------------ Dec 27 2026 run: weight, graphs
+@prop("bathroom_scale", (-150, -95, 150, 0), "ground",
+      "white bathroom scale on the floor, seen from the front-top: a flat platform with a round dial window and a red needle. "
+      "args.label = short text under the dial; state 'wobble' = the needle swings back and forth, then settles")
+def bathroom_scale(c, st):
+    rrect(c, -145, -60, 290, 60, 22); fillstroke(c, (0.88, 0.90, 0.92), INK, 7)                 # platform side
+    rrect(c, -135, -92, 270, 50, 20); fillstroke(c, WHITE, INK, 7)                             # top surface
+    rrect(c, -50, -86, 100, 38, 10); fillstroke(c, (0.98, 0.96, 0.86), INK, 5)                 # dial window
+    for k in range(-3, 4):
+        c.move_to(k * 12, -86); c.line_to(k * 12, -78); stroke(c, INK, 3)
+    sw = 0.0
+    if st.state == "wobble":
+        sw = 0.6 * math.sin(st.since * 9) * math.exp(-st.since * 1.2)
+    c.move_to(0, -50); c.line_to(math.sin(sw) * 34, -50 - math.cos(sw) * 34); stroke(c, RED, 5)
+    c.arc(0, -50, 5, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    lab = st.args.get("label")
+    if lab: text(c, lab, 0, -18, 26, INK)
+
+
+@prop("plateau_graph", (-210, -170, 210, 170), "center",
+      "simple line graph that draws itself: the line rises, then goes flat (more is not better past a point). "
+      "args: xlabel, ylabel (short axis labels), mark (short label at the bend, e.g. '1x A WEEK'), color")
+def plateau_graph(c, st):
+    rrect(c, -205, -165, 410, 330, 20); fillstroke(c, WHITE, INK, 6)                            # card
+    x0, y0, x1, y1 = -150, 105, 175, -125
+    c.move_to(x0, y1); c.line_to(x0, y0); c.line_to(x1, y0); stroke(c, INK, 6)                 # axes
+    if st.args.get("ylabel"):
+        c.save(); c.translate(-178, (y0 + y1) / 2); c.rotate(-math.pi / 2); text(c, st.args["ylabel"], 0, 0, 24, INK); c.restore()
+    if st.args.get("xlabel"): text(c, st.args["xlabel"], (x0 + x1) / 2, 140, 24, INK)
+    knee = (-5, -75)
+    pts = [(x0 + 5, y0 - 10), knee, (x1 - 5, -75)]
+    prog = clamp(st.age / 1.6, 0, 1)
+    seg1 = math.hypot(knee[0] - pts[0][0], knee[1] - pts[0][1]); seg2 = pts[2][0] - knee[0]
+    d = prog * (seg1 + seg2)
+    col_ = col(st.args.get("color"), RED) if st.args.get("color") else RED
+    c.move_to(*pts[0])
+    if d <= seg1:
+        f = d / seg1; c.line_to(pts[0][0] + (knee[0] - pts[0][0]) * f, pts[0][1] + (knee[1] - pts[0][1]) * f)
+    else:
+        c.line_to(*knee); c.line_to(knee[0] + (d - seg1), knee[1])
+    stroke(c, col_, 10)
+    if d >= seg1:
+        c.arc(knee[0], knee[1], 11, 0, 2 * math.pi); fillstroke(c, col_, INK, 4)
+        if st.args.get("mark"): text(c, st.args["mark"], knee[0], knee[1] - 38, 26, INK)

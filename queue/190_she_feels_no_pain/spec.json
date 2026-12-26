@@ -1,0 +1,539 @@
+{
+ "id": "190_she_feels_no_pain",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This woman barely feels pain.",
+   "cap": "THIS WOMAN BARELY | *FEELS PAIN.*",
+   "pause": 0.3
+  },
+  {
+   "say": "And she didn't find out until her sixties.",
+   "cap": "AND SHE DIDN'T FIND OUT | UNTIL HER *SIXTIES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Jo Cameron, from Scotland, had major surgery on her hip, then her hand.",
+   "cap": "*JO CAMERON,* FROM SCOTLAND, | HAD MAJOR SURGERY | ON HER *HIP,* THEN HER *HAND.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Hand surgery is normally very painful. She reported no pain.",
+   "cap": "HAND SURGERY IS NORMALLY | *VERY PAINFUL.* | SHE REPORTED *NO PAIN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Her whole life, she'd been cut and burned,",
+   "cap": "HER WHOLE LIFE, | SHE'D BEEN *CUT* AND *BURNED,*",
+   "pause": 0.2
+  },
+  {
+   "say": "sometimes not noticing until she smelled burning flesh.",
+   "cap": "SOMETIMES NOT NOTICING | UNTIL SHE *SMELLED* | BURNING FLESH.",
+   "pause": 0.45
+  },
+  {
+   "say": "She's never needed painkillers after surgery. Not even at the dentist.",
+   "cap": "SHE'S *NEVER NEEDED* PAINKILLERS | AFTER SURGERY. | NOT EVEN AT THE *DENTIST.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It took scientists six years to work out why.",
+   "cap": "IT TOOK SCIENTISTS | *6 YEARS* TO WORK OUT WHY.",
+   "pause": 0.45
+  },
+  {
+   "say": "A tiny missing piece of DNA, in a gene they called, fah out.",
+   "cap": "A TINY *MISSING PIECE* OF DNA, | IN A GENE THEY CALLED | *FAAH-OUT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "She also got the lowest score on a common anxiety test.",
+   "cap": "SHE ALSO GOT THE | *LOWEST SCORE* ON A | COMMON ANXIETY TEST.",
+   "pause": 0.2
+  },
+  {
+   "say": "And says she forgets words and keys.",
+   "cap": "AND SAYS SHE FORGETS | *WORDS* AND *KEYS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Meanwhile, I stubbed my toe this morning.",
+   "cap": "MEANWHILE, I *STUBBED MY TOE* | THIS MORNING.",
+   "pause": 0.2
+  },
+  {
+   "say": "Still not over it.",
+   "cap": "STILL *NOT OVER IT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "SHE FEELS",
+       "ALMOST",
+       "NO PAIN"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "flame",
+     "x": 470,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_mid",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "hand",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ],
+     [
+      5,
+      0.3,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "flame",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "UNNOTICED",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      5,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ],
+     [
+      6,
+      0.5,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 6,
+      "suffix": " YEARS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 820,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_right",
+     "at": [
+      7,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "dna",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "FAAH-OUT",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      9,
+      0.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "flame",
+     "x": 820,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_right",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": [
+      12,
+      0.8
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHE FEELS",
+   "*ALMOST NO PAIN*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "UCL 2019: a woman in Scotland was unaware of her condition until her 60s; at 65 she sought treatment for her hip, at 66 had hand surgery, normally very painful, and reported no pain; cuts and burns sometimes unnoticed until she can smell burning flesh, and they heal very quickly; never needed painkillers after surgery such as dental procedures; lowest score on a common anxiety scale; memory lapses such as forgetting words or keys; microdeletion in a pseudogene dubbed FAAH-OUT (British Journal of Anaesthesia); FAAH is involved in endocannabinoid signalling central to pain sensation, mood and memory; at 65 her hip had severe joint degeneration despite no pain",
+   "url": "https://www.ucl.ac.uk/news/2019/mar/woman-novel-gene-mutation-lives-almost-pain-free",
+   "fetched": "2026-12-27"
+  },
+  {
+   "fact": "UCL 2023 (Brain): Jo Cameron, who lives in Scotland, was referred to UCL pain geneticists in 2013 after her doctor noticed she experienced no pain after major surgeries on her hip and hand; after six years of searching the team found FAAH-OUT, which turns down FAAH expression; the work could lead to new treatments for pain",
+   "url": "https://www.ucl.ac.uk/news/2023/may/study-reveals-unique-molecular-machinery-woman-who-cant-feel-pain",
+   "fetched": "2026-12-27"
+  }
+ ],
+ "math": [
+  {
+   "expr": "65 >= 60 and 66 < 70",
+   "expect": true,
+   "note": "UCL 2019: hip at 65, hand surgery at 66, so she found out in her sixties"
+  },
+  {
+   "expr": "2019 - 2013",
+   "expect": 6,
+   "note": "UCL 2023: referred in 2013, 'after six years of searching' the gene was found (2019 paper)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-27T07:30:00+05:30",
+  "instagram_caption": "This woman barely feels pain, and she didn't find out until her sixties 🔥\n\nJo Cameron, from Scotland, had major surgery on her hip and then her hand, and reported no pain. Her whole life she'd been cut and burned, sometimes not noticing until she smelled burning flesh, and she says she's never needed painkillers after surgery. After six years of searching, UCL scientists found a tiny missing piece of DNA in a gene they named FAAH-OUT, which turns down an enzyme linked to pain, mood and memory.\n\nShe also scored the lowest on a common anxiety test, and scientists hope her genes lead to new pain treatments one day.\n\nSources: UCL (2019, British Journal of Anaesthesia); UCL (2023, Brain).\n\nWould you want to feel no pain, or is that terrifying?\n\n#docstick #bodyfacts #weirdfacts #genetics #pain",
+  "youtube_title": "The Woman Who Feels Almost No Pain",
+  "youtube_description": "Jo Cameron, from Scotland, didn't know she was different until her sixties, when she reported no pain after major surgery on her hip and hand. Cuts and burns sometimes went unnoticed until she smelled burning flesh. UCL scientists spent six years finding why: a tiny deletion in a gene they named FAAH-OUT, which turns down an enzyme linked to pain, mood and memory.\n\nEducational only, not medical advice.\n\nSources:\n• UCL News, \"Woman with novel gene mutation lives almost pain-free\" (fetched Dec 27, 2026)\n• UCL News, \"Study reveals unique molecular machinery of woman who can't feel pain\" (fetched Dec 27, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Genetics #BodyFacts #Shorts"
+ }
+}
