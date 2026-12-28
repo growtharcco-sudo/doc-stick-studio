@@ -1,0 +1,122 @@
+{
+ "id": "194_bouncy_castle",
+ "film": "castle",
+ "beats": [
+  {
+   "say": "An erection works a lot like a bouncy castle. And stress is the one who pulls the plug.",
+   "cap": "AN *ERECTION* WORKS | A LOT LIKE A | *BOUNCY CASTLE.* | AND *STRESS* | IS THE ONE WHO | *PULLS THE PLUG.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "First, the brain sends a signal: relax. Muscles around the blood vessels loosen, and blood rushes in.",
+   "cap": "FIRST, THE *BRAIN* | SENDS A SIGNAL: | *RELAX.* | MUSCLES AROUND | THE BLOOD VESSELS | *LOOSEN,* | AND *BLOOD* RUSHES IN.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Then all that swelling squeezes the exit veins shut. The blood is trapped, and the castle stays up.",
+   "cap": "THEN ALL THAT | *SWELLING* | SQUEEZES THE | *EXIT VEINS* SHUT. | THE BLOOD IS *TRAPPED,* | AND THE CASTLE | *STAYS UP.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But stress is your body's tiger alarm. Adrenaline kicks in, those muscles clamp tight, and the blood drains out.",
+   "cap": "BUT *STRESS* | IS YOUR BODY'S | *TIGER ALARM.* | *ADRENALINE* KICKS IN, | THOSE MUSCLES | *CLAMP TIGHT,* | AND THE BLOOD | *DRAINS OUT.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "The unfair part? Worrying about it is also stress. So one bad night can turn into a loop.",
+   "cap": "THE *UNFAIR* PART? | *WORRYING* ABOUT IT | IS *ALSO* STRESS. | SO ONE BAD NIGHT | CAN TURN INTO | A *LOOP.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Now and then, it's completely normal. The usual reasons are stress, tiredness, or too much alcohol.",
+   "cap": "NOW AND THEN, | IT'S COMPLETELY *NORMAL.* | THE USUAL REASONS ARE | *STRESS,* | *TIREDNESS,* | OR TOO MUCH | *ALCOHOL.*",
+   "pause": 1.3,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But if it keeps happening, see a doctor. Those arteries are tiny, so they can warn of heart disease early.",
+   "cap": "BUT IF IT | *KEEPS HAPPENING,* | SEE A *DOCTOR.* | THOSE ARTERIES | ARE *TINY,* | SO THEY CAN WARN OF | *HEART DISEASE* EARLY.",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So if the castle drops one night, don't panic. Panic is the one holding the plug.",
+   "cap": "SO IF THE CASTLE | *DROPS* ONE NIGHT, | *DON'T PANIC.* | PANIC IS THE ONE | HOLDING THE *PLUG.*",
+   "pause": 4.7,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "STRESS PULLS",
+   "THE *PLUG*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "StatPearls, Physiology, Erection (2026): parasympathetic nerves relax penile smooth muscle, sympathetic nerves contract it, and the draining veins are compressed during an erection",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513278/",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "Reed-Maldonado and Lue, Translational Andrology and Urology: raised sympathetic tone may prevent the relaxation an erection needs, and performance anxiety can become a vicious cycle",
+   "url": "https://tau.amegroups.org/article/view/9503/html",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "Meston Lab, University of Texas at Austin: anxiety inhibits the smooth muscle relaxation necessary for erection",
+   "url": "https://labs.la.utexas.edu/mestonlab/erectile-dysfunction/",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "nidirect: most men occasionally fail to get or keep an erection, usually due to stress, tiredness, anxiety or too much alcohol; see a GP if it keeps happening",
+   "url": "https://www.nidirect.gov.uk/conditions/erectile-dysfunction-impotence",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "NHS: erectile dysfunction",
+   "url": "https://www.nhs.uk/conditions/erectile-dysfunction/",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "Mayo Clinic: arteries in the penis are smaller, so symptoms may occur years before heart disease symptoms",
+   "url": "https://www.mayoclinic.org/diseases-conditions/erectile-dysfunction/in-depth/erectile-dysfunction/art-20045141",
+   "fetched": "2026-12-28"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1+2",
+   "expect": 3,
+   "note": "episode number in the series"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-29T18:30:00+05:30",
+  "instagram_caption": "Nobody Explained This, Episode 3: erections and stress. 🏰💨\n\nAn erection is mostly blood flow. The brain says relax, muscles around the blood vessels loosen, blood rushes in, and the swelling presses the exit veins shut.\n\nStress does the opposite. It switches on fight or flight, and those same muscles tighten. Then worrying about it adds even more stress.\n\nNow and then, this is normal. Stress, tiredness, anxiety and too much alcohol are the usual reasons.\n\nIf it keeps happening, see a doctor, even if you're young. It doesn't always mean something serious, but it can be an early sign of heart disease or diabetes. Some medicines can cause it too, so don't stop them on your own. Get emergency help for chest pain.\n\nBe careful with pills sold online. Some can be dangerous with certain heart medicines.\n\nPartners: patience helps, pressure doesn't.\n\nEpisode 4: why your body and your mind don't always agree.\n\nSources: StatPearls; Reed-Maldonado and Lue; UT Austin Meston Lab; nidirect; NHS; Mayo Clinic.\n\nWhy do you think men find this so hard to talk about?\n\n#docstick #sexeducation #menshealth #stress #relationships",
+  "youtube_title": "How Stress Switches Off an Erection (Episode 3)",
+  "youtube_description": "Nobody Explained This, Episode 3: why stress can stop an erection, explained with a bouncy castle. Erections depend on relaxed muscles and blood flow, and stress tightens those muscles. It is normal now and then. If it keeps happening, see a doctor, because it can sometimes be an early sign of heart disease or diabetes.\n\nEducational only, not medical advice.\n\nSources:\n• StatPearls, Physiology, Erection (fetched Dec 28, 2026)\n• Reed-Maldonado and Lue, Translational Andrology and Urology (fetched Dec 28, 2026)\n• Meston Lab, University of Texas at Austin (fetched Dec 28, 2026)\n• nidirect, erection problems (fetched Dec 28, 2026)\n• NHS, erectile dysfunction (fetched Dec 28, 2026)\n• Mayo Clinic, erectile dysfunction and heart disease (fetched Dec 28, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #MensHealth #Shorts"
+ }
+}

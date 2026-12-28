@@ -219,3 +219,4 @@ Everything else about the body
 - [x] (191) The pill makes you gain weight? Cochrane 2014: 49 trials, 4 placebo/no-treatment trials found no evidence of a causal link, no large effect (evening Dec 27)
 - [x] (192) 11 days awake: Randy Gardner, 17, 264 hours for a 1963 San Diego science fair; day 11 lost count at 65; Guinness stopped tracking (NPR, Wikipedia), guess format (morning Dec 28)
 - [x] (193) More sex = happier? Muise 2016, 30,645 people: rises until about once a week, then flat; CMU 2015 couples asked to double it got slightly less happy (evening Dec 28)
+- 194_bouncy_castle: DONE (film "castle", series ep 3, 2026-12-29 18:30 IST; 136 moved to 2027-02-20 18:30 IST). Reusable in films/castle.py: castle (bouncy, u = air), gremlin (stress), plug, tiger, hiss, loop diagram, artery pipes. Teases ep 4: why your body and your mind don't agree.
