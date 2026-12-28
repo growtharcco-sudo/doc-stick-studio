@@ -1,0 +1,127 @@
+{
+ "id": "201_yes_o_meter",
+ "film": "yesmeter",
+ "beats": [
+  {
+   "say": "What does consent actually sound like? We built a machine to find out. First test. Um, I guess so?",
+   "cap": "WHAT DOES *CONSENT* | ACTUALLY | *SOUND LIKE?* | WE BUILT A *MACHINE* | TO FIND OUT. | *FIRST TEST.* | UM, I *GUESS* SO?",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Not a yes. Maybe later? Not a yes. I'm tired? Not a yes. Total silence? Still not a yes.",
+   "cap": "*NOT A YES.* | MAYBE LATER? | *NOT A YES.* | I'M TIRED? | *NOT A YES.* | TOTAL SILENCE? | *STILL NOT A YES.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Researchers say a no is rarely just no. People pause, soften it, or give a reason. It still means no.",
+   "cap": "RESEARCHERS SAY | A *NO* | IS RARELY *JUST NO.* | PEOPLE *PAUSE,* | *SOFTEN* IT, | OR GIVE A *REASON.* | IT STILL MEANS *NO.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And fear can make people freeze. At one Swedish clinic, seven in ten assault survivors did. Freezing is not agreeing.",
+   "cap": "AND *FEAR* | CAN MAKE PEOPLE | *FREEZE.* | AT ONE SWEDISH CLINIC, | *SEVEN IN TEN* | ASSAULT SURVIVORS DID. | FREEZING | IS *NOT AGREEING.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Asleep? Can't say yes. Very drunk, or high? Can't say yes. Pressured until they gave in? That doesn't count.",
+   "cap": "*ASLEEP?* | CAN'T SAY YES. | VERY *DRUNK,* OR *HIGH?* | CAN'T SAY YES. | *PRESSURED* | UNTIL THEY GAVE IN? | THAT *DOESN'T COUNT.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So what does pass? Yes. I want this. Keep kissing me. Something clear, free, and happy.",
+   "cap": "SO WHAT | *DOES* PASS? | *YES.* | I *WANT* THIS. | *KEEP* KISSING ME. | SOMETHING *CLEAR,* | *FREE,* | AND *HAPPY.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And it's not a lifetime pass. Yes to kissing isn't yes to everything. And anyone can change their mind, anytime.",
+   "cap": "AND IT'S NOT | A *LIFETIME PASS.* | YES TO *KISSING* | ISN'T YES | TO *EVERYTHING.* | AND ANYONE CAN | *CHANGE THEIR MIND,* | *ANYTIME.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So ask. Is this okay? It takes two seconds. And honestly? It's pretty attractive.",
+   "cap": "SO *ASK.* | IS THIS *OKAY?* | IT TAKES | *TWO SECONDS.* | AND HONESTLY? | IT'S PRETTY | *ATTRACTIVE.*",
+   "pause": 5.0,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "I GUESS SO?",
+   "*NOT A YES*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Planned Parenthood Pacific Southwest: consent is freely given and reversible; anyone can change their mind anytime",
+   "url": "https://plannedparenthood.org/planned-parenthood-pacific-southwest/blog/sexual-assault-awareness-month-2",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "RAINN, What Consent Looks Like: cannot be given by people who are underage, intoxicated or incapacitated, asleep or unconscious; check in with phrases like Is this OK",
+   "url": "https://rainn.org/articles/what-is-consent",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Kitzinger and Frith, Discourse and Society, 1999: refusals are full of delays, softeners and reasons, and it should not be necessary to say no to be understood as refusing",
+   "url": "https://emcawiki.net/Kitzinger1999",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Moller and others, 2017, reported by PBS NewsHour: of 298 women at a Stockholm rape clinic, 70 percent had significant tonic immobility during the assault",
+   "url": "https://www.pbs.org/newshour/health/sexual-assault-may-trigger-involuntary-paralysis",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "NVRDC: ummm, freezing, tensing up or becoming silent are examples where consent is not given",
+   "url": "https://nvrdc.squarespace.com/consent",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Rape Crisis England and Wales: if someone is not sure, they should check, and if the other person is not fully comfortable, they should stop",
+   "url": "https://rapecrisis.org.uk/get-informed/about-sexual-violence/sexual-consent/",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(298*0.70)",
+   "expect": 209,
+   "note": "about how many of the 298 women"
+  },
+  {
+   "expr": "70/10",
+   "expect": 7,
+   "note": "seven in ten"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-01-01T18:30:00+05:30",
+  "instagram_caption": "Nobody Explained This, Episode 6, the finale: what consent actually sounds like. 🔔❤️\n\n\"I guess so.\" \"Maybe later.\" \"I'm tired.\" Silence. None of these is a yes. Researchers found that people rarely refuse with a flat no. They pause, soften it or give a reason, and it still counts.\n\nFreezing isn't agreeing either. In a study of 298 women at a rape clinic in Stockholm, 7 in 10 reported a strong freeze response during the assault. It's an involuntary reaction, not a choice, and never the survivor's fault.\n\nPeople who are asleep, very drunk or high, pressured, or under the legal age can't give consent.\n\nA real yes is clear and free. It covers one thing, and anyone can take it back at any time. If you're not sure, stop and ask.\n\nIf something happened to you, a doctor, a local sexual assault support service or someone you trust can help, whenever you're ready. If you're in danger now, call your local emergency number.\n\nSources: Planned Parenthood; RAINN; Kitzinger and Frith 1999; Möller et al. 2017 via PBS; NVRDC; Rape Crisis England and Wales.\n\nThat's season one. What should we explain next?\n\n#docstick #sexeducation #consent #relationships #respect",
+  "youtube_title": "What Consent Actually Sounds Like (Episode 6)",
+  "youtube_description": "Nobody Explained This, Episode 6, the finale: what consent actually sounds like, tested on a very strict machine. I guess so, maybe later and silence are not a yes. Freezing is not agreeing. A real yes is clear, free and can be taken back at any time. If something happened to you, a doctor or a local sexual assault support service can help, whenever you are ready.\n\nEducational only, not medical advice.\n\nSources:\n• Planned Parenthood, consent (fetched Dec 29, 2026)\n• RAINN, What Consent Looks Like (fetched Dec 29, 2026)\n• Kitzinger and Frith, Discourse and Society, 1999 (fetched Dec 29, 2026)\n• PBS NewsHour on Möller et al., 2017 (fetched Dec 29, 2026)\n• NVRDC, consent (fetched Dec 29, 2026)\n• Rape Crisis England and Wales, sexual consent (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Consent #Shorts"
+ }
+}
