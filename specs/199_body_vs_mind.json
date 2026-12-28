@@ -1,0 +1,192 @@
+{
+ "id": "199_body_vs_mind",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Your body can look turned on when you're not. And do absolutely nothing when you are. Here's why.",
+   "cap": "YOUR *BODY* | CAN LOOK *TURNED ON* | WHEN *YOU'RE NOT.* | AND DO ABSOLUTELY | *NOTHING* | WHEN *YOU ARE.* | HERE'S *WHY.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Think of a smoke alarm. Sometimes it screams over burnt toast. That doesn't mean there's a fire.",
+   "cap": "THINK OF A | *SMOKE ALARM.* | SOMETIMES | IT *SCREAMS* | OVER *BURNT TOAST.* | THAT DOESN'T MEAN | THERE'S A *FIRE.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Bodies do it too. Healthy men get erections in dream sleep, usually several times a night. No sexy thoughts needed.",
+   "cap": "*BODIES* DO IT TOO. | HEALTHY MEN | GET *ERECTIONS* | IN *DREAM SLEEP,* | USUALLY | *SEVERAL TIMES* A NIGHT. | NO *SEXY THOUGHTS* | NEEDED.",
+   "pause": 1.0
+  },
+  {
+   "say": "Scientists pooled over 130 lab studies. In men, body and mind mostly agreed. In women, they agreed far less.",
+   "cap": "SCIENTISTS POOLED | OVER *130 LAB STUDIES.* | IN *MEN,* | BODY AND MIND | *MOSTLY AGREED.* | IN *WOMEN,* | THEY AGREED | *FAR LESS.*",
+   "pause": 1.1
+  },
+  {
+   "say": "It works in reverse too. You can really want someone, and still be dry. Hormones, medicines, and breastfeeding can do that.",
+   "cap": "IT WORKS | IN *REVERSE* TOO. | YOU CAN REALLY | *WANT* SOMEONE, | AND STILL BE *DRY.* | *HORMONES,* | *MEDICINES,* | AND *BREASTFEEDING* | CAN DO THAT.",
+   "pause": 1.0
+  },
+  {
+   "say": "So being wet, or having an erection, can just be a reflex. It isn't a yes. It isn't consent.",
+   "cap": "SO BEING *WET,* | OR HAVING | AN *ERECTION,* | CAN JUST BE | A *REFLEX.* | IT ISN'T A *YES.* | IT ISN'T *CONSENT.*",
+   "pause": 1.1
+  },
+  {
+   "say": "And if your body ever reacted to something you didn't want, that doesn't mean you wanted it. It wasn't your fault.",
+   "cap": "AND IF YOUR BODY | EVER *REACTED* | TO SOMETHING | YOU *DIDN'T WANT,* | THAT DOESN'T MEAN | YOU WANTED IT. | IT WASN'T | *YOUR FAULT.*",
+   "pause": 1.4
+  },
+  {
+   "say": "So don't ask the body. Ask the person.",
+   "cap": "SO DON'T ASK | THE *BODY.* | ASK THE | *PERSON.*",
+   "pause": 4.9
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "YOUR BODY ISN'T",
+   "*SAYING YES*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Chivers and others, Archives of Sexual Behavior, 2010: a review of over 130 laboratory studies; self-reported and genital arousal agreed more in men (r = .66) than in women (r = .26)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20049519/",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Sleep-related erections, review, 2004: erections during REM sleep occur in all normal healthy males and are involuntary",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14984691/",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Medical News Today: sleep erections are not related to sexual thoughts, dreams or stimulation, and can happen several times a night",
+   "url": "https://www.medicalnewstoday.com/articles/325305.php",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "NHS: vaginal dryness causes include menopause, breastfeeding and medicines such as hormonal contraceptives or antidepressants",
+   "url": "https://www.nhs.uk/symptoms/vaginal-dryness/",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Journal of the American Academy of Psychiatry and the Law, 2011: a physical response during assault is wrongly understood as consent",
+   "url": "https://jaapl.org/content/39/2/197",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "UBC Brotto Lab, on the 2004 review by Levin and van Berlo: unwanted stimulation can cause a physical response in men and women",
+   "url": "https://brottolab.med.ubc.ca/the-sunday-night-health-show-with-maureen-mcgrath-the-latest-on-covid-19-vaccines-prostate-cancer-and-male-incontinence-low-sexual-desire-and-partner-rejection/",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2505+1918",
+   "expect": 4423,
+   "note": "women and men in the pooled studies"
+  },
+  {
+   "expr": "66-26",
+   "expect": 40,
+   "note": "gap in agreement, in hundredths of r"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-30T18:30:00+05:30",
+  "instagram_caption": "Nobody Explained This, Episode 4: your body and your mind don't always agree. 🚨🍞\n\nYour body can react like a smoke alarm: loud over burnt toast, silent when you actually want it to work. Researchers call this arousal non-concordance.\n\nA review of over 130 lab studies found that body and mind matched more closely in men than in women. These are averages from a lab, and part of the gap may come from how it was measured. Everyone is different.\n\nWanting someone but staying dry is common too. Menopause, breastfeeding and some medicines can cause it. If it lasts or bothers you, a doctor can help. Don't stop a medicine on your own.\n\nThe most important part: being wet or having an erection is not consent. Only a free, clear yes is.\n\nAnd if your body reacted to something you didn't want, it doesn't mean you wanted it, and it was not your fault. A doctor, a counsellor or a local sexual assault support service can help, whenever you're ready.\n\nEpisode 5: why sex sometimes hurts.\n\nSources: Chivers et al. 2010; sleep erection review 2004; Medical News Today; NHS; JAAPL 2011; UBC Brotto Lab.\n\nDid anyone ever teach you this in school?\n\n#docstick #sexeducation #consent #womenshealth #menshealth",
+  "youtube_title": "Your Body Isn't Saying Yes (Episode 4)",
+  "youtube_description": "Nobody Explained This, Episode 4: why your body and your mind don't always agree. A physical response can be a reflex, and it is never consent. If your body reacted to something you did not want, it was not your fault, and a doctor, counsellor or local support service can help. The studies are lab averages, and everyone is different.\n\nEducational only, not medical advice.\n\nSources:\n• Chivers et al., Archives of Sexual Behavior, 2010 (fetched Dec 29, 2026)\n• Sleep-related erections, review, 2004 (fetched Dec 29, 2026)\n• Medical News Today, sleep erections (fetched Dec 29, 2026)\n• NHS, vaginal dryness (fetched Dec 29, 2026)\n• Journal of the American Academy of Psychiatry and the Law, 2011 (fetched Dec 29, 2026)\n• UBC Brotto Lab, on Levin and van Berlo 2004 (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Consent #Shorts"
+ },
+ "film": "alarm"
+}
