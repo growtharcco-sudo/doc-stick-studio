@@ -1,0 +1,192 @@
+{
+ "id": "200_warning_light",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "If sex hurts, that's not just how it is. Pain is your body's warning light. So don't turn up the radio.",
+   "cap": "IF SEX *HURTS,* | THAT'S *NOT* | JUST HOW IT IS. | PAIN IS YOUR BODY'S | *WARNING LIGHT.* | SO *DON'T* | TURN UP THE *RADIO.*",
+   "pause": 1.0
+  },
+  {
+   "say": "Nearly three out of four women have pain during sex at some point. And men can get it too.",
+   "cap": "NEARLY | *THREE OUT OF FOUR* | *WOMEN* | HAVE PAIN DURING SEX | AT SOME POINT. | AND *MEN* | CAN GET IT *TOO.*",
+   "pause": 1.0
+  },
+  {
+   "say": "But in one US study, about half of the women who had pain never told their partner.",
+   "cap": "BUT IN ONE | *US STUDY,* | ABOUT *HALF* | OF THE WOMEN | WHO HAD PAIN | *NEVER TOLD* | THEIR PARTNER.",
+   "pause": 1.1
+  },
+  {
+   "say": "Sometimes it's simple. Not enough lubrication. Rushing. Or skin that's irritated by a soap, or a condom.",
+   "cap": "SOMETIMES | IT'S *SIMPLE.* | NOT ENOUGH | *LUBRICATION.* | *RUSHING.* | OR SKIN THAT'S | *IRRITATED* BY A SOAP, | OR A CONDOM.",
+   "pause": 1.0
+  },
+  {
+   "say": "Sometimes it's an infection, like thrush, or an STI. That can hurt men as well. And doctors can treat it.",
+   "cap": "SOMETIMES IT'S | AN *INFECTION,* | LIKE *THRUSH,* | OR AN *STI.* | THAT CAN HURT | *MEN* AS WELL. | AND DOCTORS | CAN *TREAT* IT.",
+   "pause": 1.0
+  },
+  {
+   "say": "Sometimes the vaginal muscles clamp on their own, like a blink. It's called vaginismus. It's automatic, and it's treatable.",
+   "cap": "SOMETIMES THE | VAGINAL MUSCLES | *CLAMP* ON THEIR OWN, | LIKE A *BLINK.* | IT'S CALLED | *VAGINISMUS.* | IT'S *AUTOMATIC,* | AND IT'S *TREATABLE.*",
+   "pause": 1.0
+  },
+  {
+   "say": "And deep pain can be a clue to something like endometriosis. So if it keeps happening, see a doctor.",
+   "cap": "AND *DEEP PAIN* | CAN BE A CLUE | TO SOMETHING LIKE | *ENDOMETRIOSIS.* | SO IF IT | *KEEPS HAPPENING,* | SEE A *DOCTOR.*",
+   "pause": 1.1
+  },
+  {
+   "say": "So when the light comes on, stop, and say something. The right person will always pull over.",
+   "cap": "SO WHEN | THE *LIGHT* COMES ON, | *STOP,* | AND *SAY SOMETHING.* | THE *RIGHT PERSON* | WILL ALWAYS | *PULL OVER.*",
+   "pause": 4.7
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PAIN IS A",
+   "*WARNING LIGHT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Harvard Health, citing ACOG: nearly three quarters of women have discomfort during intercourse at some point",
+   "url": "https://www.health.harvard.edu/womens-health/when-sex-hurts",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Carter and others, Journal of Sexual Medicine, 2019: 382 US women with painful sex in the past year; 51 percent told their partner, so 49 percent did not",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31551190",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Mayo Clinic, updated September 2026: make an appointment if painful sex happens often, lasts, or is moderate to serious, or comes with bleeding or discharge",
+   "url": "https://www.mayoclinic.org/health/painful-intercourse/DS01044",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "nidirect, vaginismus: muscles tighten on their own; other causes of pain include thrush, STIs, menopause and reactions to condoms or soap",
+   "url": "https://www.nidirect.gov.uk/conditions/vaginismus",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Spire Healthcare: thrush or an STI can also cause pain during sex in men",
+   "url": "https://www.spirehealthcare.com/symptoms/pain-during-sex",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Patient.info: deeper pelvic pain can come from conditions such as endometriosis or pelvic inflammatory disease",
+   "url": "https://patient.info/features/healthy-living/how-to-talk-to-your-partner-about-painful-sex",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "382-193",
+   "expect": 189,
+   "note": "women who did not tell their partner"
+  },
+  {
+   "expr": "round(189/382*100)",
+   "expect": 49,
+   "note": "percent who did not tell their partner"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2026-12-31T18:30:00+05:30",
+  "instagram_caption": "Nobody Explained This, Episode 5: when sex hurts. 🚗⚠️\n\nNearly 3 in 4 women have pain during sex at some point, and men can have it too. In one US study of 382 women who'd had painful sex, about half never told their partner.\n\nCommon causes: dryness, rushing, irritated skin, infections like thrush or an STI, menopause, vaginismus (muscles tightening on their own) and conditions like endometriosis. This isn't a full list, and only a clinician can tell you which one it is.\n\nSee a doctor or a sexual health clinic if it happens often, lasts, is more than mild, or comes with bleeding, sores or unusual discharge. Get urgent care for sudden, severe pain in the pelvis or testicles, for heavy bleeding, or if you could be pregnant.\n\nYou never have to push through pain. You can stop at any moment, for any reason, and a good partner will be glad you said it.\n\nEpisode 6 is the finale: what consent actually sounds like.\n\nSources: Harvard Health; Carter et al. 2019; Mayo Clinic; nidirect; Spire Healthcare; Patient.info.\n\nWhy do you think so many people stay quiet about it?\n\n#docstick #sexeducation #womenshealth #endometriosis #vaginismus",
+  "youtube_title": "Why Sex Sometimes Hurts (Episode 5)",
+  "youtube_description": "Nobody Explained This, Episode 5: pain during sex is a warning light, not something to push through. Common causes include dryness, rushing, irritation, infections, vaginismus and endometriosis. See a doctor if it happens often, lasts, or comes with bleeding or discharge. Get urgent care for sudden, severe pain.\n\nEducational only, not medical advice.\n\nSources:\n• Harvard Health, When sex hurts (fetched Dec 29, 2026)\n• Carter et al., Journal of Sexual Medicine, 2019 (fetched Dec 29, 2026)\n• Mayo Clinic, painful intercourse (fetched Dec 29, 2026)\n• nidirect, vaginismus (fetched Dec 29, 2026)\n• Spire Healthcare, pain during sex (fetched Dec 29, 2026)\n• Patient.info, painful sex (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ },
+ "film": "dash"
+}
