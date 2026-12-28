@@ -1,0 +1,565 @@
+{
+ "id": "198_pms_in_her_head_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "P M S? It's all in her head?",
+   "cap": "PMS? IT'S ALL | *IN HER HEAD?*",
+   "pause": 0.3
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Over ninety percent of women say they get some symptoms before their period.",
+   "cap": "OVER *90%* OF WOMEN SAY | THEY GET SOME SYMPTOMS | BEFORE THEIR PERIOD.",
+   "pause": 0.45
+  },
+  {
+   "say": "Usually in the week or two before it starts.",
+   "cap": "USUALLY IN THE | *WEEK OR TWO* | BEFORE IT STARTS.",
+   "pause": 0.45
+  },
+  {
+   "say": "Bloating, cramps, headaches, sore breasts, mood swings.",
+   "cap": "*BLOATING,* CRAMPS, | *HEADACHES,* SORE BREASTS, | *MOOD SWINGS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Researchers think the hormone changes of the cycle play a role.",
+   "cap": "RESEARCHERS THINK THE | *HORMONE CHANGES* OF THE CYCLE | PLAY A ROLE.",
+   "pause": 0.45
+  },
+  {
+   "say": "For about one in five, it's bad enough to get in the way of daily life.",
+   "cap": "FOR ABOUT *1 IN 5,* | IT'S BAD ENOUGH TO GET | IN THE WAY OF *DAILY LIFE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "A few percent get a severe form, called P M D D.",
+   "cap": "A FEW PERCENT GET | A SEVERE FORM, | CALLED *PMDD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "If it messes with your life, see a doctor.",
+   "cap": "IF IT MESSES WITH YOUR LIFE, | *SEE A DOCTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "All in her head? No.",
+   "cap": "ALL IN HER HEAD? | *NO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Well. The headache is.",
+   "cap": "WELL. | THE *HEADACHE* IS.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "PMS?",
+       "IT'S ALL IN",
+       "HER HEAD"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 90,
+      "suffix": "%",
+      "line1": "GET SOME",
+      "line2": "SYMPTOMS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "WEEKS",
+      "big": "1-2"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "stomach",
+     "x": 520,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_left",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      4,
+      1.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "seesaw",
+     "x": 640,
+     "y": 1560,
+     "s": 1.1,
+     "slot": "floor_center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       5,
+       0.0,
+       "wobble"
+      ]
+     ],
+     "args": {
+      "left": "E",
+      "right": "P"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 20,
+      "line1": "DISRUPTS",
+      "line2": "DAILY LIFE",
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "PMS?",
+       "IT'S ALL IN",
+       "HER HEAD"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 840,
+     "y": 1010,
+     "s": 0.9,
+     "slot": "right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      1.3
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PMS IS FAKE?",
+   "*90% FEEL IT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "US Office on Women's Health: most women, over 90%, say they get some premenstrual symptoms, such as bloating, headaches and moodiness; symptoms come about a week or two before the period; changes in hormone levels during the menstrual cycle may play a role; symptoms include swollen or tender breasts, bloating, cramping, headache, mood swings; less than 5% of women of childbearing age get PMDD; talk to your doctor or nurse if your symptoms bother you or affect your daily life",
+   "url": "https://www.womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "UPMC: about 20% of menstruating people experience PMS symptoms severe enough to interfere with their daily lives; PMDD affects 3% to 8%; symptoms begin about one to two weeks before the period; PMS is tied to hormone changes",
+   "url": "https://www.upmc.com/conditions/p/pms-pmdd",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "90",
+   "expect": 90,
+   "note": "OWH: over 90% get some premenstrual symptoms"
+  },
+  {
+   "expr": "7 * 2",
+   "expect": 14,
+   "note": "a week or two = 7 to 14 days before the period (OWH, UPMC)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "UPMC: about 20% severe enough to interfere with daily life"
+  },
+  {
+   "expr": "20 / 100 == 1 / 5",
+   "expect": true,
+   "note": "20% = 1 in 5"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "OWH: under 5% PMDD (UPMC: 3 to 8%), so 'a few percent'"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-30T23:30:00+05:30",
+  "instagram_caption": "PMS is all in her head? Nope 🙅\n\nThe US Office on Women's Health says over 90% of women get some premenstrual symptoms, like bloating, cramps, headaches, sore breasts and mood swings, usually in the week or two before a period. Researchers think the hormone changes of the cycle play a role. For about 1 in 5 it is bad enough to disrupt daily life, and a few percent get a severe form called PMDD.\n\nIf it gets in the way of your life, see a doctor. And the only part that's in her head? The headache.\n\nSources: US Office on Women's Health; UPMC.\n\nWhat's the worst PMS myth you've heard?\n\n#docstick #periods #mythbusting #pms #sexeducation",
+  "youtube_title": "Is PMS All in Her Head? Over 90% Say Otherwise",
+  "youtube_description": "Over 90% of women say they get some premenstrual symptoms, usually in the week or two before a period, and hormone changes during the cycle are thought to play a role. For about 1 in 5, symptoms are bad enough to disrupt daily life, and a few percent have a severe form called PMDD. If symptoms get in the way of your life, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• US Office on Women's Health, \"Premenstrual syndrome (PMS)\" (fetched Dec 29, 2026)\n• UPMC, \"PMS and PMDD\" (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Periods #SexEducation #Shorts"
+ }
+}

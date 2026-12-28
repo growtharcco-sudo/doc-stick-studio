@@ -1,0 +1,208 @@
+{
+ "id": "198_pms_in_her_head_myth",
+ "beats": [
+  {
+   "say": "P M S? It's all in her head?",
+   "cap": "PMS? IT'S ALL | *IN HER HEAD?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "PMS?",
+       "IT'S ALL IN",
+       "HER HEAD"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*"
+  },
+  {
+   "say": "Over ninety percent of women say they get some symptoms before their period.",
+   "cap": "OVER *90%* OF WOMEN SAY | THEY GET SOME SYMPTOMS | BEFORE THEIR PERIOD.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 90,
+     "suffix": "%",
+     "line1": "GET SOME",
+     "line2": "SYMPTOMS"
+    }
+   }
+  },
+  {
+   "say": "Usually in the week or two before it starts.",
+   "cap": "USUALLY IN THE | *WEEK OR TWO* | BEFORE IT STARTS.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "WEEKS",
+      "big": "1-2"
+     }
+    }
+   }
+  },
+  {
+   "say": "Bloating, cramps, headaches, sore breasts, mood swings.",
+   "cap": "*BLOATING,* CRAMPS, | *HEADACHES,* SORE BREASTS, | *MOOD SWINGS.*",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "stomach",
+     "size": 0.8
+    },
+    "right": {
+     "name": "brain",
+     "size": 0.8
+    },
+    "right_at": "0+1.6"
+   }
+  },
+  {
+   "say": "Researchers think the hormone changes of the cycle play a role.",
+   "cap": "RESEARCHERS THINK THE | *HORMONE CHANGES* OF THE CYCLE | PLAY A ROLE.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "seesaw",
+     "size": 1.1,
+     "slot": "floor_center",
+     "args": {
+      "left": "E",
+      "right": "P"
+     },
+     "states": {
+      "0": "wobble"
+     }
+    }
+   }
+  },
+  {
+   "say": "For about one in five, it's bad enough to get in the way of daily life.",
+   "cap": "FOR ABOUT *1 IN 5,* | IT'S BAD ENOUGH TO GET | IN THE WAY OF *DAILY LIFE.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 20,
+     "line1": "DISRUPTS",
+     "line2": "DAILY LIFE",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "say": "A few percent get a severe form, called P M D D.",
+   "cap": "A FEW PERCENT GET | A SEVERE FORM, | CALLED *PMDD.*"
+  },
+  {
+   "say": "If it messes with your life, see a doctor.",
+   "cap": "IF IT MESSES WITH YOUR LIFE, | *SEE A DOCTOR.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.1
+    }
+   }
+  },
+  {
+   "say": "All in her head? No.",
+   "cap": "ALL IN HER HEAD? | *NO.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "PMS?",
+        "IT'S ALL IN",
+        "HER HEAD"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Well. The headache is.",
+   "cap": "WELL. | THE *HEADACHE* IS.",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "brain",
+     "size": 0.9,
+     "slot": "right"
+    },
+    "leave_at": "0+1.3"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "PMS IS FAKE?",
+   "*90% FEEL IT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "US Office on Women's Health: most women, over 90%, say they get some premenstrual symptoms, such as bloating, headaches and moodiness; symptoms come about a week or two before the period; changes in hormone levels during the menstrual cycle may play a role; symptoms include swollen or tender breasts, bloating, cramping, headache, mood swings; less than 5% of women of childbearing age get PMDD; talk to your doctor or nurse if your symptoms bother you or affect your daily life",
+   "url": "https://www.womenshealth.gov/menstrual-cycle/premenstrual-syndrome",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "UPMC: about 20% of menstruating people experience PMS symptoms severe enough to interfere with their daily lives; PMDD affects 3% to 8%; symptoms begin about one to two weeks before the period; PMS is tied to hormone changes",
+   "url": "https://www.upmc.com/conditions/p/pms-pmdd",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "90",
+   "expect": 90,
+   "note": "OWH: over 90% get some premenstrual symptoms"
+  },
+  {
+   "expr": "7 * 2",
+   "expect": 14,
+   "note": "a week or two = 7 to 14 days before the period (OWH, UPMC)"
+  },
+  {
+   "expr": "20",
+   "expect": 20,
+   "note": "UPMC: about 20% severe enough to interfere with daily life"
+  },
+  {
+   "expr": "20 / 100 == 1 / 5",
+   "expect": true,
+   "note": "20% = 1 in 5"
+  },
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "OWH: under 5% PMDD (UPMC: 3 to 8%), so 'a few percent'"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-30T23:30:00+05:30",
+  "instagram_caption": "PMS is all in her head? Nope 🙅\n\nThe US Office on Women's Health says over 90% of women get some premenstrual symptoms, like bloating, cramps, headaches, sore breasts and mood swings, usually in the week or two before a period. Researchers think the hormone changes of the cycle play a role. For about 1 in 5 it is bad enough to disrupt daily life, and a few percent get a severe form called PMDD.\n\nIf it gets in the way of your life, see a doctor. And the only part that's in her head? The headache.\n\nSources: US Office on Women's Health; UPMC.\n\nWhat's the worst PMS myth you've heard?\n\n#docstick #periods #mythbusting #pms #sexeducation",
+  "youtube_title": "Is PMS All in Her Head? Over 90% Say Otherwise",
+  "youtube_description": "Over 90% of women say they get some premenstrual symptoms, usually in the week or two before a period, and hormone changes during the cycle are thought to play a role. For about 1 in 5, symptoms are bad enough to disrupt daily life, and a few percent have a severe form called PMDD. If symptoms get in the way of your life, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• US Office on Women's Health, \"Premenstrual syndrome (PMS)\" (fetched Dec 29, 2026)\n• UPMC, \"PMS and PMDD\" (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Periods #SexEducation #Shorts"
+ }
+}
