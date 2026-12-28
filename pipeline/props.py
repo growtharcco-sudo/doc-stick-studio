@@ -1908,3 +1908,52 @@ def plateau_graph(c, st):
     if d >= seg1:
         c.arc(knee[0], knee[1], 11, 0, 2 * math.pi); fillstroke(c, col_, INK, 4)
         if st.args.get("mark"): text(c, st.args["mark"], knee[0], knee[1] - 38, 26, INK)
+
+
+@prop("frozen_stream", (-230, -110, 230, 0), "ground",
+      "flat pale-blue slab of stream ice seen from the side, with a dark jagged hole in the middle and a pair of red skis "
+      "lying abandoned beside it (fell through the ice, nobody shown). Ripples pulse gently in the hole")
+def frozen_stream(c, st):
+    ICE, DICE = (0.82, 0.92, 0.98), (0.35, 0.55, 0.72)
+    rrect(c, -225, -60, 450, 60, 16); fillstroke(c, (0.55, 0.75, 0.90), INK, 6)                  # water under the ice
+    c.move_to(-225, -60); c.line_to(225, -60); c.line_to(210, -90); c.line_to(-210, -90); c.close_path()
+    fillstroke(c, ICE, INK, 6)                                                                  # ice top
+    c.move_to(-60, -75); pts = [(-35, -86), (-5, -80), (20, -88), (55, -76), (30, -66), (0, -70), (-30, -64)]
+    for p in pts: c.line_to(*p)
+    c.close_path(); fillstroke(c, (0.10, 0.20, 0.32), INK, 5)                                    # the hole
+    r = 8 + 6 * (0.5 + 0.5 * math.sin(st.t * 3))
+    c.save(); c.translate(-3, -76); c.scale(1, 0.35); c.arc(0, 0, r * 2, 0, 2 * math.pi); c.restore()
+    stroke(c, (0.55, 0.75, 0.90), 3)                                                            # ripple
+    for x in (-150, 120):
+        c.move_to(x - 30, -84); c.line_to(x + 20, -82); stroke(c, WHITE, 5)                     # shine
+    for dy, rot in ((0, -0.06), (14, 0.04)):                                                    # skis
+        c.save(); c.translate(150, -98 + dy); c.rotate(rot)
+        c.move_to(-75, 0); c.line_to(55, 0); c.curve_to(70, 0, 78, -8, 80, -18); c.line_to(72, -18)
+        c.curve_to(68, -10, 62, -8, 55, -8); c.line_to(-75, -8); c.close_path(); fillstroke(c, RED, INK, 4)
+        c.restore()
+    for x in (-110, -60, 70):
+        c.move_to(x, -45); c.line_to(x + 18, -45); stroke(c, WHITE, 4)                          # bubbles in the water
+
+
+@prop("yarn_ball", (-110, -170, 110, 0), "ground",
+      "ball of pink knitting yarn on the floor with two wooden knitting needles stuck in it, a loose strand trailing. "
+      "state 'drop' = the needles fall out and lie on the floor (knitting abandoned)")
+def yarn_ball(c, st):
+    YARN, DYARN = (0.95, 0.60, 0.72), (0.62, 0.25, 0.38)
+    c.move_to(60, -12); c.curve_to(90, 0, 120, -6, 110, -2); stroke(c, YARN, 6)                 # strand
+    c.arc(0, -75, 75, 0, 2 * math.pi); fillstroke(c, YARN, INK, 6)
+    for k in range(5):
+        a = -0.9 + k * 0.45
+        c.save(); c.translate(0, -75); c.rotate(a); c.scale(1, 0.45); c.arc(0, 0, 68, math.pi * 1.05, math.pi * 1.95); c.restore()
+        stroke(c, DYARN, 4)
+    if st.state == "drop":
+        k = ease_out(st.since / 0.5)
+        for i, x in enumerate((-60, 30)):
+            c.save(); c.translate(x, -6 * (1 - k)); c.rotate(0.05 * (i - 0.5))
+            rrect(c, -50, -6, 100, 10, 5); fillstroke(c, (0.85, 0.65, 0.40), INK, 4)
+            c.arc(-50, -1, 9, 0, 2 * math.pi); fillstroke(c, (0.85, 0.65, 0.40), INK, 4); c.restore()
+    else:
+        for ang in (-0.5, 0.45):
+            c.save(); c.translate(0, -90); c.rotate(ang)
+            rrect(c, -5, -95, 10, 120, 5); fillstroke(c, (0.85, 0.65, 0.40), INK, 4)
+            c.arc(0, -95, 9, 0, 2 * math.pi); fillstroke(c, (0.85, 0.65, 0.40), INK, 4); c.restore()

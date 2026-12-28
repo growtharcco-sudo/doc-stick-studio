@@ -1,0 +1,275 @@
+{
+ "id": "195_coldest_body_survived",
+ "beats": [
+  {
+   "say": "How cold can a human body get, and survive?",
+   "cap": "HOW COLD CAN A BODY GET, | AND *SURVIVE?*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "COLDEST BODY",
+       "EVER SURVIVED:",
+       "GUESS?"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Thirteen point seven degrees Celsius.",
+   "cap": "*13.7°C.*",
+   "pause": 0.2,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 13.7,
+     "suffix": "°C",
+     "decimals": 1,
+     "color": "blue"
+    },
+    "right": {
+     "name": "thermometer",
+     "size": 0.55,
+     "args": {
+      "level": 0.15,
+      "color": "blue"
+     }
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "A normal body is about thirty seven.",
+   "cap": "A NORMAL BODY | IS ABOUT *37.*"
+  },
+  {
+   "say": "In nineteen ninety nine, a doctor called Anna Bågenholm was skiing in Norway.",
+   "cap": "IN *1999,* A DOCTOR CALLED | *ANNA BÅGENHOLM* | WAS SKIING IN NORWAY.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "frozen_stream",
+     "size": 1.2,
+     "slot": "floor_center",
+     "in": "pop"
+    },
+    "poses": {
+     "1+0.2": "shocked"
+    }
+   }
+  },
+  {
+   "say": "She fell head first through the ice of a frozen stream.",
+   "cap": "SHE FELL *HEAD FIRST* | THROUGH THE ICE | OF A FROZEN STREAM."
+  },
+  {
+   "say": "She found an air pocket. Then her heart stopped.",
+   "cap": "SHE FOUND AN *AIR POCKET.* | THEN HER *HEART STOPPED.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "heart",
+     "size": 1.2,
+     "slot": "right",
+     "args": {
+      "color": "grey"
+     }
+    },
+    "stamp": {
+     "text": "80 MINUTES",
+     "sub": "UNDER THE ICE",
+     "at": "1+0.3",
+     "slot": "low"
+    }
+   }
+  },
+  {
+   "say": "She was under for eighty minutes.",
+   "cap": "SHE WAS UNDER FOR | *80 MINUTES.*"
+  },
+  {
+   "say": "At the hospital: thirteen point seven degrees.",
+   "cap": "AT THE HOSPITAL: | *13.7°C.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "thermometer",
+     "size": 1.0,
+     "args": {
+      "level": 0.15,
+      "color": "blue",
+      "value": "13.7°C"
+     }
+    }
+   }
+  },
+  {
+   "say": "No heartbeat, for more than two hours.",
+   "cap": "*NO HEARTBEAT,* | FOR MORE THAN *2 HOURS.*"
+  },
+  {
+   "say": "Doctors spent nine hours warming her up.",
+   "cap": "DOCTORS SPENT *9 HOURS* | WARMING HER UP.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "clock",
+     "size": 1.0,
+     "args": {
+      "fast": true
+     }
+    },
+    "stamp": {
+     "text": "9 HOURS",
+     "at": "0+0.8"
+    }
+   }
+  },
+  {
+   "say": "She recovered, and later worked at that same hospital.",
+   "cap": "SHE *RECOVERED,* AND LATER | WORKED AT THAT | *SAME HOSPITAL.*",
+   "show": {
+    "kind": "verdict",
+    "verdict": "true",
+    "props": [
+     {
+      "name": "frozen_stream",
+      "size": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "say": "Doctors have a saying for this.",
+   "cap": "DOCTORS HAVE | A *SAYING* FOR THIS.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "sign",
+     "size": 1.2,
+     "args": {
+      "lines": [
+       "NOT DEAD UNTIL",
+       "WARM AND DEAD"
+      ]
+     },
+     "slot": "floor_center"
+    }
+   }
+  },
+  {
+   "say": "You're not dead until you're warm and dead.",
+   "cap": "YOU'RE NOT DEAD | UNTIL YOU'RE *WARM AND DEAD.*"
+  },
+  {
+   "say": "Still. Don't test it.",
+   "cap": "STILL. *DON'T TEST IT.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "frozen_stream",
+     "size": 1.0,
+     "slot": "floor_right"
+    },
+    "leave_at": "0+1.0"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "HER BODY HIT",
+   "*13.7°C*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Anna Bågenholm, May 1999, skiing near Narvik, Norway, fell head first through the ice of a frozen stream; found an air pocket but had circulatory arrest after about 40 minutes in the water; rescued after 80 minutes; 13.7 °C on arrival at hospital; no heartbeat from 19:40 to 22:15; connected to cardiopulmonary bypass; nine hours of resuscitation; later worked as a radiologist at the hospital where her life was saved; lowest survived body temperature in accidental hypothermia recorded at the time",
+   "url": "https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Gilbert et al., The Lancet 2000;355(9201):375-6, 'Resuscitation from accidental hypothermia of 13.7 degrees C with circulatory arrest': 9 h of resuscitation and stabilisation led to good physical and mental recovery",
+   "url": "https://pesquisa.bvsalud.org/portal/resource/en/mdl-10665559",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "ScienceAlert: trapped under ice 80 minutes, body temperature 13.7 °C, lowest body temperature ever recorded in a survivor; she works at the same hospital",
+   "url": "https://www.sciencealert.com/this-woman-survived-the-lowest-body-temperature-ever-recorded",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Hypothermia: the common saying 'You're not dead until you're warm and dead'",
+   "url": "https://en.wikipedia.org/wiki/Hypothermia",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "13.7",
+   "expect": 13.7,
+   "note": "body temperature on arrival (Lancet 2000, Wikipedia)"
+  },
+  {
+   "expr": "37",
+   "expect": 37,
+   "note": "normal body temperature about 37 °C"
+  },
+  {
+   "expr": "round(13.7 * 9 / 5 + 32, 1)",
+   "expect": 56.7,
+   "note": "13.7 °C = 56.7 °F (caption only)"
+  },
+  {
+   "expr": "1999",
+   "expect": 1999,
+   "note": "year of the accident (Wikipedia)"
+  },
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "trapped 80 minutes (Wikipedia, ScienceAlert)"
+  },
+  {
+   "expr": "(22*60+15) - (19*60+40)",
+   "expect": 155,
+   "note": "no heartbeat 19:40 to 22:15 = 155 min, so 'more than 2 hours'"
+  },
+  {
+   "expr": "155 > 120",
+   "expect": true,
+   "note": "more than two hours"
+  },
+  {
+   "expr": "9",
+   "expect": 9,
+   "note": "9 h of resuscitation and stabilisation (Lancet abstract)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-29T07:30:00+05:30",
+  "instagram_caption": "Her body hit 13.7°C. She lived 🥶\n\nIn 1999, doctor Anna Bågenholm fell head first through the ice of a frozen stream while skiing in Norway. She found an air pocket, but her heart stopped after about 40 minutes, and rescuers got her out after 80. At the hospital her body temperature was 13.7°C (56.7°F), with no heartbeat for more than two hours. Doctors spent nine hours warming her blood with a machine and stabilising her.\n\nShe made a good recovery and later worked at the hospital that saved her. Doctors say: you're not dead until you're warm and dead.\n\nSources: The Lancet (Gilbert et al., 2000); Wikipedia; ScienceAlert.\n\nWhat would you have guessed?\n\n#docstick #weirdfacts #humanbody #survival #bodyfacts",
+  "youtube_title": "Her Body Hit 13.7°C and She Survived",
+  "youtube_description": "In 1999, Anna Bågenholm fell through the ice of a frozen stream while skiing in Norway and was trapped for 80 minutes. Her body temperature fell to 13.7°C, with no heartbeat for more than two hours, yet after nine hours of rewarming and stabilisation she made a good recovery.\n\nEducational only, not medical advice.\n\nSources:\n• The Lancet, \"Resuscitation from accidental hypothermia of 13.7°C with circulatory arrest\" (fetched Dec 29, 2026)\n• Wikipedia, \"Anna Bågenholm\" (fetched Dec 29, 2026)\n• ScienceAlert, \"This woman survived the lowest body temperature ever recorded\" (fetched Dec 29, 2026)\n• Wikipedia, \"Hypothermia\" (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#HumanBody #WeirdFacts #Shorts"
+ }
+}
