@@ -1,0 +1,45 @@
+{
+ "id": "196_sex_after_65_myth",
+ "beats": [
+  {"say": "No sex after sixty five?", "cap": "NO SEX | *AFTER 65?*", "pause": 0.3,
+   "show": {"kind": "hook", "prop": {"name": "sign", "size": 1.35, "args": {"lines": ["NO SEX", "AFTER 65"]}, "states": {"0+1.5": "crossed"}}}},
+  {"say": "That's a myth.", "cap": "THAT'S A *MYTH.*"},
+  {"say": "A University of Michigan poll asked more than a thousand people,", "cap": "A UNIVERSITY OF MICHIGAN POLL | ASKED MORE THAN *1,000* PEOPLE,",
+   "show": {"kind": "number", "number": {"value": 1002}, "right": {"name": "microscope", "size": 0.8, "slot": "floor_right"}, "right_at": "0+0.8"}},
+  {"say": "aged sixty five to eighty.", "cap": "AGED *65 TO 80.*"},
+  {"say": "Forty percent were sexually active.", "cap": "*40%* WERE | SEXUALLY ACTIVE.",
+   "show": {"kind": "number", "ring": {"value": 40, "line1": "ACTIVE", "line2": "AGED 65 TO 80"}}},
+  {"say": "With a partner? Fifty four percent.", "cap": "WITH A PARTNER? | *54%.*"},
+  {"say": "About two thirds said they were still interested in sex.", "cap": "ABOUT *TWO THIRDS* SAID | THEY WERE STILL | *INTERESTED* IN SEX.",
+   "show": {"kind": "number", "ring": {"value": 65, "line1": "STILL", "line2": "INTERESTED"}, "right": {"name": "heart", "size": 0.6}, "right_at": "1+0.2"}},
+  {"say": "And nearly three in four were satisfied with their sex lives.", "cap": "AND NEARLY *3 IN 4* | WERE *SATISFIED* | WITH THEIR SEX LIVES."},
+  {"say": "Sex stops at sixty five? Not for forty percent of them.", "cap": "SEX STOPS AT 65? | NOT FOR *40%* OF THEM.",
+   "show": {"kind": "verdict", "pose": "shrug", "props": [{"name": "sign", "size": 1.35, "args": {"lines": ["NO SEX", "AFTER 65"]}}]}},
+  {"say": "So next time you visit your grandparents,", "cap": "SO NEXT TIME | YOU VISIT YOUR *GRANDPARENTS,*",
+   "show": {"kind": "exit", "prop": {"name": "yarn_ball", "size": 1.0, "states": {"0+1.2": "drop"}}, "leave_at": "1+0.6"}},
+  {"say": "knock first.", "cap": "*KNOCK FIRST.*"}
+ ],
+ "cover": {"big": ["SEX AFTER 65?", "*40% SAY YES*"]},
+ "sources": [
+  {"fact": "University of Michigan National Poll on Healthy Aging (AARP, Michigan Medicine), published May 2018: online nationally representative sample of 1,002 adults aged 65 to 80; 40% sexually active; 54% of those with a romantic partner; about two-thirds (65%) interested in sex; 73% satisfied with their sex life; 76% say sex is an important part of a romantic relationship at any age; 17% talked with a health provider about sexual health in the past two years", "url": "https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/lets-talk-about-sex", "fetched": "2026-12-29"},
+  {"fact": "IHPI press release 'Sex after 65': 40% of people aged 65 to 80 are sexually active, 54% of those with a partner; nearly two-thirds interested in sex; nearly three-quarters satisfied", "url": "https://ihpi.umich.edu/news-events/news/sex-after-65-poll-older-adults-finds-links-health-gender-differences-lack", "fetched": "2026-12-29"}
+ ],
+ "math": [
+  {"expr": "1002", "expect": 1002, "note": "NPHA sample size, adults 65 to 80"},
+  {"expr": "1002 > 1000", "expect": true, "note": "'more than a thousand people'"},
+  {"expr": "40", "expect": 40, "note": "NPHA: 40% sexually active"},
+  {"expr": "54", "expect": 54, "note": "NPHA: 54% of those with a romantic partner sexually active"},
+  {"expr": "65", "expect": 65, "note": "NPHA: 65% interested in sex (30% very + 35% somewhat)"},
+  {"expr": "30 + 35", "expect": 65, "note": "interest breakdown"},
+  {"expr": "round(65/100*3, 2)", "expect": 1.95, "note": "65% is about two thirds (1.95 of 3)"},
+  {"expr": "37 + 36", "expect": 73, "note": "NPHA: 73% satisfied (37% very + 36% somewhat)"},
+  {"expr": "round(73/100*4, 2)", "expect": 2.92, "note": "73% is nearly 3 in 4"}
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-29T23:30:00+05:30",
+  "instagram_caption": "No sex after 65? The numbers disagree 👵👴\n\nA University of Michigan poll of 1,002 people aged 65 to 80 found 40% were sexually active, rising to 54% of those with a partner. About two thirds said they were still interested in sex, and nearly three in four were satisfied with their sex lives.\n\nSo next time you visit your grandparents: knock first.\n\nSources: University of Michigan National Poll on Healthy Aging (2018), IHPI.\n\nWhy do you think people assume older adults stop?\n\n#docstick #sexed #mythbusting #relationships #sexeducation",
+  "youtube_title": "No Sex After 65? 40% Say Otherwise",
+  "youtube_description": "A University of Michigan National Poll on Healthy Aging surveyed 1,002 adults aged 65 to 80: 40% were sexually active (54% of those with a partner), about two thirds were still interested in sex, and nearly three in four were satisfied with their sex lives.\n\nEducational only, not medical advice.\n\nSources:\n• University of Michigan IHPI, \"Let's Talk About Sex\", National Poll on Healthy Aging (fetched Dec 29, 2026)\n• University of Michigan IHPI, \"Sex after 65: Poll of older adults finds links to health, gender differences, lack of communication with doctors\" (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Relationships #Shorts"
+ }
+}

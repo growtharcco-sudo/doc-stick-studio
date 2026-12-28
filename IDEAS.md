@@ -222,3 +222,4 @@ Everything else about the body
 - 194_bouncy_castle: DONE (film "castle", series ep 3, 2026-12-29 18:30 IST; 136 moved to 2027-02-20 18:30 IST). Reusable in films/castle.py: castle (bouncy, u = air), gremlin (stress), plug, tiger, hiss, loop diagram, artery pipes. Teases ep 4: why your body and your mind don't agree.
 
 - [x] (195) Coldest body ever survived: Anna Bågenholm 1999, 80 min under ice, 13.7°C, no heartbeat over 2 h, 9 h rewarming, worked at the same hospital (Lancet 2000), guess format (morning Dec 29)
+- [x] (196) No sex after 65? UMich NPHA 2018, 1,002 people 65 to 80: 40% active, 54% with a partner, 65% interested, 73% satisfied (evening Dec 29)
