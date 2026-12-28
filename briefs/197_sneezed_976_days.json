@@ -1,0 +1,233 @@
+{
+ "id": "197_sneezed_976_days",
+ "beats": [
+  {
+   "say": "What's the longest anyone has kept sneezing?",
+   "cap": "WHAT'S THE LONGEST ANYONE | HAS KEPT *SNEEZING?*",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.35,
+     "args": {
+      "lines": [
+       "LONGEST",
+       "SNEEZING FIT:",
+       "GUESS?"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Nine hundred and seventy six days.",
+   "cap": "*976 DAYS.*",
+   "pause": 0.2,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 976,
+     "suffix": " DAYS"
+    },
+    "right": {
+     "name": "tissue_box",
+     "size": 0.8,
+     "slot": "floor_right",
+     "states": {
+      "0": "sneeze"
+     }
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "More than two and a half years.",
+   "cap": "MORE THAN | *2 AND A HALF YEARS.*"
+  },
+  {
+   "say": "In January nineteen eighty one, a girl in the UK called Donna Griffiths started sneezing.",
+   "cap": "IN *JANUARY 1981,* A GIRL IN THE UK | CALLED *DONNA GRIFFITHS* | STARTED SNEEZING.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "JAN 1981",
+      "big": "13"
+     }
+    }
+   }
+  },
+  {
+   "say": "And did not stop.",
+   "cap": "AND DID *NOT STOP.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "tissue_box",
+     "size": 1.1,
+     "states": {
+      "0": "sneeze"
+     }
+    },
+    "stamp": {
+     "text": "NON STOP",
+     "at": "0+0.5",
+     "slot": "high"
+    },
+    "poses": {
+     "0+0.3": "shocked"
+    }
+   }
+  },
+  {
+   "say": "In the first year alone, she sneezed an estimated one million times.",
+   "cap": "IN THE *FIRST YEAR* ALONE, | SHE SNEEZED AN ESTIMATED | *1 MILLION* TIMES.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 1000000
+    },
+    "right": {
+     "name": "tissue_box",
+     "size": 0.7,
+     "slot": "floor_right",
+     "states": {
+      "0": "sneeze"
+     }
+    },
+    "right_at": "0+0.6"
+   }
+  },
+  {
+   "say": "On average, that's one every half a minute.",
+   "cap": "ON AVERAGE, THAT'S ONE | EVERY *HALF A MINUTE.*"
+  },
+  {
+   "say": "Her first sneeze free day was September the sixteenth, nineteen eighty three.",
+   "cap": "HER FIRST *SNEEZE FREE* DAY | WAS *SEPTEMBER 16, 1983.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "SEP 1983",
+      "big": "16"
+     }
+    },
+    "stamp": {
+     "text": "DAY 977",
+     "at": "1+0.2"
+    }
+   }
+  },
+  {
+   "say": "Day nine hundred and seventy seven.",
+   "cap": "DAY *977.*"
+  },
+  {
+   "say": "Guinness still lists it as the longest sneezing fit ever.",
+   "cap": "GUINNESS STILL LISTS IT | AS THE *LONGEST SNEEZING FIT.*",
+   "show": {
+    "kind": "verdict",
+    "verdict": "true",
+    "props": [
+     {
+      "name": "trophy",
+      "size": 0.9,
+      "args": {
+       "label": "976 DAYS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Somebody owes her about a million bless yous.",
+   "cap": "SOMEBODY OWES HER ABOUT | A MILLION *BLESS YOUS.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "tissue_box",
+     "size": 1.0
+    },
+    "leave_at": "0+1.6"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHE SNEEZED",
+   "*976 DAYS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Guinness World Records, Longest sneezing fit: Donna Griffiths (UK, b. 1969) started sneezing on 13 January 1981 and sneezed an estimated million times in the first 365 days; her first sneeze-free day was 16 September 1983, the 977th day; 976 days",
+   "url": "https://www.guinnessworldrecords.com/world-records/67595-longest-sneezing-fit",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Guinness World Records news (2023): the longest sneezing fit ever lasted 976 days, with millions of sneezes",
+   "url": "https://www.guinnessworldrecords.com/news/2023/8/longest-sneezing-fit-ever-lasted-over-two-years-with-millions-of-sneezes-756455",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "(365 - 13) + 365 + (31+28+31+30+31+30+31+31 + 16)",
+   "expect": 976,
+   "note": "13 Jan 1981 to 16 Sep 1983 = 976 days (Guinness)"
+  },
+  {
+   "expr": "976 + 1",
+   "expect": 977,
+   "note": "first sneeze-free day was the 977th day (Guinness)"
+  },
+  {
+   "expr": "976 / 365.25 > 2.5",
+   "expect": true,
+   "note": "more than two and a half years (2.67)"
+  },
+  {
+   "expr": "1000000",
+   "expect": 1000000,
+   "note": "Guinness: an estimated million sneezes in the first 365 days"
+  },
+  {
+   "expr": "round(365 * 24 * 3600 / 1000000, 1)",
+   "expect": 31.5,
+   "note": "a million in a year = one every 31.5 s on average, 'about every half a minute'"
+  },
+  {
+   "expr": "1981 - 1969",
+   "expect": 12,
+   "note": "born 1969, so about 11 or 12 in January 1981: 'a girl'"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-30T07:30:00+05:30",
+  "instagram_caption": "She sneezed for 976 days 🤧\n\nOn 13 January 1981, Donna Griffiths, a girl in the UK, started sneezing and did not stop. Guinness World Records estimates she sneezed about a million times in the first year alone, which averages out to one every half a minute. Her first sneeze free day was 16 September 1983: day 977.\n\nIt is still the longest sneezing fit on record. Somebody owes her about a million bless yous.\n\nSources: Guinness World Records.\n\nWhat would you have guessed?\n\n#docstick #weirdfacts #humanbody #worldrecord #bodyfacts",
+  "youtube_title": "She Sneezed for 976 Days Straight",
+  "youtube_description": "Donna Griffiths started sneezing on 13 January 1981 and had her first sneeze free day on 16 September 1983, 976 days later. Guinness World Records estimates about a million sneezes in the first year alone, and still lists it as the longest sneezing fit.\n\nEducational only, not medical advice.\n\nSources:\n• Guinness World Records, \"Longest sneezing fit\" (fetched Dec 29, 2026)\n• Guinness World Records, \"Longest sneezing fit ever lasted over two years with millions of sneezes\" (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdFacts #HumanBody #Shorts"
+ }
+}

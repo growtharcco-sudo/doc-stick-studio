@@ -223,3 +223,4 @@ Everything else about the body
 
 - [x] (195) Coldest body ever survived: Anna Bågenholm 1999, 80 min under ice, 13.7°C, no heartbeat over 2 h, 9 h rewarming, worked at the same hospital (Lancet 2000), guess format (morning Dec 29)
 - [x] (196) No sex after 65? UMich NPHA 2018, 1,002 people 65 to 80: 40% active, 54% with a partner, 65% interested, 73% satisfied (evening Dec 29)
+- [x] (197) Sneezed for 976 days: Donna Griffiths, 13 Jan 1981 to 16 Sep 1983, about a million sneezes in year 1 (Guinness), guess format (morning Dec 30)
