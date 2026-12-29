@@ -1,0 +1,187 @@
+{
+ "id": "202_queef_on_trial",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "That noise during sex? Everyone blames a fart. But today, it goes on trial. And it's innocent.",
+   "cap": "THAT *NOISE* | DURING SEX? | EVERYONE BLAMES | A *FART.* | BUT TODAY, | IT GOES *ON TRIAL.* | AND IT'S *INNOCENT.*",
+   "pause": 1.1
+  },
+  {
+   "say": "The accused is called a queef. And it's just air. Sex pushes air into the vagina, and it has to come out.",
+   "cap": "THE ACCUSED IS | CALLED A *QUEEF.* | AND IT'S *JUST AIR.* | SEX PUSHES AIR | INTO THE *VAGINA,* | AND IT HAS TO | *COME OUT.*",
+   "pause": 1.1
+  },
+  {
+   "say": "Exhibit A. The smell. There isn't any. A fart is gas from your gut. This never went near it.",
+   "cap": "*EXHIBIT A.* | THE SMELL. | THERE *ISN'T ANY.* | A *FART* IS GAS | FROM YOUR *GUT.* | THIS NEVER | WENT *NEAR* IT.",
+   "pause": 1.0
+  },
+  {
+   "say": "Exhibit B. It happens outside the bedroom too. During exercise. During yoga. Or just changing position.",
+   "cap": "*EXHIBIT B.* | IT HAPPENS *OUTSIDE* | THE BEDROOM TOO. | DURING *EXERCISE.* | DURING *YOGA.* | OR JUST | CHANGING *POSITION.*",
+   "pause": 1.0
+  },
+  {
+   "say": "And the witnesses? At one pelvic floor clinic, about seven in ten women said it happens to them.",
+   "cap": "AND THE | *WITNESSES?* | AT ONE PELVIC | FLOOR CLINIC, | ABOUT *SEVEN IN TEN* | WOMEN SAID | IT HAPPENS TO *THEM.*",
+   "pause": 1.1
+  },
+  {
+   "say": "You can't control it. It has nothing to do with bad hygiene. And it's nobody's fault.",
+   "cap": "YOU *CAN'T CONTROL* IT. | IT HAS *NOTHING* | TO DO WITH | BAD *HYGIENE.* | AND IT'S | *NOBODY'S FAULT.*",
+   "pause": 1.1
+  },
+  {
+   "say": "One exception. If it smells like poop, or stool comes out, or it hurts, see a doctor. It could be a fistula.",
+   "cap": "ONE *EXCEPTION.* | IF IT SMELLS | LIKE *POOP,* | OR *STOOL* COMES OUT, | OR IT *HURTS,* | SEE A *DOCTOR.* | IT COULD BE | A *FISTULA.*",
+   "pause": 1.2
+  },
+  {
+   "say": "The verdict? Not guilty. So next time it happens, there's only one thing to do. Laugh, and carry on.",
+   "cap": "THE VERDICT? | *NOT GUILTY.* | SO NEXT TIME | IT HAPPENS, | THERE'S ONLY | ONE THING TO DO. | *LAUGH,* | AND *CARRY ON.*",
+   "pause": 2.8
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "THAT NOISE IS",
+   "*NOT A FART*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic, Vaginal Gas, updated June 2026: trapped air, usually harmless, caused by sex, exercise or weak pelvic floor muscles; it does not smell and cannot be controlled; rarely a sign of a fistula",
+   "url": "https://my.clevelandclinic.org/health/symptoms/24185-vaginal-gas",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Miranne and others, Obstetrics and Gynecology, 2015: 76 of 110 women at a pelvic floor disorder clinic (69 percent) had vaginal wind, mostly during intercourse",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26241266/",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "International Urogynecology study in PMC: vaginal noise happens especially during posture changes and intercourse",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2706384",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "HuffPost UK with an OB-GYN: common during sex or physical activities like yoga, and odourless",
+   "url": "https://huffingtonpost.co.uk/entry/queef-during-sex_uk_5d039149e4b0985c419bf4df",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Mayo Clinic, rectovaginal fistula: the most common symptom is passing gas or stool from the vagina",
+   "url": "https://mayoclinic.org/diseases-conditions/rectovaginal-fistula/symptoms-causes/syc-20377108?p=1",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(76/110*100)",
+   "expect": 69,
+   "note": "percent of women in the clinic study"
+  },
+  {
+   "expr": "59+51",
+   "expect": 110,
+   "note": "women in the clinic study"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-24T18:30:00+05:30",
+  "instagram_caption": "The People vs. That Noise. ⚖️💨\n\nA queef is trapped air coming out of the vagina. Unlike a fart, it doesn't come from your gut, so it doesn't smell. It's usually harmless, you can't control it, and it isn't a hygiene problem.\n\nIt can happen during sex, exercise, yoga or just moving around. In one study at a clinic for pelvic floor problems, 69% of 110 women had it. In the general population the number is likely lower.\n\nIt's more likely after childbirth or with weaker pelvic floor muscles. If it bothers you, a doctor or pelvic floor physio can help.\n\nSee a doctor if it smells like poop, if stool, urine or pus comes out, or if it hurts. Rarely, that can mean a fistula, a small tunnel that shouldn't be there, and it can be treated.\n\nOne safety note: never blow air into a vagina on purpose. It can be dangerous, especially in pregnancy.\n\nSources: Cleveland Clinic; Miranne et al. 2015; PMC2706384; HuffPost UK; Mayo Clinic.\n\nBe honest: would you laugh, or pretend it didn't happen?\n\n#docstick #sexeducation #womenshealth #pelvicfloor #couples",
+  "youtube_title": "That Noise During Sex Is NOT a Fart",
+  "youtube_description": "A queef goes on trial, and it is innocent. It is trapped air, it does not smell, and it is usually harmless. The seven in ten figure comes from 110 women at a clinic for pelvic floor problems, so it is likely lower in the general population. See a doctor if it smells like poop, if stool comes out, or if it hurts.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, Vaginal Gas (fetched Dec 29, 2026)\n• Miranne et al., Obstetrics and Gynecology, 2015 (fetched Dec 29, 2026)\n• Vaginal noise study, PMC2706384 (fetched Dec 29, 2026)\n• HuffPost UK, with an OB-GYN (fetched Dec 29, 2026)\n• Mayo Clinic, rectovaginal fistula (fetched Dec 29, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ },
+ "film": "trial"
+}
