@@ -1,0 +1,249 @@
+{
+ "id": "206_pill_fertility_myth",
+ "beats": [
+  {
+   "say": "The pill ruins your fertility?",
+   "cap": "THE PILL *RUINS* | YOUR FERTILITY?",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.4,
+     "args": {
+      "lines": [
+       "THE PILL",
+       "RUINS YOUR",
+       "FERTILITY"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*"
+  },
+  {
+   "say": "A twenty eighteen review pooled twenty two studies of nearly fifteen thousand women.",
+   "cap": "A *2018 REVIEW* POOLED | *22 STUDIES* OF NEARLY | *15,000 WOMEN.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 14884,
+     "suffix": " WOMEN"
+    },
+    "right": {
+     "name": "book",
+     "size": 1.1,
+     "args": {
+      "title": "22 STUDIES"
+     }
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "All stopped birth control because they wanted a baby.",
+   "cap": "ALL STOPPED BIRTH CONTROL | BECAUSE THEY *WANTED A BABY.*"
+  },
+  {
+   "say": "Within a year, eighty three percent were pregnant.",
+   "cap": "WITHIN A YEAR, | *83%* WERE PREGNANT.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 83,
+     "suffix": "%",
+     "line1": "PREGNANT",
+     "line2": "IN A YEAR"
+    },
+    "right": {
+     "name": "preg_test",
+     "size": 0.8
+    },
+    "right_at": "0+1.0"
+   }
+  },
+  {
+   "say": "For women coming off the pill, about eighty seven percent.",
+   "cap": "FOR WOMEN COMING OFF | THE PILL, ABOUT *87%.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 87,
+     "suffix": "%",
+     "line1": "AFTER",
+     "line2": "THE PILL"
+    },
+    "right": {
+     "name": "pill_pack",
+     "size": 0.8
+    },
+    "right_at": "0+1.0"
+   }
+  },
+  {
+   "say": "For comparison, the N H S says more than eight in ten couples conceive within a year.",
+   "cap": "FOR COMPARISON, THE NHS SAYS | MORE THAN *8 IN 10* COUPLES | CONCEIVE WITHIN A YEAR.",
+   "show": {
+    "kind": "pair",
+    "left": {
+     "name": "pill_pack",
+     "size": 1.2
+    },
+    "right": {
+     "name": "baby_boy",
+     "size": 1.2
+    },
+    "right_at": "0+1.6",
+    "stamps": [
+     {
+      "text": "SAME BALLPARK",
+      "slot": "high",
+      "at": "0+2.6"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And how long they'd used it made no real difference.",
+   "cap": "AND HOW LONG THEY'D USED IT | MADE *NO REAL DIFFERENCE.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "YEARS",
+      "big": "?"
+     }
+    },
+    "stamp": {
+     "text": "NO EFFECT",
+     "at": "0+1.4"
+    }
+   }
+  },
+  {
+   "say": "Worried about your fertility? Talk to a doctor.",
+   "cap": "WORRIED ABOUT YOUR FERTILITY? | *TALK TO A DOCTOR.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.1
+    }
+   }
+  },
+  {
+   "say": "The pill ruins your fertility? No.",
+   "cap": "THE PILL RUINS | YOUR FERTILITY? *NO.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "THE PILL",
+        "RUINS YOUR",
+        "FERTILITY"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's birth control. Not birth cancel.",
+   "cap": "IT'S BIRTH *CONTROL.* | NOT BIRTH *CANCEL.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "pill_pack",
+     "size": 1.0,
+     "slot": "right"
+    },
+    "leave_at": "0+1.6"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "PILL = INFERTILE?",
+   "*83% PREGNANT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Girum and Wasie, Contraception and Reproductive Medicine 2018;3:9 (systematic review and meta-analysis): 22 prospective studies, 14,884 women who stopped contraception to become pregnant; pooled 12-month pregnancy rate 83.1% (95% CI 78.2 to 88%); oral contraceptive users (5 studies, 11,636 women) 87.04%; contraceptive use regardless of its duration and type does not have a negative effect on the ability of women to conceive; duration of oral contraceptive use did not significantly affect return of fertility. The 2023 correction changed only grammar in the abstract introduction",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6055351/",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "Fertility and Sterility 2009;91(3):659-63, 'Return to fertility following discontinuation of oral contraceptives' (review, 1960 to 2007): 12-month conception rates in former oral contraceptive users ranged from 72% to 94%, comparable to other methods (condoms 91%); return of fertility comparable to other contraceptive methods",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19268187/",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "NHS, Infertility: more than 8 out of 10 couples, where the woman is under 40, will conceive naturally within a year if they have regular unprotected sex",
+   "url": "https://www.nhs.uk/conditions/infertility/",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2018",
+   "expect": 2018,
+   "note": "Girum and Wasie 2018"
+  },
+  {
+   "expr": "22",
+   "expect": 22,
+   "note": "22 studies (Girum and Wasie 2018)"
+  },
+  {
+   "expr": "14884",
+   "expect": 14884,
+   "note": "14,884 women (Girum and Wasie 2018)"
+  },
+  {
+   "expr": "round(14884, -3)",
+   "expect": 15000,
+   "note": "'nearly 15,000'"
+  },
+  {
+   "expr": "round(83.1)",
+   "expect": 83,
+   "note": "pooled 12-month pregnancy rate 83.1% (Girum and Wasie 2018)"
+  },
+  {
+   "expr": "round(87.04)",
+   "expect": 87,
+   "note": "oral contraceptive users 87.04%, an average of 5 studies: 'about 87%'"
+  },
+  {
+   "expr": "8 / 10 * 100",
+   "expect": 80.0,
+   "note": "NHS: more than 8 in 10 couples conceive within a year (woman under 40)"
+  },
+  {
+   "expr": "83.1 > 80 and 87.04 > 80",
+   "expect": true,
+   "note": "both review figures sit with the NHS 'more than 8 in 10': same ballpark"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-01T23:30:00+05:30",
+  "instagram_caption": "The pill ruins your fertility? Nope 💊\n\nA 2018 review pooled 22 studies of nearly 15,000 women who stopped birth control because they wanted a baby. Within a year, 83% were pregnant, and for women coming off the pill it was about 87%. The NHS says more than 8 in 10 couples conceive within a year, so that's the same ballpark, and how long they'd used the pill made no real difference.\n\nWorried about your fertility? Talk to a doctor. It's birth control, not birth cancel.\n\nSources: Girum and Wasie, Contraception and Reproductive Medicine 2018; Fertility and Sterility 2009; NHS.\n\nWhat's the wildest birth control myth you've heard?\n\n#docstick #birthcontrol #mythbusting #fertility #sexeducation",
+  "youtube_title": "Does the Pill Ruin Your Fertility? 83% Pregnant Within a Year",
+  "youtube_description": "A 2018 review of 22 studies and nearly 15,000 women who stopped contraception to get pregnant found 83% were pregnant within a year, and about 87% of those coming off the pill. The NHS says more than 8 in 10 couples conceive within a year, and how long the pill was used made no real difference. Worried about your fertility? Talk to a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Girum and Wasie, \"Return of fertility after discontinuation of contraception: a systematic review and meta-analysis\", Contraception and Reproductive Medicine (fetched Dec 31, 2026)\n• Fertility and Sterility, \"Return to fertility following discontinuation of oral contraceptives\" (fetched Dec 31, 2026)\n• NHS, \"Infertility\" (fetched Dec 31, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BirthControl #SexEducation #Shorts"
+ }
+}

@@ -1,0 +1,668 @@
+{
+ "id": "206_pill_fertility_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "The pill ruins your fertility?",
+   "cap": "THE PILL *RUINS* | YOUR FERTILITY?",
+   "pause": 0.3
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A twenty eighteen review pooled twenty two studies of nearly fifteen thousand women.",
+   "cap": "A *2018 REVIEW* POOLED | *22 STUDIES* OF NEARLY | *15,000 WOMEN.*",
+   "pause": 0.2
+  },
+  {
+   "say": "All stopped birth control because they wanted a baby.",
+   "cap": "ALL STOPPED BIRTH CONTROL | BECAUSE THEY *WANTED A BABY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Within a year, eighty three percent were pregnant.",
+   "cap": "WITHIN A YEAR, | *83%* WERE PREGNANT.",
+   "pause": 0.45
+  },
+  {
+   "say": "For women coming off the pill, about eighty seven percent.",
+   "cap": "FOR WOMEN COMING OFF | THE PILL, ABOUT *87%.*",
+   "pause": 0.45
+  },
+  {
+   "say": "For comparison, the N H S says more than eight in ten couples conceive within a year.",
+   "cap": "FOR COMPARISON, THE NHS SAYS | MORE THAN *8 IN 10* COUPLES | CONCEIVE WITHIN A YEAR.",
+   "pause": 0.45
+  },
+  {
+   "say": "And how long they'd used it made no real difference.",
+   "cap": "AND HOW LONG THEY'D USED IT | MADE *NO REAL DIFFERENCE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Worried about your fertility? Talk to a doctor.",
+   "cap": "WORRIED ABOUT YOUR FERTILITY? | *TALK TO A DOCTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The pill ruins your fertility? No.",
+   "cap": "THE PILL RUINS | YOUR FERTILITY? *NO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's birth control. Not birth cancel.",
+   "cap": "IT'S BIRTH *CONTROL.* | NOT BIRTH *CANCEL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "THE PILL",
+       "RUINS YOUR",
+       "FERTILITY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 14884,
+      "suffix": " WOMEN"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 860,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_right",
+     "at": [
+      2,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "22 STUDIES"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 83,
+      "suffix": "%",
+      "line1": "PREGNANT",
+      "line2": "IN A YEAR"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "preg_test",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      4,
+      1.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 87,
+      "suffix": "%",
+      "line1": "AFTER",
+      "line2": "THE PILL"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "pill_pack",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      5,
+      1.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pill_pack",
+     "x": 520,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_left",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "baby_boy",
+     "x": 860,
+     "y": 1300,
+     "s": 1.2,
+     "slot": "low_right",
+     "at": [
+      6,
+      1.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "SAME BALLPARK",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 60,
+     "at": [
+      6,
+      2.6
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "YEARS",
+      "big": "?"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NO EFFECT",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      7,
+      1.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "THE PILL",
+       "RUINS YOUR",
+       "FERTILITY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "pill_pack",
+     "x": 840,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PILL = INFERTILE?",
+   "*83% PREGNANT*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Girum and Wasie, Contraception and Reproductive Medicine 2018;3:9 (systematic review and meta-analysis): 22 prospective studies, 14,884 women who stopped contraception to become pregnant; pooled 12-month pregnancy rate 83.1% (95% CI 78.2 to 88%); oral contraceptive users (5 studies, 11,636 women) 87.04%; contraceptive use regardless of its duration and type does not have a negative effect on the ability of women to conceive; duration of oral contraceptive use did not significantly affect return of fertility. The 2023 correction changed only grammar in the abstract introduction",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6055351/",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "Fertility and Sterility 2009;91(3):659-63, 'Return to fertility following discontinuation of oral contraceptives' (review, 1960 to 2007): 12-month conception rates in former oral contraceptive users ranged from 72% to 94%, comparable to other methods (condoms 91%); return of fertility comparable to other contraceptive methods",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19268187/",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "NHS, Infertility: more than 8 out of 10 couples, where the woman is under 40, will conceive naturally within a year if they have regular unprotected sex",
+   "url": "https://www.nhs.uk/conditions/infertility/",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2018",
+   "expect": 2018,
+   "note": "Girum and Wasie 2018"
+  },
+  {
+   "expr": "22",
+   "expect": 22,
+   "note": "22 studies (Girum and Wasie 2018)"
+  },
+  {
+   "expr": "14884",
+   "expect": 14884,
+   "note": "14,884 women (Girum and Wasie 2018)"
+  },
+  {
+   "expr": "round(14884, -3)",
+   "expect": 15000,
+   "note": "'nearly 15,000'"
+  },
+  {
+   "expr": "round(83.1)",
+   "expect": 83,
+   "note": "pooled 12-month pregnancy rate 83.1% (Girum and Wasie 2018)"
+  },
+  {
+   "expr": "round(87.04)",
+   "expect": 87,
+   "note": "oral contraceptive users 87.04%, an average of 5 studies: 'about 87%'"
+  },
+  {
+   "expr": "8 / 10 * 100",
+   "expect": 80.0,
+   "note": "NHS: more than 8 in 10 couples conceive within a year (woman under 40)"
+  },
+  {
+   "expr": "83.1 > 80 and 87.04 > 80",
+   "expect": true,
+   "note": "both review figures sit with the NHS 'more than 8 in 10': same ballpark"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-01T23:30:00+05:30",
+  "instagram_caption": "The pill ruins your fertility? Nope 💊\n\nA 2018 review pooled 22 studies of nearly 15,000 women who stopped birth control because they wanted a baby. Within a year, 83% were pregnant, and for women coming off the pill it was about 87%. The NHS says more than 8 in 10 couples conceive within a year, so that's the same ballpark, and how long they'd used the pill made no real difference.\n\nWorried about your fertility? Talk to a doctor. It's birth control, not birth cancel.\n\nSources: Girum and Wasie, Contraception and Reproductive Medicine 2018; Fertility and Sterility 2009; NHS.\n\nWhat's the wildest birth control myth you've heard?\n\n#docstick #birthcontrol #mythbusting #fertility #sexeducation",
+  "youtube_title": "Does the Pill Ruin Your Fertility? 83% Pregnant Within a Year",
+  "youtube_description": "A 2018 review of 22 studies and nearly 15,000 women who stopped contraception to get pregnant found 83% were pregnant within a year, and about 87% of those coming off the pill. The NHS says more than 8 in 10 couples conceive within a year, and how long the pill was used made no real difference. Worried about your fertility? Talk to a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Girum and Wasie, \"Return of fertility after discontinuation of contraception: a systematic review and meta-analysis\", Contraception and Reproductive Medicine (fetched Dec 31, 2026)\n• Fertility and Sterility, \"Return to fertility following discontinuation of oral contraceptives\" (fetched Dec 31, 2026)\n• NHS, \"Infertility\" (fetched Dec 31, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#BirthControl #SexEducation #Shorts"
+ }
+}
