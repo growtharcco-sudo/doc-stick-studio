@@ -1,0 +1,672 @@
+{
+ "id": "205_struck_seven_times",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "How many times can one man get struck by lightning?",
+   "cap": "HOW MANY TIMES CAN ONE MAN | GET *STRUCK BY LIGHTNING?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6
+  },
+  {
+   "say": "Seven.",
+   "cap": "*SEVEN.*",
+   "pause": 0.4
+  },
+  {
+   "say": "And he survived every single one.",
+   "cap": "AND HE *SURVIVED* | EVERY SINGLE ONE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Roy Sullivan was a park ranger in Virginia.",
+   "cap": "*ROY SULLIVAN* WAS A | PARK RANGER IN *VIRGINIA.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Between nineteen forty two and nineteen seventy seven, lightning hit him seven times.",
+   "cap": "BETWEEN *1942* AND *1977,* | LIGHTNING HIT HIM | *SEVEN TIMES.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It burned off his eyebrows.",
+   "cap": "IT BURNED OFF | HIS *EYEBROWS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "It set his hair on fire. More than once.",
+   "cap": "IT SET HIS *HAIR ON FIRE.* | MORE THAN ONCE.",
+   "pause": 0.45
+  },
+  {
+   "say": "The first one took off a big toenail.",
+   "cap": "THE FIRST ONE TOOK OFF | A *BIG TOENAIL.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Guinness lists it as the most lightning strikes survived.",
+   "cap": "GUINNESS LISTS IT AS THE | *MOST LIGHTNING STRIKES* | SURVIVED.",
+   "pause": 0.45
+  },
+  {
+   "say": "Lightning can kill, but the C D C says almost ninety percent of people struck survive.",
+   "cap": "LIGHTNING *CAN KILL,* | BUT THE CDC SAYS ALMOST | *90%* OF PEOPLE STRUCK SURVIVE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Lightning never strikes twice? Tell that to Roy.",
+   "cap": "LIGHTNING NEVER STRIKES TWICE? | *TELL THAT TO ROY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "STRUCK BY",
+       "LIGHTNING:",
+       "HOW MANY TIMES?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "storm_cloud",
+     "x": 860,
+     "y": 830,
+     "s": 0.8,
+     "slot": "high_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 7,
+      "suffix": " TIMES"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "storm_cloud",
+     "x": 860,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_right",
+     "at": [
+      2,
+      0.5
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ranger_hat",
+     "x": 640,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ],
+     [
+      5,
+      0.4,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "storm_cloud",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "1942 TO 1977",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      5,
+      1.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ranger_hat",
+     "x": 820,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_right",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       7,
+       0.0,
+       "smoke"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "AGAIN",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      7,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "STRIKE",
+      "big": "1"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "trophy",
+     "x": 640,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "label": "7 STRIKES"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      9,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 90,
+      "suffix": "%",
+      "line1": "SURVIVE",
+      "line2": "A STRIKE"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ],
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "storm_cloud",
+     "x": 840,
+     "y": 1010,
+     "s": 0.9,
+     "slot": "right",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": [
+      11,
+      1.8
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "STRUCK BY",
+   "*LIGHTNING 7X*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Guinness World Records, 'Most lightning strikes survived': 7, Roy C. Sullivan, United States (Virginia), the human lightning conductor of Virginia; strikes in 1942, 1969, July 1970, 16 April 1972, 7 August 1973, 5 June 1976 and 25 June 1977",
+   "url": "https://www.guinnessworldrecords.com/world-records/most-lightning-strikes-survived",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "Guinness World Records news (2023): Sullivan was a park ranger at Shenandoah National Park; 1942 strike scorched his right leg and he lost his big toenail; 1969 strike burned his eyebrows; 1972 and 1973 strikes set his hair on fire",
+   "url": "https://www.guinnessworldrecords.com/news/2023/1/incredible-story-of-man-who-survived-being-struck-by-lightning-seven-times-733932",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "CDC, Lightning Strike Victim Data and Lightning and Your Safety: almost 90% of all lightning strike victims survive; about 10% of people struck by lightning die, most commonly from cardiac arrest",
+   "url": "https://www.cdc.gov/lightning/data-research/index.html",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1942 < 1969 < 1970 < 1972 < 1973 < 1976 < 1977",
+   "expect": true,
+   "note": "Guinness lists seven strike dates: 1942, 1969, 1970, 1972, 1973, 1976, 1977"
+  },
+  {
+   "expr": "7",
+   "expect": 7,
+   "note": "Guinness: most lightning strikes survived = 7"
+  },
+  {
+   "expr": "1977 - 1942",
+   "expect": 35,
+   "note": "strikes spread over 35 years, 1942 to 1977 (Guinness)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "first strike (1942): lost a big toenail (Guinness news)"
+  },
+  {
+   "expr": "90",
+   "expect": 90,
+   "note": "CDC: almost 90% of lightning strike victims survive"
+  },
+  {
+   "expr": "100 - 10",
+   "expect": 90,
+   "note": "CDC FAQ: about 10% of people struck die"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2027-01-01T07:30:00+05:30",
+  "instagram_caption": "One man was struck by lightning 7 times ⚡\n\nRoy Sullivan, a park ranger in Virginia, was hit by lightning seven times between 1942 and 1977, and survived every one. The strikes burned off his eyebrows, set his hair on fire more than once, and the first one took off a big toenail. Guinness lists it as the most lightning strikes survived. The CDC says almost 90% of people struck by lightning survive, but lightning can still kill.\n\nLightning never strikes twice? Tell that to Roy.\n\nSources: Guinness World Records; CDC.\n\nWhat would you have guessed?\n\n#docstick #weirdfacts #humanbody #worldrecord #lightning",
+  "youtube_title": "The Man Struck by Lightning 7 Times",
+  "youtube_description": "Park ranger Roy Sullivan was struck by lightning seven times between 1942 and 1977 and survived them all, which Guinness World Records lists as the most lightning strikes survived. The CDC says almost 90% of people struck by lightning survive, but about 1 in 10 die, so lightning is no joke.\n\nEducational only, not medical advice.\n\nSources:\n• Guinness World Records, \"Most lightning strikes survived\" (fetched Dec 31, 2026)\n• Guinness World Records, \"Incredible story of man who survived being struck by lightning SEVEN times\" (fetched Dec 31, 2026)\n• CDC, \"Lightning Strike Victim Data\" (fetched Dec 31, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdFacts #HumanBody #Shorts"
+ }
+}

@@ -231,3 +231,4 @@ Everything else about the body
 - 202_queef_on_trial: DONE (film "trial", sex ed, idea slot 2027-02-24 18:30 IST, nothing moved). Reusable in films/trial.py: air (cloud person, cuffs, stink), court, bench (Doc Stick as judge with gavel and lip sync), exhibit.
 - [x] (203) Iron bar through his head: Phineas Gage 1848, 1.1 m / 6 kg tamping iron, talking almost right away, lived until May 1860 (almost 12 years); skull and iron at Harvard (Countway, Gazette, NPR), guess format (morning Dec 31)
 - [x] (204) Morning sickness only in the morning? Lacroix 2000, 160 women: 1.8% morning only, 80% all day; half eased by week 14, 90% by 22 (AAFP, Cleveland Clinic) (evening Dec 31)
+- [x] (205) Struck by lightning 7 times: Roy Sullivan, Virginia park ranger, 1942 to 1977 (Guinness, most strikes survived); CDC almost 90% survive, guess format (morning Jan 1)
