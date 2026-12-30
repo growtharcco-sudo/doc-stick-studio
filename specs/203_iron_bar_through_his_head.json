@@ -1,0 +1,746 @@
+{
+ "id": "203_iron_bar_through_his_head",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "An iron bar went through his head. How long did he live?",
+   "cap": "AN *IRON BAR* WENT THROUGH | HIS HEAD. | HOW LONG DID HE *LIVE?*",
+   "pause": 0.2
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6
+  },
+  {
+   "say": "Almost twelve years.",
+   "cap": "ALMOST *12 YEARS.*",
+   "pause": 0.6
+  },
+  {
+   "say": "September eighteen forty eight. Phineas Gage, twenty five, was blasting rock for a railroad.",
+   "cap": "*SEPTEMBER 1848.* | PHINEAS GAGE, 25, | WAS BLASTING ROCK | FOR A *RAILROAD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The blast shot his iron rod out of the hole.",
+   "cap": "THE BLAST SHOT HIS | *IRON ROD* OUT OF THE HOLE.",
+   "pause": 0.2
+  },
+  {
+   "say": "Over a metre long. About six kilos.",
+   "cap": "OVER A *METRE* LONG. | ABOUT *6 KILOS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It went in through his left cheek, behind his eye, and out the top of his head.",
+   "cap": "IT WENT IN THROUGH HIS | *LEFT CHEEK,* BEHIND HIS EYE, | AND OUT THE *TOP OF HIS HEAD.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Almost right away, he was awake and talking.",
+   "cap": "ALMOST RIGHT AWAY, | HE WAS *AWAKE* AND *TALKING.*",
+   "pause": 0.2
+  },
+  {
+   "say": "He even insisted on walking to the cart.",
+   "cap": "HE EVEN INSISTED ON | *WALKING* TO THE CART.",
+   "pause": 0.45
+  },
+  {
+   "say": "Friends said his personality changed, at least for a few years.",
+   "cap": "FRIENDS SAID HIS | *PERSONALITY CHANGED,* | AT LEAST FOR A FEW YEARS.",
+   "pause": 0.45
+  },
+  {
+   "say": "He lived until May eighteen sixty.",
+   "cap": "HE LIVED UNTIL | *MAY 1860.*",
+   "pause": 0.45
+  },
+  {
+   "say": "His skull and the iron bar are still on show at Harvard.",
+   "cap": "HIS SKULL AND THE IRON BAR | ARE STILL *ON SHOW* AT HARVARD.",
+   "pause": 0.45
+  },
+  {
+   "say": "Worst day at work ever. Still not his last.",
+   "cap": "WORST DAY AT WORK *EVER.* | STILL *NOT HIS LAST.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "IRON BAR",
+       "IN HIS HEAD.",
+       "HOW LONG?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 12,
+      "suffix": " YEARS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "tamping_iron",
+     "x": 820,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_right",
+     "at": [
+      2,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "SEP 1848",
+      "big": "13"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ],
+     [
+      4,
+      0.4,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "tamping_iron",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       4,
+       0.0,
+       "drop"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "1.1 M  /  6 KG",
+     "sub": null,
+     "x": 660,
+     "y": 1010,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      5,
+      0.3
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 660,
+     "y": 1010,
+     "s": 1.7,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "IN AND OUT",
+     "sub": null,
+     "x": 680,
+     "y": 1300,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      6,
+      2.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ],
+     [
+      7,
+      0.3,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "AWAKE",
+       "AND TALKING"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "REALLY",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      7,
+      0.8
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "brain",
+     "x": 520,
+     "y": 1300,
+     "s": 1.3,
+     "slot": "low_left",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "qmark",
+     "x": 860,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_right",
+     "at": [
+      9,
+      1.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "MAY 1860",
+      "big": "21"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "tamping_iron",
+     "x": 640,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      11,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ],
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "tamping_iron",
+     "x": 820,
+     "y": 1560,
+     "s": 0.7,
+     "slot": "floor_right",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": [
+      12,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "BAR IN HIS HEAD",
+   "*HE LIVED*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Harvard Countway Library: on 13 September 1848 an explosion blew a 13 lb tamping iron through Phineas Gage's head, landing many yards away; almost immediately after the accident he was conscious and able to talk, and insisted on walking to the cart; friends said he was 'no longer Gage'; he died on 21 May 1860; the skull and iron are on display in the Warren Museum Exhibition Gallery at the Countway Library of Medicine",
+   "url": "https://asklib.hms.harvard.edu/faq/153359",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "Harvard Gazette (2015): a three-foot, 7-inch, 13-pound iron bar; Gage died 12 years after the accident; skull and iron have remained at Harvard's Warren Anatomical Museum",
+   "url": "https://news.harvard.edu/gazette/story/2015/10/lessons-of-the-brain-the-phineas-gage-story",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "NPR (2017): Gage was a 25-year-old railroad worker in 1848; the explosion drove the tamping iron up and out of the hole, through his left cheek, behind his eye socket, and out of the top of his head; he lived a dozen years; historian Malcolm Macmillan says the personality change did not last much longer than about two to three years; he died on May 21, 1860",
+   "url": "https://www.npr.org/sections/health-shots/2017/05/21/528966102/why-brain-scientists-are-still-obsessed-with-the-curious-case-of-phineas-gage",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "109 + 365*11 + 2 + 142",
+   "expect": 4268,
+   "note": "13 Sep 1848 to 21 May 1860: 109 days left in 1848 (leap year), 1849 to 1859 (2 leap days), 142 days into 1860 = 4268 days (matches datetime)"
+  },
+  {
+   "expr": "round(4268 / 365.25, 1)",
+   "expect": 11.7,
+   "note": "4268 days = 11.7 years: 'almost 12' (Gazette: 12 years, NPR: a dozen)"
+  },
+  {
+   "expr": "12",
+   "expect": 12,
+   "note": "Harvard Gazette: died 12 years after the accident"
+  },
+  {
+   "expr": "1848",
+   "expect": 1848,
+   "note": "accident, 13 September 1848 (Countway)"
+  },
+  {
+   "expr": "25",
+   "expect": 25,
+   "note": "NPR: a 25-year-old railroad worker"
+  },
+  {
+   "expr": "round((3*12 + 7) * 0.0254, 2)",
+   "expect": 1.09,
+   "note": "3 ft 7 in = 1.09 m: 'over a metre', shown 1.1 M (Harvard Gazette)"
+  },
+  {
+   "expr": "round(13 * 0.4536, 1)",
+   "expect": 5.9,
+   "note": "13 lb = 5.9 kg (13.5 lb = 6.1 kg): 'about 6 kilos'"
+  },
+  {
+   "expr": "1860",
+   "expect": 1860,
+   "note": "died 21 May 1860 (Countway, NPR)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2026-12-31T07:30:00+05:30",
+  "instagram_caption": "An iron bar went through his head. He lived almost 12 more years 😳\n\nIn September 1848, railroad worker Phineas Gage, 25, was blasting rock when the explosion shot his iron rod, over a metre long and about 6 kg, in through his left cheek, behind his eye and out the top of his head. Almost right away he was awake and talking, and he insisted on walking to the cart. Friends said his personality changed, at least for a few years, and he lived until May 1860.\n\nHis skull and the iron bar are still on show at Harvard. Worst day at work ever, still not his last.\n\nSources: Harvard Countway Library; Harvard Gazette; NPR.\n\nWhat would you have guessed?\n\n#docstick #weirdfacts #humanbody #brain #medicalhistory",
+  "youtube_title": "An Iron Bar Went Through His Head and He Lived",
+  "youtube_description": "In 1848, railroad worker Phineas Gage survived a blast that shot a metre long iron rod through his left cheek and out the top of his head. He was talking almost right away, his friends said his personality changed for a few years, and he lived until May 1860. His skull and the iron are still at Harvard.\n\nEducational only, not medical advice.\n\nSources:\n• Harvard Countway Library, \"Phineas Gage\" (fetched Dec 31, 2026)\n• Harvard Gazette, \"Lessons of the brain: The Phineas Gage story\" (fetched Dec 31, 2026)\n• NPR, \"Why Brain Scientists Are Still Obsessed With The Curious Case Of Phineas Gage\" (fetched Dec 31, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WeirdFacts #HumanBody #Shorts"
+ }
+}

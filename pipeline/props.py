@@ -1957,3 +1957,70 @@ def yarn_ball(c, st):
             c.save(); c.translate(0, -90); c.rotate(ang)
             rrect(c, -5, -95, 10, 120, 5); fillstroke(c, (0.85, 0.65, 0.40), INK, 4)
             c.arc(0, -95, 9, 0, 2 * math.pi); fillstroke(c, (0.85, 0.65, 0.40), INK, 4); c.restore()
+
+
+@prop("tamping_iron", (-260, -60, 260, 0), "ground",
+      "long dark iron rod (a 1840s railroad tamping iron) lying on the floor: thick blunt end on the right, tapering "
+      "to a point on the left, a small shine line. state 'drop' = it falls in from above and bounces once (clang lines)")
+def tamping_iron(c, st):
+    IRON, LIRON = (0.36, 0.38, 0.42), (0.62, 0.64, 0.68)
+    dy = 0
+    if st.state == "drop":
+        k = st.since
+        if k < 0.35: dy = -260 * (1 - k / 0.35) ** 2
+        elif k < 0.6: dy = -30 * math.sin((k - 0.35) / 0.25 * math.pi)
+    c.save(); c.translate(0, dy)
+    c.move_to(-255, -22); c.line_to(-180, -34); c.line_to(235, -40); c.curve_to(250, -40, 255, -36, 255, -22)
+    c.curve_to(255, -8, 250, -4, 235, -4); c.line_to(-180, -10); c.close_path()
+    fillstroke(c, IRON, INK, 6)
+    c.move_to(-150, -26); c.line_to(200, -32); stroke(c, LIRON, 4)
+    c.restore()
+    if st.state == "drop" and 0.3 < st.since < 1.0:
+        a = 1 - (st.since - 0.3) / 0.7
+        for sx in (-1, 1):
+            for i in range(3):
+                c.move_to(sx * (270 + i * 4), -20 - i * 22); c.line_to(sx * (300 + i * 10), -30 - i * 30)
+                c.set_source_rgba(*INK, a); c.set_line_width(5); c.stroke()
+
+
+@prop("storm_cloud", (-170, -190, 170, 90), "center",
+      "dark grey storm cloud with a cross face; every few seconds a yellow zig-zag lightning bolt shoots down out of it "
+      "and flashes. args.period seconds between bolts (default 2.2). state 'calm' = no bolts, sleepy face")
+def storm_cloud(c, st):
+    CL, DCL = (0.55, 0.57, 0.62), (0.25, 0.26, 0.30)
+    per = st.args.get("period", 2.2); ph = (st.t % per) / per
+    calm = st.state == "calm"
+    if not calm and ph < 0.22:
+        a = 1 - ph / 0.22
+        c.move_to(-10, -40); c.line_to(-45, 20); c.line_to(-5, 20); c.line_to(-35, 88); c.line_to(45, 0)
+        c.line_to(5, 0); c.line_to(30, -40); c.close_path()
+        c.set_source_rgba(*YELLOW, a); c.fill_preserve(); c.set_source_rgba(*INK, a); c.set_line_width(5); c.stroke()
+    for (x, y, r) in ((-95, -80, 65), (-20, -125, 75), (70, -100, 70), (115, -60, 50), (0, -60, 80)):
+        c.arc(x, y, r, 0, 2 * math.pi); c.set_source_rgb(*INK); c.set_line_width(12); c.stroke()
+    for (x, y, r) in ((-95, -80, 65), (-20, -125, 75), (70, -100, 70), (115, -60, 50), (0, -60, 80)):
+        c.arc(x, y, r, 0, 2 * math.pi); c.set_source_rgb(*CL); c.fill()
+    c.move_to(-150, -40); c.line_to(150, -40); stroke(c, DCL, 4)
+    if calm:
+        for x in (-40, 40):
+            c.move_to(x - 15, -90); c.line_to(x + 15, -90); stroke(c, INK, 6)
+    else:
+        for x, s in ((-40, 1), (40, -1)):
+            c.arc(x, -85, 9, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+            c.move_to(x - 20 * s, -112); c.line_to(x + 14 * s, -102); stroke(c, INK, 6)
+        c.move_to(-25, -55); c.curve_to(-10, -65, 10, -65, 25, -55); stroke(c, INK, 6)
+
+
+@prop("ranger_hat", (-150, -110, 150, 0), "ground",
+      "park ranger's flat-brimmed campaign hat (tan felt, pinched 'Montana' crown, dark band) sitting on the floor. "
+      "state 'smoke' = a little wisp of smoke rises from the top and the crown is singed dark at the tip")
+def ranger_hat(c, st):
+    FELT, DFELT = (0.80, 0.66, 0.42), (0.45, 0.33, 0.18)
+    c.save(); c.translate(0, -18); c.scale(1, 0.22); c.arc(0, 0, 145, 0, 2 * math.pi); c.restore()
+    fillstroke(c, FELT, INK, 6)
+    c.move_to(-70, -26); c.line_to(-55, -92); c.line_to(-18, -82); c.line_to(0, -104); c.line_to(18, -82)
+    c.line_to(55, -92); c.line_to(70, -26); c.close_path(); fillstroke(c, FELT, INK, 6)
+    c.move_to(-68, -32); c.line_to(68, -32); c.line_to(65, -46); c.line_to(-65, -46); c.close_path()
+    fillstroke(c, DBROWN, INK, 4)
+    if st.state == "smoke":
+        c.move_to(-16, -86); c.line_to(0, -104); c.line_to(16, -86); c.close_path(); c.set_source_rgb(*INK); c.fill()
+        wavy_up(c, 0, -108, st.t, GREY, n=1, rise=70, w=6)
