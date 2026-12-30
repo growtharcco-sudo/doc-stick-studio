@@ -1,0 +1,663 @@
+{
+ "id": "204_morning_sickness_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Morning sickness only happens in the morning?",
+   "cap": "MORNING SICKNESS ONLY | HAPPENS *IN THE MORNING?*",
+   "pause": 0.3
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "In one study, a hundred and sixty pregnant women logged their nausea every day.",
+   "cap": "IN ONE STUDY, | *160* PREGNANT WOMEN | LOGGED THEIR NAUSEA | *EVERY DAY.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Only one point eight percent had it just in the morning.",
+   "cap": "ONLY *1.8%* HAD IT | JUST IN THE MORNING.",
+   "pause": 0.45
+  },
+  {
+   "say": "Eighty percent had it all day long.",
+   "cap": "*80%* HAD IT | *ALL DAY* LONG.",
+   "pause": 0.45
+  },
+  {
+   "say": "It can hit any time, day or night.",
+   "cap": "IT CAN HIT *ANY TIME,* | DAY OR *NIGHT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "For about half, it eases by week fourteen.",
+   "cap": "FOR ABOUT *HALF,* | IT EASES BY *WEEK 14.*",
+   "pause": 0.45
+  },
+  {
+   "say": "For nine in ten, by week twenty two.",
+   "cap": "FOR *9 IN 10,* | BY *WEEK 22.*",
+   "pause": 0.45
+  },
+  {
+   "say": "If you can't keep food or drinks down, see a doctor.",
+   "cap": "IF YOU CAN'T KEEP | FOOD OR DRINKS DOWN, | *SEE A DOCTOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Morning sickness? More like any time sickness.",
+   "cap": "MORNING SICKNESS? | MORE LIKE *ANY TIME* SICKNESS.",
+   "pause": 0.45
+  },
+  {
+   "say": "Whoever named it clearly only worked mornings.",
+   "cap": "WHOEVER NAMED IT | CLEARLY ONLY *WORKED MORNINGS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MORNING",
+       "SICKNESS:",
+       "MORNINGS ONLY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 160,
+      "suffix": " WOMEN"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 0.7,
+     "slot": "low_right",
+     "at": [
+      2,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "DAILY",
+      "big": "LOG"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 1.8,
+      "decimals": 1,
+      "suffix": "%",
+      "color": "red"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "sun",
+     "x": 860,
+     "y": 1300,
+     "s": 1.0,
+     "slot": "low_right",
+     "at": [
+      3,
+      0.6
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 80,
+      "suffix": "%",
+      "line1": "ALL",
+      "line2": "DAY"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sun",
+     "x": 520,
+     "y": 1300,
+     "s": 1.4,
+     "slot": "low_left",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "moon",
+     "x": 860,
+     "y": 1300,
+     "s": 1.4,
+     "slot": "low_right",
+     "at": [
+      5,
+      1.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "WEEK",
+      "big": "14"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 90,
+      "suffix": "%",
+      "line1": "EASED BY",
+      "line2": "WEEK 22"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "MORNING",
+       "SICKNESS:",
+       "MORNINGS ONLY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sun",
+     "x": 840,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "MORNING ONLY?",
+   "*JUST 1.8%*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Lacroix, Eason and Melzack, Am J Obstet Gynecol 2000;182(4):931-7: prospective study of 160 women who recorded nausea daily; 74% reported nausea lasting a mean of 34.6 days; 'morning sickness' occurred in only 1.8% of women; 80% reported nausea lasting all day; only 50% were relieved by 14 weeks' gestation and 90% by week 22",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10764476/",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "American Family Physician (Herrell 2014): approximately 80% of women report that their symptoms last all day, whereas only 1.8% report symptoms that occur solely in the morning; nausea and vomiting occur in up to 74% of pregnant women",
+   "url": "https://www.aafp.org/pubs/afp/issues/2014/0615/p965.html",
+   "fetched": "2026-12-31"
+  },
+  {
+   "fact": "Cleveland Clinic: morning sickness can happen at any time of the day; affects up to 70% of women in the first trimester; usually improves around week 13; call your healthcare provider right away if nausea all day stops you eating and drinking, or with vomiting three or more times a day, weight loss, dizziness, little or no urine",
+   "url": "https://my.clevelandclinic.org/health/diseases/16566-morning-sickness-nausea-and-vomiting-of-pregnancy",
+   "fetched": "2026-12-31"
+  }
+ ],
+ "math": [
+  {
+   "expr": "160",
+   "expect": 160,
+   "note": "Lacroix 2000: 160 women recorded nausea daily"
+  },
+  {
+   "expr": "1.8",
+   "expect": 1.8,
+   "note": "Lacroix 2000 and AAFP 2014: morning-only in 1.8%"
+  },
+  {
+   "expr": "80",
+   "expect": 80,
+   "note": "Lacroix 2000 and AAFP 2014: 80% all day"
+  },
+  {
+   "expr": "50",
+   "expect": 50,
+   "note": "Lacroix 2000: only 50% relieved by 14 weeks ('about half')"
+  },
+  {
+   "expr": "14",
+   "expect": 14,
+   "note": "week 14 (Lacroix 2000)"
+  },
+  {
+   "expr": "90 / 100 == 9 / 10",
+   "expect": true,
+   "note": "Lacroix 2000: 90% relieved by week 22 = 9 in 10"
+  },
+  {
+   "expr": "22",
+   "expect": 22,
+   "note": "week 22 (Lacroix 2000)"
+  },
+  {
+   "expr": "round(160 * 0.018, 1)",
+   "expect": 2.9,
+   "note": "1.8% of 160 is about 3 women"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2026-12-31T23:30:00+05:30",
+  "instagram_caption": "Morning sickness only hits in the morning? Nope 🌞🌙\n\nIn a study of 160 pregnant women who logged their nausea every day, only 1.8% had it just in the morning, and 80% had it all day long. For about half it eased by week 14, and for 9 in 10 by week 22. If you can't keep food or drinks down, see a doctor.\n\nIt can hit any time, day or night. More like any time sickness.\n\nSources: Lacroix et al., Am J Obstet Gynecol 2000; American Family Physician; Cleveland Clinic.\n\nWhat other pregnancy name gets it totally wrong?\n\n#docstick #pregnancy #mythbusting #morningsickness #sexeducation",
+  "youtube_title": "Morning Sickness Only in the Morning? Only 1.8% of Women",
+  "youtube_description": "In a study of 160 pregnant women who recorded their nausea every day, only 1.8% had it just in the morning and 80% had it all day. For about half it eased by week 14, and for 9 in 10 by week 22. If you can't keep food or drinks down, see a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Lacroix, Eason and Melzack, \"Nausea and vomiting during pregnancy: A prospective study of its frequency, intensity, and patterns of change\", Am J Obstet Gynecol (fetched Dec 31, 2026)\n• American Family Physician, \"Nausea and Vomiting of Pregnancy\" (fetched Dec 31, 2026)\n• Cleveland Clinic, \"Morning Sickness (Nausea and Vomiting of Pregnancy)\" (fetched Dec 31, 2026)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #SexEducation #Shorts"
+ }
+}

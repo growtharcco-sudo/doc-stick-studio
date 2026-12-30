@@ -230,3 +230,4 @@ Everything else about the body
 - 201_yes_o_meter: DONE (film "yesmeter", series ep 6 FINALE, 2027-01-01 18:30 IST; 141 moved to 2027-02-23 18:30 IST). Reusable in films/yesmeter.py: meter (Yes-O-Meter), person icons, ticket, cast reunion ending. Season one of "Nobody Explained This" is complete; check views before a season two.
 - 202_queef_on_trial: DONE (film "trial", sex ed, idea slot 2027-02-24 18:30 IST, nothing moved). Reusable in films/trial.py: air (cloud person, cuffs, stink), court, bench (Doc Stick as judge with gavel and lip sync), exhibit.
 - [x] (203) Iron bar through his head: Phineas Gage 1848, 1.1 m / 6 kg tamping iron, talking almost right away, lived until May 1860 (almost 12 years); skull and iron at Harvard (Countway, Gazette, NPR), guess format (morning Dec 31)
+- [x] (204) Morning sickness only in the morning? Lacroix 2000, 160 women: 1.8% morning only, 80% all day; half eased by week 14, 90% by 22 (AAFP, Cleveland Clinic) (evening Dec 31)
