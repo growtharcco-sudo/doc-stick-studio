@@ -1,0 +1,246 @@
+{
+ "id": "208_grandma_didnt_wait",
+ "beats": [
+  {
+   "say": "Back in the day, everyone waited until marriage?",
+   "cap": "BACK IN THE DAY, | EVERYONE *WAITED* | UNTIL MARRIAGE?",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.4,
+     "args": {
+      "lines": [
+       "BACK THEN,",
+       "EVERYONE",
+       "WAITED"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*"
+  },
+  {
+   "say": "A twenty oh seven study used four big U S surveys of nearly forty thousand people.",
+   "cap": "A *2007 STUDY* USED | FOUR BIG US SURVEYS OF | NEARLY *40,000 PEOPLE.*",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 39837,
+     "suffix": " PEOPLE"
+    },
+    "right": {
+     "name": "book",
+     "size": 1.1,
+     "args": {
+      "title": "4 SURVEYS"
+     }
+    },
+    "right_at": "0+0.8"
+   }
+  },
+  {
+   "say": "By age forty four, ninety five percent had had sex before marriage.",
+   "cap": "BY AGE *44,* | *95%* HAD HAD SEX | BEFORE MARRIAGE.",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 95,
+     "suffix": "%",
+     "line1": "BEFORE",
+     "line2": "MARRIAGE"
+    },
+    "right": {
+     "name": "wedding_cake",
+     "size": 0.6,
+     "slot": "floor_right"
+    },
+    "right_at": "0+1.0"
+   }
+  },
+  {
+   "say": "Kids these days, right?",
+   "cap": "*KIDS THESE DAYS,* | RIGHT?",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "phone",
+     "size": 1.1,
+     "args": {
+      "text": "LOL"
+     }
+    },
+    "pose": "shrug"
+   }
+  },
+  {
+   "say": "Women born in the nineteen forties: eighty eight percent.",
+   "cap": "WOMEN BORN IN THE *1940s:* | *88%.*",
+   "show": {
+    "kind": "number",
+    "ring": {
+     "value": 88,
+     "suffix": "%",
+     "line1": "BORN IN",
+     "line2": "THE 1940s"
+    },
+    "right": {
+     "name": "yarn_ball",
+     "size": 0.8,
+     "slot": "floor_right"
+    },
+    "right_at": "0+1.0"
+   }
+  },
+  {
+   "say": "Nearly nine in ten.",
+   "cap": "NEARLY *9 IN 10.*"
+  },
+  {
+   "say": "Only about three percent actually waited for the wedding.",
+   "cap": "ONLY ABOUT *3%* | ACTUALLY WAITED | FOR THE WEDDING.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "wedding_cake",
+     "size": 1.0,
+     "slot": "floor_center"
+    },
+    "stamp": {
+     "text": "ABOUT 3%",
+     "at": "0+1.4",
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "Waiting is a valid choice. It just was never everyone.",
+   "cap": "WAITING IS A *VALID CHOICE.* | IT JUST WAS *NEVER EVERYONE.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "check",
+     "size": 1.0
+    }
+   }
+  },
+  {
+   "say": "Back then, everyone waited? No.",
+   "cap": "BACK THEN, EVERYONE | WAITED? *NO.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "BACK THEN,",
+        "EVERYONE",
+        "WAITED"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Grandma just didn't post about it.",
+   "cap": "GRANDMA JUST | *DIDN'T POST ABOUT IT.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "yarn_ball",
+     "size": 0.9,
+     "slot": "floor_right"
+    },
+    "leave_at": "0+1.4"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "ALL WAITED?",
+   "*ONLY ABOUT 3%*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Finer, Trends in premarital sex in the United States, 1954-2003, Public Health Reports 2007;122(1):73-78. Data: NSFG 1982, 1988, 1995 and 2002 (7,969 + 8,450 + 10,847 + 7,643 women, plus 4,928 men in 2002). By exact age 44, 99% of Americans had had sex, 95% had had sex before marriage; 3.3% had abstained until marriage; among those born in the 1940s and turning 15 from 1954 to 1963, 88% had had premarital sex by age 44; even among women born in the 1940s, nearly nine in ten had had premarital sex by age 44",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1802108",
+   "fetched": "2027-01-01"
+  },
+  {
+   "fact": "PubMed abstract: by age 44, 95% of respondents (94% of women, 96% of men) had had premarital sex; among those turning 15 between 1954 and 1963, 88% had done so by age 44",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17236611/",
+   "fetched": "2027-01-01"
+  },
+  {
+   "fact": "Guttmacher Institute news release Dec 19, 2006: by age 44, 99% of respondents had had sex, and 95% had done so before marriage; even among women born in the 1940s, nearly nine in 10 had sex before marriage",
+   "url": "https://www.guttmacher.org/news-release/2006/premarital-sex-nearly-universal-among-americans-and-has-been-decades",
+   "fetched": "2027-01-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "7969 + 8450 + 10847 + 7643 + 4928",
+   "expect": 39837,
+   "note": "NSFG respondents across the four cycles (Finer 2007), 'nearly 40,000 people'"
+  },
+  {
+   "expr": "39837 < 40000",
+   "expect": true,
+   "note": "so 'nearly 40,000'"
+  },
+  {
+   "expr": "95",
+   "expect": 95,
+   "note": "Finer 2007: 95% had had premarital sex by age 44"
+  },
+  {
+   "expr": "44",
+   "expect": 44,
+   "note": "Finer 2007: by exact age 44"
+  },
+  {
+   "expr": "88",
+   "expect": 88,
+   "note": "Finer 2007: women born in the 1940s, 88% by age 44"
+  },
+  {
+   "expr": "0.88 * 10",
+   "expect": 8.8,
+   "note": "88% is nearly 9 in 10 (Finer and Guttmacher wording)"
+  },
+  {
+   "expr": "round(3.3)",
+   "expect": 3,
+   "note": "Finer 2007: 3.3% had abstained until marriage at age 44, 'about 3%'"
+  },
+  {
+   "expr": "2007",
+   "expect": 2007,
+   "note": "Public Health Reports, Jan-Feb 2007"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four NSFG survey cycles: 1982, 1988, 1995, 2002"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-02T23:30:00+05:30",
+  "instagram_caption": "Back in the day, everyone waited until marriage? Not quite 💍\n\nA 2007 study used four big US surveys of nearly 40,000 people. By age 44, 95% had had sex before marriage, and only about 3% had waited for the wedding. Even among women born in the 1940s, 88% had, nearly 9 in 10.\n\nWaiting is a valid choice. It just was never everyone. Grandma just didn't post about it.\n\nSources: Finer, Public Health Reports 2007; Guttmacher Institute.\n\nWhat's a 'back in my day' claim you've always doubted?\n\n#docstick #sexeducation #mythbusting #relationships #history",
+  "youtube_title": "Did Everyone Really Wait Until Marriage Back Then?",
+  "youtube_description": "A 2007 study in Public Health Reports used four US National Survey of Family Growth cycles, nearly 40,000 people. By age 44, 95% had had sex before marriage and only about 3% had waited. Even among women born in the 1940s, 88% had. Waiting is a valid choice, it just was never everyone.\n\nEducational only, not medical advice.\n\nSources:\n• Finer, Public Health Reports, \"Trends in premarital sex in the United States, 1954-2003\" (fetched Jan 1, 2027)\n• PubMed, \"Trends in premarital sex in the United States, 1954-2003\" (fetched Jan 1, 2027)\n• Guttmacher Institute, \"Premarital Sex Is Nearly Universal Among Americans, And Has Been For Decades\" (fetched Jan 1, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #History #Shorts"
+ }
+}

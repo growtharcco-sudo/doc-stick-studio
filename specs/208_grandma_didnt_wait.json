@@ -1,0 +1,638 @@
+{
+ "id": "208_grandma_didnt_wait",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Back in the day, everyone waited until marriage?",
+   "cap": "BACK IN THE DAY, | EVERYONE *WAITED* | UNTIL MARRIAGE?",
+   "pause": 0.3
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A twenty oh seven study used four big U S surveys of nearly forty thousand people.",
+   "cap": "A *2007 STUDY* USED | FOUR BIG US SURVEYS OF | NEARLY *40,000 PEOPLE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "By age forty four, ninety five percent had had sex before marriage.",
+   "cap": "BY AGE *44,* | *95%* HAD HAD SEX | BEFORE MARRIAGE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Kids these days, right?",
+   "cap": "*KIDS THESE DAYS,* | RIGHT?",
+   "pause": 0.45
+  },
+  {
+   "say": "Women born in the nineteen forties: eighty eight percent.",
+   "cap": "WOMEN BORN IN THE *1940s:* | *88%.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Nearly nine in ten.",
+   "cap": "NEARLY *9 IN 10.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Only about three percent actually waited for the wedding.",
+   "cap": "ONLY ABOUT *3%* | ACTUALLY WAITED | FOR THE WEDDING.",
+   "pause": 0.45
+  },
+  {
+   "say": "Waiting is a valid choice. It just was never everyone.",
+   "cap": "WAITING IS A *VALID CHOICE.* | IT JUST WAS *NEVER EVERYONE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Back then, everyone waited? No.",
+   "cap": "BACK THEN, EVERYONE | WAITED? *NO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Grandma just didn't post about it.",
+   "cap": "GRANDMA JUST | *DIDN'T POST ABOUT IT.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "BACK THEN,",
+       "EVERYONE",
+       "WAITED"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 39837,
+      "suffix": " PEOPLE"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "book",
+     "x": 860,
+     "y": 1300,
+     "s": 1.1,
+     "slot": "low_right",
+     "at": [
+      2,
+      0.8
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "title": "4 SURVEYS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 95,
+      "suffix": "%",
+      "line1": "BEFORE",
+      "line2": "MARRIAGE"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "wedding_cake",
+     "x": 820,
+     "y": 1560,
+     "s": 0.6,
+     "slot": "floor_right",
+     "at": [
+      3,
+      1.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "phone",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "text": "LOL"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 88,
+      "suffix": "%",
+      "line1": "BORN IN",
+      "line2": "THE 1940s"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "yarn_ball",
+     "x": 820,
+     "y": 1560,
+     "s": 0.8,
+     "slot": "floor_right",
+     "at": [
+      5,
+      1.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "wedding_cake",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "ABOUT 3%",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 54,
+     "at": [
+      7,
+      1.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "BACK THEN,",
+       "EVERYONE",
+       "WAITED"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "yarn_ball",
+     "x": 820,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      1.4
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "ALL WAITED?",
+   "*ONLY ABOUT 3%*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Finer, Trends in premarital sex in the United States, 1954-2003, Public Health Reports 2007;122(1):73-78. Data: NSFG 1982, 1988, 1995 and 2002 (7,969 + 8,450 + 10,847 + 7,643 women, plus 4,928 men in 2002). By exact age 44, 99% of Americans had had sex, 95% had had sex before marriage; 3.3% had abstained until marriage; among those born in the 1940s and turning 15 from 1954 to 1963, 88% had had premarital sex by age 44; even among women born in the 1940s, nearly nine in ten had had premarital sex by age 44",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1802108",
+   "fetched": "2027-01-01"
+  },
+  {
+   "fact": "PubMed abstract: by age 44, 95% of respondents (94% of women, 96% of men) had had premarital sex; among those turning 15 between 1954 and 1963, 88% had done so by age 44",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17236611/",
+   "fetched": "2027-01-01"
+  },
+  {
+   "fact": "Guttmacher Institute news release Dec 19, 2006: by age 44, 99% of respondents had had sex, and 95% had done so before marriage; even among women born in the 1940s, nearly nine in 10 had sex before marriage",
+   "url": "https://www.guttmacher.org/news-release/2006/premarital-sex-nearly-universal-among-americans-and-has-been-decades",
+   "fetched": "2027-01-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "7969 + 8450 + 10847 + 7643 + 4928",
+   "expect": 39837,
+   "note": "NSFG respondents across the four cycles (Finer 2007), 'nearly 40,000 people'"
+  },
+  {
+   "expr": "39837 < 40000",
+   "expect": true,
+   "note": "so 'nearly 40,000'"
+  },
+  {
+   "expr": "95",
+   "expect": 95,
+   "note": "Finer 2007: 95% had had premarital sex by age 44"
+  },
+  {
+   "expr": "44",
+   "expect": 44,
+   "note": "Finer 2007: by exact age 44"
+  },
+  {
+   "expr": "88",
+   "expect": 88,
+   "note": "Finer 2007: women born in the 1940s, 88% by age 44"
+  },
+  {
+   "expr": "0.88 * 10",
+   "expect": 8.8,
+   "note": "88% is nearly 9 in 10 (Finer and Guttmacher wording)"
+  },
+  {
+   "expr": "round(3.3)",
+   "expect": 3,
+   "note": "Finer 2007: 3.3% had abstained until marriage at age 44, 'about 3%'"
+  },
+  {
+   "expr": "2007",
+   "expect": 2007,
+   "note": "Public Health Reports, Jan-Feb 2007"
+  },
+  {
+   "expr": "4",
+   "expect": 4,
+   "note": "four NSFG survey cycles: 1982, 1988, 1995, 2002"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-02T23:30:00+05:30",
+  "instagram_caption": "Back in the day, everyone waited until marriage? Not quite 💍\n\nA 2007 study used four big US surveys of nearly 40,000 people. By age 44, 95% had had sex before marriage, and only about 3% had waited for the wedding. Even among women born in the 1940s, 88% had, nearly 9 in 10.\n\nWaiting is a valid choice. It just was never everyone. Grandma just didn't post about it.\n\nSources: Finer, Public Health Reports 2007; Guttmacher Institute.\n\nWhat's a 'back in my day' claim you've always doubted?\n\n#docstick #sexeducation #mythbusting #relationships #history",
+  "youtube_title": "Did Everyone Really Wait Until Marriage Back Then?",
+  "youtube_description": "A 2007 study in Public Health Reports used four US National Survey of Family Growth cycles, nearly 40,000 people. By age 44, 95% had had sex before marriage and only about 3% had waited. Even among women born in the 1940s, 88% had. Waiting is a valid choice, it just was never everyone.\n\nEducational only, not medical advice.\n\nSources:\n• Finer, Public Health Reports, \"Trends in premarital sex in the United States, 1954-2003\" (fetched Jan 1, 2027)\n• PubMed, \"Trends in premarital sex in the United States, 1954-2003\" (fetched Jan 1, 2027)\n• Guttmacher Institute, \"Premarital Sex Is Nearly Universal Among Americans, And Has Been For Decades\" (fetched Jan 1, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #History #Shorts"
+ }
+}
