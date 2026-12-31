@@ -2024,3 +2024,55 @@ def ranger_hat(c, st):
     if st.state == "smoke":
         c.move_to(-16, -86); c.line_to(0, -104); c.line_to(16, -86); c.close_path(); c.set_source_rgb(*INK); c.fill()
         wavy_up(c, 0, -108, st.t, GREY, n=1, rise=70, w=6)
+
+
+@prop("tapeworm", (-260, -130, 260, 130), "center",
+      "long cream-white cartoon tapeworm folded in three S-shaped loops, a flat ribbon with segment lines, a tiny round "
+      "head on the left with two dot eyes and a smug smile; the loops ripple slowly (tapeworms, parasites). Not anatomical, not gory")
+def tapeworm(c, st):
+    CR, DCR = (0.97, 0.94, 0.82), (0.62, 0.56, 0.40)
+    rip = math.sin(st.t * 2.2) * 6
+    pts = []
+    for i in range(121):                                                               # snake path: 3 loops left to right
+        u = i / 120
+        x = -200 + u * 440
+        y = math.sin(u * math.pi * 3) * (95 - u * 25) + math.sin(st.t * 2.2 + u * 9) * 6
+        pts.append((x, y))
+    def path():
+        c.move_to(*pts[0])
+        for p in pts[1:]: c.line_to(*p)
+    path(); c.set_line_cap(1); stroke(c, INK, 46 + 0 * rip)                                # outline
+    path(); stroke(c, CR, 32)                                                          # ribbon
+    for i in range(6, 120, 5):                                                         # segment lines
+        (x0, y0), (x1, y1) = pts[i - 1], pts[i + 1]
+        dx, dy = x1 - x0, y1 - y0; n = math.hypot(dx, dy) or 1
+        nx, ny = -dy / n, dx / n; x, y = pts[i]
+        c.move_to(x - nx * 15, y - ny * 15); c.line_to(x + nx * 15, y + ny * 15); stroke(c, DCR, 3)
+    hx, hy = pts[0][0] - 22, pts[0][1]
+    c.arc(hx, hy, 30, 0, 2 * math.pi); fillstroke(c, CR, INK, 7)                        # head
+    for ex in (-10, 8):
+        c.arc(hx + ex, hy - 7, 5, 0, 2 * math.pi); c.set_source_rgb(*INK); c.fill()
+    c.move_to(hx - 10, hy + 9); c.curve_to(hx - 3, hy + 16, hx + 6, hy + 16, hx + 12, hy + 6); stroke(c, INK, 4)
+
+
+@prop("wedding_cake", (-150, -360, 150, 0), "ground",
+      "three-tier white wedding cake on a silver stand: pink icing trim on each tier, little piped dots, a red heart on top "
+      "(marriage, weddings). The heart bobs gently")
+def wedding_cake(c, st):
+    ICE, DICE = (1.0, 0.98, 0.95), (0.80, 0.78, 0.74)
+    c.move_to(-140, 0); c.line_to(140, 0); c.line_to(120, -18); c.line_to(-120, -18); c.close_path()
+    fillstroke(c, (0.80, 0.82, 0.86), INK, 6)                                          # stand
+    tiers = ((-120, -118, 240, 100), (-88, -208, 176, 90), (-58, -288, 116, 80))
+    for (x, y, w, h) in tiers:
+        rrect(c, x, y, w, h, 10); fillstroke(c, ICE, INK, 7)
+        c.move_to(x + 4, y + 18)
+        n = int(w / 30)
+        for k in range(n):                                                             # pink scallop trim
+            x0 = x + 4 + k * (w - 8) / n; x1 = x + 4 + (k + 1) * (w - 8) / n
+            c.curve_to(x0, y + 34, x1, y + 34, x1, y + 18)
+        stroke(c, PINK, 7)
+        for k in range(n):
+            c.arc(x + 15 + k * (w - 30) / max(1, n - 1), y + h - 14, 5, 0, 2 * math.pi); c.set_source_rgb(*DICE); c.fill()
+    b = math.sin(st.t * 3) * 5; hy = -318 + b
+    c.move_to(0, hy + 30); c.curve_to(-40, hy, -30, hy - 28, 0, hy - 12)
+    c.curve_to(30, hy - 28, 40, hy, 0, hy + 30); c.close_path(); fillstroke(c, RED, INK, 5)

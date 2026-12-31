@@ -1,0 +1,255 @@
+{
+ "id": "207_worm_the_length_of_a_pool",
+ "beats": [
+  {
+   "say": "How long can a tapeworm inside a human get?",
+   "cap": "HOW LONG CAN A *TAPEWORM* | INSIDE A HUMAN GET?",
+   "pause": 0.2,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.4,
+     "args": {
+      "lines": [
+       "TAPEWORM",
+       "INSIDE YOU:",
+       "HOW LONG?"
+      ]
+     }
+    },
+    "add_props": [
+     {
+      "name": "tapeworm",
+      "size": 0.55,
+      "slot": "high_right",
+      "at": "0",
+      "in": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6,
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "countdown",
+     "size": 1.3,
+     "args": {
+      "secs": 3
+     }
+    }
+   }
+  },
+  {
+   "say": "Up to twenty five meters.",
+   "cap": "UP TO *25 METERS.*",
+   "pause": 0.4,
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 25,
+     "suffix": " METERS"
+    },
+    "right": {
+     "name": "tapeworm",
+     "size": 0.5,
+     "slot": "low_right"
+    },
+    "right_at": "0+0.5"
+   }
+  },
+  {
+   "say": "That's as long as a swimming pool. Living inside you.",
+   "cap": "THAT'S AS LONG AS A | *SWIMMING POOL.* | LIVING *INSIDE YOU.*"
+  },
+  {
+   "say": "Meet the beef tapeworm.",
+   "cap": "MEET THE *BEEF TAPEWORM.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "tapeworm",
+     "size": 1.0,
+     "slot": "center"
+    },
+    "poses": {
+     "0+0.4": "point"
+    }
+   }
+  },
+  {
+   "say": "People catch it from raw or undercooked beef carrying its larvae.",
+   "cap": "PEOPLE CATCH IT FROM | *RAW OR UNDERCOOKED BEEF* | CARRYING ITS LARVAE."
+  },
+  {
+   "say": "It settles in your small intestine,",
+   "cap": "IT SETTLES IN YOUR | *SMALL INTESTINE,*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "tapeworm",
+     "size": 1.0,
+     "slot": "center"
+    },
+    "stamp": {
+     "text": "UP TO 2,000",
+     "at": "1+0.6"
+    }
+   }
+  },
+  {
+   "say": "and grows a chain of one to two thousand segments.",
+   "cap": "AND GROWS A CHAIN OF | *1,000 TO 2,000* SEGMENTS."
+  },
+  {
+   "say": "And it can live in there for years.",
+   "cap": "AND IT CAN LIVE IN THERE | FOR *YEARS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "RENT PAID",
+      "big": "0"
+     }
+    },
+    "poses": {
+     "0+0.4": "shocked"
+    }
+   }
+  },
+  {
+   "say": "The creepy part? Most people barely notice.",
+   "cap": "THE *CREEPY* PART? | MOST PEOPLE *BARELY NOTICE.*",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "tapeworm",
+     "size": 0.9,
+     "slot": "center"
+    },
+    "stamp": {
+     "text": "UNNOTICED",
+     "at": "0+1.2",
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "Often the first clue is pieces of it in the toilet.",
+   "cap": "OFTEN THE FIRST CLUE IS | *PIECES OF IT* IN THE TOILET."
+  },
+  {
+   "say": "See a doctor if you ever spot that. It's treatable.",
+   "cap": "SEE A DOCTOR IF YOU | EVER SPOT THAT. | *IT'S TREATABLE.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.1
+    }
+   }
+  },
+  {
+   "say": "So, how long can it get? Twenty five meters.",
+   "cap": "SO, HOW LONG CAN IT GET? | *25 METERS.*",
+   "show": {
+    "kind": "verdict",
+    "verdict": "true",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.3,
+      "args": {
+       "lines": [
+        "TAPEWORM:",
+        "UP TO",
+        "25 METERS"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "And it never pays rent.",
+   "cap": "AND IT *NEVER* | *PAYS RENT.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "tapeworm",
+     "size": 0.8,
+     "slot": "right"
+    },
+    "leave_at": "0+1.2"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "A TAPEWORM:",
+   "*UP TO 25 METERS*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "CDC Clinical Overview of Taeniasis: T. saginata adults usually 4 to 12 m in length but can grow to be 25 m; T. saginata produce 1,000 to 2,000 proglottids per worm; infection from eating raw or undercooked beef or pork containing infective cysticerci; cysticerci mature to adult tapeworms in the small intestine; typically mild gastrointestinal symptoms or no symptoms; the most visible symptom is the passing of proglottids in the feces",
+   "url": "https://www.cdc.gov/taeniasis/hcp/clinical-overview/index.html",
+   "fetched": "2027-01-01"
+  },
+  {
+   "fact": "CDC DPDx Taeniasis: T. saginata usually 5 m or less but may reach up to 25 m; 1,000 to 2,000 proglottids; adult tapeworms attach to the small intestine by their scolex; the adult can survive for years",
+   "url": "https://www.cdc.gov/dpdx/taeniasis",
+   "fetched": "2027-01-01"
+  },
+  {
+   "fact": "MSD Manual Professional: beef tapeworm usually 4 to 12 meters in length but can be as long as 25 meters; adult worms can live for several years; passing a motile segment often brings an otherwise asymptomatic patient to medical attention",
+   "url": "https://www.msdmanuals.com/professional/infectious-diseases/cestodes-tapeworms/taenia-saginata-beef-tapeworm-infection",
+   "fetched": "2027-01-01"
+  },
+  {
+   "fact": "CDC About Human Tapeworm: symptoms are usually mild or nonexistent so people may not know they have a tapeworm; eating raw or undercooked contaminated beef or pork is the primary risk factor; treatment is available after accurate diagnosis",
+   "url": "https://www.cdc.gov/taeniasis/about/",
+   "fetched": "2027-01-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "25",
+   "expect": 25,
+   "note": "CDC clinical overview, CDC DPDx and MSD Manual: T. saginata can grow to 25 m"
+  },
+  {
+   "expr": "25 == 25",
+   "expect": true,
+   "note": "a standard short course swimming pool is 25 m long, so 'as long as a swimming pool'"
+  },
+  {
+   "expr": "2000",
+   "expect": 2000,
+   "note": "CDC: T. saginata produce 1,000 to 2,000 proglottids (segments) per worm, so 'up to 2,000'"
+  },
+  {
+   "expr": "1000",
+   "expect": 1000,
+   "note": "CDC: lower end, 1,000 proglottids per worm"
+  },
+  {
+   "expr": "0",
+   "expect": 0,
+   "note": "joke: rent paid by the tapeworm (calendar prop)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2027-01-02T07:30:00+05:30",
+  "instagram_caption": "A worm the length of a swimming pool. Inside a person 🪱\n\nThe beef tapeworm usually grows 4 to 12 meters, but the CDC says it can reach 25. People catch it from raw or undercooked beef carrying its larvae. It settles in the small intestine, grows a chain of 1,000 to 2,000 segments and can live there for years, often with mild or no symptoms.\n\nThe first clue is often pieces of it in the toilet. See a doctor if you ever spot that: it's treatable.\n\nSources: CDC; MSD Manual.\n\nWhat would you have guessed?\n\n#docstick #weirdfacts #humanbody #parasites #grossfacts",
+  "youtube_title": "A Tapeworm Can Grow as Long as a Swimming Pool",
+  "youtube_description": "The beef tapeworm usually grows 4 to 12 meters long, but according to the CDC it can reach 25 meters, about the length of a swimming pool. People catch it from raw or undercooked beef, it lives in the small intestine with 1,000 to 2,000 segments, and it can survive for years with mild or no symptoms. See a doctor if you ever spot pieces of it in the toilet: it's treatable.\n\nEducational only, not medical advice.\n\nSources:\n• CDC, \"Clinical Overview of Taeniasis\" (fetched Jan 1, 2027)\n• CDC DPDx, \"Taeniasis\" (fetched Jan 1, 2027)\n• CDC, \"About Human Tapeworm\" (fetched Jan 1, 2027)\n• MSD Manual Professional, \"Taenia saginata (Beef Tapeworm) Infection\" (fetched Jan 1, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#HumanBody #WeirdFacts #Shorts"
+ }
+}

@@ -233,3 +233,4 @@ Everything else about the body
 - [x] (204) Morning sickness only in the morning? Lacroix 2000, 160 women: 1.8% morning only, 80% all day; half eased by week 14, 90% by 22 (AAFP, Cleveland Clinic) (evening Dec 31)
 - [x] (205) Struck by lightning 7 times: Roy Sullivan, Virginia park ranger, 1942 to 1977 (Guinness, most strikes survived); CDC almost 90% survive, guess format (morning Jan 1)
 - [x] (206) The pill ruins fertility? Girum and Wasie 2018: 22 studies, 14,884 women, 83% pregnant within a year, about 87% after the pill; NHS more than 8 in 10 couples within a year (evening Jan 1)
+- [x] (207) Tapeworm up to 25 m: CDC clinical overview, DPDx, MSD (usually 4 to 12 m); 1,000 to 2,000 segments, lives for years, often mild or no symptoms; guess format (morning Jan 2)
