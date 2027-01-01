@@ -1,0 +1,192 @@
+{
+ "id": "209_he_is_asleep",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Here we see the male, moments after sex. He's happy. He's relaxed. Three, two, one. And he's gone.",
+   "cap": "HERE WE SEE | THE *MALE,* | MOMENTS *AFTER SEX.* | HE'S *HAPPY.* | HE'S *RELAXED.* | *THREE, TWO, ONE.* | AND HE'S *GONE.*",
+   "pause": 1.3
+  },
+  {
+   "say": "After an orgasm, the body releases prolactin. It's a hormone linked to feeling satisfied. And to sleep.",
+   "cap": "AFTER AN *ORGASM,* | THE BODY RELEASES | *PROLACTIN.* | IT'S A HORMONE | LINKED TO FEELING | *SATISFIED.* | AND TO *SLEEP.*",
+   "pause": 1.1
+  },
+  {
+   "say": "And in lab studies, it went up far more after sex with a partner than after going solo.",
+   "cap": "AND IN *LAB STUDIES,* | IT WENT UP | *FAR MORE* | AFTER SEX | WITH A *PARTNER* | THAN AFTER | GOING *SOLO.*",
+   "pause": 1.1
+  },
+  {
+   "say": "Also, let's be honest. It's late. It's dark. And you're already in a bed.",
+   "cap": "ALSO, | LET'S BE *HONEST.* | IT'S *LATE.* | IT'S *DARK.* | AND YOU'RE | ALREADY IN A *BED.*",
+   "pause": 1.0
+  },
+  {
+   "say": "But here's the twist. Researchers asked who falls asleep first after sex. And found no difference between men and women.",
+   "cap": "BUT HERE'S | THE *TWIST.* | RESEARCHERS ASKED | WHO FALLS *ASLEEP FIRST* | AFTER SEX. | AND FOUND | *NO DIFFERENCE* | BETWEEN *MEN* AND *WOMEN.*",
+   "pause": 1.2
+  },
+  {
+   "say": "Women nod off too. In another survey of 778 people, both said they sleep about equally well after sex.",
+   "cap": "*WOMEN* NOD OFF TOO. | IN ANOTHER SURVEY | OF *778 PEOPLE,* | BOTH SAID | THEY SLEEP ABOUT | *EQUALLY WELL* | AFTER SEX.",
+   "pause": 1.0
+  },
+  {
+   "say": "And the one left awake? They usually wanted more cuddles, and more talking. Yes, men included.",
+   "cap": "AND THE ONE | LEFT *AWAKE?* | THEY USUALLY WANTED | MORE *CUDDLES,* | AND MORE *TALKING.* | YES, | *MEN INCLUDED.*",
+   "pause": 1.1
+  },
+  {
+   "say": "So it's not an insult. It's chemistry. Just try to stay awake for five minutes of cuddles.",
+   "cap": "SO IT'S *NOT* | AN INSULT. | IT'S *CHEMISTRY.* | JUST TRY TO | STAY AWAKE FOR | *FIVE MINUTES* | OF *CUDDLES.*",
+   "pause": 3.8
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": null,
+   "people": [],
+   "els": []
+  },
+  {
+   "first": 8,
+   "end": 10,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "WHY HE SLEEPS",
+   "*RIGHT AFTER*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Brody and Kruger, Biological Psychology, 2006: in men and women, the prolactin rise after intercourse was 400 percent greater than after masturbation",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16095799/",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Mental Floss: after sex the brain releases prolactin, oxytocin and vasopressin, which have been linked to sleep as well as sex",
+   "url": "https://www.mentalfloss.com/article/24823/why-does-sex-make-men-sleepy",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Scienceline, NYU: the obvious reasons are that it often happens at night, in a bed, and is tiring",
+   "url": "https://scienceline.org/2006/09/ask-wenner-sex/",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Kruger and Hughes, Journal of Social, Evolutionary, and Cultural Psychology, 2011: no sex difference in reports of who falls asleep first after intercourse; partners of people who fell asleep first wanted more bonding and affection",
+   "url": "https://public.websites.umich.edu/~kruger/Kruger_Hughes_Sleep_2011.pdf",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "ScienceDaily on Kruger and Hughes: 456 participants, anonymous online surveys",
+   "url": "https://www.sciencedaily.com/releases/2012/01/120121120112.htm",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Lastella and others, Frontiers in Public Health, 2019: 778 adults, no gender differences in self-reported sleep quality or onset after sex with a partner",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886838/",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "442+336",
+   "expect": 778,
+   "note": "women and men in the sleep survey"
+  },
+  {
+   "expr": "5*60",
+   "expect": 300,
+   "note": "seconds in the cuddle challenge"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-25T18:30:00+05:30",
+  "instagram_caption": "Tag the one who's asleep in 3, 2, 1. 😴\n\nAfter an orgasm, the body releases prolactin, a hormone linked to feeling satisfied and to sleep. In lab studies it rose far more after sex with a partner than after going solo. Scientists think it helps explain the sleepiness, but nobody has fully proven it.\n\nIt's also usually late, dark, and you're already in a bed.\n\nThe twist: when researchers surveyed 456 people, men weren't more likely than women to fall asleep first after sex. And in a survey of 778 adults, men and women reported similar sleep afterwards.\n\nThe partner left awake often wanted more cuddles and talking, whoever they were. So if it bothers you, say so. Five minutes goes a long way.\n\nIf you're exhausted all day, or you snore loudly and stop breathing in your sleep, that's worth a chat with a doctor.\n\nSources: Brody and Krüger 2006; Mental Floss; Scienceline; Kruger and Hughes 2011; ScienceDaily; Lastella et al. 2019.\n\nWho falls asleep first in your bed?\n\n#docstick #sexeducation #relationships #sleep #couples",
+  "youtube_title": "Why He Falls Asleep Right After Sex (It's Not Just Men)",
+  "youtube_description": "A nature documentary about the sleepy male, with a twist: surveys found women are just as likely to fall asleep first after sex. Prolactin, a hormone released after orgasm, is linked to feeling satisfied and to sleep, though the exact cause is not fully proven. The surveys rely on what people reported about themselves.\n\nEducational only, not medical advice.\n\nSources:\n• Brody and Krüger, Biological Psychology, 2006 (fetched Jan 2, 2027)\n• Mental Floss, why does sex make men sleepy (fetched Jan 2, 2027)\n• Scienceline, NYU (fetched Jan 2, 2027)\n• Kruger and Hughes, 2011 (fetched Jan 2, 2027)\n• ScienceDaily, 2012 (fetched Jan 2, 2027)\n• Lastella et al., Frontiers in Public Health, 2019 (fetched Jan 2, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Relationships #Shorts"
+ },
+ "film": "snooze"
+}
