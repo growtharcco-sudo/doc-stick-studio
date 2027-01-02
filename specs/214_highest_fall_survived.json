@@ -1,0 +1,705 @@
+{
+ "id": "214_highest_fall_survived",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Highest fall ever survived? No parachute.",
+   "cap": "HIGHEST FALL EVER SURVIVED? | *NO PARACHUTE.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Comment your guess.",
+   "cap": "*COMMENT* | YOUR GUESS.",
+   "pause": 2.6
+  },
+  {
+   "say": "Ten thousand, one hundred and sixty meters.",
+   "cap": "*10,160 METERS.*",
+   "pause": 0.4
+  },
+  {
+   "say": "About thirty three thousand feet. Higher than Mount Everest.",
+   "cap": "ABOUT *33,000 FEET.* | HIGHER THAN *MOUNT EVEREST.*",
+   "pause": 0.45
+  },
+  {
+   "say": "In nineteen seventy two, Vesna Vulović, a twenty three year old flight attendant,",
+   "cap": "IN *1972,* VESNA VULOVIĆ, | A *23 YEAR OLD* | FLIGHT ATTENDANT,",
+   "pause": 0.2
+  },
+  {
+   "say": "was on a plane that broke apart in mid air.",
+   "cap": "WAS ON A PLANE THAT | *BROKE APART* IN MID AIR.",
+   "pause": 0.45
+  },
+  {
+   "say": "Of twenty eight people on board, she was the only survivor.",
+   "cap": "OF *28 PEOPLE* ON BOARD, | SHE WAS THE *ONLY SURVIVOR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "She had a fractured skull, two broken legs and three broken vertebrae.",
+   "cap": "SHE HAD A FRACTURED SKULL, | *2 BROKEN LEGS* AND | *3 BROKEN VERTEBRAE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "She spent days in a coma,",
+   "cap": "SHE SPENT DAYS | IN A *COMA,*",
+   "pause": 0.45
+  },
+  {
+   "say": "and was walking again within ten months.",
+   "cap": "AND WAS *WALKING AGAIN* | WITHIN *10 MONTHS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then she went back to work. At the same airline.",
+   "cap": "THEN SHE WENT BACK TO WORK. | AT THE *SAME AIRLINE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So, the highest fall survived? Ten thousand, one hundred and sixty meters.",
+   "cap": "SO, THE HIGHEST FALL SURVIVED? | *10,160 METERS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And she didn't remember a thing. Probably for the best.",
+   "cap": "AND SHE DIDN'T REMEMBER A THING. | *PROBABLY FOR THE BEST.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "HIGHEST FALL",
+       "SURVIVED:",
+       "HOW HIGH?"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "airliner",
+     "x": 860,
+     "y": 830,
+     "s": 0.5,
+     "slot": "high_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "countdown",
+     "x": 660,
+     "y": 1010,
+     "s": 1.3,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "secs": 3
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ],
+     [
+      2,
+      0.6,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 10160,
+      "suffix": " M"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "airliner",
+     "x": 660,
+     "y": 1010,
+     "s": 0.9,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 1,
+      "suffix": " OF 28"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ],
+     [
+      7,
+      0.5,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bone",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "bed",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [
+      [
+       8,
+       0.0,
+       "zzz"
+      ]
+     ],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "shoe",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "airliner",
+     "x": 660,
+     "y": 1010,
+     "s": 0.8,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "BACK AT WORK",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      10,
+      1.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "HIGHEST FALL",
+       "SURVIVED:",
+       "10,160 M"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      11,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ],
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "airliner",
+     "x": 840,
+     "y": 1010,
+     "s": 0.6,
+     "slot": "right",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": [
+      12,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "FELL 10,160 M",
+   "*AND LIVED*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Guinness World Records, Highest fall survived without parachute: 10,160 m (33,333 ft), Vesna Vulović, JAT flight attendant, 26 January 1972, Czechia; fractured skull, broken legs, three broken vertebrae; a 2009 journalistic investigation claimed the aircraft broke up much lower, one journalist conceded the evidence was only circumstantial",
+   "url": "https://www.guinnessworldrecords.com/world-records/highest-fall-survived-without-parachute",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "Guinness World Records news (7 Apr 2022), How Vesna Vulović survived the highest fall ever with no parachute: 23 year old flight attendant, JAT Flight 367 (DC-9) broke into three pieces after an explosion; she was the only survivor; fractured skull, two broken legs, three broken vertebrae; days in a coma; walked again after ten months; continued working for JAT in a desk-based role; the low-altitude theory was debunked by flight data and it remains the highest fall survived without a parachute",
+   "url": "https://www.guinnessworldrecords.com/news/2022/4/how-vesna-vulovic-survived-the-highest-fall-ever-with-no-parachute-697786.html",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "Wikipedia, Vesna Vulović: only survivor of the 28 passengers and crew of JAT Flight 367, 26 January 1972, over Srbská Kamenice, Czechoslovakia; fell 10,160 m (33,330 ft); regained walking within ten months; given a desk job at JAT; had no memory of the crash or the month before it",
+   "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+   "fetched": "2027-01-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "10160",
+   "expect": 10160,
+   "note": "Guinness: 10,160 m"
+  },
+  {
+   "expr": "round(10160 / 0.3048, -3)",
+   "expect": 33000,
+   "note": "10,160 m is about 33,000 ft (Guinness gives 33,333 ft)"
+  },
+  {
+   "expr": "10160 > 8849",
+   "expect": true,
+   "note": "Mount Everest is 8,849 m, so the fall started higher than Everest"
+  },
+  {
+   "expr": "1972",
+   "expect": 1972,
+   "note": "26 January 1972 (Guinness, Wikipedia)"
+  },
+  {
+   "expr": "23",
+   "expect": 23,
+   "note": "23 year old flight attendant (Guinness news)"
+  },
+  {
+   "expr": "28",
+   "expect": 28,
+   "note": "28 passengers and crew on board, she was the only survivor (Wikipedia)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "one survivor"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two broken legs (Guinness news)"
+  },
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "three broken vertebrae (Guinness)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "walking again within ten months (Guinness news, Wikipedia)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2027-01-04T07:30:00+05:30",
+  "instagram_caption": "She fell 10,160 meters with no parachute. And lived 🤯\n\nIn 1972 Vesna Vulović, a 23 year old flight attendant, was on a plane that broke apart in mid air over Czechoslovakia. She was the only survivor of 28 people on board, with a fractured skull, two broken legs and three broken vertebrae. She spent days in a coma, was walking again within ten months and went back to work at the same airline.\n\nGuinness still lists it as the highest fall ever survived without a parachute, despite a 2009 claim that the plane was lower. She didn't remember a thing.\n\nSources: Guinness World Records.\n\nWhat would you have guessed?\n\n#docstick #weirdfacts #humanbody #worldrecord #survival",
+  "youtube_title": "She Fell 10,160 Meters With No Parachute and Survived",
+  "youtube_description": "In 1972 flight attendant Vesna Vulović, 23, was the only survivor of 28 people when her plane broke apart in mid air over Czechoslovakia. Guinness World Records lists her 10,160 meter fall (about 33,000 feet, higher than Everest) as the highest ever survived without a parachute. She had a fractured skull, two broken legs and three broken vertebrae, was walking again within ten months and went back to work at the same airline.\n\nEducational only, not medical advice.\n\nSources:\n• Guinness World Records, \"Highest fall survived without parachute\" (fetched Jan 3, 2027)\n• Guinness World Records, \"How Vesna Vulović survived the highest fall ever with no parachute\" (fetched Jan 3, 2027)\n• Wikipedia, \"Vesna Vulović\" (fetched Jan 3, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#WorldRecord #WeirdFacts #Shorts"
+ }
+}

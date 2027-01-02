@@ -2076,3 +2076,33 @@ def wedding_cake(c, st):
     b = math.sin(st.t * 3) * 5; hy = -318 + b
     c.move_to(0, hy + 30); c.curve_to(-40, hy, -30, hy - 28, 0, hy - 12)
     c.curve_to(30, hy - 28, 40, hy, 0, hy + 30); c.close_path(); fillstroke(c, RED, INK, 5)
+
+
+@prop("airliner", (-270, -120, 270, 95), "center",
+      "white cartoon passenger jet, side view, nose pointing left, blue cheat line and round windows, swept tail and a "
+      "wing with an engine; it bobs gently as if flying (planes, flights, altitude). Whole and undamaged")
+def airliner(c, st):
+    bob = math.sin(st.t * 2.0) * 6
+    c.save(); c.translate(0, bob)
+    # tail fin
+    c.move_to(150, -20); c.line_to(205, -112); c.line_to(250, -112); c.line_to(235, -20); c.close_path()
+    fillstroke(c, BLUE, INK, 6)
+    # far wing
+    c.move_to(20, -10); c.line_to(95, -70); c.line_to(125, -70); c.line_to(90, -10); c.close_path()
+    fillstroke(c, (0.85, 0.87, 0.90), INK, 5)
+    # body
+    c.move_to(-230, 10); c.curve_to(-230, -40, -190, -45, -150, -45); c.line_to(200, -45)
+    c.curve_to(245, -45, 262, -20, 262, -5); c.curve_to(262, 20, 235, 40, 200, 40); c.line_to(-150, 40)
+    c.curve_to(-200, 40, -230, 30, -230, 10); c.close_path(); fillstroke(c, WHITE, INK, 7)
+    # cheat line
+    c.rectangle(-205, 8, 455, 12); c.set_source_rgb(*BLUE); c.fill()
+    # cockpit window
+    c.move_to(-212, -8); c.line_to(-188, -25); c.line_to(-170, -25); c.line_to(-172, -8); c.close_path()
+    fillstroke(c, NAVY, INK, 4)
+    for i in range(9):
+        c.arc(-135 + i * 36, -14, 8, 0, 2 * math.pi); fillstroke(c, (0.55, 0.78, 0.95), INK, 3)
+    # near wing + engine
+    c.move_to(-10, 22); c.line_to(95, 88); c.line_to(130, 88); c.line_to(80, 22); c.close_path()
+    fillstroke(c, (0.85, 0.87, 0.90), INK, 6)
+    rrect(c, 15, 48, 70, 30, 14); fillstroke(c, GREY, INK, 5)
+    c.restore()

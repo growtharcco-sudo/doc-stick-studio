@@ -240,3 +240,4 @@ Everything else about the body
 - DONE 211 aphrodisiac test (films/talent.py, Feb 27): talent show, oyster/chocolate/shady honey pack. Reusable: oyster, choc, honey, casanova, score, warn, table. Note: the 2021 chocolate survey linked MORE chocolate to LESS interest in women.
 - [x] (212) Doctor removed his own appendix: Leonid Rogozov, 27, only doctor at Novolazarevskaya, Antarctica 1961, blizzard, local anaesthetic, mirror, about 2 h, back at work in 2 weeks (BMJ 2009 via Discover, LITFL, MDLinx, Wikipedia) (morning Jan 3)
 - [x] (213) Born on the due date? Only about 5% (Better Health, Baystate; ESHRE 4% at 280 days); Jukic 2013, 125 pregnancies, term span 37 days; 70% within 10 days; most 37 to 41 weeks (evening Jan 3)
+- [x] (214) Highest fall survived without parachute: Vesna Vulović 1972, 10,160 m (Guinness), only survivor of 28, walking within 10 months, back at JAT; new prop airliner; guess format (morning Jan 4)
