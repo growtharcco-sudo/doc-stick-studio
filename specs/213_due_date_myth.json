@@ -1,0 +1,670 @@
+{
+ "id": "213_due_date_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "Babies arrive on their due date?",
+   "cap": "BABIES ARRIVE ON | THEIR *DUE DATE?*",
+   "pause": 0.3
+  },
+  {
+   "say": "Only about five percent do.",
+   "cap": "ONLY ABOUT *5%* DO.",
+   "pause": 0.45
+  },
+  {
+   "say": "A due date is just two hundred and eighty days after your last period started.",
+   "cap": "A DUE DATE IS JUST *280 DAYS* | AFTER YOUR LAST PERIOD | STARTED.",
+   "pause": 0.2
+  },
+  {
+   "say": "That's forty weeks. A formula, not a promise.",
+   "cap": "THAT'S *40 WEEKS.* | A FORMULA, *NOT A PROMISE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "A twenty thirteen study tracked one hundred and twenty five pregnancies, down to the day of ovulation.",
+   "cap": "A *2013 STUDY* TRACKED | *125 PREGNANCIES,* DOWN TO | THE DAY OF OVULATION.",
+   "pause": 0.45
+  },
+  {
+   "say": "Even healthy, full term ones varied by up to thirty seven days.",
+   "cap": "EVEN HEALTHY, FULL TERM ONES | VARIED BY UP TO *37 DAYS.*",
+   "pause": 0.2
+  },
+  {
+   "say": "That's more than five weeks of maybe.",
+   "cap": "THAT'S MORE THAN | *5 WEEKS* OF MAYBE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Only about seventy percent arrive within ten days of the due date.",
+   "cap": "ONLY ABOUT *70%* ARRIVE | WITHIN *10 DAYS* OF THE DUE DATE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Most babies come between thirty seven and forty one weeks.",
+   "cap": "MOST BABIES COME BETWEEN | *37 AND 41 WEEKS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Past forty two weeks, your midwife or doctor will keep a closer eye.",
+   "cap": "PAST *42 WEEKS,* YOUR MIDWIFE | OR DOCTOR WILL KEEP | A CLOSER EYE.",
+   "pause": 0.45
+  },
+  {
+   "say": "Babies arrive on their due date? Mostly, no.",
+   "cap": "BABIES ARRIVE ON THEIR | DUE DATE? *MOSTLY, NO.*",
+   "pause": 0.45
+  },
+  {
+   "say": "It's not a due date. It's a due month.",
+   "cap": "IT'S NOT A DUE DATE. | IT'S A *DUE MONTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 1,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "BABIES COME",
+       "ON THE",
+       "DUE DATE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 1,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      1,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 5,
+      "suffix": "%",
+      "line1": "ON THE",
+      "line2": "DUE DATE"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 280,
+      "suffix": " DAYS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "WEEKS",
+      "big": "40"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "microscope",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 37,
+      "suffix": " DAYS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      5,
+      1.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "ring",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 70,
+      "suffix": "%",
+      "line1": "WITHIN",
+      "line2": "10 DAYS"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.2,
+     "slot": "floor_right",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "MOST BABIES:",
+       "37 TO 41",
+       "WEEKS"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       10,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "BABIES COME",
+       "ON THE",
+       "DUE DATE"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ],
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "baby_boy",
+     "x": 840,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "right",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": [
+      11,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 14,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "BORN ON TIME?",
+   "*ONLY ABOUT 5%*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Better Health Channel (Victorian Government), Overdue babies: only about 5 per cent of women actually give birth on the exact date they are due; most babies arrive between 37 weeks and 41 weeks of pregnancy, usually within a week either side of their expected due date; after 42 weeks the baby's health might be at risk",
+   "url": "https://www.betterhealth.vic.gov.au/health/ServicesAndSupport/overdue-babies",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "Baystate Health, Due dates are rarely accurate: only about 5% of babies arrive on their expected due dates",
+   "url": "https://www.baystatehealth.org/articles/calculating-due-date",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "Jukic AM et al., Length of human pregnancy and contributors to its natural variation, Human Reproduction 2013;28(10):2848-55: women are routinely assigned a delivery date about 280 days after the onset of the last menstrual period; 125 naturally conceived singleton live births with ovulation identified from daily urine hormones; excluding preterm births and complications, gestation ranged 247 to 284 days, a span of 37 days",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3777570",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "ESHRE press release (7 Aug 2013) on Jukic et al: due date calculated as 280 days after the onset of the last menstrual period; only four percent of women deliver at 280 days and only 70% deliver within 10 days of their estimated due date; length of pregnancies varied by as much as 37 days",
+   "url": "https://www.eshre.eu/Press-Room/Press-releases-2013/Length-of-pregnancy-can-vary-naturally-by-as-much-as-five-weeks",
+   "fetched": "2027-01-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "5",
+   "expect": 5,
+   "note": "about 5% born on the due date (Better Health, Baystate); ESHRE says 4% at exactly 280 days, so 'about'"
+  },
+  {
+   "expr": "280",
+   "expect": 280,
+   "note": "due date = 280 days after the last period started (Jukic 2013, ESHRE)"
+  },
+  {
+   "expr": "280 / 7",
+   "expect": 40.0,
+   "note": "280 days = 40 weeks"
+  },
+  {
+   "expr": "2013",
+   "expect": 2013,
+   "note": "Jukic et al, Human Reproduction 2013"
+  },
+  {
+   "expr": "125",
+   "expect": 125,
+   "note": "125 naturally conceived singleton births (Jukic 2013)"
+  },
+  {
+   "expr": "284 - 247",
+   "expect": 37,
+   "note": "term, uncomplicated range 247 to 284 days: a span of 37 days (Jukic 2013)"
+  },
+  {
+   "expr": "37 / 7 > 5",
+   "expect": true,
+   "note": "37 days is more than 5 weeks"
+  },
+  {
+   "expr": "70",
+   "expect": 70,
+   "note": "only 70% deliver within 10 days of the due date (ESHRE, citing Mongelli 1996)"
+  },
+  {
+   "expr": "10",
+   "expect": 10,
+   "note": "within 10 days (ESHRE)"
+  },
+  {
+   "expr": "41 - 37",
+   "expect": 4,
+   "note": "most babies arrive between 37 and 41 weeks (Better Health)"
+  },
+  {
+   "expr": "42",
+   "expect": 42,
+   "note": "after 42 weeks the baby's health might be at risk (Better Health)"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-03T23:30:00+05:30",
+  "instagram_caption": "Babies arrive on their due date? Only about 5% do 👶\n\nA due date is just 280 days (40 weeks) after the last period started: a formula, not a promise. A 2013 study tracked 125 pregnancies down to the day of ovulation, and even healthy full term ones varied by up to 37 days. Only about 70% of babies arrive within 10 days of the due date, and most come between 37 and 41 weeks.\n\nPast 42 weeks, your midwife or doctor will keep a closer eye. It's not a due date, it's a due month.\n\nSources: Jukic et al, Human Reproduction 2013; ESHRE; Better Health Channel; Baystate Health.\n\nWas your baby early, late or right on time?\n\n#docstick #pregnancy #mythbusting #duedate #sexeducation",
+  "youtube_title": "Only About 5% of Babies Are Born on Their Due Date",
+  "youtube_description": "A due date is just 280 days after the last period started, and only about 5% of babies arrive on it. A 2013 study of 125 pregnancies tracked to the day of ovulation found even healthy full term pregnancies varied by up to 37 days, and only about 70% of babies arrive within 10 days of the due date. Most come between 37 and 41 weeks; past 42 weeks, your midwife or doctor will keep a closer eye.\n\nEducational only, not medical advice.\n\nSources:\n• Jukic et al, \"Length of human pregnancy and contributors to its natural variation\", Human Reproduction (fetched Jan 3, 2027)\n• ESHRE, \"Length of pregnancy can vary naturally by as much as five weeks\" (fetched Jan 3, 2027)\n• Better Health Channel, \"Overdue babies\" (fetched Jan 3, 2027)\n• Baystate Health, \"Due Dates are Rarely Accurate\" (fetched Jan 3, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #SexEducation #Shorts"
+ }
+}
