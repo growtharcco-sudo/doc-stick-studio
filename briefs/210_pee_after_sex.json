@@ -1,0 +1,127 @@
+{
+ "id": "210_pee_after_sex",
+ "film": "heist",
+ "beats": [
+  {
+   "say": "Everyone says, pee right after sex. But does it actually work? To find out, meet the gang.",
+   "cap": "EVERYONE SAYS, | *PEE* RIGHT *AFTER SEX.* | BUT DOES IT | ACTUALLY *WORK?* | TO FIND OUT, | MEET THE *GANG.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "These are E. coli. Most live quietly in your gut. But their dream job is breaking into the bladder.",
+   "cap": "THESE ARE | *E. COLI.* | MOST LIVE QUIETLY | IN YOUR *GUT.* | BUT THEIR *DREAM JOB* | IS BREAKING INTO | THE *BLADDER.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And sex can be their getaway car. The friction can push them toward the urethra, the tunnel you pee from.",
+   "cap": "AND *SEX* CAN BE | THEIR *GETAWAY CAR.* | THE *FRICTION* | CAN PUSH THEM TOWARD | THE *URETHRA,* | THE TUNNEL | YOU *PEE* FROM.",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "In men, that tunnel is about twenty centimeters. In women, about four. So around half of women get a UTI someday.",
+   "cap": "IN *MEN,* THAT TUNNEL | IS ABOUT | *TWENTY CENTIMETERS.* | IN *WOMEN,* | ABOUT *FOUR.* | SO AROUND *HALF* | OF WOMEN | GET A *UTI* SOMEDAY.",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So the idea is simple. Pee soon after, and you flood the tunnel before they reach the vault.",
+   "cap": "SO THE IDEA | IS *SIMPLE.* | PEE *SOON AFTER,* | AND YOU *FLOOD* | THE TUNNEL | BEFORE THEY REACH | THE *VAULT.*",
+   "pause": 1.3,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But here's the honest part. The proof is weak. Small studies, no clear answer. Still, it's free, and it's harmless.",
+   "cap": "BUT HERE'S | THE *HONEST* PART. | THE PROOF IS *WEAK.* | SMALL STUDIES, | NO *CLEAR ANSWER.* | STILL, IT'S *FREE,* | AND IT'S *HARMLESS.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "What it won't do is stop pregnancy. Or an STI. In women, pee and babies use different doors.",
+   "cap": "WHAT IT *WON'T* DO | IS STOP *PREGNANCY.* | OR AN *STI.* | IN WOMEN, | *PEE* AND *BABIES* | USE *DIFFERENT DOORS.*",
+   "pause": 1.2,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So yes, go pee. But if it burns when you pee, see a doctor. And then? Back to the cuddles.",
+   "cap": "SO YES, *GO PEE.* | BUT IF IT *BURNS* | WHEN YOU PEE, | SEE A *DOCTOR.* | AND THEN? | BACK TO | THE *CUDDLES.*",
+   "pause": 1.9,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "SHOULD YOU PEE",
+   "*AFTER SEX?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic, Is peeing after sex important: may flush germs from the urethra; studies have not proven it always lowers UTI risk; does not prevent pregnancy or STIs; less benefit for men",
+   "url": "https://health.clevelandclinic.org/peeing-after-sex",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "McGill Office for Science and Society: studies find similar numbers of people with and without UTIs pee after sex",
+   "url": "https://www.mcgill.ca/oss/article/health-and-nutrition-you-asked/does-peeing-after-sex-prevent-utis",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "University of Missouri evidence review: women who urinate within 15 minutes may be slightly less likely to get a UTI, grade D evidence from one case control study",
+   "url": "https://mospace.umsystem.edu/items/b8fb56c2-9447-4ff4-bea4-b88afa99c23e",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "UCLA Health: the urethra is about 20 centimeters long in men and about 4 in women; UTIs reflect biology, not cleanliness",
+   "url": "https://www.uclahealth.org/news/article/utis-reflect-underlying-biology-not-cleanliness",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Jean Hailes for Women's Health: one in two women will have at least one UTI; E. coli is the most common cause",
+   "url": "https://www.jeanhailes.org.au/articles/what-causes-utis-in-women-urinary-tract-infections-cystitis/",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "NHS, urinary tract infections: pee as soon as possible after sex; symptoms and when to get help",
+   "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "20/4",
+   "expect": 5,
+   "note": "times longer, the male urethra"
+  },
+  {
+   "expr": "20-4",
+   "expect": 16,
+   "note": "centimeters difference"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-26T18:30:00+05:30",
+  "instagram_caption": "Should you really pee after sex? 🚽🦠\n\nThe idea: sex can move bacteria like E. coli toward the urethra, and peeing may flush them out before they reach the bladder.\n\nThe honest answer: the evidence is weak. One small study hinted at a slight benefit, others found no clear difference. But it's free and harmless, and the NHS still recommends it.\n\nIt won't prevent pregnancy or STIs. For that, use contraception and condoms.\n\nAbout half of women get a UTI at some point, mostly because of anatomy, not because they're unclean. Men get them too, just less often.\n\nBurning when you pee, needing to go all the time or cloudy pee? See a doctor or pharmacist. It can also be an STI, so a test may help. Get help urgently if you have a fever, shivering, pain in your side or back, or blood in your pee, or if you're pregnant.\n\nSources: Cleveland Clinic; McGill University; University of Missouri; UCLA Health; Jean Hailes; NHS.\n\nDo you get up, or stay for the cuddles?\n\n#docstick #sexeducation #uti #womenshealth #couples",
+  "youtube_title": "Should You Really Pee After Sex?",
+  "youtube_description": "A gang of E. coli plans a break-in at the bladder. Can peeing after sex stop them? The evidence is weak, but it is free and harmless. It does not prevent pregnancy or STIs. If it burns when you pee, see a doctor, and get help urgently if you also have a fever, back or side pain, or blood in your pee, or if you are pregnant.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, peeing after sex (fetched Jan 2, 2027)\n• McGill Office for Science and Society (fetched Jan 2, 2027)\n• University of Missouri evidence review (fetched Jan 2, 2027)\n• UCLA Health, UTIs and biology (fetched Jan 2, 2027)\n• Jean Hailes for Women's Health (fetched Jan 2, 2027)\n• NHS, urinary tract infections (fetched Jan 2, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #WomensHealth #Shorts"
+ }
+}

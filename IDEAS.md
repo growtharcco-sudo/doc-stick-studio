@@ -236,3 +236,4 @@ Everything else about the body
 - [x] (207) Tapeworm up to 25 m: CDC clinical overview, DPDx, MSD (usually 4 to 12 m); 1,000 to 2,000 segments, lives for years, often mild or no symptoms; guess format (morning Jan 2)
 - [x] (208) Everyone waited until marriage back then? Finer 2007 (Public Health Reports, NSFG, ~40k): 95% premarital sex by 44, about 3% waited, 1940s-born women 88% (evening Jan 2)
 - 209_he_is_asleep: DONE (film "snooze", sex ed, idea slot 2027-02-25 18:30 IST, nothing moved). Reusable in films/snooze.py: bed (two people tucked in, moods), jungle leaves + rec (nature documentary frame), sleepy (hormone in a nightcap), night window, zs.
+- 210_pee_after_sex: DONE (film "heist", sex ed, idea slot 2027-02-26 18:30 IST, nothing moved). Reusable in films/heist.py: coli (bandit bacteria, hat/bag/map), vault, tunnel with flood, flame person, doors.
