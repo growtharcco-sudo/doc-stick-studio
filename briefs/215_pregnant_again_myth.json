@@ -1,0 +1,215 @@
+{
+ "id": "215_pregnant_again_myth",
+ "beats": [
+  {
+   "say": "You can't get pregnant right after having a baby?",
+   "cap": "YOU CAN'T GET PREGNANT | RIGHT AFTER *HAVING A BABY?*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.4,
+     "args": {
+      "lines": [
+       "NO PREGNANCY",
+       "RIGHT AFTER",
+       "A BABY"
+      ]
+     },
+     "states": {
+      "0+1.5": "crossed"
+     }
+    }
+   }
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*"
+  },
+  {
+   "say": "The N H S says you can get pregnant again just three weeks after giving birth.",
+   "cap": "THE NHS SAYS YOU CAN GET | PREGNANT AGAIN JUST | *3 WEEKS* AFTER GIVING BIRTH.",
+   "show": {
+    "kind": "number",
+    "number": {
+     "value": 3,
+     "suffix": " WEEKS"
+    },
+    "right": {
+     "name": "baby_boy",
+     "size": 0.8
+    },
+    "right_at": "0+1.2"
+   }
+  },
+  {
+   "say": "That's twenty one days.",
+   "cap": "THAT'S *21 DAYS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "DAYS",
+      "big": "21"
+     }
+    },
+    "poses": {
+     "0+0.4": "shocked"
+    }
+   }
+  },
+  {
+   "say": "Even before your first period comes back.",
+   "cap": "EVEN BEFORE YOUR | *FIRST PERIOD* COMES BACK.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "calendar",
+     "size": 1.1,
+     "slot": "center",
+     "args": {
+      "top": "PERIOD",
+      "big": "?"
+     }
+    },
+    "stamp": {
+     "text": "EGG FIRST",
+     "at": "0+1.2",
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "Because an egg is released about two weeks before a period, not after.",
+   "cap": "BECAUSE AN *EGG* IS RELEASED | ABOUT *2 WEEKS BEFORE* | A PERIOD, NOT AFTER.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "egg_cell",
+     "size": 1.0
+    }
+   }
+  },
+  {
+   "say": "So the first one can show up with no warning.",
+   "cap": "SO THE FIRST ONE CAN | SHOW UP WITH *NO WARNING.*"
+  },
+  {
+   "say": "And breastfeeding alone isn't dependable protection either.",
+   "cap": "AND BREASTFEEDING ALONE | ISN'T *DEPENDABLE PROTECTION* | EITHER.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "shield",
+     "size": 1.0,
+     "slot": "center"
+    },
+    "stamp": {
+     "text": "NOT RELIABLE",
+     "at": "0+1.4",
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "Your midwife or doctor can talk you through contraception.",
+   "cap": "YOUR MIDWIFE OR DOCTOR | CAN TALK YOU THROUGH | *CONTRACEPTION.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "condom",
+     "size": 0.9
+    }
+   }
+  },
+  {
+   "say": "You can't get pregnant right after a baby? You can.",
+   "cap": "YOU CAN'T GET PREGNANT | RIGHT AFTER A BABY? *YOU CAN.*",
+   "show": {
+    "kind": "verdict",
+    "pose": "shrug",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.35,
+      "args": {
+       "lines": [
+        "NO PREGNANCY",
+        "RIGHT AFTER",
+        "A BABY"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "The stork doesn't take maternity leave.",
+   "cap": "THE STORK DOESN'T TAKE | *MATERNITY LEAVE.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "baby_boy",
+     "size": 1.0,
+     "slot": "right"
+    },
+    "leave_at": "0+1.6"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "PREGNANT",
+   "*3 WEEKS AFTER?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NHS, Sex and contraception after birth: you can get pregnant 3 weeks after the birth of a baby, including if you're breastfeeding and your periods haven't started again; your midwife will discuss contraception with you after your baby is born; you can talk to your GP, health visitor or sexual health clinic about contraception at any time",
+   "url": "https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "FPA (Sexual Health Information), Contraception after a baby: contraception is needed from 3 weeks (21 days) after the birth; you can get pregnant before your periods return because ovulation (releasing an egg) occurs about 2 weeks before you get your period",
+   "url": "https://www.fpa.org.uk/pi/dchs-contraception-after-a-baby",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "NHS Highland, Contraception after having a baby: you can become pregnant again from as early as 3 weeks after birth, even if you are breastfeeding, and before your periods start again; breastfeeding alone is not a dependable method of contraception; ovulation may resume unpredictably",
+   "url": "https://www.nhshighland.scot.nhs.uk/your-services/all-services-a-z/maternity-and-neonatal/after-you-ve-had-your-baby/contraception-after-having-a-baby/",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "North Bristol NHS Trust, Post-birth contraception: you can get pregnant as early as three weeks after your baby is born; from 21 days after giving birth you are no longer naturally protected from pregnancy; talk with your midwife, obstetrician or healthcare professional about contraception options",
+   "url": "https://www.nbt.nhs.uk/maternity-services/after-birth/post-birth-contraception",
+   "fetched": "2027-01-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "NHS: you can get pregnant 3 weeks after the birth"
+  },
+  {
+   "expr": "3 * 7",
+   "expect": 21,
+   "note": "3 weeks = 21 days (FPA, North Bristol NHS Trust)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "FPA: ovulation occurs about 2 weeks before a period"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-04T23:30:00+05:30",
+  "instagram_caption": "You can't get pregnant right after having a baby? Myth 👶\n\nThe NHS says you can get pregnant again just 3 weeks (21 days) after giving birth, even if you're breastfeeding and your periods haven't come back. An egg is released about 2 weeks before a period, not after, so the first one can show up with no warning. And NHS Highland says breastfeeding alone isn't dependable protection.\n\nYour midwife or doctor can talk you through contraception. The stork doesn't take maternity leave.\n\nSources: NHS; FPA; NHS Highland; North Bristol NHS Trust.\n\nDid anyone ever tell you this?\n\n#docstick #pregnancy #mythbusting #contraception #sexeducation",
+  "youtube_title": "Can You Get Pregnant Right After Having a Baby? Yes, From 3 Weeks",
+  "youtube_description": "The NHS says you can get pregnant again just 3 weeks after giving birth, even if you are breastfeeding and your periods have not come back. An egg is released about 2 weeks before a period, so the first one can arrive with no warning, and breastfeeding alone is not dependable protection. Your midwife or doctor can talk you through contraception.\n\nEducational only, not medical advice.\n\nSources:\n• NHS, \"Sex and contraception after birth\" (fetched Jan 3, 2027)\n• FPA, \"Contraception after a baby\" (fetched Jan 3, 2027)\n• NHS Highland, \"Contraception after having a baby\" (fetched Jan 3, 2027)\n• North Bristol NHS Trust, \"Post-birth contraception\" (fetched Jan 3, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #SexEducation #Shorts"
+ }
+}

@@ -1,0 +1,587 @@
+{
+ "id": "215_pregnant_again_myth",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "You can't get pregnant right after having a baby?",
+   "cap": "YOU CAN'T GET PREGNANT | RIGHT AFTER *HAVING A BABY?*",
+   "pause": 0.3
+  },
+  {
+   "say": "That's a myth.",
+   "cap": "THAT'S A *MYTH.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The N H S says you can get pregnant again just three weeks after giving birth.",
+   "cap": "THE NHS SAYS YOU CAN GET | PREGNANT AGAIN JUST | *3 WEEKS* AFTER GIVING BIRTH.",
+   "pause": 0.45
+  },
+  {
+   "say": "That's twenty one days.",
+   "cap": "THAT'S *21 DAYS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Even before your first period comes back.",
+   "cap": "EVEN BEFORE YOUR | *FIRST PERIOD* COMES BACK.",
+   "pause": 0.45
+  },
+  {
+   "say": "Because an egg is released about two weeks before a period, not after.",
+   "cap": "BECAUSE AN *EGG* IS RELEASED | ABOUT *2 WEEKS BEFORE* | A PERIOD, NOT AFTER.",
+   "pause": 0.2
+  },
+  {
+   "say": "So the first one can show up with no warning.",
+   "cap": "SO THE FIRST ONE CAN | SHOW UP WITH *NO WARNING.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And breastfeeding alone isn't dependable protection either.",
+   "cap": "AND BREASTFEEDING ALONE | ISN'T *DEPENDABLE PROTECTION* | EITHER.",
+   "pause": 0.45
+  },
+  {
+   "say": "Your midwife or doctor can talk you through contraception.",
+   "cap": "YOUR MIDWIFE OR DOCTOR | CAN TALK YOU THROUGH | *CONTRACEPTION.*",
+   "pause": 0.45
+  },
+  {
+   "say": "You can't get pregnant right after a baby? You can.",
+   "cap": "YOU CAN'T GET PREGNANT | RIGHT AFTER A BABY? *YOU CAN.*",
+   "pause": 0.45
+  },
+  {
+   "say": "The stork doesn't take maternity leave.",
+   "cap": "THE STORK DOESN'T TAKE | *MATERNITY LEAVE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       0,
+       1.5,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO PREGNANCY",
+       "RIGHT AFTER",
+       "A BABY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 3,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "big_number",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "value": 3,
+      "suffix": " WEEKS"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "baby_boy",
+     "x": 860,
+     "y": 1300,
+     "s": 0.8,
+     "slot": "low_right",
+     "at": [
+      2,
+      1.2
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 3,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      3,
+      0.0,
+      "point"
+     ],
+     [
+      3,
+      0.4,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      3,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "DAYS",
+      "big": "21"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "PERIOD",
+      "big": "?"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "EGG FIRST",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      4,
+      1.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 7,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "egg_cell",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 7,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      7,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "shield",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      7,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "NOT RELIABLE",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      7,
+      1.4
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "condom",
+     "x": 660,
+     "y": 1010,
+     "s": 0.9,
+     "slot": "center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "shrug"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.35,
+     "slot": "floor_center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [
+      [
+       9,
+       0.7,
+       "crossed"
+      ]
+     ],
+     "args": {
+      "lines": [
+       "NO PREGNANCY",
+       "RIGHT AFTER",
+       "A BABY"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "deadpan"
+     ],
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "baby_boy",
+     "x": 840,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "right",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": [
+      10,
+      1.6
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 13,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "PREGNANT",
+   "*3 WEEKS AFTER?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "NHS, Sex and contraception after birth: you can get pregnant 3 weeks after the birth of a baby, including if you're breastfeeding and your periods haven't started again; your midwife will discuss contraception with you after your baby is born; you can talk to your GP, health visitor or sexual health clinic about contraception at any time",
+   "url": "https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "FPA (Sexual Health Information), Contraception after a baby: contraception is needed from 3 weeks (21 days) after the birth; you can get pregnant before your periods return because ovulation (releasing an egg) occurs about 2 weeks before you get your period",
+   "url": "https://www.fpa.org.uk/pi/dchs-contraception-after-a-baby",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "NHS Highland, Contraception after having a baby: you can become pregnant again from as early as 3 weeks after birth, even if you are breastfeeding, and before your periods start again; breastfeeding alone is not a dependable method of contraception; ovulation may resume unpredictably",
+   "url": "https://www.nhshighland.scot.nhs.uk/your-services/all-services-a-z/maternity-and-neonatal/after-you-ve-had-your-baby/contraception-after-having-a-baby/",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "North Bristol NHS Trust, Post-birth contraception: you can get pregnant as early as three weeks after your baby is born; from 21 days after giving birth you are no longer naturally protected from pregnancy; talk with your midwife, obstetrician or healthcare professional about contraception options",
+   "url": "https://www.nbt.nhs.uk/maternity-services/after-birth/post-birth-contraception",
+   "fetched": "2027-01-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "3",
+   "expect": 3,
+   "note": "NHS: you can get pregnant 3 weeks after the birth"
+  },
+  {
+   "expr": "3 * 7",
+   "expect": 21,
+   "note": "3 weeks = 21 days (FPA, North Bristol NHS Trust)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "FPA: ovulation occurs about 2 weeks before a period"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "post_at": "2027-01-04T23:30:00+05:30",
+  "instagram_caption": "You can't get pregnant right after having a baby? Myth 👶\n\nThe NHS says you can get pregnant again just 3 weeks (21 days) after giving birth, even if you're breastfeeding and your periods haven't come back. An egg is released about 2 weeks before a period, not after, so the first one can show up with no warning. And NHS Highland says breastfeeding alone isn't dependable protection.\n\nYour midwife or doctor can talk you through contraception. The stork doesn't take maternity leave.\n\nSources: NHS; FPA; NHS Highland; North Bristol NHS Trust.\n\nDid anyone ever tell you this?\n\n#docstick #pregnancy #mythbusting #contraception #sexeducation",
+  "youtube_title": "Can You Get Pregnant Right After Having a Baby? Yes, From 3 Weeks",
+  "youtube_description": "The NHS says you can get pregnant again just 3 weeks after giving birth, even if you are breastfeeding and your periods have not come back. An egg is released about 2 weeks before a period, so the first one can arrive with no warning, and breastfeeding alone is not dependable protection. Your midwife or doctor can talk you through contraception.\n\nEducational only, not medical advice.\n\nSources:\n• NHS, \"Sex and contraception after birth\" (fetched Jan 3, 2027)\n• FPA, \"Contraception after a baby\" (fetched Jan 3, 2027)\n• NHS Highland, \"Contraception after having a baby\" (fetched Jan 3, 2027)\n• North Bristol NHS Trust, \"Post-birth contraception\" (fetched Jan 3, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#Pregnancy #SexEducation #Shorts"
+ }
+}
