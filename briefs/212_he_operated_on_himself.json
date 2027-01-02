@@ -1,0 +1,253 @@
+{
+ "id": "212_he_operated_on_himself",
+ "beats": [
+  {
+   "say": "This doctor removed his own appendix.",
+   "cap": "THIS DOCTOR REMOVED | HIS *OWN APPENDIX.*",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "prop": {
+     "name": "sign",
+     "size": 1.4,
+     "args": {
+      "lines": [
+       "HE REMOVED",
+       "HIS OWN",
+       "APPENDIX"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "say": "While awake.",
+   "cap": "WHILE *AWAKE.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Antarctica, nineteen sixty one.",
+   "cap": "ANTARCTICA, *1961.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "YEAR",
+      "big": "1961"
+     }
+    },
+    "particles": [
+     {
+      "kind": "snow",
+      "area": "all",
+      "at": "0"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Leonid Rogozov, twenty seven, was the only doctor at his Soviet station.",
+   "cap": "LEONID ROGOZOV, *27,* | WAS THE *ONLY DOCTOR* | AT HIS SOVIET STATION."
+  },
+  {
+   "say": "Then he got appendicitis.",
+   "cap": "THEN HE GOT | *APPENDICITIS.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "warning",
+     "size": 1.1
+    },
+    "poses": {
+     "0+0.4": "shocked"
+    }
+   }
+  },
+  {
+   "say": "And a blizzard meant no plane could come.",
+   "cap": "AND A *BLIZZARD* MEANT | NO PLANE COULD COME.",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "storm_cloud",
+     "size": 1.1
+    },
+    "particles": [
+     {
+      "kind": "snow",
+      "area": "all",
+      "at": "0"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So he numbed his own belly,",
+   "cap": "SO HE NUMBED | HIS *OWN BELLY,*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "clock",
+     "size": 1.1,
+     "args": {
+      "fast": true
+     }
+    }
+   }
+  },
+  {
+   "say": "and operated on himself for about two hours.",
+   "cap": "AND OPERATED ON HIMSELF | FOR ABOUT *2 HOURS.*"
+  },
+  {
+   "say": "Two crew members helped. One held a mirror.",
+   "cap": "TWO CREW MEMBERS HELPED. | ONE HELD A *MIRROR.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "mirror",
+     "size": 1.0,
+     "slot": "floor_center"
+    }
+   }
+  },
+  {
+   "say": "He thought it would have burst within a day.",
+   "cap": "HE THOUGHT IT WOULD HAVE | *BURST* WITHIN A DAY.",
+   "show": {
+    "kind": "stamp",
+    "prop": {
+     "name": "clock",
+     "size": 1.0,
+     "slot": "center"
+    },
+    "stamp": {
+     "text": "JUST IN TIME",
+     "at": "0+1.2",
+     "slot": "high"
+    }
+   }
+  },
+  {
+   "say": "Two weeks later, he was back at work.",
+   "cap": "TWO WEEKS LATER, | HE WAS *BACK AT WORK.*",
+   "show": {
+    "kind": "explain",
+    "prop": {
+     "name": "calendar",
+     "size": 1.2,
+     "args": {
+      "top": "WEEKS",
+      "big": "2"
+     }
+    },
+    "poses": {
+     "0+0.4": "shocked"
+    }
+   }
+  },
+  {
+   "say": "So yes. He removed his own appendix.",
+   "cap": "SO YES. HE REMOVED | HIS *OWN APPENDIX.*",
+   "show": {
+    "kind": "verdict",
+    "verdict": "true",
+    "props": [
+     {
+      "name": "sign",
+      "size": 1.3,
+      "args": {
+       "lines": [
+        "HE REMOVED",
+        "HIS OWN",
+        "APPENDIX"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then he had to sign his own sick note.",
+   "cap": "THEN HE HAD TO SIGN | HIS OWN *SICK NOTE.*",
+   "show": {
+    "kind": "exit",
+    "prop": {
+     "name": "mirror",
+     "size": 0.9,
+     "slot": "floor_right"
+    },
+    "leave_at": "0+1.4"
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "HE REMOVED HIS",
+   "*OWN APPENDIX*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Wikipedia, Leonid Rogozov: sole doctor for a team of thirteen at Novolazarevskaya Station, Soviet Antarctic Expedition, 1961; developed appendicitis; severe blizzard conditions prevented aircraft landing and the nearest station with an aircraft was far away; local anaesthesia with 0.5% novocaine; a driver and a meteorologist provided instruments and held a mirror; about two hours; a dark stain at the base, he estimated it would have burst within a day; back to normal duties in about two weeks. Cites Rogozov V, Bermel N, BMJ 2009;339:b4965",
+   "url": "https://en.wikipedia.org/wiki/Leonid_Rogozov",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "Discover Magazine (quoting Rogozov's diary from the BMJ 2009 case report 'Auto-appendectomy in the Antarctic'): the 27 year old Leningrad surgeon, the team's doctor; local anaesthetic (0.5% procaine); Teplinsky held the mirror; the dark stain at its base, 'just a day longer and it would have burst'; within two weeks he was able to return to his normal duties",
+   "url": "https://discovermagazine.com/health/flashback-friday-self-surgery-not-for-the-faint-of-heart",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "MDLinx, On this day in medical history: self-surgery in Antarctica: the only physician on the Soviet Antarctic Expedition; no other stations had access to an aircraft and blizzard conditions would have made a flight impossible; novocaine 0.5% local anaesthetic; after 2 weeks he was back to work",
+   "url": "https://mdlinx.com/article/on-this-day-in-medical-history-self-surgery-in-antarctica/lfc-1633",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "LITFL, Auto-appendicectomy: 30 April 1961, sole doctor at Novolazarevskaya Station, during a blizzard when evacuation was impossible; local anaesthetic; a mirror used for parts of the operation; incision 22:15, finished at midnight; cites Rogozov V, Bermel N, BMJ 2009;339:b4965",
+   "url": "https://litfl.com/auto-appendicectomy/",
+   "fetched": "2027-01-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1961",
+   "expect": 1961,
+   "note": "year of the operation (Wikipedia, Discover, MDLinx, LITFL)"
+  },
+  {
+   "expr": "1961 - 1934",
+   "expect": 27,
+   "note": "born 14 March 1934, operated late April 1961; Discover: 'the 27 year old'"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "about two hours (Wikipedia 02:00 to about 04:00; LITFL 22:00 to midnight; Discover 1 h 45 min surgery itself)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two crew members helped (Wikipedia: a driver and a meteorologist)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "would have burst within a day (Rogozov's diary via Discover and Wikipedia)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "back at work within two weeks (Discover, MDLinx, Wikipedia)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2027-01-03T07:30:00+05:30",
+  "instagram_caption": "This doctor removed his own appendix. While awake 😳\n\nIn 1961 Leonid Rogozov, 27, was the only doctor at a Soviet station in Antarctica when he got appendicitis. A blizzard meant no plane could come, so he numbed his own belly and operated on himself for about two hours, with two crew members helping and one holding a mirror. He thought it would have burst within a day.\n\nTwo weeks later he was back at work. Please never try this: appendicitis is an emergency, see a doctor fast.\n\nSources: BMJ 2009 case report via Discover; LITFL; MDLinx.\n\nCould you have done it?\n\n#docstick #weirdfacts #medicalhistory #humanbody #antarctica",
+  "youtube_title": "The Doctor Who Removed His Own Appendix in Antarctica",
+  "youtube_description": "In 1961 Leonid Rogozov, 27, was the only doctor at a Soviet station in Antarctica when he got appendicitis. A blizzard stopped any plane, so he operated on himself under local anaesthetic for about two hours, with a crew member holding a mirror, and was back at work two weeks later. Appendicitis is an emergency: see a doctor fast.\n\nEducational only, not medical advice.\n\nSources:\n• Rogozov V, Bermel N, \"Auto-appendectomy in the Antarctic: case report\", BMJ 2009, via Discover Magazine (fetched Jan 3, 2027)\n• LITFL, \"Auto-appendicectomy\" (fetched Jan 3, 2027)\n• MDLinx, \"On this day in medical history: Self-surgery in Antarctica\" (fetched Jan 3, 2027)\n• Wikipedia, \"Leonid Rogozov\" (fetched Jan 3, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MedicalHistory #WeirdFacts #Shorts"
+ }
+}

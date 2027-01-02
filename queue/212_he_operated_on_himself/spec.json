@@ -1,0 +1,647 @@
+{
+ "id": "212_he_operated_on_himself",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "say": "This doctor removed his own appendix.",
+   "cap": "THIS DOCTOR REMOVED | HIS *OWN APPENDIX.*",
+   "pause": 0.3
+  },
+  {
+   "say": "While awake.",
+   "cap": "WHILE *AWAKE.*",
+   "pause": 0.3
+  },
+  {
+   "say": "Antarctica, nineteen sixty one.",
+   "cap": "ANTARCTICA, *1961.*",
+   "pause": 0.2
+  },
+  {
+   "say": "Leonid Rogozov, twenty seven, was the only doctor at his Soviet station.",
+   "cap": "LEONID ROGOZOV, *27,* | WAS THE *ONLY DOCTOR* | AT HIS SOVIET STATION.",
+   "pause": 0.45
+  },
+  {
+   "say": "Then he got appendicitis.",
+   "cap": "THEN HE GOT | *APPENDICITIS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "And a blizzard meant no plane could come.",
+   "cap": "AND A *BLIZZARD* MEANT | NO PLANE COULD COME.",
+   "pause": 0.45
+  },
+  {
+   "say": "So he numbed his own belly,",
+   "cap": "SO HE NUMBED | HIS *OWN BELLY,*",
+   "pause": 0.2
+  },
+  {
+   "say": "and operated on himself for about two hours.",
+   "cap": "AND OPERATED ON HIMSELF | FOR ABOUT *2 HOURS.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Two crew members helped. One held a mirror.",
+   "cap": "TWO CREW MEMBERS HELPED. | ONE HELD A *MIRROR.*",
+   "pause": 0.45
+  },
+  {
+   "say": "He thought it would have burst within a day.",
+   "cap": "HE THOUGHT IT WOULD HAVE | *BURST* WITHIN A DAY.",
+   "pause": 0.45
+  },
+  {
+   "say": "Two weeks later, he was back at work.",
+   "cap": "TWO WEEKS LATER, | HE WAS *BACK AT WORK.*",
+   "pause": 0.45
+  },
+  {
+   "say": "So yes. He removed his own appendix.",
+   "cap": "SO YES. HE REMOVED | HIS *OWN APPENDIX.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Then he had to sign his own sick note.",
+   "cap": "THEN HE HAD TO SIGN | HIS OWN *SICK NOTE.*",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow,",
+   "cap": "*FOLLOW*",
+   "pause": 0.15
+  },
+  {
+   "say": "for the stuff school skipped.",
+   "cap": "FOR THE STUFF | SCHOOL *SKIPPED.*",
+   "pause": 0.5
+  }
+ ],
+ "scenes": [
+  {
+   "first": 0,
+   "end": 2,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      0,
+      0.0,
+      "deadpan"
+     ],
+     [
+      1,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 820,
+     "y": 1560,
+     "s": 1.4,
+     "slot": "floor_right",
+     "at": [
+      0,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "HE REMOVED",
+       "HIS OWN",
+       "APPENDIX"
+      ]
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 2,
+   "end": 4,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      2,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "YEAR",
+      "big": "1961"
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "particles",
+     "kind": "snow",
+     "area": "all",
+     "at": [
+      2,
+      0.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 4,
+   "end": 5,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      4,
+      0.0,
+      "point"
+     ],
+     [
+      4,
+      0.4,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "warning",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      4,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 5,
+   "end": 6,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      5,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "storm_cloud",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "particles",
+     "kind": "snow",
+     "area": "all",
+     "at": [
+      5,
+      0.0
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 6,
+   "end": 8,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      6,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 660,
+     "y": 1010,
+     "s": 1.1,
+     "slot": "center",
+     "at": [
+      6,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "fast": true
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 8,
+   "end": 9,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      8,
+      0.0,
+      "point"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "mirror",
+     "x": 640,
+     "y": 1560,
+     "s": 1.0,
+     "slot": "floor_center",
+     "at": [
+      8,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 9,
+   "end": 10,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      9,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 660,
+     "y": 1010,
+     "s": 1.0,
+     "slot": "center",
+     "at": [
+      9,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "stamp",
+     "text": "JUST IN TIME",
+     "sub": null,
+     "x": 660,
+     "y": 830,
+     "color": "red",
+     "rot": -0.12,
+     "size": 64,
+     "at": [
+      9,
+      1.2
+     ],
+     "until": null
+    }
+   ]
+  },
+  {
+   "first": 10,
+   "end": 11,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      10,
+      0.0,
+      "point"
+     ],
+     [
+      10,
+      0.4,
+      "shocked"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "calendar",
+     "x": 660,
+     "y": 1010,
+     "s": 1.2,
+     "slot": "center",
+     "at": [
+      10,
+      0.0
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {
+      "top": "WEEKS",
+      "big": "2"
+     },
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 11,
+   "end": 12,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      11,
+      0.0,
+      "deadpan"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "sign",
+     "x": 640,
+     "y": 1560,
+     "s": 1.3,
+     "slot": "floor_center",
+     "at": [
+      11,
+      0.0
+     ],
+     "until": null,
+     "in": "none",
+     "out": "none",
+     "states": [],
+     "args": {
+      "lines": [
+       "HE REMOVED",
+       "HIS OWN",
+       "APPENDIX"
+      ]
+     },
+     "label": null,
+     "flip": false
+    },
+    {
+     "type": "prop",
+     "name": "check",
+     "x": 660,
+     "y": 830,
+     "s": 1.0,
+     "slot": "high",
+     "at": [
+      11,
+      0.7
+     ],
+     "until": null,
+     "in": "pop",
+     "out": "none",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 12,
+   "end": 13,
+   "doc": {
+    "x": 190,
+    "s": 2.25,
+    "face": 1,
+    "poses": [
+     [
+      12,
+      0.0,
+      "deadpan"
+     ],
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": [
+    {
+     "type": "prop",
+     "name": "mirror",
+     "x": 820,
+     "y": 1560,
+     "s": 0.9,
+     "slot": "floor_right",
+     "at": [
+      12,
+      0.0
+     ],
+     "until": [
+      12,
+      1.4
+     ],
+     "in": "none",
+     "out": "slide_right",
+     "states": [],
+     "args": {},
+     "label": null,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "first": 13,
+   "end": 15,
+   "outro": true,
+   "doc": {
+    "x": 540,
+    "s": 2.4,
+    "face": 1,
+    "poses": [
+     [
+      13,
+      0.0,
+      "wave"
+     ]
+    ]
+   },
+   "people": [],
+   "els": []
+  }
+ ],
+ "cover": {
+  "big": [
+   "HE REMOVED HIS",
+   "*OWN APPENDIX*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Wikipedia, Leonid Rogozov: sole doctor for a team of thirteen at Novolazarevskaya Station, Soviet Antarctic Expedition, 1961; developed appendicitis; severe blizzard conditions prevented aircraft landing and the nearest station with an aircraft was far away; local anaesthesia with 0.5% novocaine; a driver and a meteorologist provided instruments and held a mirror; about two hours; a dark stain at the base, he estimated it would have burst within a day; back to normal duties in about two weeks. Cites Rogozov V, Bermel N, BMJ 2009;339:b4965",
+   "url": "https://en.wikipedia.org/wiki/Leonid_Rogozov",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "Discover Magazine (quoting Rogozov's diary from the BMJ 2009 case report 'Auto-appendectomy in the Antarctic'): the 27 year old Leningrad surgeon, the team's doctor; local anaesthetic (0.5% procaine); Teplinsky held the mirror; the dark stain at its base, 'just a day longer and it would have burst'; within two weeks he was able to return to his normal duties",
+   "url": "https://discovermagazine.com/health/flashback-friday-self-surgery-not-for-the-faint-of-heart",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "MDLinx, On this day in medical history: self-surgery in Antarctica: the only physician on the Soviet Antarctic Expedition; no other stations had access to an aircraft and blizzard conditions would have made a flight impossible; novocaine 0.5% local anaesthetic; after 2 weeks he was back to work",
+   "url": "https://mdlinx.com/article/on-this-day-in-medical-history-self-surgery-in-antarctica/lfc-1633",
+   "fetched": "2027-01-03"
+  },
+  {
+   "fact": "LITFL, Auto-appendicectomy: 30 April 1961, sole doctor at Novolazarevskaya Station, during a blizzard when evacuation was impossible; local anaesthetic; a mirror used for parts of the operation; incision 22:15, finished at midnight; cites Rogozov V, Bermel N, BMJ 2009;339:b4965",
+   "url": "https://litfl.com/auto-appendicectomy/",
+   "fetched": "2027-01-03"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1961",
+   "expect": 1961,
+   "note": "year of the operation (Wikipedia, Discover, MDLinx, LITFL)"
+  },
+  {
+   "expr": "1961 - 1934",
+   "expect": 27,
+   "note": "born 14 March 1934, operated late April 1961; Discover: 'the 27 year old'"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "about two hours (Wikipedia 02:00 to about 04:00; LITFL 22:00 to midnight; Discover 1 h 45 min surgery itself)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "two crew members helped (Wikipedia: a driver and a meteorologist)"
+  },
+  {
+   "expr": "1",
+   "expect": 1,
+   "note": "would have burst within a day (Rogozov's diary via Discover and Wikipedia)"
+  },
+  {
+   "expr": "2",
+   "expect": 2,
+   "note": "back at work within two weeks (Discover, MDLinx, Wikipedia)"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "post_at": "2027-01-03T07:30:00+05:30",
+  "instagram_caption": "This doctor removed his own appendix. While awake 😳\n\nIn 1961 Leonid Rogozov, 27, was the only doctor at a Soviet station in Antarctica when he got appendicitis. A blizzard meant no plane could come, so he numbed his own belly and operated on himself for about two hours, with two crew members helping and one holding a mirror. He thought it would have burst within a day.\n\nTwo weeks later he was back at work. Please never try this: appendicitis is an emergency, see a doctor fast.\n\nSources: BMJ 2009 case report via Discover; LITFL; MDLinx.\n\nCould you have done it?\n\n#docstick #weirdfacts #medicalhistory #humanbody #antarctica",
+  "youtube_title": "The Doctor Who Removed His Own Appendix in Antarctica",
+  "youtube_description": "In 1961 Leonid Rogozov, 27, was the only doctor at a Soviet station in Antarctica when he got appendicitis. A blizzard stopped any plane, so he operated on himself under local anaesthetic for about two hours, with a crew member holding a mirror, and was back at work two weeks later. Appendicitis is an emergency: see a doctor fast.\n\nEducational only, not medical advice.\n\nSources:\n• Rogozov V, Bermel N, \"Auto-appendectomy in the Antarctic: case report\", BMJ 2009, via Discover Magazine (fetched Jan 3, 2027)\n• LITFL, \"Auto-appendicectomy\" (fetched Jan 3, 2027)\n• MDLinx, \"On this day in medical history: Self-surgery in Antarctica\" (fetched Jan 3, 2027)\n• Wikipedia, \"Leonid Rogozov\" (fetched Jan 3, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#MedicalHistory #WeirdFacts #Shorts"
+ }
+}
