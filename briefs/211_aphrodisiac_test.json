@@ -1,0 +1,132 @@
+{
+ "id": "211_aphrodisiac_test",
+ "film": "talent",
+ "beats": [
+  {
+   "say": "Casanova supposedly ate fifty oysters for breakfast, to be better in bed. So do aphrodisiacs actually work? Let's test them.",
+   "cap": "*CASANOVA* | SUPPOSEDLY ATE | *FIFTY OYSTERS* | FOR BREAKFAST, | TO BE BETTER IN BED. | SO DO *APHRODISIACS* | ACTUALLY *WORK?* | LET'S *TEST* THEM.",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "First up, the oyster. It's packed with zinc, which your body needs. But no trials show that it boosts desire.",
+   "cap": "FIRST UP, | THE *OYSTER.* | IT'S PACKED | WITH *ZINC,* | WHICH YOUR BODY NEEDS. | BUT *NO TRIALS* | SHOW THAT IT | BOOSTS *DESIRE.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Next, chocolate. One study of 153 women looked promising. Until they noticed the chocolate fans were simply younger.",
+   "cap": "NEXT, *CHOCOLATE.* | ONE STUDY | OF *153 WOMEN* | LOOKED *PROMISING.* | UNTIL THEY NOTICED | THE CHOCOLATE FANS | WERE SIMPLY *YOUNGER.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So why do people swear by them? Maybe it's the placebo effect. Plus candles, a nice dinner, and someone you fancy.",
+   "cap": "SO WHY DO PEOPLE | *SWEAR* BY THEM? | MAYBE IT'S THE | *PLACEBO EFFECT.* | PLUS *CANDLES,* | A NICE *DINNER,* | AND SOMEONE | YOU *FANCY.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "But watch out for this one. Honey packs sold for sex. Some were secretly spiked with the drug in Viagra.",
+   "cap": "BUT *WATCH OUT* | FOR THIS ONE. | *HONEY PACKS* | SOLD FOR SEX. | SOME WERE | *SECRETLY SPIKED* | WITH THE DRUG | IN *VIAGRA.*",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "Mixed with heart medicines called nitrates, that can drop your blood pressure dangerously low. So skip the mystery honey.",
+   "cap": "MIXED WITH | *HEART MEDICINES* | CALLED *NITRATES,* | THAT CAN DROP YOUR | *BLOOD PRESSURE* | *DANGEROUSLY LOW.* | SO *SKIP* | THE MYSTERY HONEY.",
+   "pause": 1.1,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "And if your desire has dropped and it bothers you, talk to a doctor. There can be real help.",
+   "cap": "AND IF YOUR *DESIRE* | HAS DROPPED | AND IT *BOTHERS* YOU, | TALK TO A *DOCTOR.* | THERE CAN BE | REAL *HELP.*",
+   "pause": 1.0,
+   "show": {
+    "doc": false
+   }
+  },
+  {
+   "say": "So the best aphrodisiac? Try dinner. Good sleep. And someone who does the dishes.",
+   "cap": "SO THE BEST | *APHRODISIAC?* | TRY *DINNER.* | GOOD *SLEEP.* | AND SOMEONE WHO | DOES THE *DISHES.*",
+   "pause": 3.0,
+   "show": {
+    "doc": false
+   }
+  }
+ ],
+ "cover": {
+  "big": [
+   "DO SEX FOODS",
+   "*REALLY WORK?*"
+  ]
+ },
+ "sources": [
+  {
+   "fact": "Cleveland Clinic, Do aphrodisiacs boost desire: not enough evidence; talk to a medical professional",
+   "url": "https://health.clevelandclinic.org/what-are-aphrodisiacs",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Fox News on a review in Sexual Medicine Reviews: oysters contain zinc, but no clinical trials have shown that oysters or chocolate improve sex drive or performance",
+   "url": "https://www.foxnews.com/health/which-aphrodisiacs-actually-work",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Salonia and others, Journal of Sexual Medicine, 2006: 153 women; scores were similar regardless of chocolate once adjusted for age",
+   "url": "https://air.unimi.it/handle/2434/31889",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Golomb and Berg, Cureus, 2021: 723 adults; women who ate chocolate more often reported less interest in sex",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7885734",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "Strangers Guide, The History of Oysters: Casanova reportedly ate fifty to sixty raw oysters a day",
+   "url": "https://strangersguide.com/articles/the-history-of-oysters/",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "FDA, Tainted honey based products with hidden active drug ingredients: sildenafil and tadalafil",
+   "url": "https://www.fda.gov/consumers/health-fraud-scams/tainted-honey-based-products-hidden-active-drug-ingredients",
+   "fetched": "2027-01-02"
+  },
+  {
+   "fact": "FDA: hidden sildenafil and tadalafil may interact with nitrates and lower blood pressure to dangerous levels",
+   "url": "https://www.fda.gov/drugs/medication-health-fraud-notifications/sensual-miracle-honey-may-be-harmful-due-hidden-drug-ingredients",
+   "fetched": "2027-01-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "round(163*0.938)",
+   "expect": 153,
+   "note": "women with complete data in the chocolate study"
+  },
+  {
+   "expr": "50*7",
+   "expect": 350,
+   "note": "oysters a week, if the story is true"
+  }
+ ],
+ "post": {
+  "slot": "idea",
+  "post_at": "2027-02-27T18:30:00+05:30",
+  "instagram_caption": "Aphrodisiacs, on trial. 🦪🍫🍯\n\nOysters have zinc, which your body needs, but no clinical trials show they boost desire. A study of 153 women linked chocolate to better scores, until researchers adjusted for age and the difference faded.\n\nAnd a 2021 survey of 723 people found the opposite: women who ate chocolate more often reported less interest in sex. (A link, not proof of cause.) The placebo effect, a nice dinner and a person you like can do a lot.\n\nPlease be careful with \"sex honey\" packs and similar pills. The US FDA has found hidden drugs in many of them, including sildenafil, the drug in Viagra. With nitrate heart medicines, that can cause a dangerous drop in blood pressure.\n\nIf you've taken one and feel faint, or have chest pain, get emergency help and tell them what you took.\n\nIf your sex drive has dropped and it bothers you, talk to a doctor. Stress, medicines, hormones and health conditions can all play a part.\n\nSources: Cleveland Clinic; Sexual Medicine Reviews via Fox News; Salonia et al. 2006; Golomb and Berg 2021; Strangers Guide; FDA.\n\nWhat actually puts you in the mood?\n\n#docstick #sexeducation #aphrodisiac #relationships #couples",
+  "youtube_title": "Do Aphrodisiacs Like Oysters and Chocolate Actually Work?",
+  "youtube_description": "Oysters, chocolate and a very shady honey pack face Doc Stick. There is not enough evidence that these foods boost desire, and some honey products sold for sex contained hidden drugs, according to the US FDA. They can be dangerous with nitrate heart medicines. If you feel faint or have chest pain after taking one, get emergency help. If your desire has dropped and it bothers you, talk to a doctor.\n\nEducational only, not medical advice.\n\nSources:\n• Cleveland Clinic, aphrodisiacs (fetched Jan 2, 2027)\n• Sexual Medicine Reviews, reported by Fox News (fetched Jan 2, 2027)\n• Salonia et al., Journal of Sexual Medicine, 2006 (fetched Jan 2, 2027)\n• Golomb and Berg, Cureus, 2021 (fetched Jan 2, 2027)\n• Strangers Guide, history of oysters (fetched Jan 2, 2027)\n• FDA, tainted honey products (fetched Jan 2, 2027)\n\nDoc Stick: the stuff school skipped. Instagram: @askdocstick\n\n#SexEducation #Aphrodisiac #Shorts"
+ }
+}

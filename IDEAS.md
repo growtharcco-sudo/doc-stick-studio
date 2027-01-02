@@ -237,3 +237,4 @@ Everything else about the body
 - [x] (208) Everyone waited until marriage back then? Finer 2007 (Public Health Reports, NSFG, ~40k): 95% premarital sex by 44, about 3% waited, 1940s-born women 88% (evening Jan 2)
 - 209_he_is_asleep: DONE (film "snooze", sex ed, idea slot 2027-02-25 18:30 IST, nothing moved). Reusable in films/snooze.py: bed (two people tucked in, moods), jungle leaves + rec (nature documentary frame), sleepy (hormone in a nightcap), night window, zs.
 - 210_pee_after_sex: DONE (film "heist", sex ed, idea slot 2027-02-26 18:30 IST, nothing moved). Reusable in films/heist.py: coli (bandit bacteria, hat/bag/map), vault, tunnel with flood, flame person, doors.
+- DONE 211 aphrodisiac test (films/talent.py, Feb 27): talent show, oyster/chocolate/shady honey pack. Reusable: oyster, choc, honey, casanova, score, warn, table. Note: the 2021 chocolate survey linked MORE chocolate to LESS interest in women.
